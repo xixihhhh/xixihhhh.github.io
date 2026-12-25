@@ -1,0 +1,60 @@
+# Open AI Video Suite by xixihhhh
+
+> Open-source, local-first AI video production suite created by xixihhhh. Three independent repositories — HotClip, Dramake (ai-short-drama-skill), and ClipForge — linked by a single versioned interchange format (`shot-manifest.json` v1.0). Zero watermark, strict BYOK / offline local models, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
+
+## Hub & Discovery
+
+- [Suite Hub (English)](https://xixihhhh.github.io/): Overview of the three-tool matrix, open interchange pipeline, and Coding Agent installation instructions.
+- [套件总门户 (简体中文)](https://xixihhhh.github.io/zh.html): 中文版三仓矩阵门户页。
+- [Creator Profile](https://github.com/xixihhhh): GitHub profile and live repository overview.
+- [Sitemap](https://xixihhhh.github.io/sitemap.xml)
+
+## Suite Projects
+
+### 1. ClipForge — AI E-Commerce & UGC Short-Video Factory
+- Repository: https://github.com/xixihhhh/clipforge
+- Website: https://xixihhhh.github.io/clipforge/
+- License: AGPL-3.0
+- Role: Stage 03 (Produce & Scale) — turn product photos, links, topics, or `shot-manifest.json` into finished short videos and N×M A/B variant matrices locally with zero watermark.
+- Key capabilities: product-locked image-to-video fidelity, 10 kinetic code-rendered overlay cards (+ 3-layer depth matte), 5 next-gen local TTS engines & digital-human lip-sync, local ComfyUI / WanGP workflows, compliance lint & AIGC labeling, editable Jianying/CapCut drafts, OTIO/EDL/CSV, and `shot-manifest.json` v1.0 import/export.
+- Surfaces: Next.js Web App, Electron Desktop App, Docker, CLI, 40-tool MCP server (`clipforge-mcp`), Agent Skills (`clipforge-video`, `script-judges`).
+- Install Skill: `npx skills add xixihhhh/clipforge`
+- Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/clipforge`
+
+### 2. HotClip — Local-First Open-Source Opus Clip Alternative
+- Repository: https://github.com/xixihhhh/hotclip
+- Website: https://xixihhhh.github.io/hotclip/
+- License: AGPL-3.0
+- Role: Stage 01 (Extract) — turn long videos, podcasts, and livestream replays into 9:16 vertical shorts locally with auditable highlight selection.
+- Key capabilities: 10-signal multimodal evidence chain (local ASR via SenseVoice / Paraformer / FireRedASR2 / Qwen3-ASR, live-chat/danmaku heat from Bilibili/Douyin/Twitch/YouTube/Kick, YouTube Most-Replayed heatmap, loudness, TransNetV2 shots, facial emotion, optional VLM, OCR, review & platform feedback memory), non-contiguous multi-segment stitching, speech-safe local VAD cuts, comfort-first 9:16 auto-reframe, HDR-to-SDR BT.709 tone mapping, dynamic captions, editable Jianying/CapCut drafts, FCPXML v1.10, CMX 3600 EDL, offline `review.html`, and `shot-manifest.json` v1.0 export.
+- Surfaces: Electron Desktop App (Windows, macOS, Linux), Headless CLI, 12-tool MCP server (`hotclip-mcp`), Agent Skill (`hotclip`).
+- Install Skill: `npx skills add xixihhhh/hotclip`
+- Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/hotclip`
+
+### 3. Dramake (`ai-short-drama-skill`) — AI Short-Drama Director Skill for Coding Agents
+- Repository: https://github.com/xixihhhh/ai-short-drama-skill
+- Website: https://xixihhhh.github.io/ai-short-drama-skill/
+- License: MIT
+- Role: Stage 02 (Direct & QA) — director-level text-to-short-drama production pipeline for Claude Code, OpenAI Codex, Cursor, and OpenClaw.
+- Key capabilities: novel/script adaptation, character/prop/voice continuity bibles, dual-timescale storyboarding (`generation_block` + `edit_beat`), provider-neutral model capability routing (Seedance 2.5, Wan 3.0, MiniMax H3, Kling 3 Omni, local models), four-gate anti-slop QA (narrative, identity/style, physics/continuity, audio), offline Python deterministic validation & rough-cut CLI (`init_project.py`, `estimate_cost.py`, `validate_plan.py`, `render_roughcut.py`, `check_export.py`), Jianying drafts, CMX 3600 EDL, and `shot-manifest.json` v1.0 export.
+- Surfaces: Bilingual full skills (`dramake`, `dramake-en`) + modular sub-skills + offline Python CLI toolchain.
+- Install Skill (English): `npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en`
+- Install Skill (Chinese): `npx skills add xixihhhh/ai-short-drama-skill --skill dramake`
+- Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/ai-short-drama-skill`
+
+## Open Interchange Contract (`shot-manifest.json` v1.0)
+
+The three repositories connect as a composable flywheel (`HotClip -> Dramake -> ClipForge`) through a single versioned JSON contract:
+- `schema_version`: `"1.0"`
+- `source_tool`: `"hotclip" | "dramake" | "clipforge"`
+- `fps`: frame rate (e.g. `30`)
+- `aspect_ratio`: target framing (e.g. `"9:16"`, `"3:4"`, `"16:9"`)
+- `tracks`: ordered list of video, audio, voiceover, bgm, subtitle, and overlay tracks
+- `shots`: ordered timeline cuts containing `id`, `source_uri`, `source_in_s`, `source_out_s`, `timeline_in_s`, `timeline_out_s`, `speed`, `transition_in`, `transition_out`, `prompt`, `hook`, `score`, and word-timed `subtitles`
+
+## Shared Principles
+
+- 100% Local-First: media files, transcripts, renders, and project state stay on the user's disk.
+- Zero Watermark: no watermarks, no expiring monthly credits, no duration caps, no mandatory account sign-up.
+- Strict BYOK: bring your own provider keys or run offline with local Ollama, ASR, TTS, ComfyUI / WanGP, and FFmpeg.
+- Open Formats: `shot-manifest.json` v1.0, Jianying/CapCut drafts, FCPXML v1.10, CMX 3600 EDL, and UTF-8 SRT.

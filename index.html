@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open AI Video Suite by xixihhhh — Local-First Open-Source AI Video Tools</title>
+  <meta name="description" content="Three open-source, local-first AI video tools by xixihhhh — HotClip, Dramake, and ClipForge — connected by shot-manifest.json v1.0. Zero watermark, strict BYOK, native Agent Skills and MCP.">
+  <link rel="canonical" href="https://xixihhhh.github.io/">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Open AI Video Suite">
+  <meta property="og:title" content="Open AI Video Suite by xixihhhh">
+  <meta property="og:description" content="Local-first open-source AI video tools for highlight clipping (HotClip), short-drama direction (Dramake), and e-commerce production (ClipForge) — linked by shot-manifest.json v1.0.">
+  <meta property="og:url" content="https://xixihhhh.github.io/">
+  <meta name="twitter:card" content="summary">
+  <script>
+    try {
+      var t = localStorage.getItem("oavs-theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Open AI Video Suite by xixihhhh",
+    "url": "https://xixihhhh.github.io/",
+    "inLanguage": ["en", "zh-CN"],
+    "creator": {
+      "@type": "Person",
+      "name": "xixihhhh",
+      "url": "https://github.com/xixihhhh"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "SoftwareApplication",
+          "position": 1,
+          "name": "ClipForge",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+          "url": "https://xixihhhh.github.io/clipforge/",
+          "codeRepository": "https://github.com/xixihhhh/clipforge"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 2,
+          "name": "HotClip",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+          "url": "https://xixihhhh.github.io/hotclip/",
+          "codeRepository": "https://github.com/xixihhhh/hotclip"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 3,
+          "name": "Dramake",
+          "alternateName": "ai-short-drama-skill",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/ai-short-drama-skill/",
+          "codeRepository": "https://github.com/xixihhhh/ai-short-drama-skill"
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Open AI Video Suite by xixihhhh">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="currentColor" opacity="0.1"/>
+          <path d="M7 11V7H11M21 7H25V11M7 21V25H11M21 25H25V21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          <circle cx="12" cy="16" r="2.6" fill="var(--accent)"/>
+          <rect x="17" y="13.5" width="5.5" height="5" rx="1" fill="currentColor"/>
+        </svg>
+        <span>Open AI Video Suite</span>
+        <span class="brand-handle">/ xixihhhh</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">
+          <span class="nav-dot" style="background:var(--stage-clipforge)"></span>ClipForge
+        </a>
+        <a class="nav-link" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">
+          <span class="nav-dot" style="background:var(--stage-hotclip)"></span>HotClip
+        </a>
+        <a class="nav-link" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">
+          <span class="nav-dot" style="background:var(--stage-dramake)"></span>Dramake
+        </a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a class="nav-link" href="#pipeline">Pipeline</a>
+        <a class="nav-link" href="#agents">Agents</a>
+      </nav>
+
+      <div class="nav-controls">
+        <a class="control-btn" href="./zh.html" lang="zh-CN" hreflang="zh-CN">中文</a>
+        <button id="theme-toggle" class="control-btn" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11z"/>
+          </svg>
+        </button>
+        <a class="control-btn nav-github-desktop" href="https://github.com/xixihhhh" target="_blank" rel="noopener" aria-label="xixihhhh on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <button id="menu-toggle" class="control-btn menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <div class="mobile-drawer-list">
+        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">
+          <span>ClipForge</span><span class="mobile-drawer-meta">E-Commerce Factory ↗</span>
+        </a>
+        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">
+          <span>HotClip</span><span class="mobile-drawer-meta">Local AI Clipper ↗</span>
+        </a>
+        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">
+          <span>Dramake</span><span class="mobile-drawer-meta">Drama Director Skill ↗</span>
+        </a>
+        <a class="mobile-drawer-link" href="#suite"><span>Suite Overview</span><span class="mobile-drawer-meta">01</span></a>
+        <a class="mobile-drawer-link" href="#pipeline"><span>shot-manifest.json v1.0</span><span class="mobile-drawer-meta">02</span></a>
+        <a class="mobile-drawer-link" href="#agents"><span>Coding Agents</span><span class="mobile-drawer-meta">03</span></a>
+        <a class="mobile-drawer-link" href="https://github.com/xixihhhh" target="_blank" rel="noopener">
+          <span>GitHub Profile</span><span class="mobile-drawer-meta">@xixihhhh ↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span class="tally-dot" aria-hidden="true"></span>Local-First · Zero Watermark · Agent-Ready</p>
+          <h1>Local-first AI video tools that stay on your machine.</h1>
+          <p class="hero-lead">Three focused open-source projects by <strong>xixihhhh</strong> — <strong>HotClip</strong>, <strong>Dramake</strong>, and <strong>ClipForge</strong> — covering highlight clipping, short-drama direction, and e-commerce video batches through one open <code>shot-manifest.json</code> v1.0 contract.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#suite">Explore the Suite</a>
+            <a class="btn btn-secondary" href="#agents">Install for Agents</a>
+          </div>
+          <div class="hero-facts">
+            <span>AGPL-3.0 &amp; MIT</span>
+            <span>Strict BYOK &amp; Offline Local Models</span>
+            <span>Desktop · Web · CLI · MCP · Skills</span>
+          </div>
+        </div>
+
+        <aside class="console-frame" aria-label="Open AI Video Suite Pipeline Telemetry">
+          <div class="console-head">
+            <span class="console-title"><span class="tally-dot" aria-hidden="true"></span>shot-manifest.json</span>
+            <span class="console-spec">v1.0 · 9:16 · 30 fps</span>
+          </div>
+          <div class="console-lanes">
+            <div class="lane-row">
+              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-hotclip)"></span>01 HotClip</span>
+              <span class="lane-desc">10-signal evidence + local ASR cuts</span>
+              <span class="lane-out">highlights</span>
+            </div>
+            <div class="lane-row">
+              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-dramake)"></span>02 Dramake</span>
+              <span class="lane-desc">Storyboards, routing &amp; 4-gate QA</span>
+              <span class="lane-out">validated</span>
+            </div>
+            <div class="lane-row">
+              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-clipforge)"></span>03 ClipForge</span>
+              <span class="lane-desc">Product lock, overlays &amp; N×M matrix</span>
+              <span class="lane-out">NLE / MP4</span>
+            </div>
+          </div>
+          <pre class="console-code"><code>{
+  <span class="tok-k">"schema_version"</span>: <span class="tok-s">"1.0"</span>,
+  <span class="tok-k">"source_tool"</span>: <span class="tok-s">"hotclip"</span>, <span class="tok-c">// | "dramake" | "clipforge"</span>
+  <span class="tok-k">"aspect_ratio"</span>: <span class="tok-s">"9:16"</span>,
+  <span class="tok-k">"tracks"</span>: [<span class="tok-s">"video"</span>, <span class="tok-s">"audio"</span>, <span class="tok-s">"subtitle"</span>, <span class="tok-s">"overlay"</span>],
+  <span class="tok-k">"shots"</span>: [{ <span class="tok-k">"source_in_s"</span>: <span class="tok-n">1428.4</span>, <span class="tok-k">"score"</span>: <span class="tok-n">94</span> }]
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <section id="suite" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">01 / Suite Matrix</p>
+            <h2>Three independent tools. One open format.</h2>
+          </div>
+          <p class="section-intro">Run any repository standalone on your own machine, or hand off timelines across the suite without cloud lock-in.</p>
+        </div>
+
+        <div class="suite-grid">
+          <!-- ClipForge -->
+          <article class="suite-card" style="--card-accent:var(--stage-clipforge)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-clipforge)"></span>Stage 03 · Produce</span>
+              <span class="license-tag">AGPL-3.0</span>
+            </div>
+            <h3>ClipForge <span class="repo-slug">xixihhhh/clipforge</span></h3>
+            <p class="card-role">AI e-commerce &amp; UGC short-video factory — self-hosted, watermark-free, product-faithful.</p>
+            <ul class="card-points">
+              <li>Product-locked image-to-video prevents SKU distortion across dynamic scenes.</li>
+              <li>10 kinetic overlay cards, 5 local TTS engines, digital-human lip-sync &amp; compliance lint.</li>
+              <li>Compiles N×M A/B variant matrices and editable Jianying/CapCut drafts locally.</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">Next.js</span>
+              <span class="surface-chip">Electron</span>
+              <span class="surface-chip">Docker</span>
+              <span class="surface-chip">40-Tool MCP</span>
+              <span class="surface-chip">Agent Skill</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx skills add xixihhhh/clipforge</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/clipforge" aria-label="Copy ClipForge install command">
+                  <span data-copy-label>Copy</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">Website ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/clipforge" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- HotClip -->
+          <article class="suite-card" style="--card-accent:var(--stage-hotclip)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-hotclip)"></span>Stage 01 · Extract</span>
+              <span class="license-tag">AGPL-3.0</span>
+            </div>
+            <h3>HotClip <span class="repo-slug">xixihhhh/hotclip</span></h3>
+            <p class="card-role">Local-first open-source Opus Clip alternative for podcasts, streams, and long videos.</p>
+            <ul class="card-points">
+              <li>10-signal multimodal evidence chain combining local ASR, danmaku/chat heat &amp; audio/shot cues.</li>
+              <li>Multi-segment stitching, speech-safe VAD cuts, comfort-first 9:16 reframe &amp; dynamic captions.</li>
+              <li>Exports MP4, offline review.html, Jianying drafts, FCPXML v1.10 &amp; shot-manifest.json.</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">Electron App</span>
+              <span class="surface-chip">Headless CLI</span>
+              <span class="surface-chip">12-Tool MCP</span>
+              <span class="surface-chip">Agent Skill</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx skills add xixihhhh/hotclip</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/hotclip" aria-label="Copy HotClip install command">
+                  <span data-copy-label>Copy</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">Website ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/hotclip" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dramake -->
+          <article class="suite-card" style="--card-accent:var(--stage-dramake)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-dramake)"></span>Stage 02 · Direct</span>
+              <span class="license-tag">MIT</span>
+            </div>
+            <h3>Dramake <span class="repo-slug">ai-short-drama-skill</span></h3>
+            <p class="card-role">AI short-drama director skill for Claude Code, OpenAI Codex, and Cursor.</p>
+            <ul class="card-points">
+              <li>Structured scripts, character/prop/voice continuity bibles &amp; dual-timescale storyboards.</li>
+              <li>Provider-neutral routing (Seedance 2.5, Wan 3, MiniMax H3, local) with budget gates.</li>
+              <li>Offline Python QA, cost estimator, rough-cut MP4, CMX 3600 EDL &amp; Jianying handoff.</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">Agent Skills</span>
+              <span class="surface-chip">Python CLI</span>
+              <span class="surface-chip">4-Gate QA</span>
+              <span class="surface-chip">EDL / Jianying</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en" aria-label="Copy Dramake install command">
+                  <span data-copy-label>Copy</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">Website ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/ai-short-drama-skill" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pipeline" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">02 / Open Interchange</p>
+            <h2>HotClip → Dramake → ClipForge</h2>
+          </div>
+          <p class="section-intro">Every stage reads and writes <code>shot-manifest.json</code> v1.0. Select a stage below to inspect its handoff payload.</p>
+        </div>
+
+        <div class="pipeline-flow" role="group" aria-label="Pipeline stages">
+          <button class="pipe-node is-active" type="button" data-pipe-stage="hotclip" aria-pressed="true" style="--node-color:var(--stage-hotclip)">
+            <div class="pipe-node-top">
+              <span>STAGE 01 · EXTRACT</span>
+              <span>hotclip</span>
+            </div>
+            <h3>Find Highlights</h3>
+            <p>Ingest raw livestreams, podcasts, or long footage. Run local ASR and 10-signal evidence scoring to isolate hooks and non-contiguous cuts.</p>
+            <div class="pipe-io">out → cuts, word timings, scores</div>
+          </button>
+
+          <div class="pipe-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </div>
+
+          <button class="pipe-node" type="button" data-pipe-stage="dramake" aria-pressed="false" style="--node-color:var(--stage-dramake)">
+            <div class="pipe-node-top">
+              <span>STAGE 02 · DIRECT &amp; QA</span>
+              <span>dramake</span>
+            </div>
+            <h3>Direct &amp; Gate Continuity</h3>
+            <p>Turn beats or source scripts into locked character/prop bibles, route video models with spend caps, and enforce deterministic 4-gate anti-slop QA.</p>
+            <div class="pipe-io">out → validated blocks, rough cut, EDL</div>
+          </button>
+
+          <div class="pipe-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </div>
+
+          <button class="pipe-node" type="button" data-pipe-stage="clipforge" aria-pressed="false" style="--node-color:var(--stage-clipforge)">
+            <div class="pipe-node-top">
+              <span>STAGE 03 · PRODUCE &amp; SCALE</span>
+              <span>clipforge</span>
+            </div>
+            <h3>Batch Variants &amp; Deliver</h3>
+            <p>Import manifests or product photos, add kinetic overlay cards and local TTS/lip-sync, compile N×M A/B variants, and export ready-to-edit NLE projects.</p>
+            <div class="pipe-io">out → MP4 matrix, Jianying, FCPXML</div>
+          </button>
+        </div>
+
+        <div class="manifest-panel">
+          <div class="manifest-spec">
+            <h3>shot-manifest.json v1.0 Contract</h3>
+            <p>One versioned JSON schema keeps source timecodes, timeline cuts, tracks, hooks, and word-level subtitles portable across tools and editors.</p>
+            <ul class="field-list">
+              <li><code>schema_version</code><span>Pinned to <code>"1.0"</code> for cross-repo compatibility.</span></li>
+              <li><code>source_tool</code><span>Identifies <code>"hotclip"</code>, <code>"dramake"</code>, or <code>"clipforge"</code>.</span></li>
+              <li><code>tracks[]</code><span>Ordered video, audio, voiceover, BGM, subtitle &amp; overlay lanes.</span></li>
+              <li><code>shots[]</code><span>Source/timeline bounds, speed, transitions, prompts, hooks &amp; subtitles.</span></li>
+            </ul>
+            <div class="exports-row" aria-label="Supported export formats">
+              <span class="surface-chip">MP4 9:16 / 3:4</span>
+              <span class="surface-chip">Jianying / CapCut Draft</span>
+              <span class="surface-chip">FCPXML v1.10</span>
+              <span class="surface-chip">CMX 3600 EDL</span>
+              <span class="surface-chip">review.html</span>
+              <span class="surface-chip">UTF-8 SRT</span>
+            </div>
+          </div>
+
+          <div class="manifest-code-wrap">
+            <div class="code-bar">
+              <span id="manifest-preview-label" class="code-bar-meta">shot-manifest.json  ·  source_tool: hotclip</span>
+              <button id="manifest-copy-btn" class="copy-btn" type="button" data-copy-btn data-copy-target="manifest-preview-code" aria-label="Copy shot-manifest.json sample">
+                <span data-copy-label>Copy JSON</span>
+              </button>
+            </div>
+            <pre class="manifest-code"><code id="manifest-preview-code">{
+  "schema_version": "1.0",
+  "source_tool": "hotclip",
+  "fps": 30,
+  "aspect_ratio": "9:16",
+  "tracks": [
+    { "id": "v1", "type": "video" },
+    { "id": "a1", "type": "audio" },
+    { "id": "s1", "type": "subtitle" }
+  ],
+  "shots": [
+    {
+      "id": "hc_01",
+      "source_uri": "file:///vods/livestream-replay.mp4",
+      "source_in_s": 1428.4,
+      "source_out_s": 1456.8,
+      "timeline_in_s": 0,
+      "timeline_out_s": 28.4,
+      "score": 94,
+      "hook": "Setup + payoff stitched from 10-signal danmaku peak"
+    }
+  ]
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="agents" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">03 / Coding Agents</p>
+            <h2>Built for Claude Code, Codex &amp; Cursor.</h2>
+          </div>
+          <p class="section-intro">Every repository ships standard <code>SKILL.md</code> bundles, native plugin manifests, and zero-clone MCP servers.</p>
+        </div>
+
+        <div class="agent-shell">
+          <div class="agent-tabs" role="tablist" aria-label="Coding Agent installation methods">
+            <button id="tab-claude" class="agent-tab" role="tab" type="button" aria-selected="true" aria-controls="panel-claude" tabindex="0">Claude Code</button>
+            <button id="tab-codex" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-codex" tabindex="-1">OpenAI Codex</button>
+            <button id="tab-cursor" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-cursor" tabindex="-1">Cursor</button>
+            <button id="tab-skills" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-skills" tabindex="-1">skills.sh</button>
+          </div>
+
+          <!-- Claude Code -->
+          <div id="panel-claude" class="agent-panel" role="tabpanel" aria-labelledby="tab-claude">
+            <div class="agent-panel-head">
+              <h3>Claude Code Native Marketplace &amp; MCP</h3>
+              <p>Install via <code>.claude-plugin/marketplace.json</code> or register the local stdio MCP servers directly.</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Plugin Marketplace (Claude Code)</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-plugin">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-claude-plugin">/plugin marketplace add xixihhhh/clipforge
+/plugin marketplace add xixihhhh/hotclip
+/plugin marketplace add xixihhhh/ai-short-drama-skill</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Zero-Clone MCP Servers (CLI)</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-mcp">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-claude-mcp">claude mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.0/clipforge-mcp-0.3.0.tgz clipforge-mcp
+claude mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.0/hotclip-mcp-0.38.0.tgz</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- OpenAI Codex -->
+          <div id="panel-codex" class="agent-panel" role="tabpanel" aria-labelledby="tab-codex" hidden>
+            <div class="agent-panel-head">
+              <h3>OpenAI Codex Skills &amp; MCP</h3>
+              <p>Uses standard <code>skills/*/SKILL.md</code> and universal <code>.agents/plugins/marketplace.json</code> manifests.</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Install Suite Skills</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-skills">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-codex-skills">npx skills add xixihhhh/clipforge
+npx skills add xixihhhh/hotclip
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Register MCP in Codex CLI</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-mcp">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-codex-mcp">codex mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.0/clipforge-mcp-0.3.0.tgz clipforge-mcp
+codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.0/hotclip-mcp-0.38.0.tgz</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cursor -->
+          <div id="panel-cursor" class="agent-panel" role="tabpanel" aria-labelledby="tab-cursor" hidden>
+            <div class="agent-panel-head">
+              <h3>Cursor Skills &amp; Workspace <code>.mcp.json</code></h3>
+              <p>Add all three Agent Skills and wire both local stdio MCP servers in your project root.</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Install Agent Skills</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-cursor-skills">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-cursor-skills">npx skills add xixihhhh/clipforge
+npx skills add xixihhhh/hotclip
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">.mcp.json</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-cursor-mcp">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-cursor-mcp">{
+  "mcpServers": {
+    "clipforge": {
+      "command": "npx",
+      "args": ["-y", "--package", "https://github.com/xixihhhh/clipforge/releases/download/v0.13.0/clipforge-mcp-0.3.0.tgz", "clipforge-mcp"]
+    },
+    "hotclip": {
+      "command": "npx",
+      "args": ["-y", "https://github.com/xixihhhh/hotclip/releases/download/v0.38.0/hotclip-mcp-0.38.0.tgz"]
+    }
+  }
+}</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- skills.sh -->
+          <div id="panel-skills" class="agent-panel" role="tabpanel" aria-labelledby="tab-skills" hidden>
+            <div class="agent-panel-head">
+              <h3>Direct Install via <code>skills.sh</code></h3>
+              <p>Install all three core repositories or pick individual modular sub-skills from Dramake.</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Full Suite (3 Repos)</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-skills-core">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-skills-core">npx skills add xixihhhh/clipforge
+npx skills add xixihhhh/hotclip
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en
+# Chinese default:
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Modular Dramake Sub-Skills</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-skills-mod">
+                    <span data-copy-label>Copy</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-skills-mod">npx skills add xixihhhh/ai-short-drama-skill --skill dramake-character-bible
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-storyboard
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-anti-slop-review
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">04 / Design Principles</p>
+            <h2>Shared guarantees across every repository.</h2>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle">
+            <p class="principle-num">01</p>
+            <h3>100% Local-First</h3>
+            <p>Raw footage, transcripts, renders, and drafts remain on your own disk. Unreleased shoots and product assets never require cloud upload.</p>
+          </div>
+          <div class="principle">
+            <p class="principle-num">02</p>
+            <h3>Zero Watermark</h3>
+            <p>No watermarks, no expiring monthly credit meters, no arbitrary video-length limits, and no account wall blocking exports.</p>
+          </div>
+          <div class="principle">
+            <p class="principle-num">03</p>
+            <h3>Strict BYOK</h3>
+            <p>Connect your own API keys with explicit spend approval, or run fully offline with Ollama, local ASR/TTS, ComfyUI / WanGP, and FFmpeg.</p>
+          </div>
+          <div class="principle">
+            <p class="principle-num">04</p>
+            <h3>Open Formats</h3>
+            <p>Every tool exchanges plain <code>shot-manifest.json</code> v1.0 timelines alongside editable Jianying/CapCut drafts, FCPXML v1.10, and CMX 3600 EDL.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="7" fill="currentColor" opacity="0.1"/>
+              <path d="M7 11V7H11M21 7H25V11M7 21V25H11M21 25H25V21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+              <circle cx="12" cy="16" r="2.6" fill="var(--accent)"/>
+              <rect x="17" y="13.5" width="5.5" height="5" rx="1" fill="currentColor"/>
+            </svg>
+            <span>Open AI Video Suite</span>
+          </a>
+          <p>Maintained by <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a>. ClipForge and HotClip are licensed under AGPL-3.0; Dramake is licensed under MIT.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Websites</h4>
+          <ul>
+            <li><a href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">ClipForge Website</a></li>
+            <li><a href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">HotClip Website</a></li>
+            <li><a href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">Dramake Website</a></li>
+            <li><a href="./zh.html" hreflang="zh-CN">简体中文门户</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Repositories</h4>
+          <ul>
+            <li><a href="https://github.com/xixihhhh/clipforge" target="_blank" rel="noopener">xixihhhh/clipforge</a></li>
+            <li><a href="https://github.com/xixihhhh/hotclip" target="_blank" rel="noopener">xixihhhh/hotclip</a></li>
+            <li><a href="https://github.com/xixihhhh/ai-short-drama-skill" target="_blank" rel="noopener">xixihhhh/ai-short-drama-skill</a></li>
+            <li><a href="https://github.com/xixihhhh" target="_blank" rel="noopener">GitHub Profile (@xixihhhh)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Community &amp; AI Index</h4>
+          <ul>
+            <li><a href="https://github.com/xixihhhh/clipforge/discussions" target="_blank" rel="noopener">ClipForge Discussions</a></li>
+            <li><a href="https://github.com/xixihhhh/hotclip/discussions" target="_blank" rel="noopener">HotClip Discussions</a></li>
+            <li><a href="https://github.com/xixihhhh/ai-short-drama-skill/discussions" target="_blank" rel="noopener">Dramake Discussions</a></li>
+            <li><a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Open AI Video Suite by xixihhhh · AGPL-3.0 (ClipForge, HotClip) · MIT (Dramake)</span>
+        <span>shot-manifest.json v1.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="copy-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>

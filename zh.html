@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open AI Video Suite by xixihhhh — 开源本地优先 AI 视频工具矩阵</title>
+  <meta name="description" content="xixihhhh 开源 AI 视频工具矩阵总门户：HotClip（本地 AI 直播切片）、Dramake（Coding Agent AI 短剧导演 Skill）与 ClipForge（AI 带货短视频工厂），通过 shot-manifest.json v1.0 开放协议无缝接力。100% 本地优先、无水印、严格 BYOK。">
+  <link rel="canonical" href="https://xixihhhh.github.io/zh.html">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="Open AI Video Suite">
+  <meta property="og:title" content="Open AI Video Suite by xixihhhh — 开源本地优先 AI 视频工具矩阵">
+  <meta property="og:description" content="HotClip、Dramake、ClipForge 三仓矩阵：本地切片、短剧编排质检、带货批量产片，由 shot-manifest.json v1.0 统一串联。">
+  <meta property="og:url" content="https://xixihhhh.github.io/zh.html">
+  <meta name="twitter:card" content="summary">
+  <script>
+    try {
+      var t = localStorage.getItem("oavs-theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Open AI Video Suite by xixihhhh",
+    "url": "https://xixihhhh.github.io/zh.html",
+    "inLanguage": ["zh-CN", "en"],
+    "creator": {
+      "@type": "Person",
+      "name": "xixihhhh",
+      "url": "https://github.com/xixihhhh"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "SoftwareApplication",
+          "position": 1,
+          "name": "ClipForge",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+          "url": "https://xixihhhh.github.io/clipforge/",
+          "codeRepository": "https://github.com/xixihhhh/clipforge"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 2,
+          "name": "HotClip",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+          "url": "https://xixihhhh.github.io/hotclip/",
+          "codeRepository": "https://github.com/xixihhhh/hotclip"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 3,
+          "name": "Dramake",
+          "alternateName": "ai-short-drama-skill",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/ai-short-drama-skill/",
+          "codeRepository": "https://github.com/xixihhhh/ai-short-drama-skill"
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳至正文</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Open AI Video Suite by xixihhhh">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="currentColor" opacity="0.1"/>
+          <path d="M7 11V7H11M21 7H25V11M7 21V25H11M21 25H25V21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          <circle cx="12" cy="16" r="2.6" fill="var(--accent)"/>
+          <rect x="17" y="13.5" width="5.5" height="5" rx="1" fill="currentColor"/>
+        </svg>
+        <span>Open AI Video Suite</span>
+        <span class="brand-handle">/ xixihhhh</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">
+          <span class="nav-dot" style="background:var(--stage-clipforge)"></span>ClipForge
+        </a>
+        <a class="nav-link" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">
+          <span class="nav-dot" style="background:var(--stage-hotclip)"></span>HotClip
+        </a>
+        <a class="nav-link" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">
+          <span class="nav-dot" style="background:var(--stage-dramake)"></span>Dramake
+        </a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a class="nav-link" href="#pipeline">协作流</a>
+        <a class="nav-link" href="#agents">Agent 接入</a>
+      </nav>
+
+      <div class="nav-controls">
+        <a class="control-btn" href="./index.html" lang="en" hreflang="en">EN</a>
+        <button id="theme-toggle" class="control-btn" type="button" aria-label="切换明暗主题" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11z"/>
+          </svg>
+        </button>
+        <a class="control-btn nav-github-desktop" href="https://github.com/xixihhhh" target="_blank" rel="noopener" aria-label="xixihhhh GitHub 主页">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <button id="menu-toggle" class="control-btn menu-btn" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航">
+      <div class="mobile-drawer-list">
+        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">
+          <span>ClipForge</span><span class="mobile-drawer-meta">AI 带货工厂 ↗</span>
+        </a>
+        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">
+          <span>HotClip</span><span class="mobile-drawer-meta">本地 AI 切片 ↗</span>
+        </a>
+        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">
+          <span>Dramake</span><span class="mobile-drawer-meta">AI 短剧导演 ↗</span>
+        </a>
+        <a class="mobile-drawer-link" href="#suite"><span>三仓矩阵</span><span class="mobile-drawer-meta">01</span></a>
+        <a class="mobile-drawer-link" href="#pipeline"><span>shot-manifest.json v1.0</span><span class="mobile-drawer-meta">02</span></a>
+        <a class="mobile-drawer-link" href="#agents"><span>Coding Agent 接入</span><span class="mobile-drawer-meta">03</span></a>
+        <a class="mobile-drawer-link" href="https://github.com/xixihhhh" target="_blank" rel="noopener">
+          <span>GitHub 主页</span><span class="mobile-drawer-meta">@xixihhhh ↗</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span class="tally-dot" aria-hidden="true"></span>本地优先 · 无水印 · Agent 原生</p>
+          <h1>留在你本机的开源 AI 视频工具套件。</h1>
+          <p class="hero-lead">由 <strong>xixihhhh</strong> 打造的三仓开源矩阵：<strong>HotClip</strong>、<strong>Dramake</strong> 与 <strong>ClipForge</strong>，覆盖长视频找爆点、短剧编排防穿帮与带货批量产片，以开放的 <code>shot-manifest.json</code> v1.0 协议打通全链路。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#suite">浏览三仓矩阵</a>
+            <a class="btn btn-secondary" href="#agents">接入 Coding Agent</a>
+          </div>
+          <div class="hero-facts">
+            <span>AGPL-3.0 与 MIT 开源</span>
+            <span>严格 BYOK 与纯本地模型</span>
+            <span>桌面端 · Web · CLI · MCP · Skill</span>
+          </div>
+        </div>
+
+        <aside class="console-frame" aria-label="Open AI Video Suite 协议工作流预览">
+          <div class="console-head">
+            <span class="console-title"><span class="tally-dot" aria-hidden="true"></span>shot-manifest.json</span>
+            <span class="console-spec">v1.0 · 9:16 · 30 fps</span>
+          </div>
+          <div class="console-lanes">
+            <div class="lane-row">
+              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-hotclip)"></span>01 HotClip</span>
+              <span class="lane-desc">10 路证据链 + 本地 ASR 切片</span>
+              <span class="lane-out">高光切点</span>
+            </div>
+            <div class="lane-row">
+              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-dramake)"></span>02 Dramake</span>
+              <span class="lane-desc">角色圣经、多模型路由与四道质检</span>
+              <span class="lane-out">校验通过</span>
+            </div>
+            <div class="lane-row">
+              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-clipforge)"></span>03 ClipForge</span>
+              <span class="lane-desc">商品锁真、动效卡与 N×M 变体</span>
+              <span class="lane-out">剪映 / 成片</span>
+            </div>
+          </div>
+          <pre class="console-code"><code>{
+  <span class="tok-k">"schema_version"</span>: <span class="tok-s">"1.0"</span>,
+  <span class="tok-k">"source_tool"</span>: <span class="tok-s">"hotclip"</span>, <span class="tok-c">// | "dramake" | "clipforge"</span>
+  <span class="tok-k">"aspect_ratio"</span>: <span class="tok-s">"9:16"</span>,
+  <span class="tok-k">"tracks"</span>: [<span class="tok-s">"video"</span>, <span class="tok-s">"audio"</span>, <span class="tok-s">"subtitle"</span>, <span class="tok-s">"overlay"</span>],
+  <span class="tok-k">"shots"</span>: [{ <span class="tok-k">"source_in_s"</span>: <span class="tok-n">1428.4</span>, <span class="tok-k">"score"</span>: <span class="tok-n">94</span> }]
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <section id="suite" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">01 / 三仓矩阵</p>
+            <h2>三款独立工具，一套开放协议。</h2>
+          </div>
+          <p class="section-intro">每个仓库都可在本地独立运行，也可通过统一时间线清单串联为完整生产流水线。</p>
+        </div>
+
+        <div class="suite-grid">
+          <!-- ClipForge -->
+          <article class="suite-card" style="--card-accent:var(--stage-clipforge)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-clipforge)"></span>阶段 03 · 批量产片</span>
+              <span class="license-tag">AGPL-3.0</span>
+            </div>
+            <h3>ClipForge <span class="repo-slug">xixihhhh/clipforge</span></h3>
+            <p class="card-role">开源 AI 带货短视频与 UGC 工厂：本地自部署、无水印、商品原图不变形。</p>
+            <ul class="card-points">
+              <li>商品原图锁定图生视频，换场景打光也不改变商品本体细节。</li>
+              <li>内置 10 款动效贴片、5 款本地 TTS、数字人口型与广告合规自检。</li>
+              <li>一键合成 N×M 变体矩阵，并导出可继续精修的剪映 / CapCut 草稿。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">Next.js</span>
+              <span class="surface-chip">Electron</span>
+              <span class="surface-chip">Docker</span>
+              <span class="surface-chip">40 工具 MCP</span>
+              <span class="surface-chip">Agent Skill</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx skills add xixihhhh/clipforge</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/clipforge" aria-label="复制 ClipForge 安装命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">访问官网 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/clipforge" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- HotClip -->
+          <article class="suite-card" style="--card-accent:var(--stage-hotclip)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-hotclip)"></span>阶段 01 · 切片找爆点</span>
+              <span class="license-tag">AGPL-3.0</span>
+            </div>
+            <h3>HotClip <span class="repo-slug">xixihhhh/hotclip</span></h3>
+            <p class="card-role">本地优先的开源 Opus Clip 替代方案，专注直播回放、播客与长视频切片。</p>
+            <ul class="card-points">
+              <li>10 路多模态证据链，融合本地 ASR、弹幕热度、响度、镜头与互动信号。</li>
+              <li>支持跨时段多段拼接、VAD 安全切点、舒适横转竖 9:16 与动态逐词字幕。</li>
+              <li>一次产出竖屏成片、离线 review.html、剪映草稿、FCPXML v1.10 与清单文件。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">Electron 桌面端</span>
+              <span class="surface-chip">CLI</span>
+              <span class="surface-chip">12 工具 MCP</span>
+              <span class="surface-chip">Agent Skill</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx skills add xixihhhh/hotclip</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/hotclip" aria-label="复制 HotClip 安装命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">访问官网 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/hotclip" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dramake -->
+          <article class="suite-card" style="--card-accent:var(--stage-dramake)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-dramake)"></span>阶段 02 · 导演与质检</span>
+              <span class="license-tag">MIT</span>
+            </div>
+            <h3>Dramake <span class="repo-slug">ai-short-drama-skill</span></h3>
+            <p class="card-role">面向 Claude Code、Codex 与 Cursor 的文字转 AI 短剧导演 Skill。</p>
+            <ul class="card-points">
+              <li>涵盖剧本改编、角色/道具/声音连续性圣经，以及双时间尺度分镜规划。</li>
+              <li>模型中立路由（Seedance 2.5 / Wan 3 / MiniMax H3 / 本地模型），带预算闸门。</li>
+              <li>离线 Python 确定性校验、四道防穿帮质检、粗剪预览、EDL 与剪映草稿桥接。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">多端 Agent Skill</span>
+              <span class="surface-chip">Python CLI</span>
+              <span class="surface-chip">四道质检</span>
+              <span class="surface-chip">EDL / 剪映</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/ai-short-drama-skill --skill dramake" aria-label="复制 Dramake 安装命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">访问官网 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/ai-short-drama-skill" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pipeline" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">02 / 开放接力协议</p>
+            <h2>HotClip → Dramake → ClipForge</h2>
+          </div>
+          <p class="section-intro">三个仓库共享 <code>shot-manifest.json</code> v1.0 标准清单。点击下方任意阶段即可切换查看对应交接结构。</p>
+        </div>
+
+        <div class="pipeline-flow" role="group" aria-label="三仓接力阶段">
+          <button class="pipe-node is-active" type="button" data-pipe-stage="hotclip" aria-pressed="true" style="--node-color:var(--stage-hotclip)">
+            <div class="pipe-node-top">
+              <span>阶段 01 · 切片找爆点</span>
+              <span>hotclip</span>
+            </div>
+            <h3>素材切片提取</h3>
+            <p>导入直播回放、播客或长视频，基于本地 ASR 与 10 路多模态证据定位高光爆点，并输出带词级时间戳的切片清单。</p>
+            <div class="pipe-io">输出 → 切点、词级字幕、爆款评分</div>
+          </button>
+
+          <div class="pipe-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </div>
+
+          <button class="pipe-node" type="button" data-pipe-stage="dramake" aria-pressed="false" style="--node-color:var(--stage-dramake)">
+            <div class="pipe-node-top">
+              <span>阶段 02 · 编排与质检</span>
+              <span>dramake</span>
+            </div>
+            <h3>短剧导演编排</h3>
+            <p>将爆点或故事扩写为角色、道具与音色圣经，编排分镜并路由至最适配的视频模型，通过离线 Python 校验与四道防穿帮质检。</p>
+            <div class="pipe-io">输出 → 验收镜头、粗剪预览、EDL</div>
+          </button>
+
+          <div class="pipe-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </div>
+
+          <button class="pipe-node" type="button" data-pipe-stage="clipforge" aria-pressed="false" style="--node-color:var(--stage-clipforge)">
+            <div class="pipe-node-top">
+              <span>阶段 03 · 批量变体成片</span>
+              <span>clipforge</span>
+            </div>
+            <h3>变体生产与导出</h3>
+            <p>导入清单或商品原图，叠加 10 款动效贴片与本地 TTS / 数字人口型，批量编译 N×M 变体并导出成片与剪映、FCPXML 工程。</p>
+            <div class="pipe-io">输出 → N×M 成片、剪映草稿、FCPXML</div>
+          </button>
+        </div>
+
+        <div class="manifest-panel">
+          <div class="manifest-spec">
+            <h3>shot-manifest.json v1.0 交换规范</h3>
+            <p>用一份结构清晰的 JSON 清单保存源素材时间码、成片时间轴、音画轨道、钩子与词级字幕，不绑定任何云端平台。</p>
+            <ul class="field-list">
+              <li><code>schema_version</code><span>固定为 <code>"1.0"</code>，保证跨仓前后兼容。</span></li>
+              <li><code>source_tool</code><span>标记来源工具：<code>"hotclip"</code>、<code>"dramake"</code> 或 <code>"clipforge"</code>。</span></li>
+              <li><code>tracks[]</code><span>声明视频、音频、配音、BGM、字幕与动效贴片轨道。</span></li>
+              <li><code>shots[]</code><span>包含源出入点、时间轴位置、变速、转场、提示词、钩子与字幕。</span></li>
+            </ul>
+            <div class="exports-row" aria-label="支持导出的开放格式">
+              <span class="surface-chip">MP4 9:16 / 3:4</span>
+              <span class="surface-chip">剪映 / CapCut 草稿</span>
+              <span class="surface-chip">FCPXML v1.10</span>
+              <span class="surface-chip">CMX 3600 EDL</span>
+              <span class="surface-chip">review.html</span>
+              <span class="surface-chip">UTF-8 SRT</span>
+            </div>
+          </div>
+
+          <div class="manifest-code-wrap">
+            <div class="code-bar">
+              <span id="manifest-preview-label" class="code-bar-meta">shot-manifest.json  ·  source_tool: hotclip</span>
+              <button id="manifest-copy-btn" class="copy-btn" type="button" data-copy-btn data-copy-target="manifest-preview-code" aria-label="复制 shot-manifest.json 示例">
+                <span data-copy-label>复制 JSON</span>
+              </button>
+            </div>
+            <pre class="manifest-code"><code id="manifest-preview-code">{
+  "schema_version": "1.0",
+  "source_tool": "hotclip",
+  "fps": 30,
+  "aspect_ratio": "9:16",
+  "tracks": [
+    { "id": "v1", "type": "video" },
+    { "id": "a1", "type": "audio" },
+    { "id": "s1", "type": "subtitle" }
+  ],
+  "shots": [
+    {
+      "id": "hc_01",
+      "source_uri": "file:///vods/livestream-replay.mp4",
+      "source_in_s": 1428.4,
+      "source_out_s": 1456.8,
+      "timeline_in_s": 0,
+      "timeline_out_s": 28.4,
+      "score": 94,
+      "hook": "Setup + payoff stitched from 10-signal danmaku peak"
+    }
+  ]
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="agents" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">03 / 面向 Coding Agents</p>
+            <h2>原生支持 Claude Code、Codex 与 Cursor。</h2>
+          </div>
+          <p class="section-intro">三个仓库均内置标准 <code>SKILL.md</code>、官方插件清单与免克隆本地 MCP Server。</p>
+        </div>
+
+        <div class="agent-shell">
+          <div class="agent-tabs" role="tablist" aria-label="选择 Coding Agent 安装方式">
+            <button id="tab-claude" class="agent-tab" role="tab" type="button" aria-selected="true" aria-controls="panel-claude" tabindex="0">Claude Code</button>
+            <button id="tab-codex" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-codex" tabindex="-1">OpenAI Codex</button>
+            <button id="tab-cursor" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-cursor" tabindex="-1">Cursor</button>
+            <button id="tab-skills" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-skills" tabindex="-1">skills.sh</button>
+          </div>
+
+          <!-- Claude Code -->
+          <div id="panel-claude" class="agent-panel" role="tabpanel" aria-labelledby="tab-claude">
+            <div class="agent-panel-head">
+              <h3>Claude Code 原生插件市场与 MCP</h3>
+              <p>通过仓库自带的 <code>.claude-plugin/marketplace.json</code> 一键订阅，或命令行注册本地 MCP。</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">插件市场订阅（Claude Code）</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-plugin">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-claude-plugin">/plugin marketplace add xixihhhh/clipforge
+/plugin marketplace add xixihhhh/hotclip
+/plugin marketplace add xixihhhh/ai-short-drama-skill</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">免克隆 MCP 注册（CLI）</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-mcp">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-claude-mcp">claude mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.0/clipforge-mcp-0.3.0.tgz clipforge-mcp
+claude mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.0/hotclip-mcp-0.38.0.tgz</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- OpenAI Codex -->
+          <div id="panel-codex" class="agent-panel" role="tabpanel" aria-labelledby="tab-codex" hidden>
+            <div class="agent-panel-head">
+              <h3>OpenAI Codex Skill 与 MCP</h3>
+              <p>完整兼容 <code>skills/*/SKILL.md</code> 与通用 <code>.agents/plugins/marketplace.json</code> 清单。</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">安装三仓 Skill</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-skills">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-codex-skills">npx skills add xixihhhh/clipforge
+npx skills add xixihhhh/hotclip
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">在 Codex CLI 注册 MCP</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-mcp">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-codex-mcp">codex mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.0/clipforge-mcp-0.3.0.tgz clipforge-mcp
+codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.0/hotclip-mcp-0.38.0.tgz</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cursor -->
+          <div id="panel-cursor" class="agent-panel" role="tabpanel" aria-labelledby="tab-cursor" hidden>
+            <div class="agent-panel-head">
+              <h3>Cursor Skill 与项目 <code>.mcp.json</code></h3>
+              <p>安装三仓 Skill 并在工作区根目录添加本地 stdio MCP 配置即可直接调用。</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">安装 Agent Skills</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-cursor-skills">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-cursor-skills">npx skills add xixihhhh/clipforge
+npx skills add xixihhhh/hotclip
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">.mcp.json 配置</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-cursor-mcp">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-cursor-mcp">{
+  "mcpServers": {
+    "clipforge": {
+      "command": "npx",
+      "args": ["-y", "--package", "https://github.com/xixihhhh/clipforge/releases/download/v0.13.0/clipforge-mcp-0.3.0.tgz", "clipforge-mcp"]
+    },
+    "hotclip": {
+      "command": "npx",
+      "args": ["-y", "https://github.com/xixihhhh/hotclip/releases/download/v0.38.0/hotclip-mcp-0.38.0.tgz"]
+    }
+  }
+}</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- skills.sh -->
+          <div id="panel-skills" class="agent-panel" role="tabpanel" aria-labelledby="tab-skills" hidden>
+            <div class="agent-panel-head">
+              <h3>通过 <code>skills.sh</code> 一键安装</h3>
+              <p>支持整套安装三仓核心 Skill，或按需拆分安装 Dramake 独立子模块。</p>
+            </div>
+            <div class="cmd-grid">
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">三仓核心 Skill</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-skills-core">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-skills-core">npx skills add xixihhhh/clipforge
+npx skills add xixihhhh/hotclip
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake
+# 英文入口：
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code></pre>
+              </div>
+              <div class="cmd-card">
+                <div class="code-bar">
+                  <span class="code-bar-meta">Dramake 模块化子 Skill</span>
+                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-skills-mod">
+                    <span data-copy-label>复制</span>
+                  </button>
+                </div>
+                <pre><code id="cmd-skills-mod">npx skills add xixihhhh/ai-short-drama-skill --skill dramake-character-bible
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-storyboard
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-anti-slop-review
+npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">04 / 共享设计原则</p>
+            <h2>三个仓库共同遵守的工程底线。</h2>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle">
+            <p class="principle-num">01</p>
+            <h3>100% 本地优先</h3>
+            <p>原始视频、转写文本、成片与草稿全部留在你的本机磁盘，未发布素材与商品图无需强制上传云端。</p>
+          </div>
+          <div class="principle">
+            <p class="principle-num">02</p>
+            <h3>零水印无套路</h3>
+            <p>不加水印、不设月底清零的积分制、不卡视频时长上限，也无需注册账号才能导出成片。</p>
+          </div>
+          <div class="principle">
+            <p class="principle-num">03</p>
+            <h3>严格 BYOK</h3>
+            <p>使用你自己的模型 API Key 且费用可控；亦可完全对接 Ollama、本地 ASR/TTS、ComfyUI / WanGP 与 FFmpeg 离线运行。</p>
+          </div>
+          <div class="principle">
+            <p class="principle-num">04</p>
+            <h3>开放标准格式</h3>
+            <p>全链路支持 <code>shot-manifest.json</code> v1.0、可编辑剪映草稿、FCPXML v1.10、CMX 3600 EDL 与 UTF-8 SRT。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="7" fill="currentColor" opacity="0.1"/>
+              <path d="M7 11V7H11M21 7H25V11M7 21V25H11M21 25H25V21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+              <circle cx="12" cy="16" r="2.6" fill="var(--accent)"/>
+              <rect x="17" y="13.5" width="5.5" height="5" rx="1" fill="currentColor"/>
+            </svg>
+            <span>Open AI Video Suite</span>
+          </a>
+          <p>由 <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a> 维护。ClipForge 与 HotClip 采用 AGPL-3.0 协议，Dramake 采用 MIT 协议。</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>子站直达</h4>
+          <ul>
+            <li><a href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">ClipForge 官网</a></li>
+            <li><a href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">HotClip 官网</a></li>
+            <li><a href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">Dramake 官网</a></li>
+            <li><a href="./index.html" hreflang="en">English Hub</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>开源仓库</h4>
+          <ul>
+            <li><a href="https://github.com/xixihhhh/clipforge" target="_blank" rel="noopener">xixihhhh/clipforge</a></li>
+            <li><a href="https://github.com/xixihhhh/hotclip" target="_blank" rel="noopener">xixihhhh/hotclip</a></li>
+            <li><a href="https://github.com/xixihhhh/ai-short-drama-skill" target="_blank" rel="noopener">xixihhhh/ai-short-drama-skill</a></li>
+            <li><a href="https://github.com/xixihhhh" target="_blank" rel="noopener">GitHub 主页 (@xixihhhh)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>社区与索引</h4>
+          <ul>
+            <li><a href="https://github.com/xixihhhh/clipforge/discussions" target="_blank" rel="noopener">ClipForge Discussions</a></li>
+            <li><a href="https://github.com/xixihhhh/hotclip/discussions" target="_blank" rel="noopener">HotClip Discussions</a></li>
+            <li><a href="https://github.com/xixihhhh/ai-short-drama-skill/discussions" target="_blank" rel="noopener">Dramake Discussions</a></li>
+            <li><a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Open AI Video Suite by xixihhhh · AGPL-3.0 (ClipForge, HotClip) · MIT (Dramake)</span>
+        <span>shot-manifest.json v1.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="copy-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
