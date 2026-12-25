@@ -17,7 +17,14 @@
   <meta property="og:title" content="Open AI Video Suite by xixihhhh">
   <meta property="og:description" content="Local-first open-source AI video tools for highlight clipping (HotClip), short-drama direction (Dramake), and e-commerce production (ClipForge) — linked by shot-manifest.json v1.0.">
   <meta property="og:url" content="https://xixihhhh.github.io/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://xixihhhh.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Open AI Video Suite by xixihhhh — HotClip, Dramake, and ClipForge connected by shot-manifest.json v1.0">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Open AI Video Suite by xixihhhh">
+  <meta name="twitter:description" content="Local-first open-source AI video tools — HotClip, Dramake, and ClipForge — linked by shot-manifest.json v1.0.">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/assets/og-image.png">
   <script>
     try {
       var t = localStorage.getItem("oavs-theme");
@@ -295,6 +302,7 @@
             <div class="card-surfaces">
               <span class="surface-chip">Agent Skills</span>
               <span class="surface-chip">Python CLI</span>
+              <span class="surface-chip">dramake-mcp</span>
               <span class="surface-chip">4-Gate QA</span>
               <span class="surface-chip">EDL / Jianying</span>
             </div>
@@ -311,6 +319,35 @@
               </div>
             </div>
           </article>
+        </div>
+
+        <div class="pkg-panel" aria-label="Desktop package manager installation">
+          <div class="pkg-panel-head">
+            <h3>Desktop Package Managers · Homebrew &amp; Scoop</h3>
+            <p>Install ClipForge &amp; HotClip directly via <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a> (macOS) or <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a> (Windows).</p>
+          </div>
+          <div class="cmd-grid">
+            <div class="cmd-card">
+              <div class="code-bar">
+                <span class="code-bar-meta">macOS · Homebrew Cask (Apple Silicon)</span>
+                <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-brew">
+                  <span data-copy-label>Copy</span>
+                </button>
+              </div>
+              <pre><code id="cmd-pkg-brew">brew install --cask xixihhhh/tap/clipforge
+brew install --cask xixihhhh/tap/hotclip</code></pre>
+            </div>
+            <div class="cmd-card">
+              <div class="code-bar">
+                <span class="code-bar-meta">Windows · Scoop Bucket (x64)</span>
+                <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-scoop">
+                  <span data-copy-label>Copy</span>
+                </button>
+              </div>
+              <pre><code id="cmd-pkg-scoop">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
+scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -462,13 +499,14 @@
               </div>
               <div class="cmd-card">
                 <div class="code-bar">
-                  <span class="code-bar-meta">Zero-Clone MCP Servers (CLI)</span>
+                  <span class="code-bar-meta">MCP Servers (ClipForge · HotClip · Dramake)</span>
                   <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-mcp">
                     <span data-copy-label>Copy</span>
                   </button>
                 </div>
                 <pre><code id="cmd-claude-mcp">claude mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.1/clipforge-mcp-0.3.1.tgz clipforge-mcp
-claude mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz</code></pre>
+claude mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz
+claude mcp add dramake -- python3 mcp/dramake_mcp.py</code></pre>
               </div>
             </div>
           </div>
@@ -493,13 +531,14 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code></pre>
               </div>
               <div class="cmd-card">
                 <div class="code-bar">
-                  <span class="code-bar-meta">Register MCP in Codex CLI</span>
+                  <span class="code-bar-meta">Register MCP in Codex CLI (All 3 Repos)</span>
                   <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-mcp">
                     <span data-copy-label>Copy</span>
                   </button>
                 </div>
                 <pre><code id="cmd-codex-mcp">codex mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.1/clipforge-mcp-0.3.1.tgz clipforge-mcp
-codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz</code></pre>
+codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz
+codex mcp add dramake -- python3 mcp/dramake_mcp.py</code></pre>
               </div>
             </div>
           </div>
@@ -508,7 +547,7 @@ codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/dow
           <div id="panel-cursor" class="agent-panel" role="tabpanel" aria-labelledby="tab-cursor" hidden>
             <div class="agent-panel-head">
               <h3>Cursor Skills &amp; Workspace <code>.mcp.json</code></h3>
-              <p>Add all three Agent Skills and wire both local stdio MCP servers in your project root.</p>
+              <p>Add all three Agent Skills and wire all three local stdio MCP servers (including <code>dramake-mcp</code>) in your project root.</p>
             </div>
             <div class="cmd-grid">
               <div class="cmd-card">
@@ -538,6 +577,10 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code></pre>
     "hotclip": {
       "command": "npx",
       "args": ["-y", "https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz"]
+    },
+    "dramake": {
+      "command": "python3",
+      "args": ["mcp/dramake_mcp.py"]
     }
   }
 }</code></pre>
@@ -577,6 +620,17 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-storyboard
 npx skills add xixihhhh/ai-short-drama-skill --skill dramake-anti-slop-review
 npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code></pre>
               </div>
+            </div>
+          </div>
+
+          <div class="locale-strip" aria-label="Multilingual repository documentation">
+            <span><strong>5-Language Docs across All 3 Repos</strong> — README &amp; agent guides localized for global creators and teams (<code>dramake-mcp</code> runs offline via <code>python3 mcp/dramake_mcp.py</code>).</span>
+            <div class="locale-pills">
+              <span class="surface-chip">English</span>
+              <span class="surface-chip">简体中文</span>
+              <span class="surface-chip">日本語</span>
+              <span class="surface-chip">한국어</span>
+              <span class="surface-chip">Español</span>
             </div>
           </div>
         </div>

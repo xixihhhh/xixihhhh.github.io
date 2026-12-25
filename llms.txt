@@ -18,6 +18,7 @@
 - Role: Stage 03 (Produce & Scale) — turn product photos, links, topics, or `shot-manifest.json` into finished short videos and N×M A/B variant matrices locally with zero watermark.
 - Key capabilities: product-locked image-to-video fidelity, 10 kinetic code-rendered overlay cards (+ 3-layer depth matte), 5 next-gen local TTS engines & digital-human lip-sync, local ComfyUI / WanGP workflows, compliance lint & AIGC labeling, editable Jianying/CapCut drafts, OTIO/EDL/CSV, and `shot-manifest.json` v1.0 import/export.
 - Surfaces: Next.js Web App, Electron Desktop App, Docker, CLI, 40-tool MCP server (`clipforge-mcp`), Agent Skills (`clipforge-video`, `script-judges`).
+- Desktop Package Managers: `brew install --cask xixihhhh/tap/clipforge` (macOS) · `scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket && scoop install xixihhhh/clipforge` (Windows)
 - Install Skill: `npx skills add xixihhhh/clipforge`
 - Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/clipforge`
 
@@ -28,6 +29,7 @@
 - Role: Stage 01 (Extract) — turn long videos, podcasts, and livestream replays into 9:16 vertical shorts locally with auditable highlight selection.
 - Key capabilities: 10-signal multimodal evidence chain (local ASR via SenseVoice / Paraformer / FireRedASR2 / Qwen3-ASR, live-chat/danmaku heat from Bilibili/Douyin/Twitch/YouTube/Kick, YouTube Most-Replayed heatmap, loudness, TransNetV2 shots, facial emotion, optional VLM, OCR, review & platform feedback memory), non-contiguous multi-segment stitching, speech-safe local VAD cuts, comfort-first 9:16 auto-reframe, HDR-to-SDR BT.709 tone mapping, dynamic captions, editable Jianying/CapCut drafts, FCPXML v1.10, CMX 3600 EDL, offline `review.html`, and `shot-manifest.json` v1.0 export.
 - Surfaces: Electron Desktop App (Windows, macOS, Linux), Headless CLI, 12-tool MCP server (`hotclip-mcp`), Agent Skill (`hotclip`).
+- Desktop Package Managers: `brew install --cask xixihhhh/tap/hotclip` (macOS) · `scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket && scoop install xixihhhh/hotclip` (Windows)
 - Install Skill: `npx skills add xixihhhh/hotclip`
 - Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/hotclip`
 
@@ -37,7 +39,8 @@
 - License: MIT
 - Role: Stage 02 (Direct & QA) — director-level text-to-short-drama production pipeline for Claude Code, OpenAI Codex, Cursor, and OpenClaw.
 - Key capabilities: novel/script adaptation, character/prop/voice continuity bibles, dual-timescale storyboarding (`generation_block` + `edit_beat`), provider-neutral model capability routing (Seedance 2.5, Wan 3.0, MiniMax H3, Kling 3 Omni, local models), four-gate anti-slop QA (narrative, identity/style, physics/continuity, audio), offline Python deterministic validation & rough-cut CLI (`init_project.py`, `estimate_cost.py`, `validate_plan.py`, `render_roughcut.py`, `check_export.py`), Jianying drafts, CMX 3600 EDL, and `shot-manifest.json` v1.0 export.
-- Surfaces: Bilingual full skills (`dramake`, `dramake-en`) + modular sub-skills + offline Python CLI toolchain.
+- Surfaces: Bilingual full skills (`dramake`, `dramake-en`) + modular sub-skills + offline Python CLI toolchain + local MCP server (`python3 mcp/dramake_mcp.py`).
+- Documentation Languages (All 3 Repos): English, 简体中文, 日本語, 한국어, Español.
 - Install Skill (English): `npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en`
 - Install Skill (Chinese): `npx skills add xixihhhh/ai-short-drama-skill --skill dramake`
 - Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/ai-short-drama-skill`

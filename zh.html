@@ -18,7 +18,14 @@
   <meta property="og:title" content="Open AI Video Suite by xixihhhh — 开源本地优先 AI 视频工具矩阵">
   <meta property="og:description" content="HotClip、Dramake、ClipForge 三仓矩阵：本地切片、短剧编排质检、带货批量产片，由 shot-manifest.json v1.0 统一串联。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh.html">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://xixihhhh.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Open AI Video Suite by xixihhhh — HotClip、Dramake 与 ClipForge 开源视频套件">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Open AI Video Suite by xixihhhh — 开源本地优先 AI 视频工具矩阵">
+  <meta name="twitter:description" content="HotClip、Dramake、ClipForge 三仓矩阵：本地优先、无水印、原生支持 Coding Agents 与 MCP。">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/assets/og-image.png">
   <script>
     try {
       var t = localStorage.getItem("oavs-theme");
@@ -296,6 +303,7 @@
             <div class="card-surfaces">
               <span class="surface-chip">多端 Agent Skill</span>
               <span class="surface-chip">Python CLI</span>
+              <span class="surface-chip">dramake-mcp</span>
               <span class="surface-chip">四道质检</span>
               <span class="surface-chip">EDL / 剪映</span>
             </div>
@@ -312,6 +320,35 @@
               </div>
             </div>
           </article>
+        </div>
+
+        <div class="pkg-panel" aria-label="桌面端包管理器一键安装">
+          <div class="pkg-panel-head">
+            <h3>桌面端包管理器一键安装 · Homebrew &amp; Scoop</h3>
+            <p>支持通过 <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a>（macOS）与 <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a>（Windows）直装 ClipForge 与 HotClip 桌面版。</p>
+          </div>
+          <div class="cmd-grid">
+            <div class="cmd-card">
+              <div class="code-bar">
+                <span class="code-bar-meta">macOS · Homebrew Cask（Apple Silicon）</span>
+                <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-brew">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <pre><code id="cmd-pkg-brew">brew install --cask xixihhhh/tap/clipforge
+brew install --cask xixihhhh/tap/hotclip</code></pre>
+            </div>
+            <div class="cmd-card">
+              <div class="code-bar">
+                <span class="code-bar-meta">Windows · Scoop Bucket（x64）</span>
+                <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-scoop">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <pre><code id="cmd-pkg-scoop">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
+scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -463,13 +500,14 @@
               </div>
               <div class="cmd-card">
                 <div class="code-bar">
-                  <span class="code-bar-meta">免克隆 MCP 注册（CLI）</span>
+                  <span class="code-bar-meta">本地 MCP 注册（ClipForge · HotClip · Dramake）</span>
                   <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-mcp">
                     <span data-copy-label>复制</span>
                   </button>
                 </div>
                 <pre><code id="cmd-claude-mcp">claude mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.1/clipforge-mcp-0.3.1.tgz clipforge-mcp
-claude mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz</code></pre>
+claude mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz
+claude mcp add dramake -- python3 mcp/dramake_mcp.py</code></pre>
               </div>
             </div>
           </div>
@@ -494,13 +532,14 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
               </div>
               <div class="cmd-card">
                 <div class="code-bar">
-                  <span class="code-bar-meta">在 Codex CLI 注册 MCP</span>
+                  <span class="code-bar-meta">在 Codex CLI 注册三仓 MCP</span>
                   <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-mcp">
                     <span data-copy-label>复制</span>
                   </button>
                 </div>
                 <pre><code id="cmd-codex-mcp">codex mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.1/clipforge-mcp-0.3.1.tgz clipforge-mcp
-codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz</code></pre>
+codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz
+codex mcp add dramake -- python3 mcp/dramake_mcp.py</code></pre>
               </div>
             </div>
           </div>
@@ -509,7 +548,7 @@ codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/dow
           <div id="panel-cursor" class="agent-panel" role="tabpanel" aria-labelledby="tab-cursor" hidden>
             <div class="agent-panel-head">
               <h3>Cursor Skill 与项目 <code>.mcp.json</code></h3>
-              <p>安装三仓 Skill 并在工作区根目录添加本地 stdio MCP 配置即可直接调用。</p>
+              <p>安装三仓 Skill 并在工作区根目录接入全部三套本地 stdio MCP Server（含 <code>dramake-mcp</code>）。</p>
             </div>
             <div class="cmd-grid">
               <div class="cmd-card">
@@ -539,6 +578,10 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
     "hotclip": {
       "command": "npx",
       "args": ["-y", "https://github.com/xixihhhh/hotclip/releases/download/v0.38.1/hotclip-mcp-0.38.1.tgz"]
+    },
+    "dramake": {
+      "command": "python3",
+      "args": ["mcp/dramake_mcp.py"]
     }
   }
 }</code></pre>
@@ -578,6 +621,17 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-storyboard
 npx skills add xixihhhh/ai-short-drama-skill --skill dramake-anti-slop-review
 npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code></pre>
               </div>
+            </div>
+          </div>
+
+          <div class="locale-strip" aria-label="三仓多语种文档支持">
+            <span><strong>三仓五语种文档同步覆盖</strong> — README 与接入文档均已覆盖中、英、日、韩、西五语种（<code>dramake-mcp</code> 支持通过 <code>python3 mcp/dramake_mcp.py</code> 本地离线启动）。</span>
+            <div class="locale-pills">
+              <span class="surface-chip">简体中文</span>
+              <span class="surface-chip">English</span>
+              <span class="surface-chip">日本語</span>
+              <span class="surface-chip">한국어</span>
+              <span class="surface-chip">Español</span>
             </div>
           </div>
         </div>

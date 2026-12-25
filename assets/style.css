@@ -879,6 +879,76 @@ pre,
   font-size: 13.5px;
 }
 
+/* ── Desktop Package Managers Bar (Homebrew & Scoop) ────────────── */
+
+.pkg-panel {
+  margin-top: 24px;
+  padding: 20px 24px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  gap: 16px;
+}
+
+.pkg-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+
+.pkg-panel-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 680;
+  letter-spacing: -0.02em;
+}
+
+.pkg-panel-head p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+.pkg-panel-head a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--ink);
+}
+
+.pkg-panel-head a:hover {
+  color: var(--accent);
+}
+
+/* ── Multilingual Documentation Strip ───────────────────────────── */
+
+.locale-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 20px;
+  padding: 14px 24px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-subtle);
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+.locale-strip strong {
+  color: var(--ink);
+  font-weight: 620;
+}
+
+.locale-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
 /* ── Pipeline Visualization (`shot-manifest.json` v1.0) ─────────── */
 
 .pipeline-flow {
