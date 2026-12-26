@@ -1,15 +1,15 @@
-# Open AI Video Suite by xixihhhh
+# Open AI Video Suite & Local-First Studio by xixihhhh
 
-> Open-source, local-first AI video production suite created by xixihhhh. Three independent repositories — HotClip, Dramake (ai-short-drama-skill), and ClipForge — linked by a single versioned interchange format (`shot-manifest.json` v1.0). Zero watermark, strict BYOK / offline local models, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
+> Open-source, local-first software studio created by xixihhhh across three pillars: (1) The Open AI Video Suite (`ClipForge`, `HotClip`, `Dramake` linked by `shot-manifest.json` v1.0), (2) AI Engineering & DevTools (`mcptape`, `MuxGate`, `uiproof`, `CutBridge` — MIT v0.2.0), and (3) Local-First Everyday Apps (`CleanScan`, `SubHunter`, `FapiaoDesk`, `CullDesk`, `LoopDeck` — MIT v0.1.0 zero-upload offline browser studios + CLIs). Zero watermark, strict BYOK / offline execution, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
 
 ## Hub & Discovery
 
-- [Suite Hub (English)](https://xixihhhh.github.io/): Overview of the three-tool matrix, open interchange pipeline, and Coding Agent installation instructions.
-- [套件总门户 (简体中文)](https://xixihhhh.github.io/zh.html): 中文版三仓矩阵门户页。
+- [Studio Hub (English)](https://xixihhhh.github.io/): Unified overview of all 12 local-first open-source repositories, open interchange pipeline, and Coding Agent installation instructions.
+- [开源矩阵总门户 (简体中文)](https://xixihhhh.github.io/zh.html): 中文版全矩阵总门户页。
 - [Creator Profile](https://github.com/xixihhhh): GitHub profile and live repository overview.
 - [Sitemap](https://xixihhhh.github.io/sitemap.xml)
 
-## Suite Projects
+## 01. The Open AI Video Suite
 
 ### 1. ClipForge — AI E-Commerce & UGC Short-Video Factory
 - Repository: https://github.com/xixihhhh/clipforge
@@ -45,9 +45,80 @@
 - Install Skill (Chinese): `npx skills add xixihhhh/ai-short-drama-skill --skill dramake`
 - Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/ai-short-drama-skill`
 
+## 02. AI Engineering & DevTools (MIT · v0.2.0)
+
+### 4. mcptape — Token-Diet Proxy, Policy Firewall, Multi-Server Mux & CI VCR for MCP
+- Repository: https://github.com/xixihhhh/mcptape
+- Website: https://xixihhhh.github.io/mcptape/
+- Release: v0.2.0 · License: MIT
+- Role: Zero-native-dep MCP observability, token-diet compression, argument firewall, chaos proxy, and offline CI VCR for Model Context Protocol servers.
+- Key capabilities: `tools/list` schema compression & oversized response disk spill with exact `tokensSaved`, declarative `mcptape.policy.yaml`/`.json` firewall (`allow`/`deny`/`readOnly`/`maxCallsPerMinute`/`denyArgPatterns`), multi-server stdio multiplexer (`mcptape mux`), deterministic chaos latency/error injection, SHA-256 anti-rug-pull contract lock (`mcptape lock`/`diff`), SARIF 2.1.0 security export, reusable composite GitHub Action (`uses: xixihhhh/mcptape@v0.2.0`), and live SSE DevTools UI (`mcptape ui`).
+- Quick Start: `npx mcptape audit`
+
+### 5. MuxGate — Open-Source Async Multimodal Media Gateway
+- Repository: https://github.com/xixihhhh/muxgate
+- Website: https://xixihhhh.github.io/muxgate/
+- Release: v0.2.0 · License: MIT
+- Role: Single ~8.2 MB static Go binary (`CGO_ENABLED=0`, `<10 MB` scratch Docker) media gateway for AI video, image, and audio providers.
+- Key capabilities: `shot-manifest.json` v1.0 batch matrix engine (`POST /v1/media/batches/from-manifest`), SHA-256 content-addressed deduplication cache & `saved_usd` ledger, auto-mirror asset vault (`asset_<sha256>` reference uploads), HMAC-SHA256 async webhooks with 3x exponential retry, multi-project tenants with Bearer auth & hard USD circuit breakers (`HTTP 402`), live SSE `/v1/events`, P50/P95 provider telemetry, OpenAPI 3.1, zero-dep TypeScript/Python SDKs, 4-tab embedded console, and 10 guarded stdio MCP tools.
+- Quick Start: `go install github.com/xixihhhh/muxgate/cmd/muxgate@latest && muxgate serve --mode dry-run`
+
+### 6. uiproof — Visual Verification, A11y Probes & Privacy Shield for Coding Agents
+- Repository: https://github.com/xixihhhh/uiproof
+- Website: https://xixihhhh.github.io/uiproof/
+- Release: v0.2.0 · License: MIT
+- Role: Deterministic real-Chromium visual/layout/a11y verifier and Post-PixelLeak zero-upload PR proof gate for Claude Code, Codex, and Cursor.
+- Key capabilities: multi-route declarative suite engine (`uiproof suite`) with auth injection & full interaction DSL, 12 deterministic frontend probes (modal centering & Tailwind/Framer `transform` conflict, z-index pointer occlusion, WCAG 2.1 AA alpha-composited color contrast, real Tab sticky-header focus occlusion, `document.fonts` fallback, dynamic `--mask`), local SHA-256 golden baselines (`uiproof baseline`), 3-mode offline Interactive Proof Studio (`Swipe` | `Onion-Skin` | `Side-by-Side` + `<400`-token Agent Fix Prompt), `uiproof pr-markdown`, reusable GitHub Action (`uses: xixihhhh/uiproof@v0.2.0`), and 7-tool stdio MCP server.
+- Quick Start: `npx uiproof check http://localhost:3000 --format agent`
+
+### 7. CutBridge — Pandoc + `git diff` + Pre-Delivery Linter for Video Timelines
+- Repository: https://github.com/xixihhhh/cutbridge
+- Website: https://xixihhhh.github.io/cutbridge/
+- Release: v0.2.0 · License: MIT
+- Role: Zero-native-dep universal NLE timeline converter, visual timeline diff, and deterministic pre-delivery linter bridging AI video agents and desktop editors.
+- Key capabilities: lossless round-trip across CapCut/剪映, DaVinci Resolve FCPXML v1.10, Premiere Pro xmeml, OpenTimelineIO (OTIO), CMX 3600 EDL, and `shot-manifest.json` v1.0; keyframes, crop, audio fades & deterministic DaVinci Resolve Reel Name synthesis; 8-rule Pre-Delivery NLE Linter (`cutbridge lint`); programmatic `transform` (FPS conform, 16:9→9:16 reframe, ripple-delete gaps), `concat`, `batch`; `SRT`/`VTT`/`ASS` extraction & injection (`inject-subs`) + Resolve Marker CSV; 2026 Cinema Grading Suite UI (`cutbridge ui`); and 9-tool stdio MCP server.
+- Quick Start: `npx cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml`
+
+## 03. Local-First Everyday Apps (MIT · v0.1.0 · Zero Cloud Upload)
+
+### 8. CleanScan (净扫台) — Offline Exam Handwriting Eraser & Contract Scanner
+- Repository: https://github.com/xixihhhh/cleanscan
+- Live Offline Web Studio: https://xixihhhh.github.io/cleanscan/
+- Release: v0.1.0 · License: MIT
+- Replaces: CamScanner / 扫描全能王 / 试卷宝
+- Key capabilities: runs 100% in local browser RAM with zero uploads; pixel-level HSV/chroma eraser for blue pen, red grading marks & pencil while keeping printed black ink and protecting red circular official seals; multi-scale illumination normalization removing phone shadows; 4-corner planar homography unwarp; mistake-problem A4 worksheet composer; pure-JS lossless multi-page A4 PDF export; bilingual EN / 简体中文 UI + `npx cleanscan` CLI.
+
+### 9. SubHunter (刺客猎手) — Offline Subscription Assassin & Stealth Price-Hike Hunter
+- Repository: https://github.com/xixihhhh/subhunter
+- Live Offline Web Studio: https://xixihhhh.github.io/subhunter/
+- Release: v0.1.0 · License: MIT
+- Replaces: Rocket Money (and manual subscription trackers)
+- Key capabilities: runs 100% locally in browser RAM with zero bank passwords; native WeChat Pay & Alipay CSV parsers (GB18030/GBK/UTF-8 BOM) plus Chase/Amex/Apple Card/Revolut/Wise/Monzo & custom mapper; deterministic internal-transfer & ±14-day refund cancellation; 55+ bilingual merchant aliases detecting weekly/monthly/quarterly/annual cadences, trial-to-paid traps, stealth price hikes (≥10%), and cross-platform duplicate billing; 1-click cancel playbooks; privacy-redacted PNG share cards, `.ics` calendar & `npx subhunter scan` CLI.
+
+### 10. FapiaoDesk (报销台) — Offline Chinese E-Invoice (`数电票`) & Itinerary Workbench
+- Repository: https://github.com/xixihhhh/fapiaodesk
+- Live Offline Web Studio: https://xixihhhh.github.io/fapiaodesk/
+- Release: v0.1.0 · License: MIT
+- Replaces: WPS 发票助手 / commercial cloud invoice tools
+- Key capabilities: 100% local deterministic XML, OFD (`GB/T 33190-2016`), and PDF invoice + DiDi/Amap/12306 itinerary parsing using exact integer-cent math; cross-month 20-digit duplicate-claim blocker & company tax-ID verifier; `<2ms` integer-cent DP knapsack budget matcher (top-3 combos); automatic itinerary-to-invoice pairing; lossless A4 2-up/4-up PDF imposition (15mm binding margin, cut lines, zero seal clipping) and 3-sheet finance `.xlsx` with `=SUM`/`=SUMIF` formulas + `npx fapiaodesk scan` CLI.
+
+### 11. CullDesk (挑片台) — Offline Burst Photo Culler & Synchronized 200% Eye Loupe
+- Repository: https://github.com/xixihhhh/culldesk
+- Live Offline Web Studio: https://xixihhhh.github.io/culldesk/
+- Release: v0.1.0 · License: MIT
+- Replaces: AfterShoot ($120/yr) / Narrative Select ($180/yr)
+- Key capabilities: 100% local browser RAM + Web Worker CV engine; 64-bit dHash + 48-bin RGB histogram + EXIF timestamp burst stacking; global & portrait/eye-weighted Laplacian variance + Tenengrad sharpness scoring + 256-bin exposure audit crowning the #1 sharpest pick per burst; synchronized 200%/400% multi-photo Eye Loupe; 60fps `P/X/U/J/K` keyboard culling; Smart Storage Slimmer (WebP/JPEG), non-destructive `.sh`/`.bat` reject scripts, Lightroom `.xmp` sidecar ZIP + `npx culldesk scan` CLI.
+
+### 12. LoopDeck (扒练台) — Offline Dance Mirror, 4-Fader Stem Mixer & A-B Tempo Deck
+- Repository: https://github.com/xixihhhh/loopdeck
+- Live Offline Web Studio: https://xixihhhh.github.io/loopdeck/
+- Release: v0.1.0 · License: MIT
+- Replaces: Moises.ai ($48–$300/yr) / paid Dance Mirror apps
+- Key capabilities: 100% local browser RAM with unlimited local video/audio files; 60fps horizontal Dance Mirror (`M`) + 1×–3× zoom/pan lock + frame-by-frame step; real-time Web Audio 4-fader stem sync & zero-wait Mid-Side vocal-suppressor/EQ mixer with Mute/Solo; pitch-preserving speed trainer (`0.25×–1.50×`), semitone transpose (`±6`), and Auto Step-Up Tempo Ramp; 4-beat count-in metronome + tap tempo; high-DPI A-B loop waveform with color-coded section bookmarks + `npx loopdeck` CLI.
+
 ## Open Interchange Contract (`shot-manifest.json` v1.0)
 
-The three repositories connect as a composable flywheel (`HotClip -> Dramake -> ClipForge`) through a single versioned JSON contract:
+The video suite repositories connect as a composable flywheel (`HotClip -> Dramake -> ClipForge`, interoperable with `MuxGate` and `CutBridge`) through a single versioned JSON contract:
 - `schema_version`: `"1.0"`
 - `source_tool`: `"hotclip" | "dramake" | "clipforge"`
 - `fps`: frame rate (e.g. `30`)
@@ -57,7 +128,7 @@ The three repositories connect as a composable flywheel (`HotClip -> Dramake -> 
 
 ## Shared Principles
 
-- 100% Local-First: media files, transcripts, renders, and project state stay on the user's disk.
+- 100% Local-First: media files, transcripts, financial statements, invoices, photos, renders, and project state stay on the user's own machine.
 - Zero Watermark: no watermarks, no expiring monthly credits, no duration caps, no mandatory account sign-up.
-- Strict BYOK: bring your own provider keys or run offline with local Ollama, ASR, TTS, ComfyUI / WanGP, and FFmpeg.
-- Open Formats: `shot-manifest.json` v1.0, Jianying/CapCut drafts, FCPXML v1.10, CMX 3600 EDL, and UTF-8 SRT.
+- Strict BYOK & Deterministic Offline Engines: bring your own provider keys or run 100% offline with local deterministic algorithms, Ollama, ASR, TTS, ComfyUI / WanGP, and FFmpeg.
+- Open Formats: `shot-manifest.json` v1.0, Jianying/CapCut drafts, FCPXML v1.10, CMX 3600 EDL, OTIO, SARIF 2.1.0, OpenAPI 3.1, PDF, XLSX, XMP, and UTF-8 SRT.

@@ -29,6 +29,17 @@
   --stage-dramake: #0f766e;
   --stage-clipforge: #1d4ed8;
 
+  --tool-mcptape: #b45309;
+  --tool-muxgate: #047857;
+  --tool-uiproof: #dc2626;
+  --tool-cutbridge: #c2410c;
+
+  --app-cleanscan: #dc2626;
+  --app-subhunter: #b91c1c;
+  --app-fapiaodesk: #15803d;
+  --app-culldesk: #b45309;
+  --app-loopdeck: #c2410c;
+
   --btn-primary-bg: #111214;
   --btn-primary-ink: #f7f6f2;
   --btn-primary-hover: #26282d;
@@ -74,6 +85,17 @@
     --stage-dramake: #2dd4bf;
     --stage-clipforge: #60a5fa;
 
+    --tool-mcptape: #f59e0b;
+    --tool-muxgate: #10b981;
+    --tool-uiproof: #f87171;
+    --tool-cutbridge: #fb923c;
+
+    --app-cleanscan: #f87171;
+    --app-subhunter: #ef4444;
+    --app-fapiaodesk: #22c55e;
+    --app-culldesk: #f59e0b;
+    --app-loopdeck: #f97316;
+
     --btn-primary-bg: #f2f3f5;
     --btn-primary-ink: #0b0c0e;
     --btn-primary-hover: #ffffff;
@@ -109,6 +131,17 @@
   --stage-hotclip: #f05a2b;
   --stage-dramake: #2dd4bf;
   --stage-clipforge: #60a5fa;
+
+  --tool-mcptape: #f59e0b;
+  --tool-muxgate: #10b981;
+  --tool-uiproof: #f87171;
+  --tool-cutbridge: #fb923c;
+
+  --app-cleanscan: #f87171;
+  --app-subhunter: #ef4444;
+  --app-fapiaodesk: #22c55e;
+  --app-culldesk: #f59e0b;
+  --app-loopdeck: #f97316;
 
   --btn-primary-bg: #f2f3f5;
   --btn-primary-ink: #0b0c0e;
@@ -679,6 +712,35 @@ pre,
   align-items: stretch;
 }
 
+.devtools-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.apps-grid > .suite-card:nth-child(-n + 3) {
+  grid-column: span 2;
+}
+
+.apps-grid > .suite-card:nth-child(n + 4) {
+  grid-column: span 3;
+}
+
+.card-replaces {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-3);
+  margin: -10px 0 14px;
+}
+
 .suite-card {
   display: flex;
   flex-direction: column;
@@ -726,6 +788,8 @@ pre,
   border-radius: 4px;
   border: 1px solid var(--border);
   background: var(--bg-subtle);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .suite-card h3 {
@@ -1345,8 +1409,14 @@ pre,
     grid-template-columns: 1fr;
   }
 
-  .suite-grid {
+  .suite-grid,
+  .apps-grid {
     grid-template-columns: 1fr;
+  }
+
+  .apps-grid > .suite-card:nth-child(-n + 3),
+  .apps-grid > .suite-card:nth-child(n + 4) {
+    grid-column: auto;
   }
 
   .pipeline-flow {
@@ -1374,6 +1444,10 @@ pre,
 }
 
 @media (max-width: 860px) {
+  .devtools-grid {
+    grid-template-columns: 1fr;
+  }
+
   .nav-links,
   .nav-github-desktop {
     display: none;

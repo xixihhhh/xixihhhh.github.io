@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open AI Video Suite by xixihhhh — 开源本地优先 AI 视频工具矩阵</title>
-  <meta name="description" content="xixihhhh 开源 AI 视频工具矩阵总门户：HotClip（本地 AI 直播切片）、Dramake（Coding Agent AI 短剧导演 Skill）与 ClipForge（AI 带货短视频工厂），通过 shot-manifest.json v1.0 开放协议无缝接力。100% 本地优先、无水印、严格 BYOK。">
+  <meta name="description" content="xixihhhh 本地优先开源工具矩阵总门户：AI 视频三仓（HotClip、Dramake、ClipForge）、4 款 AI 工程与开发者工具（mcptape、MuxGate、uiproof、CutBridge）及 5 款零上传离线日常应用（净扫台 CleanScan、刺客猎手 SubHunter、报销台 FapiaoDesk、挑片台 CullDesk、扒练台 LoopDeck）。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh.html">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh.html">
@@ -75,6 +75,92 @@
           "license": "https://opensource.org/licenses/MIT",
           "url": "https://xixihhhh.github.io/ai-short-drama-skill/",
           "codeRepository": "https://github.com/xixihhhh/ai-short-drama-skill"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 4,
+          "name": "mcptape",
+          "applicationCategory": "DeveloperApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/mcptape/",
+          "codeRepository": "https://github.com/xixihhhh/mcptape"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 5,
+          "name": "MuxGate",
+          "applicationCategory": "DeveloperApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/muxgate/",
+          "codeRepository": "https://github.com/xixihhhh/muxgate"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 6,
+          "name": "uiproof",
+          "applicationCategory": "DeveloperApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/uiproof/",
+          "codeRepository": "https://github.com/xixihhhh/uiproof"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 7,
+          "name": "CutBridge",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/cutbridge/",
+          "codeRepository": "https://github.com/xixihhhh/cutbridge"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 8,
+          "name": "CleanScan",
+          "alternateName": "净扫台",
+          "applicationCategory": "UtilitiesApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/cleanscan/",
+          "codeRepository": "https://github.com/xixihhhh/cleanscan"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 9,
+          "name": "SubHunter",
+          "alternateName": "刺客猎手",
+          "applicationCategory": "FinanceApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/subhunter/",
+          "codeRepository": "https://github.com/xixihhhh/subhunter"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 10,
+          "name": "FapiaoDesk",
+          "alternateName": "报销台",
+          "applicationCategory": "FinanceApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/fapiaodesk/",
+          "codeRepository": "https://github.com/xixihhhh/fapiaodesk"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 11,
+          "name": "CullDesk",
+          "alternateName": "挑片台",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/culldesk/",
+          "codeRepository": "https://github.com/xixihhhh/culldesk"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 12,
+          "name": "LoopDeck",
+          "alternateName": "扒练台",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/loopdeck/",
+          "codeRepository": "https://github.com/xixihhhh/loopdeck"
         }
       ]
     }
@@ -108,6 +194,8 @@
           <span class="nav-dot" style="background:var(--stage-dramake)"></span>Dramake
         </a>
         <span class="nav-sep" aria-hidden="true"></span>
+        <a class="nav-link" href="#devtools">工程工具</a>
+        <a class="nav-link" href="#everyday">效率应用</a>
         <a class="nav-link" href="#pipeline">协作流</a>
         <a class="nav-link" href="#agents">Agent 接入</a>
       </nav>
@@ -149,8 +237,10 @@
           <span>Dramake</span><span class="mobile-drawer-meta">AI 短剧导演 ↗</span>
         </a>
         <a class="mobile-drawer-link" href="#suite"><span>三仓矩阵</span><span class="mobile-drawer-meta">01</span></a>
-        <a class="mobile-drawer-link" href="#pipeline"><span>shot-manifest.json v1.0</span><span class="mobile-drawer-meta">02</span></a>
-        <a class="mobile-drawer-link" href="#agents"><span>Coding Agent 接入</span><span class="mobile-drawer-meta">03</span></a>
+        <a class="mobile-drawer-link" href="#devtools"><span>AI 工程与开发者工具</span><span class="mobile-drawer-meta">02</span></a>
+        <a class="mobile-drawer-link" href="#everyday"><span>零上传日常效率应用</span><span class="mobile-drawer-meta">03</span></a>
+        <a class="mobile-drawer-link" href="#pipeline"><span>shot-manifest.json v1.0</span><span class="mobile-drawer-meta">04</span></a>
+        <a class="mobile-drawer-link" href="#agents"><span>Coding Agent 接入</span><span class="mobile-drawer-meta">05</span></a>
         <a class="mobile-drawer-link" href="https://github.com/xixihhhh" target="_blank" rel="noopener">
           <span>GitHub 主页</span><span class="mobile-drawer-meta">@xixihhhh ↗</span>
         </a>
@@ -170,9 +260,9 @@
             <a class="btn btn-secondary" href="#agents">接入 Coding Agent</a>
           </div>
           <div class="hero-facts">
-            <span>AGPL-3.0 与 MIT 开源</span>
-            <span>严格 BYOK 与纯本地模型</span>
-            <span>桌面端 · Web · CLI · MCP · Skill</span>
+            <span>12 个本地优先开源仓 · AGPL-3.0 与 MIT</span>
+            <span>零云端上传 · 严格 BYOK</span>
+            <span>浏览器 · 桌面端 · CLI · MCP · Skill</span>
           </div>
         </div>
 
@@ -353,11 +443,342 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
       </div>
     </section>
 
+    <section id="devtools" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">02 / AI 工程与开发者工具</p>
+            <h2>四款 MIT v0.2.0 工程与 Agent 利器。</h2>
+          </div>
+          <p class="section-intro">零依赖 CLI、单二进制 Go 媒体网关、确定性 UI 验收台与无损剪辑工程桥接器，专为 Coding Agent 与生产级 CI 流水线打造。</p>
+        </div>
+
+        <div class="devtools-grid">
+          <!-- mcptape -->
+          <article class="suite-card" style="--card-accent:var(--tool-mcptape)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-mcptape)"></span>MCP 代理 · 防火墙 · VCR</span>
+              <span class="license-tag">MIT · v0.2.0</span>
+            </div>
+            <h3>mcptape <span class="repo-slug">xixihhhh/mcptape</span></h3>
+            <p class="card-role">MCP Token 瘦身代理、声明式参数防火墙、多服务复用器、混沌测试与实时 SSE 示波器。</p>
+            <ul class="card-points">
+              <li>自动压缩冗长 <code>tools/list</code> Schema 并将超大响应溢写至磁盘，精确计量节省的 <code>tokensSaved</code>。</li>
+              <li>内置 YAML/JSON 参数正则防火墙、滑动窗口限流与 SHA-256 防投毒契约锁（Rug-Pull 拦截）。</li>
+              <li>支持多 MCP 统一复用、可复现混沌故障注入、SARIF 2.1.0 安全导出与离线 CI VCR 回放。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">零运行时依赖</span>
+              <span class="surface-chip">实时 SSE UI</span>
+              <span class="surface-chip">SARIF 2.1.0</span>
+              <span class="surface-chip">GitHub Action</span>
+              <span class="surface-chip">Agent Skill</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx mcptape audit</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx mcptape audit" aria-label="复制 mcptape 快速开始命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/mcptape/" target="_blank" rel="noopener">访问官网 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/mcptape" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- MuxGate -->
+          <article class="suite-card" style="--card-accent:var(--tool-muxgate)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-muxgate)"></span>异步媒体网关 · Go</span>
+              <span class="license-tag">MIT · v0.2.0</span>
+            </div>
+            <h3>MuxGate <span class="repo-slug">xixihhhh/muxgate</span></h3>
+            <p class="card-role">约 8.2 MB 单静态 Go 媒体网关，内置 SHA-256 去重缓存、<code>shot-manifest.json</code> 批处理引擎与美元预算熔断。</p>
+            <ul class="card-points">
+              <li>直接吞吐 <code>shot-manifest.json</code> v1.0 并发批渲染，自动内容寻址去重并镜像落盘 <code>/assets/</code> 防链接过期。</li>
+              <li>支持 HMAC-SHA256 异步 Webhook（3 次指数退避）、多项目 Bearer 配额隔离与实时 SSE 遥测流。</li>
+              <li>自带 OpenAPI 3.1、零依赖 TS/Python SDK、4 标签控制台、10 个受控 MCP 工具与 <code>&lt;10MB</code> scratch 镜像。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">单二进制 Go</span>
+              <span class="surface-chip">3.4MB Docker</span>
+              <span class="surface-chip">10 工具 MCP</span>
+              <span class="surface-chip">OpenAPI 3.1</span>
+              <span class="surface-chip">TS / Py SDK</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">go install github.com/xixihhhh/muxgate/cmd/muxgate@latest</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="go install github.com/xixihhhh/muxgate/cmd/muxgate@latest &amp;&amp; muxgate serve --mode dry-run" aria-label="复制 MuxGate 安装命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/muxgate/" target="_blank" rel="noopener">访问官网 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/muxgate" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- uiproof -->
+          <article class="suite-card" style="--card-accent:var(--tool-uiproof)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-uiproof)"></span>UI 视觉验收 · 无障碍 · 隐私盾</span>
+              <span class="license-tag">MIT · v0.2.0</span>
+            </div>
+            <h3>uiproof <span class="repo-slug">xixihhhh/uiproof</span></h3>
+            <p class="card-role">面向 Coding Agent 的真实 Chromium UI 确定性验收台、WCAG 2.1 AA / 焦点探针与零外传隐私脱敏盾。</p>
+            <ul class="card-points">
+              <li>精准捕获弹窗偏移、z-index 点击遮挡、WCAG 2.1 AA 对比度不足、吸顶导航 Tab 遮挡与字体回退。</li>
+              <li>支持多路由交互脚本、本地 SHA-256 黄金基线（带 <code>--mask</code> 动态遮罩）并输出 <code>&lt;400</code> Token 修复提示。</li>
+              <li>生成离线三模式对比工作台（拉帘 / 洋葱皮 / 并排），默认自动打码 PII 敏感信息，绝不公开上传截图。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">真实 Chromium</span>
+              <span class="surface-chip">三模式验收台</span>
+              <span class="surface-chip">7 工具 MCP</span>
+              <span class="surface-chip">GitHub Action</span>
+              <span class="surface-chip">零外传隐私</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx uiproof check http://localhost:3000 --format agent</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx uiproof check http://localhost:3000 --format agent" aria-label="复制 uiproof 快速开始命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/uiproof/" target="_blank" rel="noopener">访问官网 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/uiproof" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CutBridge -->
+          <article class="suite-card" style="--card-accent:var(--tool-cutbridge)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-cutbridge)"></span>剪辑工程桥接 · 预审 · Diff</span>
+              <span class="license-tag">MIT · v0.2.0</span>
+            </div>
+            <h3>CutBridge <span class="repo-slug">xixihhhh/cutbridge</span></h3>
+            <p class="card-role">视频时间轴的 Pandoc + <code>git diff</code> + 交付前预审器，无损互通剪映 / CapCut、达芬奇、Premiere 与 OTIO。</p>
+            <ul class="card-points">
+              <li>完整保留关键帧、裁剪、音量淡入淡出，并自动合成达芬奇 Reel Name，告别断链与“找不到素材”。</li>
+              <li>内置 8 条交付前质检规则（1–3 帧黑场闪帧、叠片、超 25 CPS 字幕）与帧率转换、9:16 构图、多段合并批处理。</li>
+              <li>支持 SRT/VTT/ASS 字幕双向抽取注入、达芬奇标记 CSV 互通，附带电影调色室风格 UI 与 9 工具 MCP。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">零原生依赖</span>
+              <span class="surface-chip">时间轴工作台</span>
+              <span class="surface-chip">可视化 Diff</span>
+              <span class="surface-chip">9 工具 MCP</span>
+              <span class="surface-chip">Agent Skill</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml" aria-label="复制 CutBridge 快速开始命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/cutbridge/" target="_blank" rel="noopener">访问官网 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/cutbridge" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="everyday" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="section-index">03 / 零上传日常效率应用</p>
+            <h2>五款免安装离线工具，告别订阅会员套路。</h2>
+          </div>
+          <p class="section-intro">打开网页即在本地浏览器内存纯离线运行，零账号、零云端上传；用确定性算法、Web Audio DSP 与像素级计算机视觉替代高频收费 App。</p>
+        </div>
+
+        <div class="apps-grid">
+          <!-- CleanScan -->
+          <article class="suite-card" style="--card-accent:var(--app-cleanscan)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>文档扫描 · 去手写</span>
+              <span class="license-tag">MIT · v0.1.0</span>
+            </div>
+            <h3>CleanScan 净扫台 <span class="repo-slug">xixihhhh/cleanscan</span></h3>
+            <p class="card-role">离线试卷一键去手写还原空白卷、手机拍合同去阴影展平与红章精准保护。</p>
+            <p class="card-replaces">替代：扫描全能王 / 夸克扫描王 / 试卷宝</p>
+            <ul class="card-points">
+              <li>像素级分色独立擦除蓝笔、红笔批改与铅笔迹，清晰留存黑色印刷题干与鲜红官方公章。</li>
+              <li>多尺度光照均衡去阴影 + 四角透视单应性展平，手机随手拍也能还原 300DPI 纯白印刷感。</li>
+              <li>内置错题框选 A4 自动拼版器与纯前端无水印多页 PDF 导出，全程不上传任何试卷或合同。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">零云端上传</span>
+              <span class="surface-chip">中英双语</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx cleanscan</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx cleanscan" aria-label="复制 CleanScan CLI 命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">打开离线应用 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/cleanscan" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- SubHunter -->
+          <article class="suite-card" style="--card-accent:var(--app-subhunter)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>账单审计 · 防刺客</span>
+              <span class="license-tag">MIT · v0.1.0</span>
+            </div>
+            <h3>SubHunter 刺客猎手 <span class="repo-slug">xixihhhh/subhunter</span></h3>
+            <p class="card-role">微信 / 支付宝 / 海外银行卡多账单本地「自动续费刺客」与暗中涨价侦探。</p>
+            <p class="card-replaces">替代：Rocket Money · 无需银行密码</p>
+            <ul class="card-points">
+              <li>原生解析微信、支付宝 GB18030 账单与 Chase/Amex/Apple Card，无需登录网银或上传云端。</li>
+              <li>确定性抵消零钱通/余额宝互转与 ±14 天退款，揪出首月 1 元陷阱、悄悄涨价与跨平台重复扣费。</li>
+              <li>附带微信/支付宝/Apple ID 退订直达路径、12 个月扣费热力图、<code>.ics</code> 提醒与脱敏战报图。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">零云端上传</span>
+              <span class="surface-chip">中英双语</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx subhunter scan ./bills/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx subhunter scan ./bills/" aria-label="复制 SubHunter CLI 命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">打开离线应用 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/subhunter" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FapiaoDesk -->
+          <article class="suite-card" style="--card-accent:var(--app-fapiaodesk)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>数电票报销 · 拼版</span>
+              <span class="license-tag">MIT · v0.1.0</span>
+            </div>
+            <h3>FapiaoDesk 报销台 <span class="repo-slug">xixihhhh/fapiaodesk</span></h3>
+            <p class="card-role">本地数电票（XML / OFD / PDF）与打车行程单报销工作台，整数分精度零误差。</p>
+            <p class="card-replaces">替代：WPS 发票助手 · 企业税号不外传</p>
+            <ul class="card-points">
+              <li>确定性直读数电票 XML、OFD 压缩包与滴滴/高德行程单，跨月 20 位发票号查重与抬头税号核验。</li>
+              <li><code>&lt;2ms</code> 整数分动态规划凑额器自动给出最优报销组合，智能绑定对应打车发票与行程单。</li>
+              <li>无损 A4 二联/四联拼版（15mm 装订边 + 裁剪线 + 零切章）并导出带公式三表财务 <code>.xlsx</code>。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">XML / OFD / PDF</span>
+              <span class="surface-chip">中英双语</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx fapiaodesk scan ./invoices/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx fapiaodesk scan ./invoices/" aria-label="复制 FapiaoDesk CLI 命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">打开离线应用 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/fapiaodesk" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CullDesk -->
+          <article class="suite-card" style="--card-accent:var(--app-culldesk)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>摄影挑片 · 暗房</span>
+              <span class="license-tag">MIT · v0.1.0</span>
+            </div>
+            <h3>CullDesk 挑片台 <span class="repo-slug">xixihhhh/culldesk</span></h3>
+            <p class="card-role">本地连拍自动叠牌挑片、200%/400% 同步人脸放大镜与无损硬盘瘦身器。</p>
+            <p class="card-replaces">替代：AfterShoot（$120/年）与 Narrative Select（$180/年）</p>
+            <ul class="card-points">
+              <li>基于 64 位 dHash + RGB 直方图 + EXIF 时间自动将连拍折成牌堆，用 Laplacian/Tenengrad 锐度与曝光审计标出冠军片。</li>
+              <li>支持 2–4 张照片 200%/400% 像素级同步平移放大镜，配合 <code>P/X/U/J/K</code> 60fps 键盘极速刷片。</li>
+              <li>导出 Adobe Lightroom <code>.xmp</code> 侧车文件、安全非破坏性 <code>.sh/.bat</code> 清理脚本与 WebP/JPEG 瘦身统计。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">Web Worker CV</span>
+              <span class="surface-chip">Lightroom .xmp</span>
+              <span class="surface-chip">中英双语</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx culldesk scan ./trip-photos/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx culldesk scan ./trip-photos/" aria-label="复制 CullDesk CLI 命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">打开离线应用 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/culldesk" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- LoopDeck -->
+          <article class="suite-card" style="--card-accent:var(--app-loopdeck)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>学舞 · 扒谱 · 音频 DSP</span>
+              <span class="license-tag">MIT · v0.1.0</span>
+            </div>
+            <h3>LoopDeck 扒练台 <span class="repo-slug">xixihhhh/loopdeck</span></h3>
+            <p class="card-role">本地 60fps 舞蹈镜面、实时四轨分轨/人声消除推子与变速不变调 A-B 循序提速练习台。</p>
+            <p class="card-replaces">替代：Moises.ai（$48–$300/年）与收费镜面学舞 App</p>
+            <ul class="card-points">
+              <li>60fps 一键镜面翻转（<code>M</code>）、1×–3× 画面缩放锁定、中轴参考线与逐帧微调，死磕舞步或吉他指板。</li>
+              <li>内置真实 Web Audio 四轨同步混音 + 零等待中置人声消除/EQ 推子，支持单轨静音/独奏与无限本地曲目。</li>
+              <li>变速不变调（<code>0.25×–1.50×</code>）、±6 半音移调、自动阶梯提速循环、4 拍倒数预备拍与分色段落书签。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">Web Audio DSP</span>
+              <span class="surface-chip">四轨同步推子</span>
+              <span class="surface-chip">中英双语</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx loopdeck</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx loopdeck" aria-label="复制 LoopDeck CLI 命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">打开离线应用 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/loopdeck" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="pipeline" class="section">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="section-index">02 / 开放接力协议</p>
+            <p class="section-index">04 / 开放接力协议</p>
             <h2>HotClip → Dramake → ClipForge</h2>
           </div>
           <p class="section-intro">三个仓库共享 <code>shot-manifest.json</code> v1.0 标准清单。点击下方任意阶段即可切换查看对应交接结构。</p>
@@ -466,7 +887,7 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="section-index">03 / 面向 Coding Agents</p>
+            <p class="section-index">05 / 面向 Coding Agents</p>
             <h2>原生支持 Claude Code、Codex 与 Cursor。</h2>
           </div>
           <p class="section-intro">三个仓库均内置标准 <code>SKILL.md</code>、官方插件清单与免克隆本地 MCP Server。</p>
@@ -642,7 +1063,7 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="section-index">04 / 共享设计原则</p>
+            <p class="section-index">06 / 共享设计原则</p>
             <h2>三个仓库共同遵守的工程底线。</h2>
           </div>
         </div>
@@ -686,43 +1107,43 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
             </svg>
             <span>Open AI Video Suite</span>
           </a>
-          <p>由 <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a> 维护。ClipForge 与 HotClip 采用 AGPL-3.0 协议，Dramake 采用 MIT 协议。</p>
+          <p>由 <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a> 维护。ClipForge 与 HotClip 采用 AGPL-3.0 协议，Dramake、4 款工程工具及 5 款离线日常应用均采用 MIT 协议。</p>
         </div>
 
         <div class="footer-col">
-          <h4>子站直达</h4>
+          <h4>视频套件与工程工具</h4>
           <ul>
-            <li><a href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">ClipForge 官网</a></li>
-            <li><a href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">HotClip 官网</a></li>
-            <li><a href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">Dramake 官网</a></li>
+            <li><a href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">ClipForge</a> · <a href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">HotClip</a> · <a href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">Dramake</a></li>
+            <li><a href="https://xixihhhh.github.io/mcptape/" target="_blank" rel="noopener">mcptape</a> · <a href="https://xixihhhh.github.io/muxgate/" target="_blank" rel="noopener">MuxGate</a></li>
+            <li><a href="https://xixihhhh.github.io/uiproof/" target="_blank" rel="noopener">uiproof</a> · <a href="https://xixihhhh.github.io/cutbridge/" target="_blank" rel="noopener">CutBridge</a></li>
             <li><a href="./index.html" hreflang="en">English Hub</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>开源仓库</h4>
+          <h4>离线日常应用</h4>
           <ul>
-            <li><a href="https://github.com/xixihhhh/clipforge" target="_blank" rel="noopener">xixihhhh/clipforge</a></li>
-            <li><a href="https://github.com/xixihhhh/hotclip" target="_blank" rel="noopener">xixihhhh/hotclip</a></li>
-            <li><a href="https://github.com/xixihhhh/ai-short-drama-skill" target="_blank" rel="noopener">xixihhhh/ai-short-drama-skill</a></li>
-            <li><a href="https://github.com/xixihhhh" target="_blank" rel="noopener">GitHub 主页 (@xixihhhh)</a></li>
+            <li><a href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">CleanScan 净扫台</a></li>
+            <li><a href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">SubHunter 刺客猎手</a></li>
+            <li><a href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">FapiaoDesk 报销台</a></li>
+            <li><a href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">CullDesk 挑片台</a> · <a href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">LoopDeck 扒练台</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>社区与索引</h4>
+          <h4>GitHub 与 AI 索引</h4>
           <ul>
-            <li><a href="https://github.com/xixihhhh/clipforge/discussions" target="_blank" rel="noopener">ClipForge Discussions</a></li>
-            <li><a href="https://github.com/xixihhhh/hotclip/discussions" target="_blank" rel="noopener">HotClip Discussions</a></li>
-            <li><a href="https://github.com/xixihhhh/ai-short-drama-skill/discussions" target="_blank" rel="noopener">Dramake Discussions</a></li>
+            <li><a href="https://github.com/xixihhhh" target="_blank" rel="noopener">GitHub 主页 (@xixihhhh)</a></li>
+            <li><a href="https://github.com/xixihhhh/clipforge/discussions" target="_blank" rel="noopener">ClipForge 讨论区</a></li>
+            <li><a href="https://github.com/xixihhhh/hotclip/discussions" target="_blank" rel="noopener">HotClip 讨论区</a></li>
             <li><a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>Open AI Video Suite by xixihhhh · AGPL-3.0 (ClipForge, HotClip) · MIT (Dramake)</span>
-        <span>shot-manifest.json v1.0</span>
+        <span>Open AI Video Suite &amp; Local-First Studio by xixihhhh · AGPL-3.0 &amp; MIT</span>
+        <span>12 个开源仓库 · shot-manifest.json v1.0</span>
       </div>
     </div>
   </footer>
