@@ -1,10 +1,10 @@
 # Open AI Video Suite & Local-First Studio by xixihhhh
 
-> Open-source, local-first software studio created by xixihhhh across three pillars: (1) The Open AI Video Suite (`ClipForge`, `HotClip`, `Dramake` linked by `shot-manifest.json` v1.0), (2) AI Engineering & DevTools (`mcptape`, `MuxGate`, `uiproof`, `CutBridge` — MIT v0.2.0), and (3) Local-First Everyday Apps (`CleanScan`, `SubHunter`, `FapiaoDesk`, `CullDesk`, `LoopDeck` — MIT v0.1.0 zero-upload offline browser studios + CLIs). Zero watermark, strict BYOK / offline execution, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
+> Open-source, local-first software studio created by xixihhhh across three pillars: (1) The Open AI Video Suite (`ClipForge`, `HotClip`, `Dramake` linked by `shot-manifest.json` v1.0), (2) AI Engineering & DevTools (`mcptape`, `MuxGate`, `uiproof`, `CutBridge` — MIT v0.2.0), and (3) Local-First Everyday Apps (`CleanScan`, `SubHunter`, `FapiaoDesk`, `CullDesk`, `LoopDeck` — MIT v0.2.0, plus `ThumbLab` — MIT v0.1.0; all 6 zero-upload offline installable PWAs + CLIs). Zero watermark, strict BYOK / offline execution, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
 
 ## Hub & Discovery
 
-- [Studio Hub (English)](https://xixihhhh.github.io/): Unified overview of all 12 local-first open-source repositories, open interchange pipeline, and Coding Agent installation instructions.
+- [Studio Hub (English)](https://xixihhhh.github.io/): Unified overview of all 13 local-first open-source repositories, open interchange pipeline, and Coding Agent installation instructions.
 - [开源矩阵总门户 (简体中文)](https://xixihhhh.github.io/zh.html): 中文版全矩阵总门户页。
 - [Creator Profile](https://github.com/xixihhhh): GitHub profile and live repository overview.
 - [Sitemap](https://xixihhhh.github.io/sitemap.xml)
@@ -61,7 +61,7 @@
 - Release: v0.2.0 · License: MIT
 - Role: Single ~8.2 MB static Go binary (`CGO_ENABLED=0`, `<10 MB` scratch Docker) media gateway for AI video, image, and audio providers.
 - Key capabilities: `shot-manifest.json` v1.0 batch matrix engine (`POST /v1/media/batches/from-manifest`), SHA-256 content-addressed deduplication cache & `saved_usd` ledger, auto-mirror asset vault (`asset_<sha256>` reference uploads), HMAC-SHA256 async webhooks with 3x exponential retry, multi-project tenants with Bearer auth & hard USD circuit breakers (`HTTP 402`), live SSE `/v1/events`, P50/P95 provider telemetry, OpenAPI 3.1, zero-dep TypeScript/Python SDKs, 4-tab embedded console, and 10 guarded stdio MCP tools.
-- Quick Start: `go install github.com/xixihhhh/muxgate/cmd/muxgate@latest && muxgate serve --mode dry-run`
+- Quick Start: `brew install xixihhhh/tap/muxgate` (macOS/Linux) · `scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket && scoop install xixihhhh/muxgate` (Windows) · `go install github.com/xixihhhh/muxgate/cmd/muxgate@latest && muxgate serve --mode dry-run`
 
 ### 6. uiproof — Visual Verification, A11y Probes & Privacy Shield for Coding Agents
 - Repository: https://github.com/xixihhhh/uiproof
@@ -79,42 +79,49 @@
 - Key capabilities: lossless round-trip across CapCut/剪映, DaVinci Resolve FCPXML v1.10, Premiere Pro xmeml, OpenTimelineIO (OTIO), CMX 3600 EDL, and `shot-manifest.json` v1.0; keyframes, crop, audio fades & deterministic DaVinci Resolve Reel Name synthesis; 8-rule Pre-Delivery NLE Linter (`cutbridge lint`); programmatic `transform` (FPS conform, 16:9→9:16 reframe, ripple-delete gaps), `concat`, `batch`; `SRT`/`VTT`/`ASS` extraction & injection (`inject-subs`) + Resolve Marker CSV; 2026 Cinema Grading Suite UI (`cutbridge ui`); and 9-tool stdio MCP server.
 - Quick Start: `npx cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml`
 
-## 03. Local-First Everyday Apps (MIT · v0.1.0 · Zero Cloud Upload)
+## 03. Local-First Everyday Apps (MIT · v0.2.0 / v0.1.0 · Offline Installable PWAs · Zero Cloud Upload)
 
 ### 8. CleanScan (净扫台) — Offline Exam Handwriting Eraser & Contract Scanner
 - Repository: https://github.com/xixihhhh/cleanscan
-- Live Offline Web Studio: https://xixihhhh.github.io/cleanscan/
-- Release: v0.1.0 · License: MIT
+- Live Offline PWA: https://xixihhhh.github.io/cleanscan/
+- Release: v0.2.0 · License: MIT
 - Replaces: CamScanner / 扫描全能王 / 试卷宝
-- Key capabilities: runs 100% in local browser RAM with zero uploads; pixel-level HSV/chroma eraser for blue pen, red grading marks & pencil while keeping printed black ink and protecting red circular official seals; multi-scale illumination normalization removing phone shadows; 4-corner planar homography unwarp; mistake-problem A4 worksheet composer; pure-JS lossless multi-page A4 PDF export; bilingual EN / 简体中文 UI + `npx cleanscan` CLI.
+- Key capabilities: offline installable PWA running 100% in local browser RAM with zero uploads; pixel-level HSV/chroma eraser for blue pen, red grading marks & pencil while keeping printed black ink and protecting red circular official seals; Sobel + convex-hull Auto-Quad corner snap; interactive manual Retouch Brushes (Erase Mark & Protect Seal/Text) with Undo/Redo; multi-scale shadow removal; mistake-problem A4 worksheet composer; pure-JS lossless multi-page A4 PDF export; bilingual EN / 简体中文 UI + `npx cleanscan` CLI.
 
 ### 9. SubHunter (刺客猎手) — Offline Subscription Assassin & Stealth Price-Hike Hunter
 - Repository: https://github.com/xixihhhh/subhunter
-- Live Offline Web Studio: https://xixihhhh.github.io/subhunter/
-- Release: v0.1.0 · License: MIT
+- Live Offline PWA: https://xixihhhh.github.io/subhunter/
+- Release: v0.2.0 · License: MIT
 - Replaces: Rocket Money (and manual subscription trackers)
-- Key capabilities: runs 100% locally in browser RAM with zero bank passwords; native WeChat Pay & Alipay CSV parsers (GB18030/GBK/UTF-8 BOM) plus Chase/Amex/Apple Card/Revolut/Wise/Monzo & custom mapper; deterministic internal-transfer & ±14-day refund cancellation; 55+ bilingual merchant aliases detecting weekly/monthly/quarterly/annual cadences, trial-to-paid traps, stealth price hikes (≥10%), and cross-platform duplicate billing; 1-click cancel playbooks; privacy-redacted PNG share cards, `.ics` calendar & `npx subhunter scan` CLI.
+- Key capabilities: offline installable PWA running 100% locally in browser RAM with zero bank passwords; native pure-JS WeChat Pay `.xlsx` parser + Alipay CSV (GB18030/GBK/UTF-8 BOM) + Chase/Amex/Apple Card/Revolut/Wise/Monzo & interactive custom CSV column mapper; annual category breakdown chart; deterministic internal-transfer & ±14-day refund cancellation; 55+ bilingual merchant aliases detecting trial traps, stealth price hikes (≥10%), and duplicate billing; 1-click cancel playbooks; redacted PNG share cards, `.ics` calendar & `npx subhunter scan` CLI.
 
 ### 10. FapiaoDesk (报销台) — Offline Chinese E-Invoice (`数电票`) & Itinerary Workbench
 - Repository: https://github.com/xixihhhh/fapiaodesk
-- Live Offline Web Studio: https://xixihhhh.github.io/fapiaodesk/
-- Release: v0.1.0 · License: MIT
+- Live Offline PWA: https://xixihhhh.github.io/fapiaodesk/
+- Release: v0.2.0 · License: MIT
 - Replaces: WPS 发票助手 / commercial cloud invoice tools
-- Key capabilities: 100% local deterministic XML, OFD (`GB/T 33190-2016`), and PDF invoice + DiDi/Amap/12306 itinerary parsing using exact integer-cent math; cross-month 20-digit duplicate-claim blocker & company tax-ID verifier; `<2ms` integer-cent DP knapsack budget matcher (top-3 combos); automatic itinerary-to-invoice pairing; lossless A4 2-up/4-up PDF imposition (15mm binding margin, cut lines, zero seal clipping) and 3-sheet finance `.xlsx` with `=SUM`/`=SUMIF` formulas + `npx fapiaodesk scan` CLI.
+- Key capabilities: offline installable PWA with 100% local deterministic XML, OFD (`GB/T 33190-2016`), PDF & Chinese Invoice QR-String Quick-Scan (`fapiaodesk qr`) parsing using exact integer-cent math; multi-company buyer tax-ID profile switcher & JSON claim history backup/restore; cross-month 20-digit duplicate-claim blocker; `<2ms` DP knapsack budget matcher; lossless A4 2-up/4-up PDF imposition & 3-sheet formula `.xlsx` + `npx fapiaodesk scan` CLI.
 
 ### 11. CullDesk (挑片台) — Offline Burst Photo Culler & Synchronized 200% Eye Loupe
 - Repository: https://github.com/xixihhhh/culldesk
-- Live Offline Web Studio: https://xixihhhh.github.io/culldesk/
-- Release: v0.1.0 · License: MIT
+- Live Offline PWA: https://xixihhhh.github.io/culldesk/
+- Release: v0.2.0 · License: MIT
 - Replaces: AfterShoot ($120/yr) / Narrative Select ($180/yr)
-- Key capabilities: 100% local browser RAM + Web Worker CV engine; 64-bit dHash + 48-bin RGB histogram + EXIF timestamp burst stacking; global & portrait/eye-weighted Laplacian variance + Tenengrad sharpness scoring + 256-bin exposure audit crowning the #1 sharpest pick per burst; synchronized 200%/400% multi-photo Eye Loupe; 60fps `P/X/U/J/K` keyboard culling; Smart Storage Slimmer (WebP/JPEG), non-destructive `.sh`/`.bat` reject scripts, Lightroom `.xmp` sidecar ZIP + `npx culldesk scan` CLI.
+- Key capabilities: offline installable PWA + Web Worker CV engine; 64-bit dHash burst stacking; Laplacian/Tenengrad sharpness Crown Pick; real-time Exposure Clipping Overlay ("Blinkies", `H`) synchronized across SingleStage & 200%/400% Eye Loupe; EXIF Filter & Search bar; 60fps `P/X/U/J/K` keyboard culling; interactive 200% Before/After WebP/JPEG Storage Slimmer with live PSNR dB; non-destructive `.sh`/`.bat` scripts, Lightroom `.xmp` sidecar ZIP + `npx culldesk scan` CLI.
 
 ### 12. LoopDeck (扒练台) — Offline Dance Mirror, 4-Fader Stem Mixer & A-B Tempo Deck
 - Repository: https://github.com/xixihhhh/loopdeck
-- Live Offline Web Studio: https://xixihhhh.github.io/loopdeck/
-- Release: v0.1.0 · License: MIT
+- Live Offline PWA: https://xixihhhh.github.io/loopdeck/
+- Release: v0.2.0 · License: MIT
 - Replaces: Moises.ai ($48–$300/yr) / paid Dance Mirror apps
-- Key capabilities: 100% local browser RAM with unlimited local video/audio files; 60fps horizontal Dance Mirror (`M`) + 1×–3× zoom/pan lock + frame-by-frame step; real-time Web Audio 4-fader stem sync & zero-wait Mid-Side vocal-suppressor/EQ mixer with Mute/Solo; pitch-preserving speed trainer (`0.25×–1.50×`), semitone transpose (`±6`), and Auto Step-Up Tempo Ramp; 4-beat count-in metronome + tap tempo; high-DPI A-B loop waveform with color-coded section bookmarks + `npx loopdeck` CLI.
+- Key capabilities: offline installable PWA running 100% locally in browser RAM; 60fps horizontal Dance Mirror (`M`) + local side-by-side Webcam Mirror Compare (`W`, zero upload) + 1×–3× zoom/pan lock; real-time Web Audio 4-fader stem sync & Mid-Side vocal-suppressor/EQ mixer; trimmed A-B practice loop WAV audio export (baking stem mix + Pitch-Lock Hann OLA speed); Auto Step-Up Tempo Trainer (`0.25×–1.50×`, ±6 semitones), 4-beat count-in metronome, tempo mastery session log + `npx loopdeck` CLI.
+
+### 13. ThumbLab (封测实验室) — Offline 6-Platform Thumbnail Feed Simulator & CTR Visual Auditor
+- Repository: https://github.com/xixihhhh/thumblab
+- Live Offline PWA: https://xixihhhh.github.io/thumblab/
+- Release: v0.1.0 · License: MIT
+- Replaces: Pikzels ($14–$40/mo) / 1of10 ($19–$89/mo) / ThumbsUp
+- Key capabilities: offline installable PWA running 100% locally in browser RAM with zero uploads; 6-platform real feed & safe-zone simulator (YouTube, Bilibili, Xiaohongshu, Douyin, TikTok/Reels, WeChat Official Account) mixed with 8 peer creator thumbnails in light/dark modes; deterministic CTR visual auditor measuring exact safe-zone UI occlusion %, 120px mobile squint-test legibility, WCAG color contrast, and Dark-Mode edge-melt with S–D grades; multi-ratio cover composer with video sharpness-peak frame grabber & 16:9/3:4/9:16 PNG pack export; bilingual EN / 简体中文 UI + `npx thumblab` CLI + 2-tool stdio MCP (`thumblab mcp`).
 
 ## Open Interchange Contract (`shot-manifest.json` v1.0)
 

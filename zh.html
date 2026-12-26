@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open AI Video Suite by xixihhhh — 开源本地优先 AI 视频工具矩阵</title>
-  <meta name="description" content="xixihhhh 本地优先开源工具矩阵总门户：AI 视频三仓（HotClip、Dramake、ClipForge）、4 款 AI 工程与开发者工具（mcptape、MuxGate、uiproof、CutBridge）及 5 款零上传离线日常应用（净扫台 CleanScan、刺客猎手 SubHunter、报销台 FapiaoDesk、挑片台 CullDesk、扒练台 LoopDeck）。">
+  <meta name="description" content="xixihhhh 本地优先开源工具矩阵总门户：AI 视频三仓（HotClip、Dramake、ClipForge）、4 款 AI 工程与开发者工具（mcptape、MuxGate、uiproof、CutBridge）及 6 款零上传离线日常应用（净扫台 CleanScan、刺客猎手 SubHunter、报销台 FapiaoDesk、挑片台 CullDesk、扒练台 LoopDeck、封测实验室 ThumbLab）。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh.html">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh.html">
@@ -161,6 +161,16 @@
           "license": "https://opensource.org/licenses/MIT",
           "url": "https://xixihhhh.github.io/loopdeck/",
           "codeRepository": "https://github.com/xixihhhh/loopdeck"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 13,
+          "name": "ThumbLab",
+          "alternateName": "封测实验室",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/thumblab/",
+          "codeRepository": "https://github.com/xixihhhh/thumblab"
         }
       ]
     }
@@ -260,9 +270,9 @@
             <a class="btn btn-secondary" href="#agents">接入 Coding Agent</a>
           </div>
           <div class="hero-facts">
-            <span>12 个本地优先开源仓 · AGPL-3.0 与 MIT</span>
+            <span>13 个本地优先开源仓 · AGPL-3.0 与 MIT</span>
             <span>零云端上传 · 严格 BYOK</span>
-            <span>浏览器 · 桌面端 · CLI · MCP · Skill</span>
+            <span>离线 PWA · 桌面端 · CLI · MCP · Skill</span>
           </div>
         </div>
 
@@ -412,20 +422,21 @@
           </article>
         </div>
 
-        <div class="pkg-panel" aria-label="桌面端包管理器一键安装">
+        <div class="pkg-panel" aria-label="桌面端与 CLI 包管理器一键安装">
           <div class="pkg-panel-head">
-            <h3>桌面端包管理器一键安装 · Homebrew &amp; Scoop</h3>
-            <p>支持通过 <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a>（macOS）与 <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a>（Windows）直装 ClipForge 与 HotClip 桌面版。</p>
+            <h3>桌面端与 CLI 包管理器一键安装 · Homebrew &amp; Scoop</h3>
+            <p>支持通过 <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a>（macOS / Linux）与 <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a>（Windows）直装 MuxGate、ClipForge 与 HotClip。</p>
           </div>
           <div class="cmd-grid">
             <div class="cmd-card">
               <div class="code-bar">
-                <span class="code-bar-meta">macOS · Homebrew Cask（Apple Silicon）</span>
+                <span class="code-bar-meta">macOS / Linux · Homebrew Formula &amp; Cask</span>
                 <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-brew">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
-              <pre><code id="cmd-pkg-brew">brew install --cask xixihhhh/tap/clipforge
+              <pre><code id="cmd-pkg-brew">brew install xixihhhh/tap/muxgate
+brew install --cask xixihhhh/tap/clipforge
 brew install --cask xixihhhh/tap/hotclip</code></pre>
             </div>
             <div class="cmd-card">
@@ -436,7 +447,7 @@ brew install --cask xixihhhh/tap/hotclip</code></pre>
                 </button>
               </div>
               <pre><code id="cmd-pkg-scoop">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
-scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
+scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
             </div>
           </div>
         </div>
@@ -502,16 +513,16 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
               <li>自带 OpenAPI 3.1、零依赖 TS/Python SDK、4 标签控制台、10 个受控 MCP 工具与 <code>&lt;10MB</code> scratch 镜像。</li>
             </ul>
             <div class="card-surfaces">
+              <span class="surface-chip">Homebrew / Scoop</span>
               <span class="surface-chip">单二进制 Go</span>
-              <span class="surface-chip">3.4MB Docker</span>
               <span class="surface-chip">10 工具 MCP</span>
               <span class="surface-chip">OpenAPI 3.1</span>
               <span class="surface-chip">TS / Py SDK</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">go install github.com/xixihhhh/muxgate/cmd/muxgate@latest</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="go install github.com/xixihhhh/muxgate/cmd/muxgate@latest &amp;&amp; muxgate serve --mode dry-run" aria-label="复制 MuxGate 安装命令">
+                <code class="install-cmd">brew install xixihhhh/tap/muxgate</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="brew install xixihhhh/tap/muxgate &amp;&amp; muxgate serve --mode dry-run" aria-label="复制 MuxGate Homebrew 安装命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -598,28 +609,29 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
         <div class="section-head">
           <div>
             <p class="section-index">03 / 零上传日常效率应用</p>
-            <h2>五款免安装离线工具，告别订阅会员套路。</h2>
+            <h2>六款零上传离线 PWA。</h2>
           </div>
-          <p class="section-intro">打开网页即在本地浏览器内存纯离线运行，零账号、零云端上传；用确定性算法、Web Audio DSP 与像素级计算机视觉替代高频收费 App。</p>
+          <p class="section-intro">打开网页即可运行或一键安装为离线桌面/手机 PWA，零账号、零云端上传；用确定性算法、Web Audio DSP 与像素级计算机视觉替代高频收费 App。</p>
         </div>
 
         <div class="apps-grid">
           <!-- CleanScan -->
           <article class="suite-card" style="--card-accent:var(--app-cleanscan)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>文档扫描 · 去手写</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>文档扫描 · 去手写 · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>CleanScan 净扫台 <span class="repo-slug">xixihhhh/cleanscan</span></h3>
-            <p class="card-role">离线试卷一键去手写还原空白卷、手机拍合同去阴影展平与红章精准保护。</p>
+            <p class="card-role">可安装离线 PWA 试卷去手写还原空白卷、Auto-Quad 自动四角展平与红章精准保护。</p>
             <p class="card-replaces">替代：扫描全能王 / 夸克扫描王 / 试卷宝</p>
             <ul class="card-points">
               <li>像素级分色独立擦除蓝笔、红笔批改与铅笔迹，清晰留存黑色印刷题干与鲜红官方公章。</li>
-              <li>多尺度光照均衡去阴影 + 四角透视单应性展平，手机随手拍也能还原 300DPI 纯白印刷感。</li>
-              <li>内置错题框选 A4 自动拼版器与纯前端无水印多页 PDF 导出，全程不上传任何试卷或合同。</li>
+              <li>Sobel + 凸包 <strong>Auto-Quad 自动寻角</strong> + 手工<strong>局部修补画笔</strong>（擦笔迹 / 保护红章，支持撤销重做）。</li>
+              <li>内置错题框选 A4 自动拼版器、纯前端无水印 PDF 导出与一键安装离线桌面 PWA。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">自动寻角 + 画笔</span>
               <span class="surface-chip">零云端上传</span>
               <span class="surface-chip">中英双语</span>
             </div>
@@ -640,19 +652,20 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- SubHunter -->
           <article class="suite-card" style="--card-accent:var(--app-subhunter)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>账单审计 · 防刺客</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>账单审计 · 防刺客 · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>SubHunter 刺客猎手 <span class="repo-slug">xixihhhh/subhunter</span></h3>
-            <p class="card-role">微信 / 支付宝 / 海外银行卡多账单本地「自动续费刺客」与暗中涨价侦探。</p>
+            <p class="card-role">可安装离线 PWA 账单刺客侦探：直读微信 <code>.xlsx</code>、支付宝与海外银行卡账单。</p>
             <p class="card-replaces">替代：Rocket Money · 无需银行密码</p>
             <ul class="card-points">
-              <li>原生解析微信、支付宝 GB18030 账单与 Chase/Amex/Apple Card，无需登录网银或上传云端。</li>
-              <li>确定性抵消零钱通/余额宝互转与 ±14 天退款，揪出首月 1 元陷阱、悄悄涨价与跨平台重复扣费。</li>
-              <li>附带微信/支付宝/Apple ID 退订直达路径、12 个月扣费热力图、<code>.ics</code> 提醒与脱敏战报图。</li>
+              <li>纯前端直读<strong>微信账单 <code>.xlsx</code></strong>、支付宝 GB18030 与 Chase/Amex/Apple Card，并配自定义 CSV 列映射器。</li>
+              <li>确定性抵消内部互转与 ±14 天退款，精准揪出首月 1 元陷阱、悄悄涨价与跨端重复扣费。</li>
+              <li>附带年度分类占比图、微信/支付宝/Apple 退订直达路径、<code>.ics</code> 提醒与脱敏战报图。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">直读微信 .xlsx</span>
               <span class="surface-chip">零云端上传</span>
               <span class="surface-chip">中英双语</span>
             </div>
@@ -673,19 +686,20 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- FapiaoDesk -->
           <article class="suite-card" style="--card-accent:var(--app-fapiaodesk)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>数电票报销 · 拼版</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>数电票报销 · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>FapiaoDesk 报销台 <span class="repo-slug">xixihhhh/fapiaodesk</span></h3>
-            <p class="card-role">本地数电票（XML / OFD / PDF）与打车行程单报销工作台，整数分精度零误差。</p>
+            <p class="card-role">可安装离线 PWA 数电票（XML / OFD / PDF / 扫码）与行程单报销台，整数分零误差。</p>
             <p class="card-replaces">替代：WPS 发票助手 · 企业税号不外传</p>
             <ul class="card-points">
-              <li>确定性直读数电票 XML、OFD 压缩包与滴滴/高德行程单，跨月 20 位发票号查重与抬头税号核验。</li>
-              <li><code>&lt;2ms</code> 整数分动态规划凑额器自动给出最优报销组合，智能绑定对应打车发票与行程单。</li>
+              <li>确定性解析数电票 XML/OFD、滴滴高德行程单与<strong>发票二维码速录</strong>，跨月 20 位发票号自动防重。</li>
+              <li>支持多公司抬头税号一键切换、报销记录 JSON 备份恢复与 <code>&lt;2ms</code> 整数分 DP 动态规划凑额。</li>
               <li>无损 A4 二联/四联拼版（15mm 装订边 + 裁剪线 + 零切章）并导出带公式三表财务 <code>.xlsx</code>。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">免安装网页版</span>
+              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">二维码发票速录</span>
               <span class="surface-chip">XML / OFD / PDF</span>
               <span class="surface-chip">中英双语</span>
             </div>
@@ -706,20 +720,20 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- CullDesk -->
           <article class="suite-card" style="--card-accent:var(--app-culldesk)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>摄影挑片 · 暗房</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>摄影挑片 · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>CullDesk 挑片台 <span class="repo-slug">xixihhhh/culldesk</span></h3>
-            <p class="card-role">本地连拍自动叠牌挑片、200%/400% 同步人脸放大镜与无损硬盘瘦身器。</p>
+            <p class="card-role">可安装离线 PWA 连拍叠牌挑片、200% 同步人眼放大镜、Blinkies 过曝告警与画质瘦身。</p>
             <p class="card-replaces">替代：AfterShoot（$120/年）与 Narrative Select（$180/年）</p>
             <ul class="card-points">
-              <li>基于 64 位 dHash + RGB 直方图 + EXIF 时间自动将连拍折成牌堆，用 Laplacian/Tenengrad 锐度与曝光审计标出冠军片。</li>
-              <li>支持 2–4 张照片 200%/400% 像素级同步平移放大镜，配合 <code>P/X/U/J/K</code> 60fps 键盘极速刷片。</li>
-              <li>导出 Adobe Lightroom <code>.xmp</code> 侧车文件、安全非破坏性 <code>.sh/.bat</code> 清理脚本与 WebP/JPEG 瘦身统计。</li>
+              <li>64 位 dHash 自动叠牌 + 锐度冠军挑片 + 实时 <strong>Blinkies 过曝/欠曝警示</strong>（<code>H</code>，同步 200% 放大镜）。</li>
+              <li>新增 EXIF 镜头/光圈/星级/锐度多维筛选条，配合 <code>P/X/U/J/K</code> 60fps 键盘极速刷片。</li>
+              <li>200% 前后对比交互式 WebP/JPEG 瘦身预览（实时 PSNR dB）、Lightroom <code>.xmp</code> 与清理脚本导出。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">免安装网页版</span>
-              <span class="surface-chip">Web Worker CV</span>
+              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">Blinkies + EXIF</span>
               <span class="surface-chip">Lightroom .xmp</span>
               <span class="surface-chip">中英双语</span>
             </div>
@@ -740,21 +754,21 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- LoopDeck -->
           <article class="suite-card" style="--card-accent:var(--app-loopdeck)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>学舞 · 扒谱 · 音频 DSP</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>学舞 · 扒谱 · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>LoopDeck 扒练台 <span class="repo-slug">xixihhhh/loopdeck</span></h3>
-            <p class="card-role">本地 60fps 舞蹈镜面、实时四轨分轨/人声消除推子与变速不变调 A-B 循序提速练习台。</p>
+            <p class="card-role">可安装离线 PWA 60fps 舞蹈镜面、本地摄像头同屏对照、四轨分轨推子与 A-B 变速 WAV 导出。</p>
             <p class="card-replaces">替代：Moises.ai（$48–$300/年）与收费镜面学舞 App</p>
             <ul class="card-points">
-              <li>60fps 一键镜面翻转（<code>M</code>）、1×–3× 画面缩放锁定、中轴参考线与逐帧微调，死磕舞步或吉他指板。</li>
-              <li>内置真实 Web Audio 四轨同步混音 + 零等待中置人声消除/EQ 推子，支持单轨静音/独奏与无限本地曲目。</li>
-              <li>变速不变调（<code>0.25×–1.50×</code>）、±6 半音移调、自动阶梯提速循环、4 拍倒数预备拍与分色段落书签。</li>
+              <li>60fps 舞蹈镜面（<code>M</code>）+ 本地零上传<strong>摄像头同屏镜像对照</strong>（<code>W</code>）+ 1×–3× 缩放锁定与逐帧微调。</li>
+              <li>Web Audio 四轨分轨/中置消人声混音，并支持直接导出带混音与变速不变调的 <strong>A-B 练习片段 WAV</strong>。</li>
+              <li>自动阶梯提速循环（<code>0.25×–1.50×</code>、±6 半音）、4 拍预备拍与本地练习打卡/速度达标记录。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">免安装网页版</span>
-              <span class="surface-chip">Web Audio DSP</span>
-              <span class="surface-chip">四轨同步推子</span>
+              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">摄像头镜像对照</span>
+              <span class="surface-chip">A-B 变速 WAV</span>
               <span class="surface-chip">中英双语</span>
             </div>
             <div class="card-footer">
@@ -767,6 +781,40 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
               <div class="card-links">
                 <a class="btn btn-primary" href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">打开离线应用 ↗</a>
                 <a class="btn btn-secondary" href="https://github.com/xixihhhh/loopdeck" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ThumbLab -->
+          <article class="suite-card" style="--card-accent:var(--app-thumblab)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-thumblab)"></span>封面仿真 · CTR · PWA</span>
+              <span class="license-tag">MIT · v0.1.0</span>
+            </div>
+            <h3>ThumbLab 封测实验室 <span class="repo-slug">xixihhhh/thumblab</span></h3>
+            <p class="card-role">可安装离线 PWA 6 平台真实信息流封面模拟器、确定性 CTR 视觉审计台与多画幅封面编辑器。</p>
+            <p class="card-replaces">替代：Pikzels（$14–$40/月）、1of10（$19–$89/月）与 ThumbsUp</p>
+            <ul class="card-points">
+              <li>真实还原 YouTube、B站、小红书、抖音、TikTok/Reels 与公众号信息流，混排 8 张同行封面检验跳出度。</li>
+              <li>确定性量化安全区遮挡比例、120px 手机眯眼可读性、WCAG 对比度与暗黑模式融边，输出 S–D 评级。</li>
+              <li>内置视频清晰度峰值抽帧多画幅封面编辑器（16:9 / 3:4 / 9:16 导出）与本地 stdio MCP（<code>thumblab mcp</code>）。</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">6 平台信息流</span>
+              <span class="surface-chip">2 工具 MCP</span>
+              <span class="surface-chip">中英双语</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx thumblab audit cover.png</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx thumblab audit cover.png" aria-label="复制 ThumbLab CLI 命令">
+                  <span data-copy-label>复制</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/thumblab/" target="_blank" rel="noopener">打开离线应用 ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/thumblab" target="_blank" rel="noopener">GitHub ↗</a>
               </div>
             </div>
           </article>
@@ -1107,7 +1155,7 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
             </svg>
             <span>Open AI Video Suite</span>
           </a>
-          <p>由 <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a> 维护。ClipForge 与 HotClip 采用 AGPL-3.0 协议，Dramake、4 款工程工具及 5 款离线日常应用均采用 MIT 协议。</p>
+          <p>由 <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a> 维护。ClipForge 与 HotClip 采用 AGPL-3.0 协议，Dramake、4 款工程工具及 6 款离线日常应用均采用 MIT 协议。</p>
         </div>
 
         <div class="footer-col">
@@ -1123,10 +1171,10 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
         <div class="footer-col">
           <h4>离线日常应用</h4>
           <ul>
-            <li><a href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">CleanScan 净扫台</a></li>
-            <li><a href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">SubHunter 刺客猎手</a></li>
-            <li><a href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">FapiaoDesk 报销台</a></li>
-            <li><a href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">CullDesk 挑片台</a> · <a href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">LoopDeck 扒练台</a></li>
+            <li><a href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">CleanScan 净扫台</a> · <a href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">SubHunter 刺客猎手</a></li>
+            <li><a href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">FapiaoDesk 报销台</a> · <a href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">CullDesk 挑片台</a></li>
+            <li><a href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">LoopDeck 扒练台</a> · <a href="https://xixihhhh.github.io/thumblab/" target="_blank" rel="noopener">ThumbLab 封测实验室</a></li>
+            <li><a href="#everyday">全部 6 款离线 PWA ↑</a></li>
           </ul>
         </div>
 
@@ -1143,7 +1191,7 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
 
       <div class="footer-bottom">
         <span>Open AI Video Suite &amp; Local-First Studio by xixihhhh · AGPL-3.0 &amp; MIT</span>
-        <span>12 个开源仓库 · shot-manifest.json v1.0</span>
+        <span>13 个开源仓库 · shot-manifest.json v1.0</span>
       </div>
     </div>
   </footer>

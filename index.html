@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open AI Video Suite by xixihhhh — Local-First Open-Source AI Video Tools</title>
-  <meta name="description" content="Local-first open-source studio by xixihhhh: Open AI Video Suite (HotClip, Dramake, ClipForge), AI Engineering &amp; DevTools (mcptape, MuxGate, uiproof, CutBridge), and 5 zero-upload everyday offline web apps (CleanScan, SubHunter, FapiaoDesk, CullDesk, LoopDeck).">
+  <meta name="description" content="Local-first open-source studio by xixihhhh: Open AI Video Suite (HotClip, Dramake, ClipForge), AI Engineering &amp; DevTools (mcptape, MuxGate, uiproof, CutBridge), and 6 zero-upload everyday offline PWAs (CleanScan, SubHunter, FapiaoDesk, CullDesk, LoopDeck, ThumbLab).">
   <link rel="canonical" href="https://xixihhhh.github.io/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh.html">
@@ -155,6 +155,15 @@
           "license": "https://opensource.org/licenses/MIT",
           "url": "https://xixihhhh.github.io/loopdeck/",
           "codeRepository": "https://github.com/xixihhhh/loopdeck"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "position": 13,
+          "name": "ThumbLab",
+          "applicationCategory": "MultimediaApplication",
+          "license": "https://opensource.org/licenses/MIT",
+          "url": "https://xixihhhh.github.io/thumblab/",
+          "codeRepository": "https://github.com/xixihhhh/thumblab"
         }
       ]
     }
@@ -254,9 +263,9 @@
             <a class="btn btn-secondary" href="#agents">Install for Agents</a>
           </div>
           <div class="hero-facts">
-            <span>12 Local-First Repos · AGPL-3.0 &amp; MIT</span>
+            <span>13 Local-First Repos · AGPL-3.0 &amp; MIT</span>
             <span>Zero Cloud Upload · Strict BYOK</span>
-            <span>Browser · Desktop · CLI · MCP · Skills</span>
+            <span>Offline PWAs · Desktop · CLI · MCP · Skills</span>
           </div>
         </div>
 
@@ -406,20 +415,21 @@
           </article>
         </div>
 
-        <div class="pkg-panel" aria-label="Desktop package manager installation">
+        <div class="pkg-panel" aria-label="Desktop and CLI package manager installation">
           <div class="pkg-panel-head">
-            <h3>Desktop Package Managers · Homebrew &amp; Scoop</h3>
-            <p>Install ClipForge &amp; HotClip directly via <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a> (macOS) or <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a> (Windows).</p>
+            <h3>Desktop &amp; CLI Package Managers · Homebrew &amp; Scoop</h3>
+            <p>Install ClipForge, HotClip &amp; MuxGate directly via <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a> (macOS/Linux) or <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a> (Windows).</p>
           </div>
           <div class="cmd-grid">
             <div class="cmd-card">
               <div class="code-bar">
-                <span class="code-bar-meta">macOS · Homebrew Cask (Apple Silicon)</span>
+                <span class="code-bar-meta">macOS / Linux · Homebrew Formula &amp; Cask</span>
                 <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-brew">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
-              <pre><code id="cmd-pkg-brew">brew install --cask xixihhhh/tap/clipforge
+              <pre><code id="cmd-pkg-brew">brew install xixihhhh/tap/muxgate
+brew install --cask xixihhhh/tap/clipforge
 brew install --cask xixihhhh/tap/hotclip</code></pre>
             </div>
             <div class="cmd-card">
@@ -430,7 +440,7 @@ brew install --cask xixihhhh/tap/hotclip</code></pre>
                 </button>
               </div>
               <pre><code id="cmd-pkg-scoop">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
-scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
+scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
             </div>
           </div>
         </div>
@@ -496,16 +506,16 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
               <li>Ships OpenAPI 3.1, zero-dep TypeScript/Python SDKs, 4-tab console, 10 guarded MCP tools &amp; <code>&lt;10MB</code> scratch Docker.</li>
             </ul>
             <div class="card-surfaces">
+              <span class="surface-chip">Homebrew / Scoop</span>
               <span class="surface-chip">Static Go Binary</span>
-              <span class="surface-chip">3.4MB Docker</span>
               <span class="surface-chip">10-Tool MCP</span>
               <span class="surface-chip">OpenAPI 3.1</span>
               <span class="surface-chip">TS &amp; Py SDKs</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">go install github.com/xixihhhh/muxgate/cmd/muxgate@latest</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="go install github.com/xixihhhh/muxgate/cmd/muxgate@latest &amp;&amp; muxgate serve --mode dry-run" aria-label="Copy MuxGate install command">
+                <code class="install-cmd">brew install xixihhhh/tap/muxgate</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="brew install xixihhhh/tap/muxgate &amp;&amp; muxgate serve --mode dry-run" aria-label="Copy MuxGate Homebrew install command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -592,28 +602,29 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
         <div class="section-head">
           <div>
             <p class="section-index">03 / Local-First Everyday Apps</p>
-            <h2>Five zero-upload offline apps.</h2>
+            <h2>Six zero-upload offline PWAs.</h2>
           </div>
-          <p class="section-intro">Launch directly in your browser with zero installation and zero cloud uploads — powered by deterministic math, Web Audio DSP, and pixel-level computer vision.</p>
+          <p class="section-intro">Launch directly in your browser or install as offline desktop/mobile PWAs with zero cloud uploads — powered by deterministic math, Web Audio DSP, and pixel-level computer vision.</p>
         </div>
 
         <div class="apps-grid">
           <!-- CleanScan -->
           <article class="suite-card" style="--card-accent:var(--app-cleanscan)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>Scanner · CV</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>Scanner · CV · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>CleanScan <span class="repo-slug">xixihhhh/cleanscan</span></h3>
-            <p class="card-role">Offline exam handwriting eraser, shadowed contract flattener &amp; red official seal protector.</p>
+            <p class="card-role">Offline installable PWA exam handwriting eraser, Auto-Quad contract flattener &amp; red official seal protector.</p>
             <p class="card-replaces">Replaces CamScanner / 扫描全能王 / 试卷宝</p>
             <ul class="card-points">
               <li>Independently erases blue pen, red grading &amp; pencil while keeping black print and vivid crimson official seals.</li>
-              <li>Multi-scale illumination normalization + 4-corner planar homography unwarp remove phone shadows and skew.</li>
-              <li>Includes Mistake-Problem A4 Worksheet Composer &amp; pure-JS watermark-free multi-page PDF export.</li>
+              <li>Sobel + convex-hull <strong>Auto-Quad</strong> corner snap + manual <strong>Retouch Brushes</strong> (Erase Mark &amp; Protect Seal with Undo/Redo).</li>
+              <li>Includes Mistake-Problem A4 Worksheet Composer, pure-JS watermark-free PDF &amp; 1-click Offline Installable PWA.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Web Studio</span>
+              <span class="surface-chip">Offline PWA</span>
+              <span class="surface-chip">Auto-Quad + Brush</span>
               <span class="surface-chip">Zero Upload</span>
               <span class="surface-chip">EN / 中文</span>
             </div>
@@ -634,19 +645,20 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- SubHunter -->
           <article class="suite-card" style="--card-accent:var(--app-subhunter)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>Finance · Privacy</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>Finance · Privacy · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>SubHunter <span class="repo-slug">xixihhhh/subhunter</span></h3>
-            <p class="card-role">Offline subscription assassin &amp; stealth price-hike radar for WeChat Pay, Alipay &amp; global bank CSVs.</p>
+            <p class="card-role">Offline installable PWA subscription assassin &amp; stealth price-hike radar for WeChat <code>.xlsx</code>, Alipay &amp; bank CSVs.</p>
             <p class="card-replaces">Replaces Rocket Money · Zero Bank Passwords</p>
             <ul class="card-points">
-              <li>Natively decodes WeChat/Alipay GB18030 CSVs + Chase, Amex, Apple Card, Wise &amp; custom bank statements.</li>
-              <li>Cancels internal transfers &amp; ±14-day refunds to expose trial traps, stealth price hikes &amp; duplicate billing.</li>
-              <li>Ships 1-click cancel playbooks, 12-month heatmap, <code>.ics</code> alerts &amp; redacted PNG report cards.</li>
+              <li>Native pure-JS <strong>WeChat Pay <code>.xlsx</code></strong> + Alipay GB18030 + Chase/Amex/Apple Card &amp; interactive custom CSV column mapper.</li>
+              <li>Cancels internal transfers &amp; ±14-day refunds to expose trial traps, stealth price hikes &amp; cross-platform duplicate billing.</li>
+              <li>Ships annual category breakdown chart, 1-click cancel playbooks, <code>.ics</code> alerts &amp; redacted PNG share cards.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Web Studio</span>
+              <span class="surface-chip">Offline PWA</span>
+              <span class="surface-chip">WeChat .xlsx</span>
               <span class="surface-chip">Zero Upload</span>
               <span class="surface-chip">EN / 中文</span>
             </div>
@@ -667,19 +679,20 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- FapiaoDesk -->
           <article class="suite-card" style="--card-accent:var(--app-fapiaodesk)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>Reimbursement · Ledger</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>Reimbursement · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>FapiaoDesk <span class="repo-slug">xixihhhh/fapiaodesk</span></h3>
-            <p class="card-role">Offline Chinese e-invoice (XML / OFD / PDF) &amp; itinerary workbench with exact cent math.</p>
+            <p class="card-role">Offline installable PWA Chinese e-invoice (XML / OFD / PDF / QR) &amp; itinerary workbench with exact cent math.</p>
             <p class="card-replaces">Replaces WPS 发票助手 · Zero Tax-ID Upload</p>
             <ul class="card-points">
-              <li>Deterministically parses 数电票 XML, zipped OFD &amp; DiDi/Amap itineraries with cross-month 20-digit dedup.</li>
-              <li>Solves exact integer-cent DP knapsack budget combos in <code>&lt;2ms</code> and flags wrong buyer tax IDs.</li>
+              <li>Deterministically parses 数电票 XML, OFD, DiDi/Amap itineraries &amp; <strong>QR Invoice Scan</strong> strings with cross-month 20-digit dedup.</li>
+              <li>Multi-company buyer tax-ID switcher, JSON claim history backup/restore &amp; <code>&lt;2ms</code> exact-cent DP budget matcher.</li>
               <li>Exports lossless A4 2-up/4-up PDFs (15mm binding margin, cut lines) + 3-sheet formula <code>.xlsx</code>.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Web Studio</span>
+              <span class="surface-chip">Offline PWA</span>
+              <span class="surface-chip">QR Invoice Scan</span>
               <span class="surface-chip">OFD / XML / PDF</span>
               <span class="surface-chip">中文 / EN</span>
             </div>
@@ -700,20 +713,20 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- CullDesk -->
           <article class="suite-card" style="--card-accent:var(--app-culldesk)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>Photography · Darkroom</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>Photography · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>CullDesk <span class="repo-slug">xixihhhh/culldesk</span></h3>
-            <p class="card-role">Offline burst photo culler, synchronized 200%/400% multi-photo Eye Loupe &amp; lossless storage slimmer.</p>
+            <p class="card-role">Offline installable PWA burst photo culler, 200% sync Eye Loupe, Blinkies exposure clipping &amp; split slimmer.</p>
             <p class="card-replaces">Replaces AfterShoot ($120/yr) &amp; Narrative Select ($180/yr)</p>
             <ul class="card-points">
-              <li>Folds continuous bursts via 64-bit dHash + RGB histogram + EXIF timestamps and crowns the #1 sharpest frame via Laplacian/Tenengrad scoring.</li>
-              <li>Synchronized 200%/400% Eye Loupe locks pan across 2–4 shots with instant <code>P/X/U/J/K</code> 60fps keyboard triage.</li>
-              <li>Exports Adobe Lightroom <code>.xmp</code> sidecars, safe non-destructive <code>.sh/.bat</code> cleanup scripts &amp; smart WebP/JPEG storage slimming.</li>
+              <li>64-bit dHash burst stacking + Laplacian/Tenengrad Crown Pick + real-time <strong>Blinkies</strong> clipping overlay (<code>H</code>) across 200% Eye Loupe.</li>
+              <li>EXIF Filter &amp; Search bar (camera, lens, aperture, stars, sharpness) with instant <code>P/X/U/J/K</code> 60fps keyboard triage.</li>
+              <li>Interactive 200% Before/After WebP/JPEG Storage Slimmer (live PSNR dB), Lightroom <code>.xmp</code> sidecars &amp; <code>.sh/.bat</code> scripts.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Offline Web Studio</span>
-              <span class="surface-chip">Web Worker CV</span>
+              <span class="surface-chip">Offline PWA</span>
+              <span class="surface-chip">Blinkies + EXIF</span>
               <span class="surface-chip">Lightroom .xmp</span>
               <span class="surface-chip">EN / 中文</span>
             </div>
@@ -734,21 +747,21 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- LoopDeck -->
           <article class="suite-card" style="--card-accent:var(--app-loopdeck)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>Dance · Music · DSP</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>Dance · Music · PWA</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>LoopDeck <span class="repo-slug">xixihhhh/loopdeck</span></h3>
-            <p class="card-role">Offline 60fps dance mirror, real-time 4-fader stem/EQ mixer &amp; pitch-preserving A-B step-up tempo deck.</p>
+            <p class="card-role">Offline installable PWA 60fps dance mirror, local Webcam Mirror compare, 4-fader stem mixer &amp; A-B WAV deck.</p>
             <p class="card-replaces">Replaces Moises.ai ($48–$300/yr) &amp; Paid Dance Mirror Apps</p>
             <ul class="card-points">
-              <li>60fps horizontal Dance Mirror (<code>M</code>), 1×–3× pan-locked zoom, alignment grids &amp; frame-by-frame stepping for choreography or fretboard study.</li>
-              <li>Real-time Web Audio 4-fader stem sync + zero-wait Mid-Side vocal suppressor with Mute/Solo and unlimited local video/audio files.</li>
-              <li>Auto Step-Up Tempo Trainer (<code>0.25×–1.50×</code>, Pitch Lock, ±6 semitones), 4-beat count-in metronome &amp; colored waveform A-B sections.</li>
+              <li>60fps Dance Mirror (<code>M</code>) + local side-by-side <strong>Webcam Mirror</strong> compare (<code>W</code>, zero upload) + 1×–3× pan-locked zoom.</li>
+              <li>Real-time Web Audio 4-fader stem sync + Mid-Side vocal suppressor &amp; trimmed A-B practice loop <strong>WAV export</strong> (Pitch Lock).</li>
+              <li>Auto Step-Up Tempo Trainer (<code>0.25×–1.50×</code>, ±6 semitones), 4-beat count-in &amp; persistent tempo mastery session log.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Offline Web Studio</span>
-              <span class="surface-chip">Web Audio DSP</span>
-              <span class="surface-chip">4-Stem Sync</span>
+              <span class="surface-chip">Offline PWA</span>
+              <span class="surface-chip">Webcam Mirror</span>
+              <span class="surface-chip">A-B Loop WAV</span>
               <span class="surface-chip">EN / 中文</span>
             </div>
             <div class="card-footer">
@@ -761,6 +774,40 @@ scoop install xixihhhh/clipforge xixihhhh/hotclip</code></pre>
               <div class="card-links">
                 <a class="btn btn-primary" href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">Launch App ↗</a>
                 <a class="btn btn-secondary" href="https://github.com/xixihhhh/loopdeck" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ThumbLab -->
+          <article class="suite-card" style="--card-accent:var(--app-thumblab)">
+            <div class="card-meta">
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-thumblab)"></span>Thumbnails · CTR · PWA</span>
+              <span class="license-tag">MIT · v0.1.0</span>
+            </div>
+            <h3>ThumbLab <span class="repo-slug">xixihhhh/thumblab</span></h3>
+            <p class="card-role">Offline installable PWA 6-platform thumbnail real-feed simulator, deterministic CTR visual auditor &amp; multi-ratio cover studio.</p>
+            <p class="card-replaces">Replaces Pikzels ($14–$40/mo), 1of10 ($19–$89/mo) &amp; ThumbsUp</p>
+            <ul class="card-points">
+              <li>Previews covers inside real YouTube, Bilibili, Xiaohongshu, Douyin, TikTok/Reels &amp; WeChat feeds mixed with 8 peer creator cards.</li>
+              <li>Audits exact safe-zone UI occlusion %, 120px mobile squint-test legibility, WCAG contrast &amp; Dark-Mode edge-melt with S–D CTR grades.</li>
+              <li>Built-in cover composer with sharpness-peak video frame grabber, 16:9/3:4/9:16 PNG export &amp; stdio MCP (<code>thumblab mcp</code>).</li>
+            </ul>
+            <div class="card-surfaces">
+              <span class="surface-chip">Offline PWA</span>
+              <span class="surface-chip">6-Platform Feed</span>
+              <span class="surface-chip">2-Tool MCP</span>
+              <span class="surface-chip">EN / 中文</span>
+            </div>
+            <div class="card-footer">
+              <div class="install-bar">
+                <code class="install-cmd">npx thumblab audit cover.png</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx thumblab audit cover.png" aria-label="Copy ThumbLab CLI command">
+                  <span data-copy-label>Copy</span>
+                </button>
+              </div>
+              <div class="card-links">
+                <a class="btn btn-primary" href="https://xixihhhh.github.io/thumblab/" target="_blank" rel="noopener">Launch App ↗</a>
+                <a class="btn btn-secondary" href="https://github.com/xixihhhh/thumblab" target="_blank" rel="noopener">GitHub ↗</a>
               </div>
             </div>
           </article>
@@ -1101,7 +1148,7 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
             </svg>
             <span>Open AI Video Suite</span>
           </a>
-          <p>Maintained by <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a>. ClipForge and HotClip are licensed under AGPL-3.0; Dramake, all 4 DevTools, and all 5 Everyday Apps are MIT.</p>
+          <p>Maintained by <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a>. ClipForge and HotClip are licensed under AGPL-3.0; Dramake, all 4 DevTools, and all 6 Everyday Apps are MIT.</p>
         </div>
 
         <div class="footer-col">
@@ -1117,10 +1164,10 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
         <div class="footer-col">
           <h4>Offline Everyday Apps</h4>
           <ul>
-            <li><a href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">CleanScan (净扫台)</a></li>
-            <li><a href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">SubHunter (刺客猎手)</a></li>
-            <li><a href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">FapiaoDesk (报销台)</a></li>
-            <li><a href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">CullDesk</a> · <a href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">LoopDeck</a></li>
+            <li><a href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">CleanScan</a> · <a href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">SubHunter</a></li>
+            <li><a href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">FapiaoDesk</a> · <a href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">CullDesk</a></li>
+            <li><a href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">LoopDeck</a> · <a href="https://xixihhhh.github.io/thumblab/" target="_blank" rel="noopener">ThumbLab</a></li>
+            <li><a href="#everyday">All 6 Offline PWAs ↑</a></li>
           </ul>
         </div>
 
@@ -1137,7 +1184,7 @@ npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code><
 
       <div class="footer-bottom">
         <span>Open AI Video Suite &amp; Local-First Studio by xixihhhh · AGPL-3.0 &amp; MIT</span>
-        <span>12 Repositories · shot-manifest.json v1.0</span>
+        <span>13 Repositories · shot-manifest.json v1.0</span>
       </div>
     </div>
   </footer>

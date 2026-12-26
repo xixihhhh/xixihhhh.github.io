@@ -39,6 +39,7 @@
   --app-fapiaodesk: #15803d;
   --app-culldesk: #b45309;
   --app-loopdeck: #c2410c;
+  --app-thumblab: #0284c7;
 
   --btn-primary-bg: #111214;
   --btn-primary-ink: #f7f6f2;
@@ -95,6 +96,7 @@
     --app-fapiaodesk: #22c55e;
     --app-culldesk: #f59e0b;
     --app-loopdeck: #f97316;
+    --app-thumblab: #38bdf8;
 
     --btn-primary-bg: #f2f3f5;
     --btn-primary-ink: #0b0c0e;
@@ -142,6 +144,7 @@
   --app-fapiaodesk: #22c55e;
   --app-culldesk: #f59e0b;
   --app-loopdeck: #f97316;
+  --app-thumblab: #38bdf8;
 
   --btn-primary-bg: #f2f3f5;
   --btn-primary-ink: #0b0c0e;
@@ -721,17 +724,9 @@ pre,
 
 .apps-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
   align-items: stretch;
-}
-
-.apps-grid > .suite-card:nth-child(-n + 3) {
-  grid-column: span 2;
-}
-
-.apps-grid > .suite-card:nth-child(n + 4) {
-  grid-column: span 3;
 }
 
 .card-replaces {
@@ -1412,11 +1407,6 @@ pre,
   .suite-grid,
   .apps-grid {
     grid-template-columns: 1fr;
-  }
-
-  .apps-grid > .suite-card:nth-child(-n + 3),
-  .apps-grid > .suite-card:nth-child(n + 4) {
-    grid-column: auto;
   }
 
   .pipeline-flow {
