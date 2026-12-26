@@ -487,8 +487,8 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx mcptape audit</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx mcptape audit" aria-label="复制 mcptape 快速开始命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.2.0/mcptape-0.2.0.tgz mcptape audit</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.2.0/mcptape-0.2.0.tgz mcptape audit" aria-label="复制 mcptape 快速开始命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -555,8 +555,8 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx uiproof check http://localhost:3000 --format agent</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx uiproof check http://localhost:3000 --format agent" aria-label="复制 uiproof 快速开始命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.2.0/uiproof-0.2.0.tgz uiproof check http://localhost:3000 --format agent</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.2.0/uiproof-0.2.0.tgz uiproof check http://localhost:3000 --format agent" aria-label="复制 uiproof 快速开始命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -589,8 +589,8 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml" aria-label="复制 CutBridge 快速开始命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.2.0/cutbridge-0.2.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.2.0/cutbridge-0.2.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml" aria-label="复制 CutBridge 快速开始命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -611,34 +611,34 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
             <p class="section-index">03 / 零上传日常效率应用</p>
             <h2>六款零上传离线 PWA。</h2>
           </div>
-          <p class="section-intro">打开网页即可运行或一键安装为离线桌面/手机 PWA，零账号、零云端上传；用确定性算法、Web Audio DSP 与像素级计算机视觉替代高频收费 App。</p>
+          <p class="section-intro">打开网页即用或安装为离线 PWA，全线内置可点击的<strong>实时零上传隐私审计弹窗</strong>（<code>0 B</code> 上传）、自动中英识别与 <code>390px</code> 移动端单手交互。</p>
         </div>
 
         <div class="apps-grid">
           <!-- CleanScan -->
           <article class="suite-card" style="--card-accent:var(--app-cleanscan)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>文档扫描 · 去手写 · PWA</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>文档扫描 · PDF · PWA</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>CleanScan 净扫台 <span class="repo-slug">xixihhhh/cleanscan</span></h3>
-            <p class="card-role">可安装离线 PWA 试卷去手写还原空白卷、Auto-Quad 自动四角展平与红章精准保护。</p>
+            <p class="card-role">可安装离线 PWA 多页 PDF / 试卷去手写还原空白卷、Auto-Quad 自动展平与红章精准保护。</p>
             <p class="card-replaces">替代：扫描全能王 / 夸克扫描王 / 试卷宝</p>
             <ul class="card-points">
-              <li>像素级分色独立擦除蓝笔、红笔批改与铅笔迹，清晰留存黑色印刷题干与鲜红官方公章。</li>
-              <li>Sobel + 凸包 <strong>Auto-Quad 自动寻角</strong> + 手工<strong>局部修补画笔</strong>（擦笔迹 / 保护红章，支持撤销重做）。</li>
-              <li>内置错题框选 A4 自动拼版器、纯前端无水印 PDF 导出与一键安装离线桌面 PWA。</li>
+              <li>本地 2× <strong>多页 <code>.pdf</code> 导入</strong>（<code>pdfjs-dist</code> 离线 worker）+ 蓝/红/铅笔分色擦除，清晰留存黑字与红公章。</li>
+              <li>Sobel + 凸包 <strong>Auto-Quad 自动寻角</strong>、手工<strong>修补画笔</strong>（撤销重做）与错题框选 A4 拼版器。</li>
+              <li>内置<strong>实时零上传隐私审计弹窗</strong>（<code>0 B</code>）、无水印 PDF 导出与 <code>390px</code> 移动端底部切换栏。</li>
             </ul>
             <div class="card-surfaces">
+              <span class="surface-chip">多页 PDF 导入</span>
               <span class="surface-chip">离线 PWA</span>
-              <span class="surface-chip">自动寻角 + 画笔</span>
-              <span class="surface-chip">零云端上传</span>
-              <span class="surface-chip">中英双语</span>
+              <span class="surface-chip">0 B 隐私审计</span>
+              <span class="surface-chip">390px 移动端</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx cleanscan</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx cleanscan" aria-label="复制 CleanScan CLI 命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.3.0/cleanscan-cli-v0.3.0.tgz cleanscan</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.3.0/cleanscan-cli-v0.3.0.tgz cleanscan" aria-label="复制 CleanScan CLI 命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -653,26 +653,26 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <article class="suite-card" style="--card-accent:var(--app-subhunter)">
             <div class="card-meta">
               <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>账单审计 · 防刺客 · PWA</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>SubHunter 刺客猎手 <span class="repo-slug">xixihhhh/subhunter</span></h3>
-            <p class="card-role">可安装离线 PWA 账单刺客侦探：直读微信 <code>.xlsx</code>、支付宝与海外银行卡账单。</p>
+            <p class="card-role">可安装离线 PWA 账单刺客侦探：直解加密微信 <code>.zip</code>、直读 <code>.xlsx</code>、支付宝与银行卡账单。</p>
             <p class="card-replaces">替代：Rocket Money · 无需银行密码</p>
             <ul class="card-points">
-              <li>纯前端直读<strong>微信账单 <code>.xlsx</code></strong>、支付宝 GB18030 与 Chase/Amex/Apple Card，并配自定义 CSV 列映射器。</li>
-              <li>确定性抵消内部互转与 ±14 天退款，精准揪出首月 1 元陷阱、悄悄涨价与跨端重复扣费。</li>
-              <li>附带年度分类占比图、微信/支付宝/Apple 退订直达路径、<code>.ics</code> 提醒与脱敏战报图。</li>
+              <li>纯前端内存直解<strong>加密微信账单 <code>.zip</code></strong>（ZipCrypto / AES-256 6 位密码弹窗）+ <code>.xlsx</code>、支付宝与银行 CSV。</li>
+              <li>上传区内置<strong>三步导出指引</strong>（微信/支付宝/银行卡），自动抵消互转退款，揪出首月 1 元与悄悄涨价。</li>
+              <li>内置<strong>实时零上传隐私审计弹窗</strong>（<code>0 B</code>）、退订直达路径、<code>.ics</code> 提醒与 <code>390px</code> 移动单列卡片。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">离线 PWA</span>
-              <span class="surface-chip">直读微信 .xlsx</span>
-              <span class="surface-chip">零云端上传</span>
-              <span class="surface-chip">中英双语</span>
+              <span class="surface-chip">加密微信 .zip</span>
+              <span class="surface-chip">微信 .xlsx</span>
+              <span class="surface-chip">0 B 隐私审计</span>
+              <span class="surface-chip">390px 移动端</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx subhunter scan ./bills/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx subhunter scan ./bills/" aria-label="复制 SubHunter CLI 命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.3.0/subhunter-0.3.0.tgz subhunter scan ./bills/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.3.0/subhunter-0.3.0.tgz subhunter scan ./bills/" aria-label="复制 SubHunter CLI 命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -687,26 +687,26 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <article class="suite-card" style="--card-accent:var(--app-fapiaodesk)">
             <div class="card-meta">
               <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>数电票报销 · PWA</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>FapiaoDesk 报销台 <span class="repo-slug">xixihhhh/fapiaodesk</span></h3>
-            <p class="card-role">可安装离线 PWA 数电票（XML / OFD / PDF / 扫码）与行程单报销台，整数分零误差。</p>
+            <p class="card-role">可安装离线 PWA 数电票（中文 <code>pdfjs</code> / XML / OFD / 截图扫码）与行程单报销台。</p>
             <p class="card-replaces">替代：WPS 发票助手 · 企业税号不外传</p>
             <ul class="card-points">
-              <li>确定性解析数电票 XML/OFD、滴滴高德行程单与<strong>发票二维码速录</strong>，跨月 20 位发票号自动防重。</li>
-              <li>支持多公司抬头税号一键切换、报销记录 JSON 备份恢复与 <code>&lt;2ms</code> 整数分 DP 动态规划凑额。</li>
-              <li>无损 A4 二联/四联拼版（15mm 装订边 + 裁剪线 + 零切章）并导出带公式三表财务 <code>.xlsx</code>。</li>
+              <li>本地离线<strong>中文 <code>pdfjs-dist</code></strong> 真实税局 PDF 提取 + 拖入<strong>发票截图/拍照二维码直接解码</strong>（<code>jsqr</code>）+ XML/OFD。</li>
+              <li>多公司抬头税号切换、跨月 20 位发票号防重与 <code>&lt;2ms</code> 整数分 DP 动态规划凑额。</li>
+              <li>无损 A4 二联/四联拼版与三表财务 <code>.xlsx</code>，内置<strong>实时零上传隐私审计</strong>与 <code>390px</code> 底部四标签导航。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">离线 PWA</span>
-              <span class="surface-chip">二维码发票速录</span>
-              <span class="surface-chip">XML / OFD / PDF</span>
-              <span class="surface-chip">中英双语</span>
+              <span class="surface-chip">中文 pdfjs</span>
+              <span class="surface-chip">截图二维码识别</span>
+              <span class="surface-chip">0 B 隐私审计</span>
+              <span class="surface-chip">390px 移动端</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx fapiaodesk scan ./invoices/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx fapiaodesk scan ./invoices/" aria-label="复制 FapiaoDesk CLI 命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.3.0/fapiaodesk-0.3.0.tgz fapiaodesk scan ./invoices/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.3.0/fapiaodesk-0.3.0.tgz fapiaodesk scan ./invoices/" aria-label="复制 FapiaoDesk CLI 命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -720,27 +720,27 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <!-- CullDesk -->
           <article class="suite-card" style="--card-accent:var(--app-culldesk)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>摄影挑片 · PWA</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>摄影挑片 · HEIC · PWA</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>CullDesk 挑片台 <span class="repo-slug">xixihhhh/culldesk</span></h3>
-            <p class="card-role">可安装离线 PWA 连拍叠牌挑片、200% 同步人眼放大镜、Blinkies 过曝告警与画质瘦身。</p>
+            <p class="card-role">可安装离线 PWA 连拍叠牌挑片，原生直解 iPhone <code>.HEIC</code>、200% 同步放大镜与 Blinkies 过曝告警。</p>
             <p class="card-replaces">替代：AfterShoot（$120/年）与 Narrative Select（$180/年）</p>
             <ul class="card-points">
-              <li>64 位 dHash 自动叠牌 + 锐度冠军挑片 + 实时 <strong>Blinkies 过曝/欠曝警示</strong>（<code>H</code>，同步 200% 放大镜）。</li>
-              <li>新增 EXIF 镜头/光圈/星级/锐度多维筛选条，配合 <code>P/X/U/J/K</code> 60fps 键盘极速刷片。</li>
-              <li>200% 前后对比交互式 WebP/JPEG 瘦身预览（实时 PSNR dB）、Lightroom <code>.xmp</code> 与清理脚本导出。</li>
+              <li>纯本地按需加载 <strong>iPhone <code>.HEIC</code>/<code>.HEIF</code></strong> WASM 解码并完整保留 EXIF，叠加 64 位 dHash 自动叠牌。</li>
+              <li>锐度冠军挑片 + <strong>Blinkies 过曝/欠曝警示</strong>（<code>H</code>）+ EXIF 筛选条 + 200% WebP/JPEG 瘦身对比（实时 PSNR dB）。</li>
+              <li>导出 Lightroom <code>.xmp</code> 与清理脚本，内置<strong>实时零上传隐私审计弹窗</strong>与 <code>390px</code> 移动五标签底栏。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">iPhone .HEIC</span>
               <span class="surface-chip">Blinkies + EXIF</span>
-              <span class="surface-chip">Lightroom .xmp</span>
-              <span class="surface-chip">中英双语</span>
+              <span class="surface-chip">0 B 隐私审计</span>
+              <span class="surface-chip">390px 移动端</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx culldesk scan ./trip-photos/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx culldesk scan ./trip-photos/" aria-label="复制 CullDesk CLI 命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.3.0/culldesk-0.3.0.tgz culldesk scan ./trip-photos/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.3.0/culldesk-0.3.0.tgz culldesk scan ./trip-photos/" aria-label="复制 CullDesk CLI 命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -755,26 +755,26 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <article class="suite-card" style="--card-accent:var(--app-loopdeck)">
             <div class="card-meta">
               <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>学舞 · 扒谱 · PWA</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>LoopDeck 扒练台 <span class="repo-slug">xixihhhh/loopdeck</span></h3>
-            <p class="card-role">可安装离线 PWA 60fps 舞蹈镜面、本地摄像头同屏对照、四轨分轨推子与 A-B 变速 WAV 导出。</p>
+            <p class="card-role">可安装离线 PWA 60fps 舞蹈镜面、摄像头同屏对照、触控四轨分轨推子与 A-B 变速 WAV 导出。</p>
             <p class="card-replaces">替代：Moises.ai（$48–$300/年）与收费镜面学舞 App</p>
             <ul class="card-points">
-              <li>60fps 舞蹈镜面（<code>M</code>）+ 本地零上传<strong>摄像头同屏镜像对照</strong>（<code>W</code>）+ 1×–3× 缩放锁定与逐帧微调。</li>
-              <li>Web Audio 四轨分轨/中置消人声混音，并支持直接导出带混音与变速不变调的 <strong>A-B 练习片段 WAV</strong>。</li>
-              <li>自动阶梯提速循环（<code>0.25×–1.50×</code>、±6 半音）、4 拍预备拍与本地练习打卡/速度达标记录。</li>
+              <li>60fps 舞蹈镜面（<code>M</code>）+ <strong>摄像头同屏镜像</strong>（<code>W</code>）+ 拖入区本地<strong>视频格式与备片指引</strong>（iPhone <code>.mov</code> / Demucs）。</li>
+              <li><strong>移动端触控优化四轨推子</strong>（<code>touch-action: none</code>）+ 变速不变调 <strong>A-B 练习片段 WAV 导出</strong>与阶梯提速循环。</li>
+              <li>内置<strong>实时零上传隐私审计弹窗</strong>（<code>0 B</code>）、4 拍预备拍、练习打卡记录与 <code>390px</code> 移动四标签底栏。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">触控分轨推子</span>
               <span class="surface-chip">摄像头镜像对照</span>
-              <span class="surface-chip">A-B 变速 WAV</span>
-              <span class="surface-chip">中英双语</span>
+              <span class="surface-chip">0 B 隐私审计</span>
+              <span class="surface-chip">390px 移动端</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx loopdeck</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx loopdeck" aria-label="复制 LoopDeck CLI 命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.3.0/loopdeck-0.3.0.tgz loopdeck</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.3.0/loopdeck-0.3.0.tgz loopdeck" aria-label="复制 LoopDeck CLI 命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
@@ -789,26 +789,26 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           <article class="suite-card" style="--card-accent:var(--app-thumblab)">
             <div class="card-meta">
               <span class="stage-pill"><span class="nav-dot" style="background:var(--app-thumblab)"></span>封面仿真 · CTR · PWA</span>
-              <span class="license-tag">MIT · v0.1.0</span>
+              <span class="license-tag">MIT · v0.2.0</span>
             </div>
             <h3>ThumbLab 封测实验室 <span class="repo-slug">xixihhhh/thumblab</span></h3>
-            <p class="card-role">可安装离线 PWA 6 平台真实信息流封面模拟器、确定性 CTR 视觉审计台与多画幅封面编辑器。</p>
+            <p class="card-role">可安装离线 PWA 6 平台信息流封面模拟器、CTR 审计台与一键导出审计卡片 PNG 工作室。</p>
             <p class="card-replaces">替代：Pikzels（$14–$40/月）、1of10（$19–$89/月）与 ThumbsUp</p>
             <ul class="card-points">
-              <li>真实还原 YouTube、B站、小红书、抖音、TikTok/Reels 与公众号信息流，混排 8 张同行封面检验跳出度。</li>
-              <li>确定性量化安全区遮挡比例、120px 手机眯眼可读性、WCAG 对比度与暗黑模式融边，输出 S–D 评级。</li>
-              <li>内置视频清晰度峰值抽帧多画幅封面编辑器（16:9 / 3:4 / 9:16 导出）与本地 stdio MCP（<code>thumblab mcp</code>）。</li>
+              <li>真实还原 YouTube、B站、小红书、抖音、TikTok/Reels 与公众号信息流，配移动端横滑 6 平台切换条。</li>
+              <li>量化安全区遮挡比例、120px 眯眼可读性、WCAG 对比度与暗黑融边，支持<strong>一键导出 <code>1200×675</code> 审计报告卡 PNG</strong>。</li>
+              <li>多画幅封面编辑器、内置<strong>实时零上传隐私审计弹窗</strong>、<code>390px</code> 移动底栏与本地 2 工具 stdio MCP。</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">离线 PWA</span>
+              <span class="surface-chip">审计卡片 PNG</span>
               <span class="surface-chip">6 平台信息流</span>
-              <span class="surface-chip">2 工具 MCP</span>
-              <span class="surface-chip">中英双语</span>
+              <span class="surface-chip">0 B 隐私审计</span>
+              <span class="surface-chip">390px 移动端</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx thumblab audit cover.png</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx thumblab audit cover.png" aria-label="复制 ThumbLab CLI 命令">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.2.0/thumblab-0.2.0.tgz thumblab audit cover.png</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.2.0/thumblab-0.2.0.tgz thumblab audit cover.png" aria-label="复制 ThumbLab CLI 命令">
                   <span data-copy-label>复制</span>
                 </button>
               </div>
