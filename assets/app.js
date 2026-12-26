@@ -70,7 +70,7 @@
     });
   }
 
-  // ── Interactive 13-Tool Directory Filter & Search ────────────────
+  // ── Interactive 15-Tool Directory Filter & Search ────────────────
   const filterPills = Array.from(document.querySelectorAll("[data-filter-pill]"));
   const tierSections = Array.from(document.querySelectorAll("[data-tier-section]"));
   const toolCards = Array.from(document.querySelectorAll("[data-tool-card]"));
@@ -220,6 +220,7 @@
 
     // Ensure nav/footer anchor jumps unhide target tier sections if filtered out
     const anchorCategoryMap = {
+      "#studios": "studios",
       "#suite": "video",
       "#devtools": "devtools",
       "#everyday": "pwa"

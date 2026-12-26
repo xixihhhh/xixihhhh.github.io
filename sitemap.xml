@@ -23,6 +23,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://xixihhhh.github.io/nodereel/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xixihhhh.github.io/screenforge/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://xixihhhh.github.io/clipforge/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>

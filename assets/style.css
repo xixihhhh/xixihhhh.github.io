@@ -29,6 +29,9 @@
   --stage-dramake: #0f766e;
   --stage-clipforge: #1d4ed8;
 
+  --studio-nodereel: #d9441a;
+  --studio-screenforge: #1d4ed8;
+
   --tool-mcptape: #b45309;
   --tool-muxgate: #047857;
   --tool-uiproof: #dc2626;
@@ -86,6 +89,9 @@
     --stage-dramake: #2dd4bf;
     --stage-clipforge: #60a5fa;
 
+    --studio-nodereel: #ff4d2e;
+    --studio-screenforge: #3b82f6;
+
     --tool-mcptape: #f59e0b;
     --tool-muxgate: #10b981;
     --tool-uiproof: #f87171;
@@ -133,6 +139,9 @@
   --stage-hotclip: #f05a2b;
   --stage-dramake: #2dd4bf;
   --stage-clipforge: #60a5fa;
+
+  --studio-nodereel: #ff4d2e;
+  --studio-screenforge: #3b82f6;
 
   --tool-mcptape: #f59e0b;
   --tool-muxgate: #10b981;
@@ -984,6 +993,7 @@ pre,
   align-items: stretch;
 }
 
+.studios-grid,
 .devtools-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1703,6 +1713,7 @@ pre,
 }
 
 @media (max-width: 860px) {
+  .studios-grid,
   .devtools-grid {
     grid-template-columns: 1fr;
   }

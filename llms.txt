@@ -1,17 +1,43 @@
 # Open AI Video Suite & Local-First Studio by xixihhhh
 
-> Open-source, local-first software studio created by xixihhhh across three pillars: (1) The Open AI Video Suite (`ClipForge`, `HotClip`, `Dramake` linked by `shot-manifest.json` v1.0), (2) AI Engineering & DevTools (`mcptape`, `MuxGate`, `uiproof`, `CutBridge` — MIT v0.3.0, all installable via `brew install xixihhhh/tap/{mcptape,muxgate,uiproof,cutbridge}`), and (3) Local-First Everyday Apps (`CleanScan`, `SubHunter`, `FapiaoDesk`, `CullDesk`, `LoopDeck` — MIT v0.4.0, plus `ThumbLab` — MIT v0.3.0; all 6 zero-upload offline installable PWAs + CLIs with live Zero-Upload Privacy Audit, auto EN/ZH detection & `390px` mobile UX). Zero watermark, strict BYOK / offline execution, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
+> Open-source, local-first software studio created by xixihhhh across four pillars (15 flagship repositories): (0) Heavyweight Local-First Creation Studios (`NodeReel` v0.1.0 & `ScreenForge` v0.1.0 — MIT offline browser studios + SQLite/FFmpeg local servers + MCP + Homebrew Tap), (1) The Open AI Video Suite (`ClipForge`, `HotClip`, `Dramake` linked by `shot-manifest.json` v1.0), (2) AI Engineering & DevTools (`mcptape`, `MuxGate`, `uiproof`, `CutBridge` — MIT v0.3.0; all 6 CLI formulas installable via `brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge`), and (3) Local-First Everyday Apps (`CleanScan`, `SubHunter`, `FapiaoDesk`, `CullDesk`, `LoopDeck` — MIT v0.4.0, plus `ThumbLab` — MIT v0.3.0; all 6 zero-upload offline installable PWAs + CLIs with live Zero-Upload Privacy Audit, auto EN/ZH detection & `390px` mobile UX). Zero watermark, strict BYOK / offline execution, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
 
 ## Hub & Discovery
 
-- [Studio Hub (English)](https://xixihhhh.github.io/): Interactive 13-repo studio directory with instant category filters, `/` search across capabilities and file formats, open interchange pipeline, and Coding Agent installation instructions.
-- [开源矩阵总门户 (简体中文)](https://xixihhhh.github.io/zh.html): 中文版 13 仓交互式总门户页。
-- [Creator Profile](https://github.com/xixihhhh): GitHub profile and live repository overview.
+- [Studio Hub (English)](https://xixihhhh.github.io/): Interactive 15-repo studio directory with instant category filters, `/` search across capabilities and file formats (`workflow`, `comfy`, `screen studio`, `zoom`, `ffmpeg`, `sqlite`, `nodereel`, `screenforge`, `.arw`, `.heic`, `fcpxml`, `mcp`), open interchange pipeline, and Coding Agent installation instructions.
+- [开源矩阵总门户 (简体中文)](https://xixihhhh.github.io/zh.html): 中文版 15 仓交互式总门户页。
+- [Creator Profile](https://github.com/xixihhhh): GitHub profile and live 15-repo portfolio telemetry.
+- [Homebrew Tap](https://github.com/xixihhhh/homebrew-tap): 6 CLI Formulas (`nodereel`, `screenforge`, `mcptape`, `muxgate`, `uiproof`, `cutbridge`) + 2 macOS Desktop Casks (`clipforge`, `hotclip`).
 - [Sitemap](https://xixihhhh.github.io/sitemap.xml)
+
+## 00. Heavyweight Local-First Creation Studios (MIT · v0.1.0 · Homebrew Tap)
+
+Install both flagship studios via Homebrew: `brew install xixihhhh/tap/nodereel screenforge`
+
+### 1. NodeReel — Local-First Multimodal Node Workflow OS (Weavy/Flora × ComfyUI × n8n)
+- Repository: https://github.com/xixihhhh/nodereel
+- Live Offline Studio (PWA): https://xixihhhh.github.io/nodereel/
+- Release: v0.1.0 · License: MIT
+- Role: 60fps infinite-canvas multimodal node workflow OS for AI video, image, audio, and batch automation — running seamlessly in Offline Browser RAM (`0 B` upload) or Local Studio Server Mode (`nodereel studio`) with WASM SQLite (`sql.js`), SHA-256 CAS Cache, and real local FFmpeg.
+- Key capabilities: 42 production nodes across 7 typed port categories (Inputs, 10 BYOK Multimodal AI nodes, 9 FFmpeg Video nodes, 5 Audio & Image nodes, 9 Data & Control Flow nodes, 4 Ecosystem Interop nodes, 2 Outputs); 5 prebuilt templates (`ai-short-drama`, `ecommerce-batch-ads`, `podcast-to-vertical-reels`, `multilingual-dub-burnin`, `ab-thumbnail-cover-factory`); SHA-256 Content-Addressed Cache (`0ms · $0.00` downstream re-runs + cumulative `$ saved` ledger); CSV × Variants Batch Matrix fan-out with resume-from-failure; canonical `shot-manifest.json` v1.0 & DaVinci Resolve `FCPXML v1.10` export; interactive Minimap, `⌘K` Command Palette, `0 B` Privacy Audit, and 10-tool stdio MCP server (`nodereel mcp`).
+- Homebrew: `brew install xixihhhh/tap/nodereel`
+- Quick Start: `npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz nodereel studio --port 4180`
+- Install Skill: `npx skills add xixihhhh/nodereel`
+
+### 2. ScreenForge — Open-Source Cross-Platform Screen Studio (Spring Auto-Zoom NLE + 4K FFmpeg)
+- Repository: https://github.com/xixihhhh/screenforge
+- Live Offline Studio (PWA): https://xixihhhh.github.io/screenforge/
+- Release: v0.1.0 · License: MIT
+- Replaces: Screen Studio ($229/yr, macOS-only)
+- Role: Cross-platform (macOS, Windows, Linux, Offline Web PWA) product demo recorder, 120Hz 2nd-order spring-physics auto-zoom 5-track NLE studio, and 4K 60fps FFmpeg renderer with `0 B` cloud upload.
+- Key capabilities: 120Hz 2nd-order spring-damper ODE camera solver (4 presets, `[0..1]` clamped zero edge leaks, directional motion blur); true 5-track interactive NLE timeline (Video Clips, Cobalt Auto-Zoom Keyframes, Webcam PiP with auto-shrink on zoom, Keystroke HUD pills `⌘K`/`⇧⌘P`, Audio & Silence Cut); 1-click PCM RMS Auto Silence Cut with exact seconds saved; 8 editorial studio wallpapers; local `screenforge studio` SQLite project library + real 4K 60fps H.264 MP4 & 2-pass Bayer Palette GIF FFmpeg render queue with live SSE progress; offline WebM, `FCPXML v1.10`, `shot-manifest.json` v1.0, SRT/WebVTT export; `0 B` Privacy Audit; and 8-tool stdio MCP server (`screenforge mcp`).
+- Homebrew: `brew install xixihhhh/tap/screenforge`
+- Quick Start: `npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz screenforge studio --port 4190`
+- Install Skill: `npx skills add xixihhhh/screenforge`
 
 ## 01. The Open AI Video Suite
 
-### 1. ClipForge — AI E-Commerce & UGC Short-Video Factory
+### 3. ClipForge — AI E-Commerce & UGC Short-Video Factory
 - Repository: https://github.com/xixihhhh/clipforge
 - Website: https://xixihhhh.github.io/clipforge/
 - License: AGPL-3.0
@@ -22,7 +48,7 @@
 - Install Skill: `npx skills add xixihhhh/clipforge`
 - Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/clipforge`
 
-### 2. HotClip — Local-First Open-Source Opus Clip Alternative
+### 4. HotClip — Local-First Open-Source Opus Clip Alternative
 - Repository: https://github.com/xixihhhh/hotclip
 - Website: https://xixihhhh.github.io/hotclip/
 - License: AGPL-3.0
@@ -33,7 +59,7 @@
 - Install Skill: `npx skills add xixihhhh/hotclip`
 - Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/hotclip`
 
-### 3. Dramake (`ai-short-drama-skill`) — AI Short-Drama Director Skill for Coding Agents
+### 5. Dramake (`ai-short-drama-skill`) — AI Short-Drama Director Skill for Coding Agents
 - Repository: https://github.com/xixihhhh/ai-short-drama-skill
 - Website: https://xixihhhh.github.io/ai-short-drama-skill/
 - License: MIT
@@ -47,9 +73,9 @@
 
 ## 02. AI Engineering & DevTools (MIT · v0.3.0 · Homebrew Tap)
 
-Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate uiproof cutbridge`
+Install all 6 CLI Formulas via Homebrew: `brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge`
 
-### 4. mcptape — Config Doctor, Token-Diet Proxy, Policy Firewall & CI VCR for MCP
+### 6. mcptape — Config Doctor, Token-Diet Proxy, Policy Firewall & CI VCR for MCP
 - Repository: https://github.com/xixihhhh/mcptape
 - Website: https://xixihhhh.github.io/mcptape/
 - Release: v0.3.0 · License: MIT
@@ -58,7 +84,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Homebrew: `brew install xixihhhh/tap/mcptape`
 - Quick Start: `npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape doctor`
 
-### 5. MuxGate — Open-Source Async Multimodal Media Gateway & Drop-In OpenAI Proxy
+### 7. MuxGate — Open-Source Async Multimodal Media Gateway & Drop-In OpenAI Proxy
 - Repository: https://github.com/xixihhhh/muxgate
 - Website: https://xixihhhh.github.io/muxgate/
 - Release: v0.3.0 · License: MIT
@@ -66,7 +92,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Key capabilities: Drop-in OpenAI-compatible media proxy (`POST /v1/images/generations` supporting `url` & `b64_json`, `size`, `n`, `X-MuxGate-Cache: HIT|MISS` — 1-line `baseURL` swap for OpenAI SDK, LangChain & Vercel AI SDK); `shot-manifest.json` v1.0 batch matrix engine (`POST /v1/media/batches/from-manifest`); SHA-256 content-addressed deduplication cache & `saved_usd` ledger; atomic auto-mirror asset vault (`asset_<sha256>`); HMAC-SHA256 async webhooks with 3× exponential retry; multi-project tenants with Bearer auth & hard USD circuit breakers (`HTTP 402`); Prometheus `/metrics` & live SSE `/v1/events`; OpenAPI 3.1, zero-dep TypeScript/Python SDKs, 4-tab embedded console, and 10 guarded stdio MCP tools.
 - Quick Start: `brew install xixihhhh/tap/muxgate` (macOS/Linux) · `scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket && scoop install xixihhhh/muxgate` (Windows) · `go install github.com/xixihhhh/muxgate/cmd/muxgate@latest && muxgate serve --mode dry-run`
 
-### 6. uiproof — Dual-Theme Light/Dark & Responsive Matrix Visual Proof for Coding Agents
+### 8. uiproof — Dual-Theme Light/Dark & Responsive Matrix Visual Proof for Coding Agents
 - Repository: https://github.com/xixihhhh/uiproof
 - Website: https://xixihhhh.github.io/uiproof/
 - Release: v0.3.0 · License: MIT
@@ -75,7 +101,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Homebrew: `brew install xixihhhh/tap/uiproof`
 - Quick Start: `npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof matrix http://localhost:3000`
 
-### 7. CutBridge — Pandoc + `git diff` + Rational Conform & Ripple Engine for Video Timelines
+### 9. CutBridge — Pandoc + `git diff` + Rational Conform & Ripple Engine for Video Timelines
 - Repository: https://github.com/xixihhhh/cutbridge
 - Website: https://xixihhhh.github.io/cutbridge/
 - Release: v0.3.0 · License: MIT
@@ -86,7 +112,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 
 ## 03. Local-First Everyday Apps (MIT · v0.4.0 / v0.3.0 · Offline Installable PWAs · Zero Cloud Upload)
 
-### 8. CleanScan (净扫台) — Offline Exam Handwriting Eraser, Practice Composer & Batch ZIP Scanner
+### 10. CleanScan (净扫台) — Offline Exam Handwriting Eraser, Practice Composer & Batch ZIP Scanner
 - Repository: https://github.com/xixihhhh/cleanscan
 - Live Offline PWA: https://xixihhhh.github.io/cleanscan/
 - Release: v0.4.0 · License: MIT
@@ -94,7 +120,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Key capabilities: offline installable PWA running 100% in local browser RAM with clickable Live Zero-Upload Privacy Audit (`Uploaded Bytes: 0 B · External Requests: 0`), auto EN/ZH detection & `390px` mobile UX; Pure-Local Zero-Dep Batch ZIP Export (`PNG`/`JPG` + optional side-by-side Before/After comparison card PNGs in Web & CLI `--zip`); Re-Practice Exam Sheet Mode (`A4 / B5 / 16K` paper presets, `0% / 30% / 50%` Lined or Blank answer space below each question & printable `NAME / DATE / SCORE` Exam Header Bar); local 2× multi-page `.pdf` rasterizer (`pdfjs-dist` local worker, zero CDN) & lazy local iPhone `.HEIC` decoder; pixel-level HSV/chroma eraser for blue/red/pencil handwriting while protecting red circular official seals; Sobel Auto-Quad corner snap; manual Retouch Brushes (Undo/Redo); pure-JS lossless PDF export.
 - Quick Start CLI: `npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan`
 
-### 9. SubHunter (刺客猎手) — Offline Subscription Assassin, Custom Rules & Multi-Currency Forecast
+### 11. SubHunter (刺客猎手) — Offline Subscription Assassin, Custom Rules & Multi-Currency Forecast
 - Repository: https://github.com/xixihhhh/subhunter
 - Live Offline PWA: https://xixihhhh.github.io/subhunter/
 - Release: v0.4.0 · License: MIT
@@ -102,7 +128,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Key capabilities: offline installable PWA running 100% locally in browser RAM with zero bank passwords, clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` mobile UX; Custom Local Rules Engine (`RulesDrawer` — merge/alias merchant names, ignore false positives, pin Monthly/Quarterly/Yearly cadence, persisted in `localStorage` with 1-click Export/Import `subhunter-rules.json`); Multi-Currency Consolidated Dashboard (`CNY/USD/EUR/HKD/JPY/GBP` with inline editable offline FX rates) + Next-30-Day Renewal Forecast strip + 1-click Full Audit CSV (UTF-8 BOM) & Markdown Report export; pure-JS encrypted WeChat Pay `.zip` unpacker (ZipCrypto & AES-256) + native WeChat `.xlsx` + Alipay CSV (GB18030) + bank CSV mapper + 3-step export guide; deterministic transfer/refund cancellation; trial traps, stealth price hikes (≥10%), cancel playbooks, redacted PNG share cards & `.ics` alerts.
 - Quick Start CLI: `npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz subhunter scan ./bills/`
 
-### 10. FapiaoDesk (报销台) — Offline Chinese E-Invoice (`数电票`), Policy Engine & 1-Click Finance ZIP
+### 12. FapiaoDesk (报销台) — Offline Chinese E-Invoice (`数电票`), Policy Engine & 1-Click Finance ZIP
 - Repository: https://github.com/xixihhhh/fapiaodesk
 - Live Offline PWA: https://xixihhhh.github.io/fapiaodesk/
 - Release: v0.4.0 · License: MIT
@@ -110,7 +136,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Key capabilities: offline installable PWA with clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` mobile bottom tab nav; 1-Click Finance Reimbursement Bundle `.zip` (shortcut `B` & CLI `fapiaodesk pack --zip`) packaging `01_报销明细汇总.xlsx` + `02_A4省纸排版打印.pdf` + `03_原始发票凭证/YYYY-MM-DD_<类别>_¥<金额>_<销方简称>.<ext>` (UTF-8 sanitized, deduplicated); Enterprise Reimbursement Policy Engine (`标准互联网 / 严格财务 / 自定义` presets persisted locally enforcing cross-year blocker, 90/180-day stale alerts, dining/transport/lodging single-item & daily caps, and missing/personal buyer tax-ID gate); real local CJK PDF extractor (`pdfjs-dist` with local GB `.bcmap`), encrypted PDF local unlock, invoice screenshot QR scanner (`jsqr`), deterministic XML & OFD parsing, cross-month 20-digit dedup & `<2ms` integer-cent DP knapsack budget matcher.
 - Quick Start CLI: `npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk pack --zip ./invoices/`
 
-### 11. CullDesk (挑片台) — Offline Zero-WASM Camera RAW & HEIC Burst Photo Culler + Picked ZIP
+### 13. CullDesk (挑片台) — Offline Zero-WASM Camera RAW & HEIC Burst Photo Culler + Picked ZIP
 - Repository: https://github.com/xixihhhh/culldesk
 - Live Offline PWA: https://xixihhhh.github.io/culldesk/
 - Release: v0.4.0 · License: MIT
@@ -118,7 +144,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Key capabilities: offline installable PWA + Web Worker CV engine with clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` 5-tab mobile bottom nav; Zero-WASM Camera RAW Embedded Preview Engine (`<10ms` pure-TS extraction of full-size embedded JPEG + EXIF metadata from Sony `.ARW`, Canon `.CR2`, Nikon `.NEF`, Fujifilm `.RAF` & Adobe `.DNG` with `RAW` badges and `file_handlers`); 1-Click Picked Batch ZIP Export bundling Original/RAW or Slimmed WebP/JPEG picks + Lightroom `.xmp` sidecars + `cull-manifest.json`; pure-local lazy iPhone `.HEIC`/`.HEIF` WASM decoder; 64-bit dHash burst stacking; Laplacian Crown Pick; Exposure Clipping Overlay ("Blinkies", `H`) synchronized across SingleStage & 200%/400% Eye Loupe; EXIF Filter bar; 60fps `P/X/U/J/K` culling & Storage Slimmer (live PSNR dB).
 - Quick Start CLI: `npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz culldesk scan ./trip-photos/`
 
-### 12. LoopDeck (扒练台) — Offline Dance Mirror, Auto-BPM, 4·3·2·1 Count-In & 4-Fader Stem Deck
+### 14. LoopDeck (扒练台) — Offline Dance Mirror, Auto-BPM, 4·3·2·1 Count-In & 4-Fader Stem Deck
 - Repository: https://github.com/xixihhhh/loopdeck
 - Live Offline PWA: https://xixihhhh.github.io/loopdeck/
 - Release: v0.4.0 · License: MIT
@@ -126,7 +152,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 - Key capabilities: offline installable PWA running 100% locally in browser RAM with clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` 4-tab mobile bottom nav; Pure-Local Automatic BPM Detector (energy-onset flux + comb autocorrelation `60..190 BPM`, auto-detect on load + 1-click Auto BPM + confidence badge + `½×`/`2×` octave correction synced directly to metronome & beat grid); Full-Stage Visual Count-In Overlay (`4 · 3 · 2 · 1` huge 3m-readable typographic countdown + dual expanding beat pulse rings + 4-segment bar synced to Web Audio clock); 60fps horizontal Dance Mirror (`M`) + local side-by-side Webcam Mirror (`W`); touch-friendly mobile 4-fader stem mixer (`touch-action: none`) & Pitch-Lock A-B loop WAV export; Auto Step-Up Tempo Trainer (`0.25×–1.50×`, ±6 semitones).
 - Quick Start CLI: `npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz loopdeck`
 
-### 13. ThumbLab (封测实验室) — Offline 6-Platform Thumbnail Feed Simulator, A/B Arena & Vision Inspector
+### 15. ThumbLab (封测实验室) — Offline 6-Platform Thumbnail Feed Simulator, A/B Arena & Vision Inspector
 - Repository: https://github.com/xixihhhh/thumblab
 - Live Offline PWA: https://xixihhhh.github.io/thumblab/
 - Release: v0.3.0 · License: MIT
@@ -136,7 +162,7 @@ Install all 4 DevTools via Homebrew: `brew install xixihhhh/tap/mcptape muxgate 
 
 ## Open Interchange Contract (`shot-manifest.json` v1.0)
 
-The video suite repositories connect as a composable flywheel (`HotClip -> Dramake -> ClipForge`, interoperable with `MuxGate` and `CutBridge`) through a single versioned JSON contract:
+The video suite and flagship creation studios connect as a composable flywheel (`NodeReel` / `ScreenForge` / `HotClip -> Dramake -> ClipForge`, interoperable with `MuxGate` and `CutBridge`) through a single versioned JSON contract:
 - `schema_version`: `"1.0"`
 - `source_tool`: `"hotclip" | "dramake" | "clipforge"`
 - `fps`: frame rate (e.g. `30`)
