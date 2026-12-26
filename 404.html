@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>404 — Page Not Found · xixihhhh Local-First Studio</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+  <script>
+    try {
+      var t = localStorage.getItem("oavs-theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f6f2;
+      --bg-subtle: #efede6;
+      --surface: #ffffff;
+      --ink: #111214;
+      --ink-2: #4a4d52;
+      --ink-3: #6c7076;
+      --border: #dfddd4;
+      --border-strong: #c7c3b7;
+      --accent: #d9441a;
+      --btn-primary-bg: #111214;
+      --btn-primary-ink: #f7f6f2;
+      --btn-primary-hover: #26282d;
+      --font-sans: "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0b0c0e;
+        --bg-subtle: #14171c;
+        --surface: #121417;
+        --ink: #f2f3f5;
+        --ink-2: #a6acb8;
+        --ink-3: #7d8594;
+        --border: #232730;
+        --border-strong: #363c48;
+        --accent: #f05a2b;
+        --btn-primary-bg: #f2f3f5;
+        --btn-primary-ink: #0b0c0e;
+        --btn-primary-hover: #ffffff;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0b0c0e;
+      --bg-subtle: #14171c;
+      --surface: #121417;
+      --ink: #f2f3f5;
+      --ink-2: #a6acb8;
+      --ink-3: #7d8594;
+      --border: #232730;
+      --border-strong: #363c48;
+      --accent: #f05a2b;
+      --btn-primary-bg: #f2f3f5;
+      --btn-primary-ink: #0b0c0e;
+      --btn-primary-hover: #ffffff;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      padding: 16px clamp(18px, 4vw, 36px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+    }
+    .brand-handle {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+    .lang-links {
+      display: flex;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill-link {
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-2);
+    }
+    .pill-link:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(32px, 6vw, 64px) clamp(18px, 4vw, 32px);
+    }
+    .card {
+      width: 100%;
+      max-width: 720px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: clamp(24px, 4.5vw, 44px);
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 760;
+    }
+    .lead {
+      margin: 0 0 24px;
+      font-size: 15.5px;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .btn-primary {
+      background: var(--btn-primary-bg);
+      color: var(--btn-primary-ink);
+      border: 1px solid var(--btn-primary-bg);
+    }
+    .btn-primary:hover { background: var(--btn-primary-hover); }
+    .btn-secondary {
+      background: var(--bg);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+    .btn-secondary:hover { background: var(--bg-subtle); }
+    .quick-grid {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .quick-col h2 {
+      margin: 0 0 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+    }
+    .quick-col ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+    .quick-col a:hover {
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 16px clamp(18px, 4vw, 36px);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+    @media (max-width: 640px) {
+      .quick-grid { grid-template-columns: 1fr; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="7" fill="currentColor" opacity="0.1"/>
+        <path d="M7 11V7H11M21 7H25V11M7 21V25H11M21 25H25V21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+        <circle cx="12" cy="16" r="2.6" fill="var(--accent)"/>
+        <rect x="17" y="13.5" width="5.5" height="5" rx="1" fill="currentColor"/>
+      </svg>
+      <span>xixihhhh Studio</span>
+      <span class="brand-handle">/ 13 local-first repos</span>
+    </a>
+    <nav class="lang-links" aria-label="Language links">
+      <a class="pill-link" href="/">EN Hub</a>
+      <a class="pill-link" href="/zh.html" lang="zh-CN">中文门户</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card" aria-labelledby="not-found-title">
+      <p class="kicker"><span class="dot" aria-hidden="true"></span>404 · Not Found / 页面不存在</p>
+      <h1 id="not-found-title">That path is not in the studio.</h1>
+      <p class="lead">The link may have moved or been mistyped. Head back to the 13-repo hub below to launch any local-first app or tool directly. / 你访问的页面不存在或已迁移，可返回中文或英文总门户直达全部 13 款开源工具。</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/">Back to Studio Hub (EN)</a>
+        <a class="btn btn-secondary" href="/zh.html" lang="zh-CN">返回中文门户</a>
+        <a class="btn btn-secondary" href="https://github.com/xixihhhh" target="_blank" rel="noopener">GitHub @xixihhhh ↗</a>
+      </div>
+
+      <div class="quick-grid">
+        <div class="quick-col">
+          <h2>AI Video Suite</h2>
+          <ul>
+            <li><a href="https://xixihhhh.github.io/clipforge/">ClipForge</a></li>
+            <li><a href="https://xixihhhh.github.io/hotclip/">HotClip</a></li>
+            <li><a href="https://xixihhhh.github.io/ai-short-drama-skill/">Dramake</a></li>
+          </ul>
+        </div>
+        <div class="quick-col">
+          <h2>AI DevTools</h2>
+          <ul>
+            <li><a href="https://xixihhhh.github.io/mcptape/">MCPTape</a></li>
+            <li><a href="https://xixihhhh.github.io/muxgate/">MuxGate</a></li>
+            <li><a href="https://xixihhhh.github.io/uiproof/">UIProof</a> · <a href="https://xixihhhh.github.io/cutbridge/">CutBridge</a></li>
+          </ul>
+        </div>
+        <div class="quick-col">
+          <h2>Offline PWAs</h2>
+          <ul>
+            <li><a href="https://xixihhhh.github.io/cleanscan/">CleanScan</a> · <a href="https://xixihhhh.github.io/subhunter/">SubHunter</a></li>
+            <li><a href="https://xixihhhh.github.io/fapiaodesk/">FapiaoDesk</a> · <a href="https://xixihhhh.github.io/culldesk/">CullDesk</a></li>
+            <li><a href="https://xixihhhh.github.io/loopdeck/">LoopDeck</a> · <a href="https://xixihhhh.github.io/thumblab/">ThumbLab</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>xixihhhh · 13 Local-First Open-Source Tools</span>
+    <span>Zero Cloud Upload · Works Offline · MIT / AGPL-3.0</span>
+  </footer>
+</body>
+</html>
