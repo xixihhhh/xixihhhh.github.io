@@ -670,6 +670,275 @@ pre,
 .section {
   padding-block: clamp(56px, 7vw, 96px);
   border-bottom: 1px solid var(--border);
+  scroll-margin-top: 76px;
+}
+
+.section[hidden],
+.suite-card[hidden],
+.empty-state[hidden],
+.search-clear[hidden],
+.search-kbd[hidden] {
+  display: none !important;
+}
+
+/* ── Interactive Studio Directory Filter & Search Bar ───────────── */
+
+.directory-section {
+  padding-block: 18px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-subtle);
+  scroll-margin-top: 76px;
+}
+
+.directory-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  transition: background-color 140ms var(--ease), color 140ms var(--ease), border-color 140ms var(--ease);
+  white-space: nowrap;
+}
+
+.filter-pill:hover {
+  border-color: var(--ink-3);
+  color: var(--ink);
+  background: var(--surface-hover);
+}
+
+.filter-pill.is-active,
+.filter-pill[aria-pressed="true"] {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-ink);
+  border-color: var(--btn-primary-bg);
+}
+
+.pill-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.filter-pill.is-active .pill-count,
+.filter-pill[aria-pressed="true"] .pill-count {
+  background: rgba(255, 255, 255, 0.16);
+  color: inherit;
+}
+
+:root[data-theme="dark"] .filter-pill.is-active .pill-count,
+:root[data-theme="dark"] .filter-pill[aria-pressed="true"] .pill-count {
+  background: rgba(11, 12, 14, 0.16);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .filter-pill.is-active .pill-count,
+  :root:not([data-theme="light"]) .filter-pill[aria-pressed="true"] .pill-count {
+    background: rgba(11, 12, 14, 0.16);
+  }
+}
+
+.directory-search-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 300px;
+  max-width: 500px;
+  min-width: 0;
+}
+
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  width: 15px;
+  height: 15px;
+  color: var(--ink-3);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0 54px 0 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  transition: border-color 140ms var(--ease), box-shadow 140ms var(--ease);
+}
+
+.search-input::placeholder {
+  color: var(--ink-3);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.search-kbd {
+  position: absolute;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.search-clear {
+  position: absolute;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.search-clear:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.match-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 11px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.match-badge.is-filtered {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.empty-state {
+  margin-top: 14px;
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border-strong);
+  background: var(--surface);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.empty-state strong {
+  color: var(--ink);
+}
+
+.brew-strip {
+  margin-top: 20px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+}
+
+.brew-strip-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.brew-strip-meta strong {
+  font-size: 14px;
+  font-weight: 680;
+  color: var(--ink);
+}
+
+.brew-strip-meta span {
+  font-size: 12.5px;
+  color: var(--ink-3);
+}
+
+.brew-strip .install-bar {
+  flex: 1 1 360px;
+  max-width: 600px;
 }
 
 .section-head {
@@ -1456,6 +1725,39 @@ pre,
 @media (max-width: 600px) {
   .brand-handle {
     display: none;
+  }
+
+  .directory-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .directory-search-group {
+    flex: 1 1 auto;
+    max-width: none;
+    width: 100%;
+  }
+
+  .search-input {
+    height: 44px;
+    font-size: 16px;
+  }
+
+  .filter-pill {
+    min-height: 40px;
+    font-size: 13px;
+    padding: 0 11px;
+  }
+
+  .match-badge {
+    min-height: 44px;
+    padding: 0 10px;
+  }
+
+  .brew-strip .install-bar {
+    flex: 1 1 100%;
+    max-width: none;
+    width: 100%;
   }
 
   .hero-actions {

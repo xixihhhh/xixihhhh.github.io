@@ -70,6 +70,176 @@
     });
   }
 
+  // ── Interactive 13-Tool Directory Filter & Search ────────────────
+  const filterPills = Array.from(document.querySelectorAll("[data-filter-pill]"));
+  const tierSections = Array.from(document.querySelectorAll("[data-tier-section]"));
+  const toolCards = Array.from(document.querySelectorAll("[data-tool-card]"));
+  const searchInput = document.getElementById("tool-search");
+  const searchClearBtn = document.getElementById("tool-search-clear");
+  const searchKbd = document.getElementById("tool-search-kbd");
+  const matchBadge = document.getElementById("tool-match-count");
+  const emptyState = document.getElementById("tool-empty-state");
+  const emptyQueryEl = document.getElementById("tool-empty-query");
+  const resetBtn = document.getElementById("tool-reset-btn");
+
+  if (toolCards.length) {
+    const totalCount = toolCards.length;
+    const cardHaystacks = new Map(
+      toolCards.map((card) => {
+        const keywords = card.dataset.keywords || "";
+        const text = card.textContent || "";
+        return [card, `${keywords} ${text}`.toLowerCase()];
+      })
+    );
+
+    let activeCategory = "all";
+
+    function formatMatchCount(matched) {
+      if (isZh) return `${matched} / ${totalCount} 款工具`;
+      return `${matched} / ${totalCount} tools`;
+    }
+
+    function applyDirectoryFilters() {
+      const rawQuery = searchInput ? searchInput.value.trim() : "";
+      const tokens = rawQuery
+        ? rawQuery
+            .toLowerCase()
+            .split(/\s+/)
+            .filter(Boolean)
+        : [];
+
+      let matched = 0;
+
+      toolCards.forEach((card) => {
+        const category = card.dataset.category || "";
+        const catOk = activeCategory === "all" || category === activeCategory;
+        const haystack = cardHaystacks.get(card) || "";
+        const searchOk =
+          tokens.length === 0 || tokens.every((token) => haystack.includes(token));
+        const visible = catOk && searchOk;
+        card.hidden = !visible;
+        if (visible) matched += 1;
+      });
+
+      tierSections.forEach((section) => {
+        const sectionVisible = Boolean(
+          section.querySelector("[data-tool-card]:not([hidden])")
+        );
+        section.hidden = !sectionVisible;
+      });
+
+      filterPills.forEach((pill) => {
+        const isCurrent = pill.dataset.filterPill === activeCategory;
+        pill.classList.toggle("is-active", isCurrent);
+        pill.setAttribute("aria-pressed", String(isCurrent));
+      });
+
+      if (matchBadge) {
+        matchBadge.textContent = formatMatchCount(matched);
+        matchBadge.classList.toggle(
+          "is-filtered",
+          activeCategory !== "all" || tokens.length > 0
+        );
+      }
+
+      if (searchClearBtn) searchClearBtn.hidden = rawQuery.length === 0;
+      if (searchKbd) searchKbd.hidden = rawQuery.length > 0;
+
+      if (emptyState) {
+        emptyState.hidden = matched > 0;
+        if (emptyQueryEl) {
+          emptyQueryEl.textContent = rawQuery || activeCategory;
+        }
+      }
+    }
+
+    filterPills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        activeCategory = pill.dataset.filterPill || "all";
+        applyDirectoryFilters();
+      });
+    });
+
+    if (searchInput) {
+      searchInput.addEventListener("input", () => {
+        applyDirectoryFilters();
+      });
+    }
+
+    if (searchClearBtn && searchInput) {
+      searchClearBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        applyDirectoryFilters();
+        searchInput.focus();
+      });
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener("click", () => {
+        activeCategory = "all";
+        if (searchInput) searchInput.value = "";
+        applyDirectoryFilters();
+        if (searchInput) searchInput.focus();
+      });
+    }
+
+    // Keyboard shortcuts: `/` focuses search, `Esc` clears search (or blurs if empty)
+    document.addEventListener("keydown", (event) => {
+      if (!searchInput) return;
+      const target = event.target;
+      const isTypingTarget =
+        target instanceof HTMLElement &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable);
+
+      if (
+        event.key === "/" &&
+        !event.ctrlKey &&
+        !event.metaKey &&
+        !event.altKey &&
+        !isTypingTarget
+      ) {
+        event.preventDefault();
+        searchInput.focus();
+        searchInput.select();
+        return;
+      }
+
+      if (event.key === "Escape") {
+        if (searchInput.value.length > 0) {
+          event.preventDefault();
+          searchInput.value = "";
+          applyDirectoryFilters();
+        } else if (document.activeElement === searchInput) {
+          searchInput.blur();
+        }
+      }
+    });
+
+    // Ensure nav/footer anchor jumps unhide target tier sections if filtered out
+    const anchorCategoryMap = {
+      "#suite": "video",
+      "#devtools": "devtools",
+      "#everyday": "pwa"
+    };
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      const hash = anchor.getAttribute("href");
+      if (!hash || !anchorCategoryMap[hash]) return;
+      anchor.addEventListener("click", () => {
+        const targetSection = document.querySelector(hash);
+        if (targetSection && targetSection.hidden) {
+          activeCategory = "all";
+          if (searchInput) searchInput.value = "";
+          applyDirectoryFilters();
+        }
+      });
+    });
+
+    applyDirectoryFilters();
+  }
+
   // ── Accessible Agent Tabs ────────────────────────────────────────
   const tablist = document.querySelector('[role="tablist"]');
   if (tablist) {
@@ -246,7 +416,7 @@
     let resetTimer = null;
     const labelSpan = btn.querySelector("[data-copy-label]");
     const defaultText = labelSpan ? labelSpan.textContent : btn.textContent;
-    const copiedText = btn.dataset.copiedLabel || (isZh ? "已复制" : "Copied");
+    const copiedText = btn.dataset.copiedLabel || (isZh ? "已复制 ✓" : "Copied ✓");
 
     btn.addEventListener("click", async () => {
       const targetId = btn.dataset.copyTarget;

@@ -260,13 +260,13 @@
           <h1>Local-first AI video tools that stay on your machine.</h1>
           <p class="hero-lead">Three focused open-source projects by <strong>xixihhhh</strong> — <strong>HotClip</strong>, <strong>Dramake</strong>, and <strong>ClipForge</strong> — covering highlight clipping, short-drama direction, and e-commerce video batches through one open <code>shot-manifest.json</code> v1.0 contract.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#suite">Explore the Suite</a>
+            <a class="btn btn-primary" href="#directory">Explore All 13 Tools</a>
             <a class="btn btn-secondary" href="#agents">Install for Agents</a>
           </div>
           <div class="hero-facts">
             <span>13 Local-First Repos · AGPL-3.0 &amp; MIT</span>
             <span>Zero Cloud Upload · Strict BYOK</span>
-            <span>Offline PWAs · Desktop · CLI · MCP · Skills</span>
+            <span>Offline PWAs · Homebrew Tap · MCP · Skills</span>
           </div>
         </div>
 
@@ -303,7 +303,54 @@
       </div>
     </section>
 
-    <section id="suite" class="section">
+    <section id="directory" class="directory-section" aria-label="Interactive 13-tool directory filter and search">
+      <div class="wrap">
+        <div class="directory-bar">
+          <div class="filter-pills" role="group" aria-label="Filter tools by category">
+            <button class="filter-pill is-active" type="button" data-filter-pill="all" aria-pressed="true">
+              <span>All</span><span class="pill-count">13</span>
+            </button>
+            <button class="filter-pill" type="button" data-filter-pill="video" aria-pressed="false">
+              <span>AI Video</span><span class="pill-count">3</span>
+            </button>
+            <button class="filter-pill" type="button" data-filter-pill="devtools" aria-pressed="false">
+              <span>AI DevTools</span><span class="pill-count">4</span>
+            </button>
+            <button class="filter-pill" type="button" data-filter-pill="pwa" aria-pressed="false">
+              <span>Offline PWAs</span><span class="pill-count">6</span>
+            </button>
+          </div>
+
+          <div class="directory-search-group">
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m20 20-3.5-3.5"/>
+              </svg>
+              <input
+                id="tool-search"
+                class="search-input"
+                type="search"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Search tools, formats (.heic, .arw, .pdf, .ofd, .zip, fcpxml, mcp)…"
+                aria-label="Search 13 tools by name, capability, or file format"
+              >
+              <kbd id="tool-search-kbd" class="search-kbd" aria-hidden="true">/</kbd>
+              <button id="tool-search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>Esc</button>
+            </div>
+            <span id="tool-match-count" class="match-badge" aria-live="polite" aria-atomic="true">13 / 13 tools</span>
+          </div>
+        </div>
+
+        <div id="tool-empty-state" class="empty-state" hidden>
+          <p>No tools matched <strong id="tool-empty-query"></strong> in the selected category. Try another format like <code>.heic</code>, <code>.arw</code>, <code>.pdf</code>, <code>fcpxml</code>, or <code>mcp</code>.</p>
+          <button id="tool-reset-btn" class="btn btn-secondary" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="suite" class="section" data-tier-section="video">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -315,7 +362,7 @@
 
         <div class="suite-grid">
           <!-- ClipForge -->
-          <article class="suite-card" style="--card-accent:var(--stage-clipforge)">
+          <article class="suite-card" data-tool-card data-category="video" data-keywords="clipforge ai video ecommerce ugc i2v product lock tts lip sync overlay jianying capcut draft otio edl srt shot-manifest mp4 mcp skill docker electron nextjs homebrew cask scoop agpl" style="--card-accent:var(--stage-clipforge)">
             <div class="card-meta">
               <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-clipforge)"></span>Stage 03 · Produce</span>
               <span class="license-tag">AGPL-3.0</span>
@@ -349,7 +396,7 @@
           </article>
 
           <!-- HotClip -->
-          <article class="suite-card" style="--card-accent:var(--stage-hotclip)">
+          <article class="suite-card" data-tool-card data-category="video" data-keywords="hotclip ai video opus clip clipper podcast livestream asr sensevoice paraformer danmaku vad 9:16 reframe captions jianying capcut fcpxml edl srt review.html shot-manifest mp4 mcp skill electron cli homebrew cask scoop agpl" style="--card-accent:var(--stage-hotclip)">
             <div class="card-meta">
               <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-hotclip)"></span>Stage 01 · Extract</span>
               <span class="license-tag">AGPL-3.0</span>
@@ -382,7 +429,7 @@
           </article>
 
           <!-- Dramake -->
-          <article class="suite-card" style="--card-accent:var(--stage-dramake)">
+          <article class="suite-card" data-tool-card data-category="video" data-keywords="dramake ai-short-drama-skill ai video short drama director storyboard character bible seedance wan minimax kling routing qa python cli edl jianying shot-manifest mcp skill claude codex cursor mit" style="--card-accent:var(--stage-dramake)">
             <div class="card-meta">
               <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-dramake)"></span>Stage 02 · Direct</span>
               <span class="license-tag">MIT</span>
@@ -419,7 +466,7 @@
         <div class="pkg-panel" aria-label="Desktop and CLI package manager installation">
           <div class="pkg-panel-head">
             <h3>Desktop &amp; CLI Package Managers · Homebrew &amp; Scoop</h3>
-            <p>Install ClipForge, HotClip &amp; MuxGate directly via <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a> (macOS/Linux) or <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a> (Windows).</p>
+            <p>Install all 4 AI DevTools CLIs plus ClipForge &amp; HotClip directly via <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a> (macOS/Linux) or <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a> (Windows).</p>
           </div>
           <div class="cmd-grid">
             <div class="cmd-card">
@@ -429,13 +476,13 @@
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
-              <pre><code id="cmd-pkg-brew">brew install xixihhhh/tap/muxgate
+              <pre><code id="cmd-pkg-brew">brew install xixihhhh/tap/mcptape muxgate uiproof cutbridge
 brew install --cask xixihhhh/tap/clipforge
 brew install --cask xixihhhh/tap/hotclip</code></pre>
             </div>
             <div class="cmd-card">
               <div class="code-bar">
-                <span class="code-bar-meta">Windows · Scoop Bucket (x64)</span>
+                <span class="code-bar-meta">Windows · Scoop Bucket (x64 / arm64)</span>
                 <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-scoop">
                   <span data-copy-label>Copy</span>
                 </button>
@@ -448,41 +495,41 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
       </div>
     </section>
 
-    <section id="devtools" class="section">
+    <section id="devtools" class="section" data-tier-section="devtools">
       <div class="wrap">
         <div class="section-head">
           <div>
             <p class="section-index">02 / AI Engineering &amp; DevTools</p>
-            <h2>Four MIT v0.2.0 developer instruments.</h2>
+            <h2>Four MIT v0.3.0 developer instruments.</h2>
           </div>
-          <p class="section-intro">Zero-dependency CLIs, static Go media gateways, deterministic visual proof gates, and lossless NLE bridges built for coding agents and CI pipelines.</p>
+          <p class="section-intro">Zero-dependency CLIs, static Go media &amp; OpenAI image gateways, dual-theme Chromium proof gates, and rational NLE conform engines — all installable via Homebrew Tap.</p>
         </div>
 
         <div class="devtools-grid">
           <!-- mcptape -->
-          <article class="suite-card" style="--card-accent:var(--tool-mcptape)">
+          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="mcptape mcp proxy token diet firewall security vcr doctor apply restore html report sarif sse devtools oscilloscope chaos mux claude codex cursor windsurf vscode json-rpc brew homebrew cli mit v0.3.0" style="--card-accent:var(--tool-mcptape)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-mcptape)"></span>MCP Proxy · Security · VCR</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-mcptape)"></span>MCP Doctor · Firewall · VCR</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>mcptape <span class="repo-slug">xixihhhh/mcptape</span></h3>
-            <p class="card-role">Token-diet proxy, declarative argument firewall, multi-server MCP mux, chaos engine &amp; live SSE DevTools oscilloscope.</p>
+            <p class="card-role">Auto-patch MCP config doctor, token-diet proxy, declarative argument firewall, multi-server mux &amp; live SSE oscilloscope.</p>
             <ul class="card-points">
-              <li>Trims bloated <code>tools/list</code> schemas and spills oversized payloads to disk with exact <code>tokensSaved</code> accounting.</li>
-              <li>Enforces YAML/JSON argument regex firewalls, sliding-window rate limits &amp; SHA-256 anti-rug-pull contract locks.</li>
-              <li>Multiplexes N stdio MCP servers, injects seeded chaos retries, exports SARIF 2.1.0 &amp; runs offline CI VCR cassettes.</li>
+              <li><strong>Config Doctor (<code>doctor</code> / <code>apply --write --restore</code>)</strong>: audits Claude Code, Cursor, Codex &amp; Windsurf configs and auto-wraps servers with timestamped <code>.bak</code> backups.</li>
+              <li><strong>Offline HTML Audit Report (<code>audit --html</code>)</strong>: zero-CDN token-tax &amp; posture dashboard alongside schema compression, payload disk spill &amp; SARIF 2.1.0.</li>
+              <li>Enforces argument regex firewalls, rate limits, SHA-256 anti-rug-pull locks, seeded chaos retries &amp; offline CI VCR cassettes.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">0 Runtime Deps</span>
+              <span class="surface-chip">Homebrew Tap</span>
+              <span class="surface-chip">Config Doctor</span>
+              <span class="surface-chip">HTML / SARIF</span>
               <span class="surface-chip">Live SSE UI</span>
-              <span class="surface-chip">SARIF 2.1.0</span>
-              <span class="surface-chip">GitHub Action</span>
-              <span class="surface-chip">Agent Skill</span>
+              <span class="surface-chip">0 Runtime Deps</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.2.0/mcptape-0.2.0.tgz mcptape audit</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.2.0/mcptape-0.2.0.tgz mcptape audit" aria-label="Copy mcptape quick-start command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape doctor</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape doctor" aria-label="Copy mcptape quick-start command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -494,23 +541,23 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- MuxGate -->
-          <article class="suite-card" style="--card-accent:var(--tool-muxgate)">
+          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="muxgate go binary async media gateway video image audio openai /v1/images/generations baseurl drop-in proxy sha-256 cache vault shot-manifest webhook prometheus metrics sse docker sdk mcp brew homebrew scoop mit v0.3.0" style="--card-accent:var(--tool-muxgate)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-muxgate)"></span>Async Media Gateway · Go</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-muxgate)"></span>Async Media · OpenAI Proxy</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>MuxGate <span class="repo-slug">xixihhhh/muxgate</span></h3>
-            <p class="card-role">Single ~8.2 MB static Go gateway with SHA-256 dedup cache, <code>shot-manifest.json</code> batch engine &amp; USD budget circuit breakers.</p>
+            <p class="card-role">Single static Go gateway + drop-in OpenAI <code>/v1/images/generations</code> proxy with SHA-256 cache, local vault &amp; USD breakers.</p>
             <ul class="card-points">
-              <li>Ingests <code>shot-manifest.json</code> v1.0 batches with bounded concurrency, cache dedup &amp; auto-mirrored <code>/assets/</code> URIs.</li>
-              <li>Dispatches HMAC-SHA256 webhooks (3× retry), isolates multi-project Bearer quotas &amp; streams live SSE telemetry.</li>
-              <li>Ships OpenAPI 3.1, zero-dep TypeScript/Python SDKs, 4-tab console, 10 guarded MCP tools &amp; <code>&lt;10MB</code> scratch Docker.</li>
+              <li><strong>Drop-In <code>POST /v1/images/generations</code></strong>: 1-line <code>baseURL</code> swap for OpenAI SDK, LangChain &amp; Vercel AI SDK (<code>url</code>/<code>b64_json</code>, <code>X-MuxGate-Cache: HIT|MISS</code>).</li>
+              <li>Ingests <code>shot-manifest.json</code> v1.0 batches with SHA-256 dedup cache, atomic auto-mirrored <code>/assets/</code> vault &amp; Prometheus <code>/metrics</code>.</li>
+              <li>Dispatches HMAC-SHA256 webhooks (3× retry), enforces per-project USD caps, OpenAPI 3.1, TS/Py SDKs &amp; 10 guarded MCP tools.</li>
             </ul>
             <div class="card-surfaces">
               <span class="surface-chip">Homebrew / Scoop</span>
-              <span class="surface-chip">Static Go Binary</span>
+              <span class="surface-chip">OpenAI Proxy</span>
+              <span class="surface-chip">Static Go</span>
               <span class="surface-chip">10-Tool MCP</span>
-              <span class="surface-chip">OpenAPI 3.1</span>
               <span class="surface-chip">TS &amp; Py SDKs</span>
             </div>
             <div class="card-footer">
@@ -528,29 +575,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- uiproof -->
-          <article class="suite-card" style="--card-accent:var(--tool-uiproof)">
+          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="uiproof visual proof chromium playwright cdp dual theme light dark wcag a11y contrast responsive matrix 375 768 1280 1440 touch target overflow pii shield baseline studio mcp github action brew homebrew cli mit v0.3.0" style="--card-accent:var(--tool-uiproof)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-uiproof)"></span>Visual Proof · A11y · Privacy</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-uiproof)"></span>Dual-Theme · Matrix · A11y</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>uiproof <span class="repo-slug">xixihhhh/uiproof</span></h3>
-            <p class="card-role">Deterministic real-Chromium UI verification, WCAG 2.1 AA &amp; focus probes, local SHA-256 baselines &amp; Post-PixelLeak PII shield.</p>
+            <p class="card-role">Real-Chromium dual-theme Light/Dark &amp; 4-width responsive matrix verifier, WCAG 2.1 AA probes &amp; Post-PixelLeak PII shield.</p>
             <ul class="card-points">
-              <li>Catches off-center modals, z-index occlusion, WCAG 2.1 AA contrast failures, sticky-header Tab traps &amp; font fallbacks.</li>
-              <li>Runs multi-route interaction suites, SHA-256 golden baselines with dynamic <code>--mask</code> &amp; emits <code>&lt;400</code>-token agent fix prompts.</li>
-              <li>Generates self-contained 3-mode Proof Studio (Swipe / Onion-Skin / Side-by-Side) with auto PII redaction &amp; zero cloud uploads.</li>
+              <li><strong>Dual-Theme CDP Proof (<code>--themes light,dark</code>)</strong>: audits light &amp; dark palettes in one run, catching dark-mode WCAG 2.1 AA contrast regressions automatically.</li>
+              <li><strong>Responsive Matrix (<code>uiproof matrix</code>)</strong>: checks <code>375/768/1280/1440px</code> overflow &amp; <code>&lt;44px</code> touch targets in 1 Chromium session + 4-Viewport Retina Proof Sheet PNG.</li>
+              <li>Local SHA-256 golden baselines (<code>--mask</code>), 3-mode offline Proof Studio, auto PII redaction, GitHub Action &amp; <strong>8-tool stdio MCP</strong>.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Real Chromium</span>
-              <span class="surface-chip">3-Mode Studio</span>
-              <span class="surface-chip">7-Tool MCP</span>
-              <span class="surface-chip">GitHub Action</span>
+              <span class="surface-chip">Homebrew Tap</span>
+              <span class="surface-chip">Light/Dark CDP</span>
+              <span class="surface-chip">4-Width Matrix</span>
+              <span class="surface-chip">8-Tool MCP</span>
               <span class="surface-chip">Zero Upload</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.2.0/uiproof-0.2.0.tgz uiproof check http://localhost:3000 --format agent</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.2.0/uiproof-0.2.0.tgz uiproof check http://localhost:3000 --format agent" aria-label="Copy uiproof quick-start command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof matrix http://localhost:3000</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof matrix http://localhost:3000" aria-label="Copy uiproof quick-start command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -562,29 +609,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- CutBridge -->
-          <article class="suite-card" style="--card-accent:var(--tool-cutbridge)">
+          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="cutbridge nle timeline converter diff linter conform fps 24 25 29.97 30 50 60 ripple edit capcut jianying davinci resolve fcpxml premiere xmeml otio edl srt vtt ass csv shot-manifest cinema ui mcp skill brew homebrew cli mit v0.3.0" style="--card-accent:var(--tool-cutbridge)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-cutbridge)"></span>NLE Bridge · Linter · Diff</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-cutbridge)"></span>NLE Conform · Ripple · Diff</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>CutBridge <span class="repo-slug">xixihhhh/cutbridge</span></h3>
-            <p class="card-role">Pandoc + <code>git diff</code> + pre-delivery linter for video timelines — lossless conversion between CapCut/Jianying, Resolve, Premiere &amp; OTIO.</p>
+            <p class="card-role">Pandoc + <code>git diff</code> + rational FPS conform &amp; ripple engine for CapCut/Jianying, DaVinci Resolve, Premiere &amp; OTIO.</p>
             <ul class="card-points">
-              <li>Preserves keyframes, crops, audio fades &amp; synthesizes DaVinci Resolve Reel Names across FCPXML v1.10, xmeml, OTIO &amp; EDL.</li>
-              <li>Runs 8-rule pre-delivery linter (1–3f flash gaps, overlaps, &gt;25 CPS captions) plus FPS conform, 9:16 reframe, concat &amp; batch.</li>
-              <li>Round-trips SRT/VTT/ASS subtitle injection, Resolve Marker CSV &amp; ships a Cinema Grading Suite UI + 9-tool MCP server.</li>
+              <li><strong>Rational FPS Conform (<code>cutbridge conform</code>)</strong>: re-times clips, keyframes, transitions, markers &amp; subtitles across <code>24/25/29.97/30/50/60fps</code> with <code>0.00ms</code> A/V drift.</li>
+              <li><strong>Multi-Track Ripple Edit (<code>cutbridge ripple</code>)</strong>: inserts gaps or ripple-deletes frame-accurately across video, audio, marker &amp; subtitle tracks.</li>
+              <li>Lossless FCPXML v1.10/xmeml/OTIO/EDL round-trip, 8-rule pre-delivery linter, Cinema Studio UI &amp; <strong>11-tool stdio MCP</strong>.</li>
             </ul>
             <div class="card-surfaces">
+              <span class="surface-chip">Homebrew Tap</span>
+              <span class="surface-chip">FPS Conform</span>
+              <span class="surface-chip">Ripple Edit</span>
+              <span class="surface-chip">11-Tool MCP</span>
               <span class="surface-chip">0 Native Deps</span>
-              <span class="surface-chip">Cinema UI</span>
-              <span class="surface-chip">Visual Diff</span>
-              <span class="surface-chip">9-Tool MCP</span>
-              <span class="surface-chip">Agent Skill</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.2.0/cutbridge-0.2.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.2.0/cutbridge-0.2.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml" aria-label="Copy CutBridge quick-start command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.3.0/cutbridge-0.3.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.3.0/cutbridge-0.3.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml" aria-label="Copy CutBridge quick-start command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -595,10 +642,23 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
             </div>
           </article>
         </div>
+
+        <div class="brew-strip" aria-label="Install all 4 AI DevTools via Homebrew">
+          <div class="brew-strip-meta">
+            <strong>Install all 4 AI DevTools via Homebrew Tap</strong>
+            <span>macOS &amp; Linux · <code>xixihhhh/homebrew-tap</code> v0.3.0</span>
+          </div>
+          <div class="install-bar">
+            <code class="install-cmd">brew install xixihhhh/tap/mcptape muxgate uiproof cutbridge</code>
+            <button class="copy-btn" type="button" data-copy-btn data-copy="brew install xixihhhh/tap/mcptape muxgate uiproof cutbridge" aria-label="Copy Homebrew command for all 4 DevTools">
+              <span data-copy-label>Copy</span>
+            </button>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="everyday" class="section">
+    <section id="everyday" class="section" data-tier-section="pwa">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -610,29 +670,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
 
         <div class="apps-grid">
           <!-- CleanScan -->
-          <article class="suite-card" style="--card-accent:var(--app-cleanscan)">
+          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="cleanscan 净扫台 scanner exam handwriting eraser pdf .pdf .heic .heif .png .jpg .zip batch zip comparison card re-practice worksheet a4 b5 16k blank answer space header bar auto-quad red seal retouch brush camscanner 扫描全能王 试卷宝 offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-cleanscan)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>Scanner · PDF · PWA</span>
-              <span class="license-tag">MIT · v0.3.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>Scanner · Practice PDF · ZIP</span>
+              <span class="license-tag">MIT · v0.4.0</span>
             </div>
             <h3>CleanScan <span class="repo-slug">xixihhhh/cleanscan</span></h3>
-            <p class="card-role">Offline installable PWA multi-page PDF &amp; exam handwriting eraser, Auto-Quad contract flattener &amp; red seal protector.</p>
+            <p class="card-role">Offline PWA multi-page PDF &amp; exam handwriting eraser, Re-Practice Exam Composer, Batch ZIP export &amp; red seal protector.</p>
             <p class="card-replaces">Replaces CamScanner / 扫描全能王 / 试卷宝</p>
             <ul class="card-points">
-              <li>Local 2× <strong>multi-page <code>.pdf</code> input</strong> (<code>pdfjs-dist</code> offline worker) plus blue/red/pencil erasure with red official seal protection.</li>
-              <li>Sobel + convex-hull <strong>Auto-Quad</strong> snap, manual <strong>Retouch Brushes</strong> (Undo/Redo) &amp; Mistake-Problem A4 Worksheet Composer.</li>
-              <li>Live <strong>Zero-Upload Privacy Audit</strong> popover (<code>0 B</code>), pure-JS watermark-free PDF export &amp; <code>390px</code> mobile bottom bar.</li>
+              <li><strong>Pure-Local Batch ZIP Export (<code>--zip</code>)</strong>: zero-dep <code>.zip</code> of cleaned <code>PNG</code>/<code>JPG</code> pages plus optional Before/After comparison cards.</li>
+              <li><strong>Re-Practice Exam Sheet Mode</strong>: <code>A4 / B5 / 16K</code> presets with <code>0% / 30% / 50%</code> lined/blank answer workspace &amp; printable Name/Date/Score header bar.</li>
+              <li>Local 2× multi-page <code>.pdf</code> + iPhone <code>.HEIC</code> decode, red seal protection, Auto-Quad, Retouch Brushes &amp; live <code>0 B</code> Privacy Audit.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">PDF Input</span>
-              <span class="surface-chip">Offline PWA</span>
+              <span class="surface-chip">Batch ZIP</span>
+              <span class="surface-chip">A4/B5/16K Exam</span>
+              <span class="surface-chip">PDF + HEIC</span>
               <span class="surface-chip">0 B Audit</span>
-              <span class="surface-chip">390px Mobile</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.3.0/cleanscan-cli-v0.3.0.tgz cleanscan</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.3.0/cleanscan-cli-v0.3.0.tgz cleanscan" aria-label="Copy CleanScan CLI command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan" aria-label="Copy CleanScan CLI command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -644,29 +704,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- SubHunter -->
-          <article class="suite-card" style="--card-accent:var(--app-subhunter)">
+          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="subhunter 刺客猎手 finance subscription assassin price hike wechat .zip .xlsx alipay .csv bank gb18030 custom rules merge alias ignore pin json multi-currency cny usd eur hkd jpy gbp fx forecast 30 day audit csv markdown .ics rocket money offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-subhunter)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>Finance · Privacy · PWA</span>
-              <span class="license-tag">MIT · v0.3.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>Finance · Rules · Forecast</span>
+              <span class="license-tag">MIT · v0.4.0</span>
             </div>
             <h3>SubHunter <span class="repo-slug">xixihhhh/subhunter</span></h3>
-            <p class="card-role">Offline installable PWA subscription assassin &amp; price-hike radar for encrypted WeChat <code>.zip</code>, <code>.xlsx</code>, Alipay &amp; bank CSVs.</p>
+            <p class="card-role">Offline PWA subscription assassin with Custom Rules Engine, multi-currency 30-day forecast &amp; encrypted WeChat <code>.zip</code>/<code>.xlsx</code>.</p>
             <p class="card-replaces">Replaces Rocket Money · Zero Bank Passwords</p>
             <ul class="card-points">
-              <li>Decrypts <strong>password-protected WeChat Pay <code>.zip</code></strong> (ZipCrypto/AES-256) + native <code>.xlsx</code>, Alipay GB18030 &amp; bank CSVs locally in RAM.</li>
-              <li>Built-in <strong>3-Step Export Playbook</strong> (WeChat / Alipay / Apple Card) + transfer/refund dedup exposing trial traps &amp; stealth price hikes.</li>
-              <li>Live <strong>Zero-Upload Privacy Audit</strong> popover (<code>0 B</code>), 1-click cancel guides, <code>.ics</code> alerts &amp; <code>390px</code> mobile cards.</li>
+              <li><strong>Custom Local Rules Engine</strong>: merge/alias merchants, ignore false positives, pin Monthly/Quarterly/Yearly &amp; export/import <code>subhunter-rules.json</code>.</li>
+              <li><strong>Multi-Currency + 30-Day Forecast</strong>: normalizes <code>CNY/USD/EUR/HKD/JPY/GBP</code> (editable offline FX), upcoming charge strip &amp; <strong>CSV / Markdown</strong> audit export.</li>
+              <li>Decrypts password-protected WeChat <code>.zip</code> + <code>.xlsx</code>, Alipay GB18030 &amp; bank CSVs in RAM with live <code>0 B</code> Privacy Audit.</li>
             </ul>
             <div class="card-surfaces">
+              <span class="surface-chip">Custom Rules</span>
+              <span class="surface-chip">FX + 30d Forecast</span>
+              <span class="surface-chip">CSV / MD</span>
               <span class="surface-chip">Encrypted .zip</span>
-              <span class="surface-chip">WeChat .xlsx</span>
-              <span class="surface-chip">0 B Audit</span>
-              <span class="surface-chip">390px Mobile</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.3.0/subhunter-0.3.0.tgz subhunter scan ./bills/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.3.0/subhunter-0.3.0.tgz subhunter scan ./bills/" aria-label="Copy SubHunter CLI command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz subhunter scan ./bills/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz subhunter scan ./bills/" aria-label="Copy SubHunter CLI command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -678,29 +738,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- FapiaoDesk -->
-          <article class="suite-card" style="--card-accent:var(--app-fapiaodesk)">
+          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="fapiaodesk 报销台 reimbursement finance chinese e-invoice 数电票 .pdf .xml .ofd .zip .xlsx cjk pdfjs encrypted pdf screenshot qr jsqr finance bundle zip policy engine rules cross-year stale cap tax-id knapsack dp a4 imposition wps 发票助手 offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-fapiaodesk)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>Reimbursement · PWA</span>
-              <span class="license-tag">MIT · v0.3.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>Finance ZIP · Policy · PWA</span>
+              <span class="license-tag">MIT · v0.4.0</span>
             </div>
             <h3>FapiaoDesk <span class="repo-slug">xixihhhh/fapiaodesk</span></h3>
-            <p class="card-role">Offline installable PWA Chinese e-invoice (CJK <code>pdfjs</code> / XML / OFD / Screenshot QR) &amp; itinerary workbench.</p>
+            <p class="card-role">Offline PWA Chinese e-invoice (<code>数电票</code>) workbench with 1-Click Finance Bundle <code>.zip</code>, Policy Engine &amp; CJK PDF/QR/OFD.</p>
             <p class="card-replaces">Replaces WPS 发票助手 · Zero Tax-ID Upload</p>
             <ul class="card-points">
-              <li>Real offline <strong>CJK <code>pdfjs-dist</code></strong> extractor (local GB cmaps) + direct <strong>invoice screenshot QR scanner</strong> (<code>jsqr</code>) + XML/OFD.</li>
-              <li>Multi-company buyer tax-ID switcher, cross-month 20-digit dedup &amp; <code>&lt;2ms</code> exact-cent DP knapsack budget matcher.</li>
-              <li>Lossless A4 2-up/4-up PDFs + 3-sheet formula <code>.xlsx</code>, Live <strong>Zero-Upload Privacy Audit</strong> &amp; <code>390px</code> mobile bottom tabs.</li>
+              <li><strong>1-Click Finance Bundle <code>.zip</code> (<code>B</code> / <code>pack --zip</code>)</strong>: bundles 3-sheet <code>.xlsx</code> + lossless A4 PDF + auto-renamed original vouchers in one archive.</li>
+              <li><strong>Enterprise Policy Engine</strong>: Standard / Strict / Custom presets enforcing cross-year blockers, 90/180d stale warnings, category caps &amp; buyer tax-ID checks.</li>
+              <li>Local CJK <code>pdfjs</code> + encrypted PDF unlock + screenshot QR (<code>jsqr</code>) + XML/OFD, <code>&lt;2ms</code> DP matcher &amp; live <code>0 B</code> Privacy Audit.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">CJK pdfjs</span>
-              <span class="surface-chip">Screenshot QR</span>
+              <span class="surface-chip">Finance ZIP</span>
+              <span class="surface-chip">Policy Engine</span>
+              <span class="surface-chip">CJK PDF + QR</span>
               <span class="surface-chip">0 B Audit</span>
-              <span class="surface-chip">390px Mobile</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.3.0/fapiaodesk-0.3.0.tgz fapiaodesk scan ./invoices/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.3.0/fapiaodesk-0.3.0.tgz fapiaodesk scan ./invoices/" aria-label="Copy FapiaoDesk CLI command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk pack --zip ./invoices/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk pack --zip ./invoices/" aria-label="Copy FapiaoDesk CLI command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -712,29 +772,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- CullDesk -->
-          <article class="suite-card" style="--card-accent:var(--app-culldesk)">
+          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="culldesk 挑片台 photography photo culler burst stacker zero-wasm raw camera .arw .cr2 .nef .raf .dng .heic .heif .webp .jpg .xmp .zip picked batch zip exif dhash sharpness eye loupe 200% blinkies lightroom aftershoot narrative select offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-culldesk)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>Photography · HEIC · PWA</span>
-              <span class="license-tag">MIT · v0.3.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>RAW · HEIC · Burst · ZIP</span>
+              <span class="license-tag">MIT · v0.4.0</span>
             </div>
             <h3>CullDesk <span class="repo-slug">xixihhhh/culldesk</span></h3>
-            <p class="card-role">Offline installable PWA burst photo culler with iPhone <code>.HEIC</code> decoding, 200% Eye Loupe &amp; Blinkies clipping.</p>
+            <p class="card-role">Offline PWA burst photo culler with zero-WASM <code>.ARW/.CR2/.NEF/.RAF/.DNG</code> RAW preview, iPhone <code>.HEIC</code> &amp; Picked ZIP export.</p>
             <p class="card-replaces">Replaces AfterShoot ($120/yr) &amp; Narrative Select ($180/yr)</p>
             <ul class="card-points">
-              <li>Pure-local lazy-loaded <strong>iPhone <code>.HEIC</code>/<code>.HEIF</code></strong> WASM decoder preserving full EXIF metadata + 64-bit dHash burst stacking.</li>
-              <li>Laplacian Crown Pick, real-time <strong>Blinkies</strong> clipping (<code>H</code>), EXIF filter bar &amp; 200% WebP/JPEG Storage Slimmer (live PSNR dB).</li>
-              <li>Lightroom <code>.xmp</code> sidecars, Live <strong>Zero-Upload Privacy Audit</strong> popover (<code>0 B</code>) &amp; <code>390px</code> 5-tab mobile bottom nav.</li>
+              <li><strong>Zero-WASM Camera RAW Preview (<code>&lt;10ms</code>)</strong>: extracts full embedded previews + EXIF from <code>.ARW</code>, <code>.CR2</code>, <code>.NEF</code>, <code>.RAF</code> &amp; <code>.DNG</code> with crisp <code>RAW</code> badges.</li>
+              <li><strong>1-Click Picked Batch ZIP</strong>: packages Original/RAW or Slimmed WebP/JPEG picks + Lightroom <code>.xmp</code> sidecars + <code>cull-manifest.json</code> in one <code>.zip</code>.</li>
+              <li>Local iPhone <code>.HEIC</code> WASM decode, 64-bit dHash stacking, 200% Eye Loupe, Blinkies (<code>H</code>) &amp; live <code>0 B</code> Privacy Audit.</li>
             </ul>
             <div class="card-surfaces">
+              <span class="surface-chip">Zero-WASM RAW</span>
+              <span class="surface-chip">Picked ZIP</span>
               <span class="surface-chip">iPhone .HEIC</span>
-              <span class="surface-chip">Blinkies + EXIF</span>
               <span class="surface-chip">0 B Audit</span>
-              <span class="surface-chip">390px Mobile</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.3.0/culldesk-0.3.0.tgz culldesk scan ./trip-photos/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.3.0/culldesk-0.3.0.tgz culldesk scan ./trip-photos/" aria-label="Copy CullDesk CLI command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz culldesk scan ./trip-photos/</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz culldesk scan ./trip-photos/" aria-label="Copy CullDesk CLI command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -746,29 +806,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- LoopDeck -->
-          <article class="suite-card" style="--card-accent:var(--app-loopdeck)">
+          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="loopdeck 扒练台 dance mirror music stem mixer auto bpm detector 60 190 tempo octave metronome count-in 4 3 2 1 overlay webcam mirror 4-fader touch .wav .mp3 .mp4 .mov demucs pitch-lock a-b loop moises offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-loopdeck)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>Dance · Music · PWA</span>
-              <span class="license-tag">MIT · v0.3.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>Auto-BPM · Count-In · Mirror</span>
+              <span class="license-tag">MIT · v0.4.0</span>
             </div>
             <h3>LoopDeck <span class="repo-slug">xixihhhh/loopdeck</span></h3>
-            <p class="card-role">Offline installable PWA 60fps dance mirror, Webcam Mirror compare, touch-ready 4-fader stem mixer &amp; A-B WAV deck.</p>
+            <p class="card-role">Offline PWA 60fps dance mirror, pure-local Auto-BPM detector, full-stage <code>4·3·2·1</code> count-in overlay &amp; 4-fader stem deck.</p>
             <p class="card-replaces">Replaces Moises.ai ($48–$300/yr) &amp; Paid Dance Mirror Apps</p>
             <ul class="card-points">
-              <li>60fps Dance Mirror (<code>M</code>) + local side-by-side <strong>Webcam Mirror</strong> (<code>W</code>) + dropzone <strong>Video Format &amp; Prep Guide</strong> (iPhone <code>.mov</code> / Demucs).</li>
-              <li><strong>Touch-friendly mobile faders</strong> (<code>touch-action: none</code>) + Pitch-Lock A-B loop <strong>WAV export</strong> &amp; Auto Step-Up Tempo Trainer.</li>
-              <li>Live <strong>Zero-Upload Privacy Audit</strong> popover (<code>0 B</code>), 4-beat count-in, mastery log &amp; <code>390px</code> 4-tab mobile bottom nav.</li>
+              <li><strong>Pure-Local Auto-BPM Detector</strong>: energy-onset flux + autocorrelation (<code>60..190 BPM</code>) with confidence badge &amp; <code>½×</code>/<code>2×</code> octave sync to metronome.</li>
+              <li><strong>Full-Stage <code>4 · 3 · 2 · 1</code> Count-In Overlay</strong>: 3m-readable typographic beat countdown + dual pulse rings synced tightly to the Web Audio clock.</li>
+              <li>60fps Dance Mirror (<code>M</code>), Webcam Mirror (<code>W</code>), touch-ready 4-fader stem mixer, Pitch-Lock A-B WAV export &amp; live <code>0 B</code> Audit.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Mobile Faders</span>
+              <span class="surface-chip">Auto-BPM</span>
+              <span class="surface-chip">4·3·2·1 Stage</span>
               <span class="surface-chip">Webcam Mirror</span>
               <span class="surface-chip">0 B Audit</span>
-              <span class="surface-chip">390px Mobile</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.3.0/loopdeck-0.3.0.tgz loopdeck</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.3.0/loopdeck-0.3.0.tgz loopdeck" aria-label="Copy LoopDeck CLI command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz loopdeck</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz loopdeck" aria-label="Copy LoopDeck CLI command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
@@ -780,29 +840,29 @@ scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
           </article>
 
           <!-- ThumbLab -->
-          <article class="suite-card" style="--card-accent:var(--app-thumblab)">
+          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="thumblab 封测实验室 thumbnail cover ctr feed simulator a/b arena battle verdict card vision inspector grayscale luminance colorblind deuteranopia protanopia tritanopia .heic .png .jpg .mp4 .webm youtube bilibili xiaohongshu douyin tiktok reels wechat squint wcag dark mode auto-fix pikzels 1of10 thumbsup mcp offline pwa 0b privacy audit cli mit v0.3.0" style="--card-accent:var(--app-thumblab)">
             <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-thumblab)"></span>Thumbnails · CTR · PWA</span>
-              <span class="license-tag">MIT · v0.2.0</span>
+              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-thumblab)"></span>A/B Arena · Vision · CTR</span>
+              <span class="license-tag">MIT · v0.3.0</span>
             </div>
             <h3>ThumbLab <span class="repo-slug">xixihhhh/thumblab</span></h3>
-            <p class="card-role">Offline installable PWA 6-platform thumbnail feed simulator, CTR auditor &amp; 1-click Audit Card PNG studio.</p>
+            <p class="card-role">Offline PWA 6-platform thumbnail feed simulator, A/B/C Cover Arena, Grayscale/Colorblind Vision Inspector &amp; CTR auditor.</p>
             <p class="card-replaces">Replaces Pikzels ($14–$40/mo), 1of10 ($19–$89/mo) &amp; ThumbsUp</p>
             <ul class="card-points">
-              <li>Previews covers inside real YouTube, Bilibili, Xiaohongshu, Douyin, TikTok/Reels &amp; WeChat feeds with swipeable 6-platform mobile rail.</li>
-              <li>Audits safe-zone occlusion %, 120px squint-test, WCAG contrast &amp; edge-melt + <strong>1-Click Export Audit Card PNG</strong> (<code>1200×675</code>).</li>
-              <li>Multi-ratio cover composer, Live <strong>Zero-Upload Privacy Audit</strong> (<code>0 B</code>), <code>390px</code> mobile nav &amp; 2-tool stdio MCP.</li>
+              <li><strong>A/B/C Cover Arena (<code>thumblab compare</code>)</strong>: rank 2–3 covers across 1 or all 6 platforms with delta badges, WINNER badge &amp; <code>1200×675</code> Battle Verdict PNG.</li>
+              <li><strong>Pro Vision Inspector</strong>: live Rec.709 Grayscale luminance + Deuteranopia/Protanopia/Tritanopia color-blindness simulator in Feed &amp; Squint Lab.</li>
+              <li>6-platform safe-zone &amp; 120px squint audit, 1-Click Auto-Fix, local <code>.HEIC</code>, live <code>0 B</code> Audit &amp; <strong>3-tool stdio MCP</strong>.</li>
             </ul>
             <div class="card-surfaces">
-              <span class="surface-chip">Audit Card PNG</span>
+              <span class="surface-chip">A/B/C Arena</span>
+              <span class="surface-chip">Vision Sim</span>
               <span class="surface-chip">6-Platform Feed</span>
-              <span class="surface-chip">0 B Audit</span>
-              <span class="surface-chip">390px Mobile</span>
+              <span class="surface-chip">3-Tool MCP</span>
             </div>
             <div class="card-footer">
               <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.2.0/thumblab-0.2.0.tgz thumblab audit cover.png</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.2.0/thumblab-0.2.0.tgz thumblab audit cover.png" aria-label="Copy ThumbLab CLI command">
+                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.3.0/thumblab-0.3.0.tgz thumblab compare a.png b.png</code>
+                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.3.0/thumblab-0.3.0.tgz thumblab compare a.png b.png" aria-label="Copy ThumbLab CLI command">
                   <span data-copy-label>Copy</span>
                 </button>
               </div>
