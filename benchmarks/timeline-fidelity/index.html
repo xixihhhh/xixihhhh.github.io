@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CapCut to FCPXML and jump-cut subtitle fidelity benchmark</title>
+  <meta name="description" content="Follow two captions through a jump cut and 14 clips through a timeline round trip. Compare retained markers with effects that need manual work.">
+  <link rel="canonical" href="https://xixihhhh.github.io/benchmarks/timeline-fidelity/">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/benchmarks/timeline-fidelity/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/benchmarks/timeline-fidelity/">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/benchmarks/timeline-fidelity/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="xixihhhh Studio">
+  <meta property="og:title" content="CapCut to FCPXML and jump-cut subtitle fidelity benchmark">
+  <meta property="og:description" content="Follow two captions through a jump cut and 14 clips through a timeline round trip. Compare retained markers with effects that need manual work.">
+  <meta property="og:url" content="https://xixihhhh.github.io/benchmarks/timeline-fidelity/">
+  <meta property="og:image" content="https://xixihhhh.github.io/assets/og-image.png">
+  <meta property="og:image:alt" content="CapCut to FCPXML and jump-cut subtitle fidelity benchmark">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CapCut to FCPXML and jump-cut subtitle fidelity benchmark">
+  <meta name="twitter:description" content="Follow two captions through a jump cut and 14 clips through a timeline round trip. Compare retained markers with effects that need manual work.">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/assets/og-image.png">
+  <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "What survives a timeline conversion?",
+      "description": "Follow two captions through a jump cut and 14 clips through a timeline round trip. Compare retained markers with effects that need manual work.",
+      "url": "https://xixihhhh.github.io/benchmarks/timeline-fidelity/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://github.com/xixihhhh#author",
+        "name": "xixihhhh",
+        "url": "https://github.com/xixihhhh"
+      },
+      "inLanguage": "en",
+      "about": [
+        {
+          "@id": "https://xixihhhh.github.io/tools/cutbridge/#app",
+          "name": "CutBridge"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/hotclip/#app",
+          "name": "HotClip"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/clipforge/#app",
+          "name": "ClipForge"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
+    <nav class="desktop" aria-label="Main"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a></nav>
+    <div class="controls">
+      <a class="lang" lang="zh-CN" href="/zh/benchmarks/timeline-fidelity/">中文</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path fill="currentColor" d="M10 2v16A8 8 0 0 0 10 2Z"/></svg>
+      </button>
+      <a class="desktop github" href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button type="button" class="icon-btn mobile" id="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Navigation menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+</header>
+<main id="main" class="wrap"><article class="reading">
+      <a class="back" href="/#principles">‹ Examples and field tests</a>
+      <header class="intro"><span class="product">Reproducible benchmark</span><h1>What survives a timeline conversion?</h1><p>Follow two captions through a jump cut and 14 clips through a timeline round trip. Compare retained markers with effects that need manual work.</p></header>
+      <section class="read-section"><h2>Two cuts, one output clock</h2><p><a class="inline" href="/tools/hotclip/">HotClip</a> → <a class="inline" href="/tools/cutbridge/">CutBridge</a> → <a class="inline" href="/tools/clipforge/">ClipForge</a></p>
+          <p>Keep [10,12) and [30,32) seconds of the original. The second piece begins at 2 seconds in the four-second edit. Each interval includes its start and excludes its end.</p><div class="matrix"><table><thead><tr><th scope="col">Stage</th><th scope="col">Caption one</th><th scope="col">Caption two</th></tr></thead><tbody><tr><th scope="row">Source</th><td>10.5–11 s</td><td>30.5–31 s</td></tr><tr><th scope="row">HotClip</th><td>0.5–1 s</td><td>2.5–3 s</td></tr><tr><th scope="row">CutBridge</th><td>0.5–1 s</td><td>2.5–3 s</td></tr><tr><th scope="row">ClipForge</th><td>0.5–1 s</td><td>2.5–3 s</td></tr></tbody></table></div><p>The script builds a real HotClip manifest, reads and writes it with CutBridge, then parses and imports the result into a ClipForge draft in memory. The draft contains two shots totaling four seconds.</p></section><section class="read-section"><h2>CapCut and FCPXML round trips</h2><div class="matrix"><table><thead><tr><th scope="col">Path</th><th scope="col">Measured result</th><th scope="col">Limit</th></tr></thead><tbody><tr><th scope="row">CapCut × 4</th><td>5 tracks, 14 clips, 9 assets. Both effects and the original marker remain on each pass.</td><td>Counts on the included plaintext sample.</td></tr><tr><th scope="row">CapCut → FCPXML 1.10 → CutBridge</th><td>56 source and edit boundaries checked. Maximum time difference on this sample is 0 seconds.</td><td>Two effects become markers. Three markers remain in total.</td></tr></tbody></table></div><p>The Soft Glow Pro filter and Viral Arrow Bounce sticker require manual recreation. This is an adapter test. It does not open Resolve or Final Cut, render footage or measure A/V sync.</p></section><section class="read-section"><h2>Independent OpenTimelineIO read-back</h2><p>The official Python OpenTimelineIO 0.18.1 reader opened the exported file and counted 24 seconds, 14 clips and 3 markers. This check uses the released CLI and its included project.</p>
+          <p>Download the archive from the verified release and compare its SHA-256 before extracting it in a new directory. Install the reader in a separate Python 3.12 environment. <a class="inline" href="/tools/cutbridge/">CutBridge</a></p><div class="codebox"><pre><code id="otio-export">tar -xzf cutbridge-0.4.0.tgz
+node package/dist/cli.js convert package/examples/sample-capcut-draft --to otio -o sample.otio --json
+node package/dist/cli.js convert package/examples/hotclip.shot-manifest.json --to manifest -o roundtrip.shot-manifest.json --json
+python3 -m pip install opentimelineio==0.18.1</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="otio-export">Copy</button></div><p>Run in the Python interpreter from that same directory.</p><div class="codebox"><pre><code id="otio-read">import opentimelineio as otio
+timeline = otio.adapters.read_from_file(&quot;sample.otio&quot;)
+clips = list(timeline.find_clips())
+markers = (list(timeline.tracks.markers)
+           + [m for track in timeline.tracks for m in track.markers]
+           + [m for clip in clips for m in clip.markers])
+print(timeline.duration().to_seconds(), len(clips), len(markers))
+assert (timeline.duration().to_seconds(), len(clips), len(markers)) == (24, 14, 3)</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="otio-read">Copy</button></div></section><section class="read-section"><h2>Repeat it with Node.js 24</h2><p>Download the four repositories into an empty folder with Git. Each source checkout stays beside the hub. Only this step needs a network connection. The check reads the tagged Git objects, so later edits on main cannot change the result.</p><div class="codebox"><pre><code id="get-sources">git clone --depth 1 https://github.com/xixihhhh/xixihhhh.github.io.git
+git clone --depth 1 --branch v0.39.1 https://github.com/xixihhhh/hotclip.git
+git clone --depth 1 --branch v0.4.0 https://github.com/xixihhhh/cutbridge.git
+git clone --depth 1 --branch v0.13.3 https://github.com/xixihhhh/clipforge.git</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="get-sources">Copy</button></div><p>Disconnect, run the script from that folder and compare the JSON output. The checks fail if a timestamp or retained count changes.</p><div class="codebox"><pre><code id="run-replay">node xixihhhh.github.io/scripts/replay-timeline.mjs</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="run-replay">Copy</button></div><p><a class="inline" href="/catalog/timeline-results.json">Measured JSON</a> · <a class="inline" href="https://github.com/xixihhhh/xixihhhh.github.io/blob/main/scripts/replay-timeline.mjs">Source code</a></p>
+           <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.4.0">CutBridge v0.4.0</a> · <a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.39.1">HotClip v0.39.1</a> · <a class="inline" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.13.3">ClipForge v0.13.3</a></p></section>
+      <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/xixihhhh.github.io/issues">Suggest a correction <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+    </article></main>
+<footer class="wrap footer">
+  <a class="brand" href="/">xixihhhh <span>Studio</span></a>
+  <nav><a href="/#directory">All tools</a><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew</a><a href="https://github.com/xixihhhh/scoop-bucket">Scoop</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+</footer>
+<div class="sr-only" id="copy-live-region" aria-live="polite" aria-atomic="true"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

@@ -1,178 +1,40 @@
-# Open AI Video Suite & Local-First Studio by xixihhhh
+# xixihhhh Studio
 
-> Open-source, local-first software studio created by xixihhhh across four pillars (15 flagship repositories): (0) Heavyweight Local-First Creation Studios (`NodeReel` v0.1.0 & `ScreenForge` v0.1.0 — MIT offline browser studios + SQLite/FFmpeg local servers + MCP + Homebrew Tap), (1) The Open AI Video Suite (`ClipForge`, `HotClip`, `Dramake` linked by `shot-manifest.json` v1.0), (2) AI Engineering & DevTools (`mcptape`, `MuxGate`, `uiproof`, `CutBridge` — MIT v0.3.0; all 6 CLI formulas installable via `brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge`), and (3) Local-First Everyday Apps (`CleanScan`, `SubHunter`, `FapiaoDesk`, `CullDesk`, `LoopDeck` — MIT v0.4.0, plus `ThumbLab` — MIT v0.3.0; all 6 zero-upload offline installable PWAs + CLIs with live Zero-Upload Privacy Audit, auto EN/ZH detection & `390px` mobile UX). Zero watermark, strict BYOK / offline execution, native Agent Skills and MCP servers for Claude Code, OpenAI Codex, and Cursor.
+> Open-source video tools, agent verification, engineering tools and offline browser utilities. Check the linked release and execution limits for each project.
 
-## Hub & Discovery
+## Reproducible examples
 
-- [Studio Hub (English)](https://xixihhhh.github.io/): Interactive 15-repo studio directory with instant category filters, `/` search across capabilities and file formats (`workflow`, `comfy`, `screen studio`, `zoom`, `ffmpeg`, `sqlite`, `nodereel`, `screenforge`, `.arw`, `.heic`, `fcpxml`, `mcp`), open interchange pipeline, and Coding Agent installation instructions.
-- [开源矩阵总门户 (简体中文)](https://xixihhhh.github.io/zh.html): 中文版 15 仓交互式总门户页。
-- [Creator Profile](https://github.com/xixihhhh): GitHub profile and live 15-repo portfolio telemetry.
-- [Homebrew Tap](https://github.com/xixihhhh/homebrew-tap): 6 CLI Formulas (`nodereel`, `screenforge`, `mcptape`, `muxgate`, `uiproof`, `cutbridge`) + 2 macOS Desktop Casks (`clipforge`, `hotclip`).
-- [Sitemap](https://xixihhhh.github.io/sitemap.xml)
+- [ScreenForge and Screen Studio](https://xixihhhh.github.io/alternatives/screen-studio/)
+- [Timeline fidelity](https://xixihhhh.github.io/benchmarks/timeline-fidelity/)
+- [Offline video and task workflow](https://xixihhhh.github.io/workflows/video-pipeline/)
 
-## 00. Heavyweight Local-First Creation Studios (MIT · v0.1.0 · Homebrew Tap)
+## Core Ecosystem — Open Video & Agent Verification
 
-Install both flagship studios via Homebrew: `brew install xixihhhh/tap/nodereel screenforge`
+- [TaskProof v0.1.0](https://xixihhhh.github.io/tools/taskproof/): Two invitations can show the same success message and grant different permissions. Inspect the role saved after reload. The sample checks an instrumented workspace. A screenshot or a missing observation cannot prove a successful result. [中文](https://xixihhhh.github.io/zh/tools/taskproof/) · [Source](https://github.com/xixihhhh/taskproof) · [Release](https://github.com/xixihhhh/taskproof/releases/tag/v0.1.0) · [Project notes](https://xixihhhh.github.io/taskproof/llms.txt)
+- [RevCut v0.1.0](https://xixihhhh.github.io/tools/revcut/): See which lines can move with an edit and which translations or voice tracks need a new review. Use Node.js, FFmpeg and ffprobe for local delivery. RevCut cannot infer edits from a flattened MP4 or automatically speed up speech. [中文](https://xixihhhh.github.io/zh/tools/revcut/) · [Source](https://github.com/xixihhhh/revcut) · [Release](https://github.com/xixihhhh/revcut/releases/tag/v0.1.0) · [Project notes](https://xixihhhh.github.io/revcut/llms.txt)
+- [ClipForge v0.13.3](https://xixihhhh.github.io/tools/clipforge/): See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model. Quick cuts can be local. Connected providers may receive selected inputs and charge for generation. Check settings before sending media. [中文](https://xixihhhh.github.io/zh/tools/clipforge/) · [Source](https://github.com/xixihhhh/clipforge) · [Release](https://github.com/xixihhhh/clipforge/releases/tag/v0.13.3) · [Project notes](https://xixihhhh.github.io/clipforge/llms.txt)
+- [HotClip v0.39.1](https://xixihhhh.github.io/tools/hotclip/): Find a highlight, check the cut against the transcript and export a captioned clip for review. Local transcription needs installed models. Downloading remote media or using a cloud model requires a connection. [中文](https://xixihhhh.github.io/zh/tools/hotclip/) · [Source](https://github.com/xixihhhh/hotclip) · [Release](https://github.com/xixihhhh/hotclip/releases/tag/v0.39.1) · [Project notes](https://xixihhhh.github.io/hotclip/llms.txt)
+- [Dramake v1.2.0](https://xixihhhh.github.io/tools/ai-short-drama-skill/): Check the story, timing and subtitle placement with a local rough cut and a phone-sized storyboard. The offline example needs Python 3 and FFmpeg. Generating original footage is a separate step with its own model and cost. [中文](https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/) · [Source](https://github.com/xixihhhh/ai-short-drama-skill) · [Release](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.2.0) · [Project notes](https://xixihhhh.github.io/ai-short-drama-skill/llms.txt)
+- [CutBridge v0.4.0](https://xixihhhh.github.io/tools/cutbridge/): Move a supported CapCut draft to FCPXML and identify effects that need to be rebuilt in the destination editor. Timeline conversion does not package all source media. Proprietary effects can degrade and some drafts may be unreadable. [中文](https://xixihhhh.github.io/zh/tools/cutbridge/) · [Source](https://github.com/xixihhhh/cutbridge) · [Release](https://github.com/xixihhhh/cutbridge/releases/tag/v0.4.0) · [Project notes](https://xixihhhh.github.io/cutbridge/llms.txt)
+- [NodeReel v0.2.0](https://xixihhhh.github.io/tools/nodereel/): Inspect a node graph and compare output reuse after an edit. Start with a template before connecting local or paid services. Browser and dry-run previews use simulations, including cached results. Local media jobs require FFmpeg. Configuring a provider may send data externally and incur charges. [中文](https://xixihhhh.github.io/zh/tools/nodereel/) · [Source](https://github.com/xixihhhh/nodereel) · [Release](https://github.com/xixihhhh/nodereel/releases/tag/v0.2.0) · [Project notes](https://xixihhhh.github.io/nodereel/llms.txt)
+- [ScreenForge v0.2.0](https://xixihhhh.github.io/tools/screenforge/): Preview cursor-driven zoom, adjust the timing and export a demo or a timeline for another editor. Browser preview uses VP9/Opus at 30 fps, up to 1280 px on the long side. Keep your original media. Local renders use FFmpeg, ffprobe and the optional native Canvas package. [中文](https://xixihhhh.github.io/zh/tools/screenforge/) · [Source](https://github.com/xixihhhh/screenforge) · [Release](https://github.com/xixihhhh/screenforge/releases/tag/v0.2.0) · [Project notes](https://xixihhhh.github.io/screenforge/llms.txt)
+- [MuxGate v0.4.0](https://xixihhhh.github.io/tools/muxgate/): Send two matching test requests to a local media gateway and inspect the cache decision before connecting a provider. Use one writer per data directory. Dry-run uses a fixture. Live mode sends data to providers. Budget estimates do not replace a provider invoice. [中文](https://xixihhhh.github.io/zh/tools/muxgate/) · [Source](https://github.com/xixihhhh/muxgate) · [Release](https://github.com/xixihhhh/muxgate/releases/tag/v0.4.0) · [Project notes](https://xixihhhh.github.io/muxgate/llms.txt)
 
-### 1. NodeReel — Local-First Multimodal Node Workflow OS (Weavy/Flora × ComfyUI × n8n)
-- Repository: https://github.com/xixihhhh/nodereel
-- Live Offline Studio (PWA): https://xixihhhh.github.io/nodereel/
-- Release: v0.1.0 · License: MIT
-- Role: 60fps infinite-canvas multimodal node workflow OS for AI video, image, audio, and batch automation — running seamlessly in Offline Browser RAM (`0 B` upload) or Local Studio Server Mode (`nodereel studio`) with WASM SQLite (`sql.js`), SHA-256 CAS Cache, and real local FFmpeg.
-- Key capabilities: 42 production nodes across 7 typed port categories (Inputs, 10 BYOK Multimodal AI nodes, 9 FFmpeg Video nodes, 5 Audio & Image nodes, 9 Data & Control Flow nodes, 4 Ecosystem Interop nodes, 2 Outputs); 5 prebuilt templates (`ai-short-drama`, `ecommerce-batch-ads`, `podcast-to-vertical-reels`, `multilingual-dub-burnin`, `ab-thumbnail-cover-factory`); SHA-256 Content-Addressed Cache (`0ms · $0.00` downstream re-runs + cumulative `$ saved` ledger); CSV × Variants Batch Matrix fan-out with resume-from-failure; canonical `shot-manifest.json` v1.0 & DaVinci Resolve `FCPXML v1.10` export; interactive Minimap, `⌘K` Command Palette, `0 B` Privacy Audit, and 10-tool stdio MCP server (`nodereel mcp`).
-- Homebrew: `brew install xixihhhh/tap/nodereel`
-- Quick Start: `npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz nodereel studio --port 4180`
-- Install Skill: `npx skills add xixihhhh/nodereel`
+## Engineering Tools
 
-### 2. ScreenForge — Open-Source Cross-Platform Screen Studio (Spring Auto-Zoom NLE + 4K FFmpeg)
-- Repository: https://github.com/xixihhhh/screenforge
-- Live Offline Studio (PWA): https://xixihhhh.github.io/screenforge/
-- Release: v0.1.0 · License: MIT
-- Replaces: Screen Studio ($229/yr, macOS-only)
-- Role: Cross-platform (macOS, Windows, Linux, Offline Web PWA) product demo recorder, 120Hz 2nd-order spring-physics auto-zoom 5-track NLE studio, and 4K 60fps FFmpeg renderer with `0 B` cloud upload.
-- Key capabilities: 120Hz 2nd-order spring-damper ODE camera solver (4 presets, `[0..1]` clamped zero edge leaks, directional motion blur); true 5-track interactive NLE timeline (Video Clips, Cobalt Auto-Zoom Keyframes, Webcam PiP with auto-shrink on zoom, Keystroke HUD pills `⌘K`/`⇧⌘P`, Audio & Silence Cut); 1-click PCM RMS Auto Silence Cut with exact seconds saved; 8 editorial studio wallpapers; local `screenforge studio` SQLite project library + real 4K 60fps H.264 MP4 & 2-pass Bayer Palette GIF FFmpeg render queue with live SSE progress; offline WebM, `FCPXML v1.10`, `shot-manifest.json` v1.0, SRT/WebVTT export; `0 B` Privacy Audit; and 8-tool stdio MCP server (`screenforge mcp`).
-- Homebrew: `brew install xixihhhh/tap/screenforge`
-- Quick Start: `npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz screenforge studio --port 4190`
-- Install Skill: `npx skills add xixihhhh/screenforge`
+- [MCPTape v0.3.0](https://xixihhhh.github.io/tools/mcptape/): Review an offline HTML report and preview a configuration diff before writing to a local client. A demo uses fixtures. Auditing a real server can start local processes. Review the configuration and preview patches before applying them. [中文](https://xixihhhh.github.io/zh/tools/mcptape/) · [Source](https://github.com/xixihhhh/mcptape) · [Release](https://github.com/xixihhhh/mcptape/releases/tag/v0.3.0) · [Project notes](https://xixihhhh.github.io/mcptape/llms.txt)
+- [UIProof v0.3.0](https://xixihhhh.github.io/tools/uiproof/): Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes. The checks cover the selected states and viewports. A passing report does not certify full accessibility or database state. [中文](https://xixihhhh.github.io/zh/tools/uiproof/) · [Source](https://github.com/xixihhhh/uiproof) · [Release](https://github.com/xixihhhh/uiproof/releases/tag/v0.3.0) · [Project notes](https://xixihhhh.github.io/uiproof/llms.txt)
 
-## 01. The Open AI Video Suite
+## Labs — Offline Everyday Utilities
 
-### 3. ClipForge — AI E-Commerce & UGC Short-Video Factory
-- Repository: https://github.com/xixihhhh/clipforge
-- Website: https://xixihhhh.github.io/clipforge/
-- License: AGPL-3.0
-- Role: Stage 03 (Produce & Scale) — turn product photos, links, topics, or `shot-manifest.json` into finished short videos and N×M A/B variant matrices locally with zero watermark.
-- Key capabilities: product-locked image-to-video fidelity, 10 kinetic code-rendered overlay cards (+ 3-layer depth matte), 5 next-gen local TTS engines & digital-human lip-sync, local ComfyUI / WanGP workflows, compliance lint & AIGC labeling, editable Jianying/CapCut drafts, OTIO/EDL/CSV, and `shot-manifest.json` v1.0 import/export.
-- Surfaces: Next.js Web App, Electron Desktop App, Docker, CLI, 40-tool MCP server (`clipforge-mcp`), Agent Skills (`clipforge-video`, `script-judges`).
-- Desktop Package Managers: `brew install --cask xixihhhh/tap/clipforge` (macOS) · `scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket && scoop install xixihhhh/clipforge` (Windows)
-- Install Skill: `npx skills add xixihhhh/clipforge`
-- Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/clipforge`
+- [CleanScan v0.4.0](https://xixihhhh.github.io/tools/cleanscan/): Compare the original worksheet with a cleaned copy, protect printed text and export a practice sheet. Handwriting and printed text with similar ink can be confused. Check the result and keep the original. [中文](https://xixihhhh.github.io/zh/tools/cleanscan/) · [Source](https://github.com/xixihhhh/cleanscan) · [Release](https://github.com/xixihhhh/cleanscan/releases/tag/v0.4.0) · [Project notes](https://xixihhhh.github.io/cleanscan/llms.txt)
+- [SubHunter v0.4.0](https://xixihhhh.github.io/tools/subhunter/): Find repeat payments and price changes in exported statements without connecting a bank account. Matches depend on merchant names and billing history. Review suggestions before acting. The tool does not cancel subscriptions. [中文](https://xixihhhh.github.io/zh/tools/subhunter/) · [Source](https://github.com/xixihhhh/subhunter) · [Release](https://github.com/xixihhhh/subhunter/releases/tag/v0.4.0) · [Project notes](https://xixihhhh.github.io/subhunter/llms.txt)
+- [FapiaoDesk v0.4.0](https://xixihhhh.github.io/tools/fapiaodesk/): Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle. Rules are local checks. Confirm company requirements and investigate unreadable files before submitting expenses. [中文](https://xixihhhh.github.io/zh/tools/fapiaodesk/) · [Source](https://github.com/xixihhhh/fapiaodesk) · [Release](https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.4.0) · [Project notes](https://xixihhhh.github.io/fapiaodesk/llms.txt)
+- [CullDesk v0.4.0](https://xixihhhh.github.io/tools/culldesk/): Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars. For camera RAW files the loupe reads an embedded preview, when available. It does not develop the sensor data. HEIC uses a separate decoder. [中文](https://xixihhhh.github.io/zh/tools/culldesk/) · [Source](https://github.com/xixihhhh/culldesk) · [Release](https://github.com/xixihhhh/culldesk/releases/tag/v0.4.0) · [Project notes](https://xixihhhh.github.io/culldesk/llms.txt)
+- [LoopDeck v0.4.0](https://xixihhhh.github.io/tools/loopdeck/): Mark a loop, adjust playback speed and compare your timing with the beat. Tempo is an estimate. Isolated stem controls need separate tracks. Local stem preparation requires additional software. [中文](https://xixihhhh.github.io/zh/tools/loopdeck/) · [Source](https://github.com/xixihhhh/loopdeck) · [Release](https://github.com/xixihhhh/loopdeck/releases/tag/v0.4.0) · [Project notes](https://xixihhhh.github.io/loopdeck/llms.txt)
+- [ThumbLab v0.3.0](https://xixihhhh.github.io/tools/thumblab/): Compare cover layouts and see which text overlaps platform controls before publishing. Scores measure layout and legibility. They do not measure real click-through rates or replace a live audience experiment. [中文](https://xixihhhh.github.io/zh/tools/thumblab/) · [Source](https://github.com/xixihhhh/thumblab) · [Release](https://github.com/xixihhhh/thumblab/releases/tag/v0.3.0) · [Project notes](https://xixihhhh.github.io/thumblab/llms.txt)
 
-### 4. HotClip — Local-First Open-Source Opus Clip Alternative
-- Repository: https://github.com/xixihhhh/hotclip
-- Website: https://xixihhhh.github.io/hotclip/
-- License: AGPL-3.0
-- Role: Stage 01 (Extract) — turn long videos, podcasts, and livestream replays into 9:16 vertical shorts locally with auditable highlight selection.
-- Key capabilities: 10-signal multimodal evidence chain (local ASR via SenseVoice / Paraformer / FireRedASR2 / Qwen3-ASR, live-chat/danmaku heat from Bilibili/Douyin/Twitch/YouTube/Kick, YouTube Most-Replayed heatmap, loudness, TransNetV2 shots, facial emotion, optional VLM, OCR, review & platform feedback memory), non-contiguous multi-segment stitching, speech-safe local VAD cuts, comfort-first 9:16 auto-reframe, HDR-to-SDR BT.709 tone mapping, dynamic captions, editable Jianying/CapCut drafts, FCPXML v1.10, CMX 3600 EDL, offline `review.html`, and `shot-manifest.json` v1.0 export.
-- Surfaces: Electron Desktop App (Windows, macOS, Linux), Headless CLI, 12-tool MCP server (`hotclip-mcp`), Agent Skill (`hotclip`).
-- Desktop Package Managers: `brew install --cask xixihhhh/tap/hotclip` (macOS) · `scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket && scoop install xixihhhh/hotclip` (Windows)
-- Install Skill: `npx skills add xixihhhh/hotclip`
-- Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/hotclip`
+## Distribution
 
-### 5. Dramake (`ai-short-drama-skill`) — AI Short-Drama Director Skill for Coding Agents
-- Repository: https://github.com/xixihhhh/ai-short-drama-skill
-- Website: https://xixihhhh.github.io/ai-short-drama-skill/
-- License: MIT
-- Role: Stage 02 (Direct & QA) — director-level text-to-short-drama production pipeline for Claude Code, OpenAI Codex, Cursor, and OpenClaw.
-- Key capabilities: novel/script adaptation, character/prop/voice continuity bibles, dual-timescale storyboarding (`generation_block` + `edit_beat`), provider-neutral model capability routing (Seedance 2.5, Wan 3.0, MiniMax H3, Kling 3 Omni, local models), four-gate anti-slop QA (narrative, identity/style, physics/continuity, audio), offline Python deterministic validation & rough-cut CLI (`init_project.py`, `estimate_cost.py`, `validate_plan.py`, `render_roughcut.py`, `check_export.py`), Jianying drafts, CMX 3600 EDL, and `shot-manifest.json` v1.0 export.
-- Surfaces: Bilingual full skills (`dramake`, `dramake-en`) + modular sub-skills + offline Python CLI toolchain + local MCP server (`python3 mcp/dramake_mcp.py`).
-- Documentation Languages (All 3 Repos): English, 简体中文, 日本語, 한국어, Español.
-- Install Skill (English): `npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en`
-- Install Skill (Chinese): `npx skills add xixihhhh/ai-short-drama-skill --skill dramake`
-- Claude Code Plugin Marketplace: `/plugin marketplace add xixihhhh/ai-short-drama-skill`
-
-## 02. AI Engineering & DevTools (MIT · v0.3.0 · Homebrew Tap)
-
-Install all 6 CLI Formulas via Homebrew: `brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge`
-
-### 6. mcptape — Config Doctor, Token-Diet Proxy, Policy Firewall & CI VCR for MCP
-- Repository: https://github.com/xixihhhh/mcptape
-- Website: https://xixihhhh.github.io/mcptape/
-- Release: v0.3.0 · License: MIT
-- Role: Zero-native-dep MCP config doctor, observability, token-diet compression, argument firewall, chaos proxy, and offline CI VCR for Model Context Protocol servers.
-- Key capabilities: Auto-Patch Config Doctor (`mcptape doctor` & `mcptape apply --dry-run/--write/--restore <bak>`) with unified diff preview and timestamped `.mcptape.bak` backups across Claude Code, Cursor, Codex, Windsurf & VS Code; self-contained zero-CDN Interactive HTML Audit Report (`mcptape audit --html report.html`); `tools/list` schema compression & oversized response disk spill with exact `tokensSaved`; declarative `mcptape.policy.yaml`/`.json` firewall (`allow`/`deny`/`readOnly`/`maxCallsPerMinute`/`denyArgPatterns`); multi-server stdio multiplexer (`mcptape mux`); deterministic chaos injection; SHA-256 anti-rug-pull contract lock (`mcptape lock`/`diff`); SARIF 2.1.0 export; reusable GitHub Action (`uses: xixihhhh/mcptape@v0.3.0`); and live SSE DevTools UI (`mcptape ui`).
-- Homebrew: `brew install xixihhhh/tap/mcptape`
-- Quick Start: `npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape doctor`
-
-### 7. MuxGate — Open-Source Async Multimodal Media Gateway & Drop-In OpenAI Proxy
-- Repository: https://github.com/xixihhhh/muxgate
-- Website: https://xixihhhh.github.io/muxgate/
-- Release: v0.3.0 · License: MIT
-- Role: Single static Go binary (`CGO_ENABLED=0`, `<10 MB` scratch Docker) media gateway and OpenAI-compatible image proxy for AI video, image, and audio providers.
-- Key capabilities: Drop-in OpenAI-compatible media proxy (`POST /v1/images/generations` supporting `url` & `b64_json`, `size`, `n`, `X-MuxGate-Cache: HIT|MISS` — 1-line `baseURL` swap for OpenAI SDK, LangChain & Vercel AI SDK); `shot-manifest.json` v1.0 batch matrix engine (`POST /v1/media/batches/from-manifest`); SHA-256 content-addressed deduplication cache & `saved_usd` ledger; atomic auto-mirror asset vault (`asset_<sha256>`); HMAC-SHA256 async webhooks with 3× exponential retry; multi-project tenants with Bearer auth & hard USD circuit breakers (`HTTP 402`); Prometheus `/metrics` & live SSE `/v1/events`; OpenAPI 3.1, zero-dep TypeScript/Python SDKs, 4-tab embedded console, and 10 guarded stdio MCP tools.
-- Quick Start: `brew install xixihhhh/tap/muxgate` (macOS/Linux) · `scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket && scoop install xixihhhh/muxgate` (Windows) · `go install github.com/xixihhhh/muxgate/cmd/muxgate@latest && muxgate serve --mode dry-run`
-
-### 8. uiproof — Dual-Theme Light/Dark & Responsive Matrix Visual Proof for Coding Agents
-- Repository: https://github.com/xixihhhh/uiproof
-- Website: https://xixihhhh.github.io/uiproof/
-- Release: v0.3.0 · License: MIT
-- Role: Deterministic real-Chromium dual-theme, responsive matrix, visual/layout/a11y verifier and Post-PixelLeak zero-upload PR proof gate for Claude Code, Codex, and Cursor.
-- Key capabilities: Dual-Theme Light/Dark CDP Proof (`--themes light,dark` via `Emulation.setEmulatedMedia`) catching dark-mode text-on-dark WCAG 2.1 AA contrast failures automatically; Responsive Breakpoint Matrix Proof (`uiproof matrix <url> --widths 375,768,1280,1440`) checking horizontal overflow & `<44×44px` touch targets in one shared Chromium session and compositing a labeled 4-Viewport Retina Proof Sheet PNG; multi-route declarative suite engine (`uiproof suite`) with 12 deterministic frontend probes; local SHA-256 golden baselines (`uiproof baseline`); 3-mode offline Interactive Proof Studio (`Swipe` | `Onion-Skin` | `Side-by-Side` + `<400`-token Agent Fix Prompt); reusable GitHub Action (`uses: xixihhhh/uiproof@v0.3.0`); and 8-tool stdio MCP server (`uiproof_matrix`).
-- Homebrew: `brew install xixihhhh/tap/uiproof`
-- Quick Start: `npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof matrix http://localhost:3000`
-
-### 9. CutBridge — Pandoc + `git diff` + Rational Conform & Ripple Engine for Video Timelines
-- Repository: https://github.com/xixihhhh/cutbridge
-- Website: https://xixihhhh.github.io/cutbridge/
-- Release: v0.3.0 · License: MIT
-- Role: Zero-native-dep universal NLE timeline converter, rational FPS conformer, ripple editor, visual timeline diff, and deterministic pre-delivery linter bridging AI video agents and desktop editors.
-- Key capabilities: Exact Rational Frame-Rate Conform Engine (`cutbridge conform --fps 24|25|29.97|30|50|60`, supporting `1001/24000s` & `1001/30000s` FCPXML fractions, CapCut microseconds & Premiere frames with 0.00ms A/V drift); Frame-Accurate Multi-Track Timeline Ripple Edit (`cutbridge ripple --at <sec> --delta <+sec|-sec>`) cleanly splitting/shifting video, audio, markers & subtitles; lossless round-trip across CapCut/剪映, DaVinci Resolve FCPXML v1.10, Premiere Pro xmeml, OpenTimelineIO (OTIO), CMX 3600 EDL, and `shot-manifest.json` v1.0; keyframes, crop, audio fades & DaVinci Resolve Reel Name synthesis; 8-rule Pre-Delivery Linter (`cutbridge lint`); `SRT`/`VTT`/`ASS` extraction & injection (`inject-subs`) + Resolve Marker CSV; Cinema Grading Suite UI (`cutbridge ui`); and 11-tool stdio MCP server (`conform_timeline`, `ripple_timeline`).
-- Homebrew: `brew install xixihhhh/tap/cutbridge`
-- Quick Start: `npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.3.0/cutbridge-0.3.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml`
-
-## 03. Local-First Everyday Apps (MIT · v0.4.0 / v0.3.0 · Offline Installable PWAs · Zero Cloud Upload)
-
-### 10. CleanScan (净扫台) — Offline Exam Handwriting Eraser, Practice Composer & Batch ZIP Scanner
-- Repository: https://github.com/xixihhhh/cleanscan
-- Live Offline PWA: https://xixihhhh.github.io/cleanscan/
-- Release: v0.4.0 · License: MIT
-- Replaces: CamScanner / 扫描全能王 / 试卷宝
-- Key capabilities: offline installable PWA running 100% in local browser RAM with clickable Live Zero-Upload Privacy Audit (`Uploaded Bytes: 0 B · External Requests: 0`), auto EN/ZH detection & `390px` mobile UX; Pure-Local Zero-Dep Batch ZIP Export (`PNG`/`JPG` + optional side-by-side Before/After comparison card PNGs in Web & CLI `--zip`); Re-Practice Exam Sheet Mode (`A4 / B5 / 16K` paper presets, `0% / 30% / 50%` Lined or Blank answer space below each question & printable `NAME / DATE / SCORE` Exam Header Bar); local 2× multi-page `.pdf` rasterizer (`pdfjs-dist` local worker, zero CDN) & lazy local iPhone `.HEIC` decoder; pixel-level HSV/chroma eraser for blue/red/pencil handwriting while protecting red circular official seals; Sobel Auto-Quad corner snap; manual Retouch Brushes (Undo/Redo); pure-JS lossless PDF export.
-- Quick Start CLI: `npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan`
-
-### 11. SubHunter (刺客猎手) — Offline Subscription Assassin, Custom Rules & Multi-Currency Forecast
-- Repository: https://github.com/xixihhhh/subhunter
-- Live Offline PWA: https://xixihhhh.github.io/subhunter/
-- Release: v0.4.0 · License: MIT
-- Replaces: Rocket Money (and manual subscription trackers)
-- Key capabilities: offline installable PWA running 100% locally in browser RAM with zero bank passwords, clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` mobile UX; Custom Local Rules Engine (`RulesDrawer` — merge/alias merchant names, ignore false positives, pin Monthly/Quarterly/Yearly cadence, persisted in `localStorage` with 1-click Export/Import `subhunter-rules.json`); Multi-Currency Consolidated Dashboard (`CNY/USD/EUR/HKD/JPY/GBP` with inline editable offline FX rates) + Next-30-Day Renewal Forecast strip + 1-click Full Audit CSV (UTF-8 BOM) & Markdown Report export; pure-JS encrypted WeChat Pay `.zip` unpacker (ZipCrypto & AES-256) + native WeChat `.xlsx` + Alipay CSV (GB18030) + bank CSV mapper + 3-step export guide; deterministic transfer/refund cancellation; trial traps, stealth price hikes (≥10%), cancel playbooks, redacted PNG share cards & `.ics` alerts.
-- Quick Start CLI: `npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz subhunter scan ./bills/`
-
-### 12. FapiaoDesk (报销台) — Offline Chinese E-Invoice (`数电票`), Policy Engine & 1-Click Finance ZIP
-- Repository: https://github.com/xixihhhh/fapiaodesk
-- Live Offline PWA: https://xixihhhh.github.io/fapiaodesk/
-- Release: v0.4.0 · License: MIT
-- Replaces: WPS 发票助手 / commercial cloud invoice tools
-- Key capabilities: offline installable PWA with clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` mobile bottom tab nav; 1-Click Finance Reimbursement Bundle `.zip` (shortcut `B` & CLI `fapiaodesk pack --zip`) packaging `01_报销明细汇总.xlsx` + `02_A4省纸排版打印.pdf` + `03_原始发票凭证/YYYY-MM-DD_<类别>_¥<金额>_<销方简称>.<ext>` (UTF-8 sanitized, deduplicated); Enterprise Reimbursement Policy Engine (`标准互联网 / 严格财务 / 自定义` presets persisted locally enforcing cross-year blocker, 90/180-day stale alerts, dining/transport/lodging single-item & daily caps, and missing/personal buyer tax-ID gate); real local CJK PDF extractor (`pdfjs-dist` with local GB `.bcmap`), encrypted PDF local unlock, invoice screenshot QR scanner (`jsqr`), deterministic XML & OFD parsing, cross-month 20-digit dedup & `<2ms` integer-cent DP knapsack budget matcher.
-- Quick Start CLI: `npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk pack --zip ./invoices/`
-
-### 13. CullDesk (挑片台) — Offline Zero-WASM Camera RAW & HEIC Burst Photo Culler + Picked ZIP
-- Repository: https://github.com/xixihhhh/culldesk
-- Live Offline PWA: https://xixihhhh.github.io/culldesk/
-- Release: v0.4.0 · License: MIT
-- Replaces: AfterShoot ($120/yr) / Narrative Select ($180/yr)
-- Key capabilities: offline installable PWA + Web Worker CV engine with clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` 5-tab mobile bottom nav; Zero-WASM Camera RAW Embedded Preview Engine (`<10ms` pure-TS extraction of full-size embedded JPEG + EXIF metadata from Sony `.ARW`, Canon `.CR2`, Nikon `.NEF`, Fujifilm `.RAF` & Adobe `.DNG` with `RAW` badges and `file_handlers`); 1-Click Picked Batch ZIP Export bundling Original/RAW or Slimmed WebP/JPEG picks + Lightroom `.xmp` sidecars + `cull-manifest.json`; pure-local lazy iPhone `.HEIC`/`.HEIF` WASM decoder; 64-bit dHash burst stacking; Laplacian Crown Pick; Exposure Clipping Overlay ("Blinkies", `H`) synchronized across SingleStage & 200%/400% Eye Loupe; EXIF Filter bar; 60fps `P/X/U/J/K` culling & Storage Slimmer (live PSNR dB).
-- Quick Start CLI: `npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz culldesk scan ./trip-photos/`
-
-### 14. LoopDeck (扒练台) — Offline Dance Mirror, Auto-BPM, 4·3·2·1 Count-In & 4-Fader Stem Deck
-- Repository: https://github.com/xixihhhh/loopdeck
-- Live Offline PWA: https://xixihhhh.github.io/loopdeck/
-- Release: v0.4.0 · License: MIT
-- Replaces: Moises.ai ($48–$300/yr) / paid Dance Mirror apps
-- Key capabilities: offline installable PWA running 100% locally in browser RAM with clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` 4-tab mobile bottom nav; Pure-Local Automatic BPM Detector (energy-onset flux + comb autocorrelation `60..190 BPM`, auto-detect on load + 1-click Auto BPM + confidence badge + `½×`/`2×` octave correction synced directly to metronome & beat grid); Full-Stage Visual Count-In Overlay (`4 · 3 · 2 · 1` huge 3m-readable typographic countdown + dual expanding beat pulse rings + 4-segment bar synced to Web Audio clock); 60fps horizontal Dance Mirror (`M`) + local side-by-side Webcam Mirror (`W`); touch-friendly mobile 4-fader stem mixer (`touch-action: none`) & Pitch-Lock A-B loop WAV export; Auto Step-Up Tempo Trainer (`0.25×–1.50×`, ±6 semitones).
-- Quick Start CLI: `npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz loopdeck`
-
-### 15. ThumbLab (封测实验室) — Offline 6-Platform Thumbnail Feed Simulator, A/B Arena & Vision Inspector
-- Repository: https://github.com/xixihhhh/thumblab
-- Live Offline PWA: https://xixihhhh.github.io/thumblab/
-- Release: v0.3.0 · License: MIT
-- Replaces: Pikzels ($14–$40/mo) / 1of10 ($19–$89/mo) / ThumbsUp
-- Key capabilities: offline installable PWA running 100% locally in browser RAM with clickable Live Zero-Upload Privacy Audit (`0 B`), auto EN/ZH detection & `390px` 4-tab mobile bottom nav; A/B/C Head-to-Head Cover Arena Mode (drop or `Cmd+V` paste 2–3 candidate covers, score on 1 or all 6 platforms with exact delta badges, per-dimension wins, WINNER badge & 1-click `1200×675` Battle Verdict Card PNG + CLI `thumblab compare` + MCP `compare_thumbnails`); Pro Vision Inspector (live Rec.709 Grayscale luminance + Viénot/Brettel/Machado Deuteranopia, Protanopia & Tritanopia color-blindness simulator in Feed & Squint Lab); 6-platform real feed & safe-zone simulator (YouTube, Bilibili, Xiaohongshu, Douyin, TikTok/Reels, WeChat OA); 120px squint-test, WCAG contrast, Dark-Mode edge-melt, 1-Click Auto-Fix, local `.HEIC`, `1200×675` Audit Card PNG & 3-tool stdio MCP (`thumblab mcp`).
-- Quick Start CLI: `npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.3.0/thumblab-0.3.0.tgz thumblab compare a.png b.png`
-
-## Open Interchange Contract (`shot-manifest.json` v1.0)
-
-The video suite and flagship creation studios connect as a composable flywheel (`NodeReel` / `ScreenForge` / `HotClip -> Dramake -> ClipForge`, interoperable with `MuxGate` and `CutBridge`) through a single versioned JSON contract:
-- `schema_version`: `"1.0"`
-- `source_tool`: `"hotclip" | "dramake" | "clipforge"`
-- `fps`: frame rate (e.g. `30`)
-- `aspect_ratio`: target framing (e.g. `"9:16"`, `"3:4"`, `"16:9"`)
-- `tracks`: ordered list of video, audio, voiceover, bgm, subtitle, and overlay tracks
-- `shots`: ordered timeline cuts containing `id`, `source_uri`, `source_in_s`, `source_out_s`, `timeline_in_s`, `timeline_out_s`, `speed`, `transition_in`, `transition_out`, `prompt`, `hook`, `score`, and word-timed `subtitles`
-
-## Shared Principles
-
-- 100% Local-First: media files, transcripts, financial statements, invoices, camera RAW photos, renders, and project state stay on the user's own machine.
-- Zero Watermark: no watermarks, no expiring monthly credits, no duration caps, no mandatory account sign-up.
-- Strict BYOK & Deterministic Offline Engines: bring your own provider keys or run 100% offline with local deterministic algorithms, Ollama, ASR, TTS, ComfyUI / WanGP, and FFmpeg.
-- Open Formats: `shot-manifest.json` v1.0, Jianying/CapCut drafts, FCPXML v1.10, CMX 3600 EDL, OTIO, SARIF 2.1.0, OpenAPI 3.1, PDF, XLSX, XMP, ZIP, and UTF-8 SRT.
+- [Homebrew formulas and macOS casks](https://github.com/xixihhhh/homebrew-tap)
+- [Windows Scoop manifests](https://github.com/xixihhhh/scoop-bucket)

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check a video edit and an agent task offline</title>
+  <meta name="description" content="Make a local rough cut, check the timing and verify what an agent changed. Use the sample projects before adding private footage or connecting services.">
+  <link rel="canonical" href="https://xixihhhh.github.io/workflows/video-pipeline/">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/workflows/video-pipeline/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/workflows/video-pipeline/">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/workflows/video-pipeline/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="xixihhhh Studio">
+  <meta property="og:title" content="Check a video edit and an agent task offline">
+  <meta property="og:description" content="Make a local rough cut, check the timing and verify what an agent changed. Use the sample projects before adding private footage or connecting services.">
+  <meta property="og:url" content="https://xixihhhh.github.io/workflows/video-pipeline/">
+  <meta property="og:image" content="https://xixihhhh.github.io/assets/og-image.png">
+  <meta property="og:image:alt" content="Check a video edit and an agent task offline">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Check a video edit and an agent task offline">
+  <meta name="twitter:description" content="Make a local rough cut, check the timing and verify what an agent changed. Use the sample projects before adding private footage or connecting services.">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/assets/og-image.png">
+  <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Check a video edit and an agent task offline",
+      "description": "Make a local rough cut, check the timing and verify what an agent changed. Use the sample projects before adding private footage or connecting services.",
+      "url": "https://xixihhhh.github.io/workflows/video-pipeline/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://github.com/xixihhhh#author",
+        "name": "xixihhhh",
+        "url": "https://github.com/xixihhhh"
+      },
+      "inLanguage": "en",
+      "about": [
+        {
+          "@id": "https://xixihhhh.github.io/tools/hotclip/#app",
+          "name": "HotClip"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/cutbridge/#app",
+          "name": "CutBridge"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/clipforge/#app",
+          "name": "ClipForge"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/taskproof/#app",
+          "name": "TaskProof"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/revcut/#app",
+          "name": "RevCut"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/ai-short-drama-skill/#app",
+          "name": "Dramake"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/screenforge/#app",
+          "name": "ScreenForge"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/nodereel/#app",
+          "name": "NodeReel"
+        },
+        {
+          "@id": "https://xixihhhh.github.io/tools/muxgate/#app",
+          "name": "MuxGate"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
+    <nav class="desktop" aria-label="Main"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a></nav>
+    <div class="controls">
+      <a class="lang" lang="zh-CN" href="/zh/workflows/video-pipeline/">中文</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path fill="currentColor" d="M10 2v16A8 8 0 0 0 10 2Z"/></svg>
+      </button>
+      <a class="desktop github" href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button type="button" class="icon-btn mobile" id="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Navigation menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+</header>
+<main id="main" class="wrap"><article class="reading">
+      <a class="back" href="/#principles">‹ Examples and field tests</a>
+      <header class="intro"><span class="product">Offline workflow</span><h1>Check a video edit and an agent task offline</h1><p>Make a local rough cut, check the timing and verify what an agent changed. Use the sample projects before adding private footage or connecting services.</p></header>
+      <section class="read-section"><h2>Prepare once while connected</h2><p>Install Git, Python 3, FFmpeg and Node.js 24. Use the project tap on supported macOS or Linux hosts. Download the repositories listed in the benchmark and clone Dramake alongside them.</p>
+          <p><a class="inline" href="/benchmarks/timeline-fidelity/">Get the timeline fixtures</a></p><div class="codebox"><pre><code id="workflow-prepare">brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/screenforge
+git clone --depth 1 --branch v1.2.0 https://github.com/xixihhhh/ai-short-drama-skill.git</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-prepare">Copy</button></div></section><section class="read-section"><h2>Render a local rough cut</h2><p><a class="inline" href="/tools/ai-short-drama-skill/">Dramake</a> · Disconnect and run the following commands. Open storyboard.html and compare the rough cut with the supplied edit list.</p><div class="codebox"><pre><code id="workflow-rough">cd ai-short-drama-skill
+python3 scripts/render_roughcut.py --timeline examples/quick-try/edit-timeline.csv --out-dir ../rough-cut
+cd ..</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-rough">Copy</button></div></section><section class="read-section"><h2>Verify the cuts and language changes</h2><p><a class="inline" href="/tools/hotclip/">HotClip</a> → <a class="inline" href="/tools/cutbridge/">CutBridge</a> → <a class="inline" href="/tools/clipforge/">ClipForge</a> · Run the shared jump-cut fixture. Separately, use the RevCut example to see how an edited line changes approval status.</p><div class="codebox"><pre><code id="workflow-jump">node xixihhhh.github.io/scripts/replay-timeline.mjs
+revcut demo</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-jump">Copy</button></div><p><a class="inline" href="/tools/revcut/">RevCut</a> · Do not reuse a voice track when its text approval has been revoked.</p></section><section class="read-section"><h2>Verify state, then export a walkthrough</h2><p><a class="inline" href="/tools/taskproof/">TaskProof</a> · Compare the stored role with the expected viewer role. The demo includes a deliberately incorrect release. Then use the independent ScreenForge sample to export an editable timeline.</p><div class="codebox"><pre><code id="workflow-task">taskproof demo
+screenforge init-demo walkthrough.sforge.json
+screenforge export-fcpxml walkthrough.sforge.json -o walkthrough.fcpxml
+screenforge export-manifest walkthrough.sforge.json -o walkthrough.shot-manifest.json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-task">Copy</button></div><p><a class="inline" href="/tools/screenforge/">ScreenForge</a> · These examples use separate fixtures. The exports are local files, not proof of a rendered delivery.</p></section><section class="read-section"><h2>When you need a larger run</h2><p><a class="inline" href="/tools/nodereel/">NodeReel</a> · Inspect node dependencies and batch inputs before starting local media work.</p>
+          <p><a class="inline" href="/tools/muxgate/">MuxGate</a> · Use dry-run mode for gateway tests. Enabling a provider can send data off the machine and incur charges.</p></section>
+      <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/xixihhhh.github.io/issues">Suggest a correction <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+    </article></main>
+<footer class="wrap footer">
+  <a class="brand" href="/">xixihhhh <span>Studio</span></a>
+  <nav><a href="/#directory">All tools</a><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew</a><a href="https://github.com/xixihhhh/scoop-bucket">Scoop</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+</footer>
+<div class="sr-only" id="copy-live-region" aria-live="polite" aria-atomic="true"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

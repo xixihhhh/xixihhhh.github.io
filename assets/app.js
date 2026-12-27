@@ -45,17 +45,37 @@
     });
   }
 
+  syncThemeButton();
+  if (!root.dataset.theme && mediaDark.matches) root.dataset.theme = "dark";
   mediaDark.addEventListener("change", () => {
-    if (!root.getAttribute("data-theme")) syncThemeButton();
+    try { if (localStorage.getItem(STORAGE_KEY)) return; } catch { return; }
+    root.dataset.theme = mediaDark.matches ? "dark" : "light";
+    syncThemeButton();
   });
 
-  syncThemeButton();
+  document.querySelectorAll("[data-example-btn]").forEach(button => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll("[data-example-btn]").forEach(b => {
+        b.setAttribute("aria-pressed", String(b === button));
+      });
+      document.querySelectorAll("[data-example]").forEach(panel => {
+        panel.hidden = panel.dataset.example !== button.dataset.exampleBtn;
+      });
+    });
+  });
 
   // ── Mobile Drawer Toggle ─────────────────────────────────────────
   const menuBtn = document.getElementById("menu-toggle");
   const drawer = document.getElementById("mobile-drawer");
 
   if (menuBtn && drawer) {
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && drawer.classList.contains("is-open")) {
+        drawer.classList.remove("is-open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.focus();
+      }
+    });
     menuBtn.addEventListener("click", () => {
       const expanded = menuBtn.getAttribute("aria-expanded") === "true";
       menuBtn.setAttribute("aria-expanded", String(!expanded));
@@ -70,7 +90,7 @@
     });
   }
 
-  // ── Interactive 15-Tool Directory Filter & Search ────────────────
+  // ── Interactive Studio Directory Filter & Search ────────────────
   const filterPills = Array.from(document.querySelectorAll("[data-filter-pill]"));
   const tierSections = Array.from(document.querySelectorAll("[data-tier-section]"));
   const toolCards = Array.from(document.querySelectorAll("[data-tool-card]"));
@@ -220,16 +240,19 @@
 
     // Ensure nav/footer anchor jumps unhide target tier sections if filtered out
     const anchorCategoryMap = {
-      "#studios": "studios",
-      "#suite": "video",
-      "#devtools": "devtools",
-      "#everyday": "pwa"
+      "#core": "core",
+      "#engineering": "engineering",
+      "#labs": "labs",
+      "#studios": "core",
+      "#suite": "core",
+      "#devtools": "engineering",
+      "#everyday": "labs"
     };
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
       const hash = anchor.getAttribute("href");
       if (!hash || !anchorCategoryMap[hash]) return;
       anchor.addEventListener("click", () => {
-        const targetSection = document.querySelector(hash);
+        const targetSection = document.getElementById(anchorCategoryMap[hash]);
         if (targetSection && targetSection.hidden) {
           activeCategory = "all";
           if (searchInput) searchInput.value = "";
@@ -315,7 +338,7 @@
   "aspect_ratio": "9:16",
   "tracks": [
     { "id": "v1", "kind": "video" },
-    { "id": "vo", "kind": "voiceover" },
+    { "id": "vo", "kind": "audio", "role": "voiceover" },
     { "id": "s1", "kind": "subtitle" }
   ],
   "shots": [
@@ -341,7 +364,7 @@
   "tracks": [
     { "id": "v1", "kind": "video" },
     { "id": "ov", "kind": "overlay" },
-    { "id": "vo", "kind": "voiceover" }
+    { "id": "vo", "kind": "audio", "role": "voiceover" }
   ],
   "shots": [
     {
@@ -379,6 +402,7 @@
       }
     }
 
+    selectPipeStage("hotclip");
     pipeNodes.forEach((btn) => {
       btn.addEventListener("click", () => selectPipeStage(btn.dataset.pipeStage));
     });
@@ -426,7 +450,10 @@
         : (btn.dataset.copy || "").trim();
       if (!text) return;
 
-      await writeClipboard(text);
+      if (!await writeClipboard(text)) {
+        if (liveRegion) liveRegion.textContent = isZh ? "复制失败，请手动选择命令" : "Select the command and copy it manually.";
+        return;
+      }
       btn.classList.add("is-copied");
       if (labelSpan) labelSpan.textContent = copiedText;
       if (liveRegion) {

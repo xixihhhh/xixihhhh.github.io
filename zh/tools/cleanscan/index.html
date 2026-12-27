@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CleanScan — 净扫台 · 试卷去手写与重练卷</title>
+  <meta name="description" content="拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。">
+  <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/cleanscan/">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/cleanscan/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/cleanscan/">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/tools/cleanscan/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xixihhhh Studio">
+  <meta property="og:title" content="CleanScan — 净扫台 · 试卷去手写与重练卷">
+  <meta property="og:description" content="拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。">
+  <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/cleanscan/">
+  <meta property="og:image" content="https://xixihhhh.github.io/cleanscan/assets/social-preview.png">
+  <meta property="og:image:alt" content="CleanScan — 净扫台 · 试卷去手写与重练卷">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CleanScan — 净扫台 · 试卷去手写与重练卷">
+  <meta name="twitter:description" content="拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/cleanscan/assets/social-preview.png">
+  <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://xixihhhh.github.io/tools/cleanscan/#app",
+      "name": "CleanScan",
+      "description": "拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。",
+      "url": "https://xixihhhh.github.io/zh/tools/cleanscan/",
+      "image": "https://xixihhhh.github.io/cleanscan/assets/social-preview.png",
+      "softwareVersion": "0.4.0",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web, Windows, macOS, Linux",
+      "downloadUrl": "https://github.com/xixihhhh/cleanscan/releases/tag/v0.4.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@type": "Person",
+        "@id": "https://github.com/xixihhhh#author",
+        "name": "xixihhhh",
+        "url": "https://github.com/xixihhhh"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/xixihhhh/cleanscan#source",
+      "name": "CleanScan source",
+      "codeRepository": "https://github.com/xixihhhh/cleanscan",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": "TypeScript",
+      "targetProduct": {
+        "@id": "https://xixihhhh.github.io/tools/cleanscan/#app"
+      }
+    }
+  ]
+}</script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/zh.html"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
+    <nav class="desktop" aria-label="主导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a></nav>
+    <div class="controls">
+      <a class="lang" lang="en" href="/tools/cleanscan/">EN</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="切换主题" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path fill="currentColor" d="M10 2v16A8 8 0 0 0 10 2Z"/></svg>
+      </button>
+      <a class="desktop github" href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button type="button" class="icon-btn mobile" id="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="导航菜单">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+</header>
+<main id="main" class="wrap"><article class="reading">
+      <a class="back" href="/zh.html#labs">‹ Labs · 日常离线工具</a>
+      <header class="intro"><span class="product">CleanScan</span>
+        <h1>净扫台 · 试卷去手写与重练卷</h1><p>拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。</p>
+        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/cleanscan/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/cleanscan">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+      </header>
+      <section class="read-section"><h2>先用示例试一次</h2>
+        <p>先在样例试卷上移动滑块，标记需要保留的文字，确认后导出 PDF。</p>
+
+
+        <dl class="facts">
+          <div><dt>输入</dt><dd>扫描件、手机照片或支持的 PDF。试用内置试卷无需提供私人文件。</dd></div>
+          <div><dt>输出</dt><dd>处理后的页面、可打印的练习卷或批量图片 ZIP。</dd></div>
+          <div><dt>使用边界</dt><dd>颜色相近的手写字与印刷字可能混淆，请保留原件并核对结果。</dd></div>
+        </dl>
+      </section>
+      <section class="read-section"><h2>本机运行</h2>
+        <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan demo -o ./demo-out</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
+
+
+
+
+        <p><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/tag/v0.4.0">CleanScan · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <details><summary>发布文件和 SHA-256</summary>
+          <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz">cleanscan-cli-v0.4.0.tgz</a><code>ffe45e012f3368360a261af6fe6eb4b218d36bb28b7d915f71d045370fa2a36f</code></li><li><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-offline-web-v0.4.0.zip">cleanscan-offline-web-v0.4.0.zip</a><code>4d1ebfce8cd43a94d0d8fc5307441af087b5f4aa7b2b62ff0e1f343e0e393705</code></li></ul>
+        </details>
+      </section>
+      <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/cleanscan/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+    </article></main>
+<footer class="wrap footer">
+  <a class="brand" href="/zh.html">xixihhhh <span>Studio</span></a>
+  <nav><a href="/zh.html#directory">全部工具</a><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew</a><a href="https://github.com/xixihhhh/scoop-bucket">Scoop</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+</footer>
+<div class="sr-only" id="copy-live-region" aria-live="polite" aria-atomic="true"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

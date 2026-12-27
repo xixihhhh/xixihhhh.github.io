@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UIProof — 把两次浏览器操作放在一份报告里对照</title>
+  <meta name="description" content="比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。">
+  <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/uiproof/">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/uiproof/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/uiproof/">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/tools/uiproof/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xixihhhh Studio">
+  <meta property="og:title" content="UIProof — 把两次浏览器操作放在一份报告里对照">
+  <meta property="og:description" content="比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。">
+  <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/uiproof/">
+  <meta property="og:image" content="https://xixihhhh.github.io/uiproof/assets/social-preview.png">
+  <meta property="og:image:alt" content="UIProof — 把两次浏览器操作放在一份报告里对照">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UIProof — 把两次浏览器操作放在一份报告里对照">
+  <meta name="twitter:description" content="比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/uiproof/assets/social-preview.png">
+  <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://xixihhhh.github.io/tools/uiproof/#app",
+      "name": "UIProof",
+      "description": "比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。",
+      "url": "https://xixihhhh.github.io/zh/tools/uiproof/",
+      "image": "https://xixihhhh.github.io/uiproof/assets/social-preview.png",
+      "softwareVersion": "0.3.0",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "downloadUrl": "https://github.com/xixihhhh/uiproof/releases/tag/v0.3.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@type": "Person",
+        "@id": "https://github.com/xixihhhh#author",
+        "name": "xixihhhh",
+        "url": "https://github.com/xixihhhh"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/xixihhhh/uiproof#source",
+      "name": "UIProof source",
+      "codeRepository": "https://github.com/xixihhhh/uiproof",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": "TypeScript",
+      "targetProduct": {
+        "@id": "https://xixihhhh.github.io/tools/uiproof/#app"
+      }
+    }
+  ]
+}</script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/zh.html"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
+    <nav class="desktop" aria-label="主导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a></nav>
+    <div class="controls">
+      <a class="lang" lang="en" href="/tools/uiproof/">EN</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="切换主题" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path fill="currentColor" d="M10 2v16A8 8 0 0 0 10 2Z"/></svg>
+      </button>
+      <a class="desktop github" href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button type="button" class="icon-btn mobile" id="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="导航菜单">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+</header>
+<main id="main" class="wrap"><article class="reading">
+      <a class="back" href="/zh.html#engineering">‹ 工程工具</a>
+      <header class="intro"><span class="product">UIProof</span>
+        <h1>把两次浏览器操作放在一份报告里对照</h1><p>比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。</p>
+        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/uiproof/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/uiproof">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+      </header>
+      <section class="read-section"><h2>先用示例试一次</h2>
+        <p>打开账单示例，先切换修复前后的弹窗，再查看差异图。</p>
+        <a class="inline" href="https://xixihhhh.github.io/uiproof/assets/demo-report.html">打开示例报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+
+        <dl class="facts">
+          <div><dt>输入</dt><dd>两个页面或本地 HTML 样例、视口尺寸和浏览器操作序列。</dd></div>
+          <div><dt>输出</dt><dd>对照截图、可互动的 HTML 报告和机器可读的检查结果。</dd></div>
+          <div><dt>使用边界</dt><dd>检查只覆盖指定状态和视口，不能证明完整无障碍合规，也不能验证后台保存结果。</dd></div>
+        </dl>
+      </section>
+      <section class="read-section"><h2>本机运行</h2>
+        <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof --help</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
+        <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/uiproof</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
+
+
+
+        <p><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/tag/v0.3.0">UIProof · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <details><summary>发布文件和 SHA-256</summary>
+          <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz">uiproof-0.3.0.tgz</a><code>4e5a816a5dee82ce1cc28944d3681c09d4b7997794b4c747be1e143345027c16</code></li></ul>
+        </details>
+      </section>
+      <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/uiproof/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+    </article></main>
+<footer class="wrap footer">
+  <a class="brand" href="/zh.html">xixihhhh <span>Studio</span></a>
+  <nav><a href="/zh.html#directory">全部工具</a><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew</a><a href="https://github.com/xixihhhh/scoop-bucket">Scoop</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+</footer>
+<div class="sr-only" id="copy-live-region" aria-live="polite" aria-atomic="true"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

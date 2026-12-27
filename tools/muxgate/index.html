@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MuxGate — Inspect media jobs and cache reuse</title>
+  <meta name="description" content="Send two matching test requests to a local media gateway and inspect the cache decision before connecting a provider.">
+  <link rel="canonical" href="https://xixihhhh.github.io/tools/muxgate/">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/muxgate/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/muxgate/">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/tools/muxgate/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xixihhhh Studio">
+  <meta property="og:title" content="MuxGate — Inspect media jobs and cache reuse">
+  <meta property="og:description" content="Send two matching test requests to a local media gateway and inspect the cache decision before connecting a provider.">
+  <meta property="og:url" content="https://xixihhhh.github.io/tools/muxgate/">
+  <meta property="og:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
+  <meta property="og:image:alt" content="MuxGate — Inspect media jobs and cache reuse">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MuxGate — Inspect media jobs and cache reuse">
+  <meta name="twitter:description" content="Send two matching test requests to a local media gateway and inspect the cache decision before connecting a provider.">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
+  <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://xixihhhh.github.io/tools/muxgate/#app",
+      "name": "MuxGate",
+      "description": "Send two matching test requests to a local media gateway and inspect the cache decision before connecting a provider.",
+      "url": "https://xixihhhh.github.io/tools/muxgate/",
+      "image": "https://xixihhhh.github.io/muxgate/assets/social-preview.png",
+      "softwareVersion": "0.4.0",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.4.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@type": "Person",
+        "@id": "https://github.com/xixihhhh#author",
+        "name": "xixihhhh",
+        "url": "https://github.com/xixihhhh"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/xixihhhh/muxgate#source",
+      "name": "MuxGate source",
+      "codeRepository": "https://github.com/xixihhhh/muxgate",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": "Go",
+      "targetProduct": {
+        "@id": "https://xixihhhh.github.io/tools/muxgate/#app"
+      }
+    }
+  ]
+}</script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
+    <nav class="desktop" aria-label="Main"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a></nav>
+    <div class="controls">
+      <a class="lang" lang="zh-CN" href="/zh/tools/muxgate/">中文</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path fill="currentColor" d="M10 2v16A8 8 0 0 0 10 2Z"/></svg>
+      </button>
+      <a class="desktop github" href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button type="button" class="icon-btn mobile" id="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Navigation menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+</header>
+<main id="main" class="wrap"><article class="reading">
+      <a class="back" href="/#core">‹ Core Ecosystem — Open Video & Agent Verification</a>
+      <header class="intro"><span class="product">MuxGate</span>
+        <h1>Inspect media jobs and cache reuse</h1><p>Send two matching test requests to a local media gateway and inspect the cache decision before connecting a provider.</p>
+        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/muxgate/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/muxgate">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+      </header>
+      <section class="read-section"><h2>Try the sample</h2>
+        <p>In dry-run mode, repeat a mock-image request. X-Muxgate-Cache changes from MISS to HIT while the asset ID stays the same.</p>
+
+
+        <dl class="facts">
+          <div><dt>Input</dt><dd>A supported media API request, configuration and an optional upstream connection.</dd></div>
+          <div><dt>Output</dt><dd>A job status, response or stored asset with its cache decision.</dd></div>
+          <div><dt>Limits</dt><dd>Use one writer per data directory. Dry-run uses a fixture. Live mode sends data to providers. Budget estimates do not replace a provider invoice.</dd></div>
+        </dl>
+      </section>
+      <section class="read-section"><h2>Run locally</h2>
+        <p>Install with the project tap and start a local dry run.</p>
+        <div class="codebox"><pre><code id="first-run">brew install xixihhhh/tap/muxgate
+muxgate serve --mode dry-run</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
+
+
+
+        <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
+scoop install xixihhhh/muxgate</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">Copy</button></div>
+        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.4.0">MuxGate · v0.4.0 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <details><summary>Release files and SHA-256</summary>
+          <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_darwin_amd64.tar.gz">muxgate_0.4.0_darwin_amd64.tar.gz</a><code>a5bdbb1e38370422d73a9fc0b7ebf1ff0d8207e5a55531c4ab7e0a6a4aea3f96</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_darwin_arm64.tar.gz">muxgate_0.4.0_darwin_arm64.tar.gz</a><code>b3448815e49c0e5e742d36946205a707a33a6078ae68bd6850936b647e7f8e68</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_linux_amd64.tar.gz">muxgate_0.4.0_linux_amd64.tar.gz</a><code>dbb2769a5a9c5487e57c22311ba12a5d4d4d3ace8e43dd1d8421ad00edf97d0d</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_linux_arm64.tar.gz">muxgate_0.4.0_linux_arm64.tar.gz</a><code>bc0cd30b20f0952d2e879aa6cf5b957764495bf7698d98ac7d57a4f611a797be</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_windows_amd64.zip">muxgate_0.4.0_windows_amd64.zip</a><code>899b02cfef3f14533d0806a1dfddc8f2a112f89968af8e4a1bb90a1037ddd387</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_windows_arm64.zip">muxgate_0.4.0_windows_arm64.zip</a><code>0c73d84bd84772c50e52bee2f3377e50c0288b75f57b953c56af9a4c07b70571</code></li></ul>
+        </details>
+      </section>
+      <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/muxgate/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+    </article></main>
+<footer class="wrap footer">
+  <a class="brand" href="/">xixihhhh <span>Studio</span></a>
+  <nav><a href="/#directory">All tools</a><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew</a><a href="https://github.com/xixihhhh/scoop-bucket">Scoop</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+</footer>
+<div class="sr-only" id="copy-live-region" aria-live="polite" aria-atomic="true"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

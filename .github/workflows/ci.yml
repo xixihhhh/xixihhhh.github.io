@@ -1,0 +1,21 @@
+name: Check static site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Check the committed bilingual pages and metadata
+        run: |
+          node --check assets/app.js
+          node scripts/build-pages.mjs --check
+          node scripts/build-sitemap.mjs --check

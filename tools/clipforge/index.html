@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClipForge — Make a product video from one photo</title>
+  <meta name="description" content="See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.">
+  <link rel="canonical" href="https://xixihhhh.github.io/tools/clipforge/">
+  <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/clipforge/">
+  <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/clipforge/">
+  <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/tools/clipforge/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="xixihhhh Studio">
+  <meta property="og:title" content="ClipForge — Make a product video from one photo">
+  <meta property="og:description" content="See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.">
+  <meta property="og:url" content="https://xixihhhh.github.io/tools/clipforge/">
+  <meta property="og:image" content="https://xixihhhh.github.io/clipforge/social-preview.png">
+  <meta property="og:image:alt" content="ClipForge — Make a product video from one photo">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ClipForge — Make a product video from one photo">
+  <meta name="twitter:description" content="See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/clipforge/social-preview.png">
+  <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://xixihhhh.github.io/tools/clipforge/#app",
+      "name": "ClipForge",
+      "description": "See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.",
+      "url": "https://xixihhhh.github.io/tools/clipforge/",
+      "image": "https://xixihhhh.github.io/clipforge/social-preview.png",
+      "softwareVersion": "0.13.3",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "downloadUrl": "https://github.com/xixihhhh/clipforge/releases/tag/v0.13.3",
+      "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+      "author": {
+        "@type": "Person",
+        "@id": "https://github.com/xixihhhh#author",
+        "name": "xixihhhh",
+        "url": "https://github.com/xixihhhh"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/xixihhhh/clipforge#source",
+      "name": "ClipForge source",
+      "codeRepository": "https://github.com/xixihhhh/clipforge",
+      "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+      "programmingLanguage": "TypeScript",
+      "targetProduct": {
+        "@id": "https://xixihhhh.github.io/tools/clipforge/#app"
+      }
+    }
+  ]
+}</script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
+    <nav class="desktop" aria-label="Main"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a></nav>
+    <div class="controls">
+      <a class="lang" lang="zh-CN" href="/zh/tools/clipforge/">中文</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path fill="currentColor" d="M10 2v16A8 8 0 0 0 10 2Z"/></svg>
+      </button>
+      <a class="desktop github" href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button type="button" class="icon-btn mobile" id="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Navigation menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+</header>
+<main id="main" class="wrap"><article class="reading">
+      <a class="back" href="/#core">‹ Core Ecosystem — Open Video & Agent Verification</a>
+      <header class="intro"><span class="product">ClipForge</span>
+        <h1>Make a product video from one photo</h1><p>See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.</p>
+        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/clipforge/en.html">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/clipforge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+      </header>
+      <section class="read-section"><h2>Try the sample</h2>
+        <p>Start with the coffee sample. Compare the image and quick cut, then inspect the optional generated version.</p>
+
+
+        <dl class="facts">
+          <div><dt>Input</dt><dd>A product image, link, topic or supported shot manifest.</dd></div>
+          <div><dt>Output</dt><dd>A short video, captions and an editable local project.</dd></div>
+          <div><dt>Limits</dt><dd>Quick cuts can be local. Connected providers may receive selected inputs and charge for generation. Check settings before sending media.</dd></div>
+        </dl>
+      </section>
+      <section class="read-section"><h2>Run locally</h2>
+        <p>The app download is separate. This command starts the MCP server.</p>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/clipforge-mcp-0.3.3.tgz clipforge-mcp</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
+
+        <div class="codebox"><pre><code id="cask-run">brew install --cask xixihhhh/tap/clipforge</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="cask-run">Copy</button></div>
+        <div class="codebox"><pre><code id="docker-pull">docker pull --platform linux/amd64 ghcr.io/xixihhhh/clipforge:0.13.3</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="docker-pull">Copy</button></div>
+        <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
+scoop install xixihhhh/clipforge</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">Copy</button></div>
+        <p><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.13.3">ClipForge · v0.13.3 · AGPL-3.0-only · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <details><summary>Release files and SHA-256</summary>
+          <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/ClipForge-0.13.3-arm64.dmg">ClipForge-0.13.3-arm64.dmg</a><code>1bee35be1414c8f985a68dd8f04c3c20d9df70a32223d4d615b977b7c28cabe7</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/ClipForge-0.13.3.AppImage">ClipForge-0.13.3.AppImage</a><code>38f2b374c3535588e947e440400965619d6e758dd856211f35da33c2eadbfbfa</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/clipforge-mcp-0.3.3.tgz">clipforge-mcp-0.3.3.tgz</a><code>152223fab26f937f5421d91cb9a720d83adcfcdac646d3d0c919fa5e66332efc</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/ClipForge.Setup.0.13.3.exe">ClipForge.Setup.0.13.3.exe</a><code>0384ff7aca110898af9afc71c0bb56c55e333d03149fdd3dd16aae094182994d</code></li></ul>
+        </details>
+      </section>
+      <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/clipforge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+    </article></main>
+<footer class="wrap footer">
+  <a class="brand" href="/">xixihhhh <span>Studio</span></a>
+  <nav><a href="/#directory">All tools</a><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew</a><a href="https://github.com/xixihhhh/scoop-bucket">Scoop</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+</footer>
+<div class="sr-only" id="copy-live-region" aria-live="polite" aria-atomic="true"></div>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

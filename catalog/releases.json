@@ -1,0 +1,269 @@
+{
+  "taskproof": {
+    "tag": "v0.1.0",
+    "revision": "87676b4a8dd713545d5b86ef58f692165bb139eb",
+    "assets": [
+      {
+        "file": "taskproof-0.1.0.tgz",
+        "sha256": "f44dc37f37696b3a886f2539b6178ac6e92cc6fbae63685df64b565784d99b14",
+        "bytes": 53011
+      }
+    ]
+  },
+  "revcut": {
+    "tag": "v0.1.0",
+    "revision": "bc98d0a17e824efc813945e8f7dcec84b9cee841",
+    "assets": [
+      {
+        "file": "course.zip",
+        "sha256": "38605c59b161bcedf491a289cfeecd4947898397c15e57809394a9e469445ad6",
+        "bytes": 2685819
+      },
+      {
+        "file": "revcut-0.1.0.tgz",
+        "sha256": "4a29a2b9469f1720ec0576aaa4c2152e524766501c1e648c241bf0e23c44686a",
+        "bytes": 2891842
+      }
+    ]
+  },
+  "clipforge": {
+    "tag": "v0.13.3",
+    "revision": "99349e5a3d1366f8c68677df89256569e29ebe07",
+    "assets": [
+      {
+        "file": "ClipForge-0.13.3-arm64.dmg",
+        "sha256": "1bee35be1414c8f985a68dd8f04c3c20d9df70a32223d4d615b977b7c28cabe7",
+        "bytes": 161955381
+      },
+      {
+        "file": "ClipForge-0.13.3.AppImage",
+        "sha256": "38f2b374c3535588e947e440400965619d6e758dd856211f35da33c2eadbfbfa",
+        "bytes": 169232122
+      },
+      {
+        "file": "clipforge-mcp-0.3.3.tgz",
+        "sha256": "152223fab26f937f5421d91cb9a720d83adcfcdac646d3d0c919fa5e66332efc",
+        "bytes": 58008
+      },
+      {
+        "file": "ClipForge.Setup.0.13.3.exe",
+        "sha256": "0384ff7aca110898af9afc71c0bb56c55e333d03149fdd3dd16aae094182994d",
+        "bytes": 166244196
+      }
+    ]
+  },
+  "hotclip": {
+    "tag": "v0.39.1",
+    "revision": "6c508b6f0a97c758289a484f930ca8dc96efe71d",
+    "assets": [
+      {
+        "file": "HotClip-0.39.1-linux-x86_64.AppImage",
+        "sha256": "091b278d13845fa9cbd76ec5f3cae242063bfcb896bf66f7aa2536e6e9ee462d",
+        "bytes": 279843492
+      },
+      {
+        "file": "HotClip-0.39.1-mac-arm64.dmg",
+        "sha256": "b105768fd1f0d7e82e7dda621b8bdfe636b397317b7e646bc780af88c54c27e1",
+        "bytes": 251576567
+      },
+      {
+        "file": "HotClip-0.39.1-win-x64.exe",
+        "sha256": "edc041027affe74747cce28996f9d6de32a88cfd1912a5bbc150602c09cadd3c",
+        "bytes": 284519081
+      },
+      {
+        "file": "HotClip-0.39.1-win-x64.zip",
+        "sha256": "c9652ec50130a6b883573aa1ec18b67500f67fe636cf7b9d57cd82c805c3f3d5",
+        "bytes": 366843477
+      },
+      {
+        "file": "hotclip-mcp-0.39.1.tgz",
+        "sha256": "a801acf82a11c356dc8eeb1bbd3727456c7270306b8351d8419abf788fa90c82",
+        "bytes": 234442
+      }
+    ]
+  },
+  "ai-short-drama-skill": {
+    "tag": "v1.2.0",
+    "revision": "fb71e6138a7fd158fbabf990d2feb209943dd4df",
+    "assets": [
+      {
+        "file": "dramake.skill",
+        "sha256": "2c7d357eac4db150f9c3bfc161a1045760b222f79be563c45acc9fd66d59e1ca",
+        "bytes": 210446
+      }
+    ]
+  },
+  "cutbridge": {
+    "tag": "v0.4.0",
+    "revision": "8aa2fa6ac581430d14597e73c603d2d01a019e9e",
+    "assets": [
+      {
+        "file": "cutbridge-0.4.0.tgz",
+        "sha256": "ed766ffb6c1fd9cdc6b0819250ce1ce39d1d731433ea749f85e82003b71b19b9",
+        "bytes": 649523
+      }
+    ]
+  },
+  "nodereel": {
+    "tag": "v0.2.0",
+    "revision": "bd116a8565c47835f3bcf137e42247fb01caa44e",
+    "assets": [
+      {
+        "file": "nodereel-0.2.0.tgz",
+        "sha256": "7076acbaf8400714456f40b95aa43a2ed4c3fdfd527d2c4025dd9d4a057c4368",
+        "bytes": 944903
+      }
+    ]
+  },
+  "screenforge": {
+    "tag": "v0.2.0",
+    "revision": "e199e84471332fd07cfec907eea24543b429f0b2",
+    "assets": [
+      {
+        "file": "screenforge-0.2.0.tgz",
+        "sha256": "59aa5f5d21b2b750b89eee2530f4e091097bbd26b32aa78a0b2067998bfbc14a",
+        "bytes": 1106674
+      }
+    ]
+  },
+  "muxgate": {
+    "tag": "v0.4.0",
+    "revision": "b6a0a21de063144fcf2acdee859a7fe019e7e3c2",
+    "assets": [
+      {
+        "file": "muxgate_0.4.0_darwin_amd64.tar.gz",
+        "sha256": "a5bdbb1e38370422d73a9fc0b7ebf1ff0d8207e5a55531c4ab7e0a6a4aea3f96",
+        "bytes": 3478302
+      },
+      {
+        "file": "muxgate_0.4.0_darwin_arm64.tar.gz",
+        "sha256": "b3448815e49c0e5e742d36946205a707a33a6078ae68bd6850936b647e7f8e68",
+        "bytes": 3238784
+      },
+      {
+        "file": "muxgate_0.4.0_linux_amd64.tar.gz",
+        "sha256": "dbb2769a5a9c5487e57c22311ba12a5d4d4d3ace8e43dd1d8421ad00edf97d0d",
+        "bytes": 3411995
+      },
+      {
+        "file": "muxgate_0.4.0_linux_arm64.tar.gz",
+        "sha256": "bc0cd30b20f0952d2e879aa6cf5b957764495bf7698d98ac7d57a4f611a797be",
+        "bytes": 3108639
+      },
+      {
+        "file": "muxgate_0.4.0_windows_amd64.zip",
+        "sha256": "899b02cfef3f14533d0806a1dfddc8f2a112f89968af8e4a1bb90a1037ddd387",
+        "bytes": 3486357
+      },
+      {
+        "file": "muxgate_0.4.0_windows_arm64.zip",
+        "sha256": "0c73d84bd84772c50e52bee2f3377e50c0288b75f57b953c56af9a4c07b70571",
+        "bytes": 3145156
+      }
+    ]
+  },
+  "mcptape": {
+    "tag": "v0.3.0",
+    "revision": "99b48401eeaa690321a9cac10bc47aad40c33797",
+    "assets": [
+      {
+        "file": "mcptape-0.3.0.tgz",
+        "sha256": "d9bb4c05a33edaf9cda475c422d111f9448456c9d3c8d7a3e9a21322c918fd1f",
+        "bytes": 452484
+      }
+    ]
+  },
+  "uiproof": {
+    "tag": "v0.3.0",
+    "revision": "fd4e72fde618a1f7338bd0b4c30bf2dfc3bfa168",
+    "assets": [
+      {
+        "file": "uiproof-0.3.0.tgz",
+        "sha256": "4e5a816a5dee82ce1cc28944d3681c09d4b7997794b4c747be1e143345027c16",
+        "bytes": 361317
+      }
+    ]
+  },
+  "cleanscan": {
+    "tag": "v0.4.0",
+    "revision": "943127683301ae9c5ae2c7a92171c28b314e1a8f",
+    "assets": [
+      {
+        "file": "cleanscan-cli-v0.4.0.tgz",
+        "sha256": "ffe45e012f3368360a261af6fe6eb4b218d36bb28b7d915f71d045370fa2a36f",
+        "bytes": 4076142
+      },
+      {
+        "file": "cleanscan-offline-web-v0.4.0.zip",
+        "sha256": "4d1ebfce8cd43a94d0d8fc5307441af087b5f4aa7b2b62ff0e1f343e0e393705",
+        "bytes": 3996959
+      }
+    ]
+  },
+  "subhunter": {
+    "tag": "v0.4.0",
+    "revision": "c0b443ec8b3697a736d6840e061f3721bfb64098",
+    "assets": [
+      {
+        "file": "subhunter-0.4.0.tgz",
+        "sha256": "fd3d8ea9a5834efab2e10cbf66cf78c9fb40ee0ca4f8e12068ed15e74877114f",
+        "bytes": 150374
+      },
+      {
+        "file": "subhunter-web-offline-v0.4.0.zip",
+        "sha256": "194ca71b94676fb38439003a8b2fa948913bc0930fcc05b865874b35f71132cb",
+        "bytes": 2127324
+      }
+    ]
+  },
+  "fapiaodesk": {
+    "tag": "v0.4.0",
+    "revision": "5c1c65f9fdf60408daa488bde4509bd186dab5cb",
+    "assets": [
+      {
+        "file": "fapiaodesk-0.4.0.tgz",
+        "sha256": "d9b88f89ff9027f72d6aa9b1668d74092e423c5935e564aa2d7e1fd7e116941f",
+        "bytes": 355722
+      }
+    ]
+  },
+  "culldesk": {
+    "tag": "v0.4.0",
+    "revision": "9ffc7e7756c2bb249708cdaab1573e6278d09fc4",
+    "assets": [
+      {
+        "file": "culldesk-0.4.0.tgz",
+        "sha256": "bfda1af27b74cf29adc0e23ee2a3787e5726e08f434f151fb011bc9e1c736d76",
+        "bytes": 5040833
+      }
+    ]
+  },
+  "loopdeck": {
+    "tag": "v0.4.0",
+    "revision": "67d5e12b7ea30e7f6114a9d757e02b508b925578",
+    "assets": [
+      {
+        "file": "loopdeck-0.4.0.tgz",
+        "sha256": "38a4f3f314911bb59bd4893fa619eab37999b2dbaffd81cefda0aff2ad37322a",
+        "bytes": 1808569
+      },
+      {
+        "file": "loopdeck-offline-web-studio-v0.4.0.tar.gz",
+        "sha256": "7fa5cc81b97691a45344a92a59a3558f3999389a64d614a3b4410917d37900fd",
+        "bytes": 1751093
+      }
+    ]
+  },
+  "thumblab": {
+    "tag": "v0.3.0",
+    "revision": "b151a2ba381029eda7e89e75892dbd522d8e673d",
+    "assets": [
+      {
+        "file": "thumblab-0.3.0.tgz",
+        "sha256": "8c9e24d02c392351f60ea54d9150684ec15ebe18994e176617a11c39676e104a",
+        "bytes": 54158
+      }
+    ]
+  }
+}

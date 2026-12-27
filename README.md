@@ -1,0 +1,51 @@
+# xixihhhh Studio
+
+[English](https://xixihhhh.github.io/) · [中文](https://xixihhhh.github.io/zh.html) · [Sitemap](https://xixihhhh.github.io/sitemap.xml) · [Machine-readable guide](https://xixihhhh.github.io/llms.txt)
+
+Open-source video tools and agent verification. Try [TaskProof](https://xixihhhh.github.io/tools/taskproof/) to inspect the saved permission behind an invitation. Use [RevCut](https://xixihhhh.github.io/tools/revcut/) to review a new cut against approved subtitles and voice tracks.
+
+| Collection | Projects |
+| --- | --- |
+| Core ecosystem | TaskProof, RevCut, ClipForge, HotClip, Dramake, CutBridge, NodeReel, ScreenForge, MuxGate |
+| Engineering tools | MCPTape, UIProof |
+| Labs | CleanScan, SubHunter, FapiaoDesk, CullDesk, LoopDeck, ThumbLab |
+
+## Follow an example
+
+- [ScreenForge and Screen Studio](https://xixihhhh.github.io/alternatives/screen-studio/) · [录屏工具对比](https://xixihhhh.github.io/zh/alternatives/screen-studio/)
+- [Timeline fidelity](https://xixihhhh.github.io/benchmarks/timeline-fidelity/) · [跳剪与时间线保真测试](https://xixihhhh.github.io/zh/benchmarks/timeline-fidelity/)
+- [Local video and agent workflow](https://xixihhhh.github.io/workflows/video-pipeline/) · [本机复跑步骤](https://xixihhhh.github.io/zh/workflows/video-pipeline/)
+
+Each guide links to the relevant project and lists the sample's limits. The benchmark compares software adapters on fixed fixtures. Check your target editor and real media separately before delivery.
+
+## Build and check
+
+The committed HTML is served directly by GitHub Pages. Node.js 24 is sufficient for the generator. Search, theme controls and copying commands are optional enhancements. Titles, explanations, install commands and launch links are present in the HTML.
+
+```sh
+node scripts/build-pages.mjs
+node scripts/build-sitemap.mjs
+node scripts/build-pages.mjs --check
+node scripts/build-sitemap.mjs --check
+```
+
+- Edit [catalog/sites.json](catalog/sites.json) for bilingual descriptions, project pages, release tags and source commits. Add an external page only if it publishes a distinct, indexable HTML document on this host.
+- In [catalog/releases.json](catalog/releases.json), use the tagged release's exact filenames, byte counts and SHA-256 values. Compare downloaded archives with their published digests. The release detail pages link to the upstream files.
+- Edit [scripts/topics.mjs](scripts/topics.mjs) for guides and references. Run `node scripts/render-og.mjs` with Chrome installed to refresh the 1280 × 630 share image. Set `CHROME_BIN` if necessary.
+- Run `node scripts/build-sitemap.mjs --check --live` **after deployment** to verify the live HTML status, canonical destinations and indexing directives. GitHub Pages serves project sites from separate repositories. The root sitemap also lists their reviewed pages.
+- For command-line delivery see the [Homebrew tap](https://github.com/xixihhhh/homebrew-tap) and [Scoop bucket](https://github.com/xixihhhh/scoop-bucket).
+
+## Reproduce the timeline data
+
+Place checkouts of HotClip, CutBridge and ClipForge alongside this repository with the exact Git tags shown in the [benchmark](https://xixihhhh.github.io/benchmarks/timeline-fidelity/). From this directory, run the following after fetching those tags.
+
+```sh
+node scripts/replay-timeline.mjs > /tmp/studio-timeline-results.json
+diff -u catalog/timeline-results.json /tmp/studio-timeline-results.json
+```
+
+The replay reads source from the recorded Git commits, checks that the tags resolve to them and runs locally with Node.js 24. On a deliberate version update, review the measured differences, update the results and the assertions together, then regenerate the pages. The command accepts an optional workspace directory as its first argument.
+
+## 维护说明
+
+在 `catalog/sites.json` 编辑中英文正文与子站路径，在 `catalog/releases.json` 同步正式附件及其摘要。按上方顺序生成两种语言的首页、工具页、专题页与根站图。页面上的演示数据只对应列出的样例和版本。提交前运行两项 `--check`，上线后再用 `--live` 检查各仓的真实页面。工具自身的离线缓存和隐私说明由各项目维护。

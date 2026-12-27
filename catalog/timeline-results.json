@@ -1,0 +1,119 @@
+{
+  "revisions": {
+    "hotclip": {
+      "version": "0.39.1",
+      "commit": "6c508b6f0a97c758289a484f930ca8dc96efe71d",
+      "tagVerified": true
+    },
+    "cutbridge": {
+      "version": "0.4.0",
+      "commit": "8aa2fa6ac581430d14597e73c603d2d01a019e9e",
+      "tagVerified": true
+    },
+    "clipforge": {
+      "version": "0.13.3",
+      "commit": "99349e5a3d1366f8c68677df89256569e29ebe07",
+      "tagVerified": true
+    }
+  },
+  "jump": {
+    "hotclip": [
+      [
+        0.5,
+        1,
+        "One"
+      ],
+      [
+        2.5,
+        3,
+        "Two"
+      ]
+    ],
+    "cutbridge": [
+      [
+        0.5,
+        1,
+        "One"
+      ],
+      [
+        2.5,
+        3,
+        "Two"
+      ]
+    ],
+    "clipforge": [
+      [
+        0.5,
+        1,
+        "One"
+      ],
+      [
+        2.5,
+        3,
+        "Two"
+      ]
+    ],
+    "shots": 2,
+    "seconds": 4
+  },
+  "capcut": [
+    {
+      "tracks": 5,
+      "clips": 14,
+      "effects": 2,
+      "markers": 1,
+      "assets": 9
+    },
+    {
+      "tracks": 5,
+      "clips": 14,
+      "effects": 2,
+      "markers": 1,
+      "assets": 9
+    },
+    {
+      "tracks": 5,
+      "clips": 14,
+      "effects": 2,
+      "markers": 1,
+      "assets": 9
+    },
+    {
+      "tracks": 5,
+      "clips": 14,
+      "effects": 2,
+      "markers": 1,
+      "assets": 9
+    },
+    {
+      "tracks": 5,
+      "clips": 14,
+      "effects": 2,
+      "markers": 1,
+      "assets": 9
+    }
+  ],
+  "fcpxml": {
+    "before": {
+      "tracks": 5,
+      "clips": 14,
+      "effects": 2,
+      "markers": 1,
+      "assets": 9
+    },
+    "after": {
+      "tracks": 5,
+      "clips": 14,
+      "effects": 0,
+      "markers": 3,
+      "assets": 9
+    },
+    "boundaries": 56,
+    "maxErrorSeconds": 0,
+    "warnings": [
+      "\"Hook Beat Drop\" (tm_001) at 00:00:05:00: color.",
+      "\"Hook_Open.mov\" (seg_v1_hook) used filter \"Soft Glow Pro\" (flt_glow_001). Original effect was not recovered.",
+      "\"Studio_Demo_A.mov\" (seg_v1_demo) used sticker \"Viral Arrow Bounce\" (stk_arrow_001). Original effect was not recovered."
+    ]
+  }
+}

@@ -1,1404 +1,509 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>xixihhhh · 15 款本地优先开源工具矩阵 — 旗舰工作台 · AI 视频套件 · 工程工具 · 离线 PWA</title>
-  <meta name="description" content="xixihhhh 本地优先开源工具矩阵总门户：15 款开源工具，领衔旗舰工作台（NodeReel 多模态节点工作流 OS、ScreenForge 开源跨平台 Screen Studio）、AI 视频三仓（ClipForge、HotClip、Dramake）、4 款 AI 工程工具与 6 款零上传离线日常应用。">
+  <title>xixihhhh Studio · 开源视频工具与智能体验证</title>
+  <meta name="description" content="剪辑视频、复核多语版本、验证智能体执行结果。浏览 TaskProof、RevCut 等 17 个开源项目、实测样例与离线工具。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh.html">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh.html">
   <link rel="alternate" hreflang="x-default" href="https://xixihhhh.github.io/">
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="zh_CN">
-  <meta property="og:site_name" content="xixihhhh 本地优先开源工作室">
-  <meta property="og:title" content="xixihhhh · 15 款本地优先开源工具矩阵">
-  <meta property="og:description" content="旗舰创作工作台（NodeReel · ScreenForge）、AI 视频三仓（ClipForge · HotClip · Dramake）、4 款 AI 工程工具（6-Formula Homebrew Tap）与 6 款零上传离线日常应用。零云端上传 · 断网可用 · MIT / AGPL-3.0。">
+  <meta property="og:site_name" content="xixihhhh Studio">
+  <meta property="og:title" content="xixihhhh Studio · 开源视频工具与智能体验证">
+  <meta property="og:description" content="剪辑视频、复核多语版本、验证智能体执行结果。浏览 TaskProof、RevCut 等 17 个开源项目、实测样例与离线工具。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh.html">
   <meta property="og:image" content="https://xixihhhh.github.io/assets/og-image.png">
+  <meta property="og:image:alt" content="xixihhhh Studio · 开源视频工具与智能体验证">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="xixihhhh · 15 款本地优先开源工具矩阵 — NodeReel、ScreenForge、AI 视频套件、AI 工程工具与 6 款零上传离线 PWA">
+  <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="xixihhhh · 15 款本地优先开源工具矩阵">
-  <meta name="twitter:description" content="旗舰创作工作台（NodeReel · ScreenForge）、AI 视频三仓、4 款 AI 工程工具与 6 款零上传离线日常应用。零云端上传 · 断网可用 · MIT / AGPL-3.0。">
+  <meta name="twitter:title" content="xixihhhh Studio · 开源视频工具与智能体验证">
+  <meta name="twitter:description" content="剪辑视频、复核多语版本、验证智能体执行结果。浏览 TaskProof、RevCut 等 17 个开源项目、实测样例与离线工具。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/assets/og-image.png">
-  <meta name="twitter:image:alt" content="xixihhhh · 15 款本地优先开源工具矩阵 — NodeReel、ScreenForge、AI 视频套件、AI 工程工具与 6 款零上传离线 PWA">
-  <script>
-    try {
-      var t = localStorage.getItem("oavs-theme");
-      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
-    } catch (e) {}
-  </script>
-  <link rel="stylesheet" href="./assets/style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "xixihhhh · 15 款本地优先开源工具矩阵",
-    "url": "https://xixihhhh.github.io/zh.html",
-    "inLanguage": ["zh-CN", "en"],
-    "creator": {
-      "@type": "Person",
-      "name": "xixihhhh",
-      "url": "https://github.com/xixihhhh"
+  <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "xixihhhh Studio · 开源视频工具与智能体验证",
+      "author": {
+        "@type": "Person",
+        "@id": "https://github.com/xixihhhh#author",
+        "name": "xixihhhh",
+        "url": "https://github.com/xixihhhh"
+      },
+      "url": "https://xixihhhh.github.io/zh.html",
+      "inLanguage": "zh-CN",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 17,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/taskproof/#app",
+              "name": "TaskProof",
+              "url": "https://xixihhhh.github.io/zh/tools/taskproof/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/revcut/#app",
+              "name": "RevCut",
+              "url": "https://xixihhhh.github.io/zh/tools/revcut/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/clipforge/#app",
+              "name": "ClipForge",
+              "url": "https://xixihhhh.github.io/zh/tools/clipforge/",
+              "license": "https://www.gnu.org/licenses/agpl-3.0.html"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/hotclip/#app",
+              "name": "HotClip",
+              "url": "https://xixihhhh.github.io/zh/tools/hotclip/",
+              "license": "https://www.gnu.org/licenses/agpl-3.0.html"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/ai-short-drama-skill/#app",
+              "name": "Dramake",
+              "url": "https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/cutbridge/#app",
+              "name": "CutBridge",
+              "url": "https://xixihhhh.github.io/zh/tools/cutbridge/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/nodereel/#app",
+              "name": "NodeReel",
+              "url": "https://xixihhhh.github.io/zh/tools/nodereel/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/screenforge/#app",
+              "name": "ScreenForge",
+              "url": "https://xixihhhh.github.io/zh/tools/screenforge/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/muxgate/#app",
+              "name": "MuxGate",
+              "url": "https://xixihhhh.github.io/zh/tools/muxgate/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/mcptape/#app",
+              "name": "MCPTape",
+              "url": "https://xixihhhh.github.io/zh/tools/mcptape/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/uiproof/#app",
+              "name": "UIProof",
+              "url": "https://xixihhhh.github.io/zh/tools/uiproof/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/cleanscan/#app",
+              "name": "CleanScan",
+              "url": "https://xixihhhh.github.io/zh/tools/cleanscan/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 13,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/subhunter/#app",
+              "name": "SubHunter",
+              "url": "https://xixihhhh.github.io/zh/tools/subhunter/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 14,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/fapiaodesk/#app",
+              "name": "FapiaoDesk",
+              "url": "https://xixihhhh.github.io/zh/tools/fapiaodesk/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/culldesk/#app",
+              "name": "CullDesk",
+              "url": "https://xixihhhh.github.io/zh/tools/culldesk/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/loopdeck/#app",
+              "name": "LoopDeck",
+              "url": "https://xixihhhh.github.io/zh/tools/loopdeck/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
+            "item": {
+              "@type": "SoftwareApplication",
+              "@id": "https://xixihhhh.github.io/tools/thumblab/#app",
+              "name": "ThumbLab",
+              "url": "https://xixihhhh.github.io/zh/tools/thumblab/",
+              "license": "https://opensource.org/licenses/MIT"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}</script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/zh.html"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
+    <nav class="desktop" aria-label="主导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a></nav>
+    <div class="controls">
+      <a class="lang" lang="en" href="/">EN</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="切换主题" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path fill="currentColor" d="M10 2v16A8 8 0 0 0 10 2Z"/></svg>
+      </button>
+      <a class="desktop github" href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button type="button" class="icon-btn mobile" id="menu-toggle" aria-controls="mobile-drawer" aria-expanded="false" aria-label="导航菜单">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+</header>
+<main id="main" class="wrap"><section class="hero">
+    <div>
+      <h1>开源视频工具与智能体验证</h1>
+      <p>用 TaskProof 核对成功提示背后的实际结果，用 RevCut 对照新版剪辑，找出需要重录的多语配音。</p>
+      <div class="hero-actions">
+        <a class="button" href="https://xixihhhh.github.io/taskproof/zh/">试用 TaskProof <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <a class="button outline" href="https://xixihhhh.github.io/revcut/?lang=zh">试用 RevCut <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      </div>
+    </div>
+    <div class="demo">
+    <div class="switcher">
+      <button type="button" aria-pressed="true" data-example-btn="taskproof" aria-controls="example-taskproof">TaskProof</button>
+      <button type="button" aria-pressed="false" data-example-btn="revcut" aria-controls="example-revcut">RevCut</button>
+      <small>示例对照</small>
+    </div>
+    <section class="example" data-example="taskproof" id="example-taskproof" >
+    <h2>两个成功提示，只有一次通过。</h2>
+      <p>任务是邀请一位只读成员。</p>
+      <div class="twins"><div class="attempt rejected">
+    <div class="notice"><i>✓</i>邀请成功</div>
+    <div class="result"><span>刷新后</span><b>admin</b></div>
+    <div class="verdict">失败 · 权限超出预期</div>
+  </div><div class="attempt accepted">
+    <div class="notice"><i>✓</i>邀请成功</div>
+    <div class="result"><span>刷新后</span><b>viewer</b></div>
+    <div class="verdict">通过 · 已保存只读权限</div>
+  </div></div>
+    <a class="demo-link" href="/zh/tools/taskproof/">了解 TaskProof <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+  </section>
+    <section class="example" data-example="revcut" id="example-revcut" hidden>
+    <h2>哪句配音要重新录？</h2>
+      <p>对照片头缩短和折扣变化两种改动。</p>
+      <div class="change-list">
+        <div><b>片头缩短</b><s>00:02</s><strong>00:00</strong><em>调整时间</em></div>
+        <div><b>折扣改动</b><s>九折</s><strong>八折</strong><em>重新审核</em></div>
+      </div>
+    <a class="demo-link" href="/zh/tools/revcut/">了解 RevCut <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+  </section>
+  </div>
+  </section>
+  <section id="directory">
+    <div class="toolbar">
+      <div class="pills" role="group" aria-label="工具分类">
+        <button type="button" data-filter-pill="all" aria-pressed="true">全部</button><button type="button" data-filter-pill="core" aria-pressed="false">核心生态</button><button type="button" data-filter-pill="engineering" aria-pressed="false">工程</button><button type="button" data-filter-pill="labs" aria-pressed="false">Labs</button>
+      </div>
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+        <input type="search" name="q" id="tool-search" placeholder="搜索工具、任务和文件格式" aria-label="搜索全部工具">
+        <kbd id="tool-search-kbd">/</kbd>
+        <button type="button" id="tool-search-clear" aria-label="清空搜索" hidden>×</button>
+      </label>
+      <span id="tool-match-count" class="count" role="status">17 / 17 款工具</span>
+    </div>
+    <div id="tool-empty-state" class="empty" hidden><p>没有匹配的工具 “<span id="tool-empty-query"></span>”</p><button id="tool-reset-btn" type="button" class="button">重置筛选</button></div>
+    <section data-tier-section="core" class="tier" id="core">
+      <span id="studios" class="legacy"></span><span id="suite" class="legacy"></span>
+      <h2>核心生态 · 开放视频与智能体验证</h2>
+      <div class="entries"><article id="taskproof" class="tool" data-tool-card data-category="core" data-keywords="taskproof task.yaml agent software training regression walkthrough checks SQLite evidence role success mcp 软件实训 权限 智能体 回归 只读 邮件 核对智能体真正改动了什么 Check what the agent actually changed MIT">
+          <h3><a href="/zh/tools/taskproof/">TaskProof</a></h3>
+          <p>核对智能体真正改动了什么</p>
+          <div class="links"><a href="/zh/tools/taskproof/">使用说明</a><a href="https://xixihhhh.github.io/taskproof/zh/">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/taskproof" aria-label="TaskProof GitHub">GitHub</a></div>
+        </article>
+<article id="revcut" class="tool" data-tool-card data-category="core" data-keywords="revcut localization dubbing multilingual three-way merge translation SRT WAV subtitles revision approval cut conflict timecode 审批 改版 母片 多语 配音 字幕 冲突 母片改版后，逐句核对译文和配音 Reconcile a recut with approved translations MIT">
+          <h3><a href="/zh/tools/revcut/">RevCut</a></h3>
+          <p>母片改版后，逐句核对译文和配音</p>
+          <div class="links"><a href="/zh/tools/revcut/">使用说明</a><a href="https://xixihhhh.github.io/revcut/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/revcut" aria-label="RevCut GitHub">GitHub</a></div>
+        </article>
+<article id="clipforge" class="tool" data-tool-card data-category="core" data-keywords="clipforge ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 用一张商品图制作带货短片 Make a product video from one photo AGPL-3.0-only">
+          <h3><a href="/zh/tools/clipforge/">ClipForge</a></h3>
+          <p>用一张商品图制作带货短片</p>
+          <div class="links"><a href="/zh/tools/clipforge/">使用说明</a><a href="https://xixihhhh.github.io/clipforge/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/clipforge" aria-label="ClipForge GitHub">GitHub</a></div>
+        </article>
+<article id="hotclip" class="tool" data-tool-card data-category="core" data-keywords="hotclip AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 把长录像剪成竖屏片段 Cut a long recording into vertical clips AGPL-3.0-only">
+          <h3><a href="/zh/tools/hotclip/">HotClip</a></h3>
+          <p>把长录像剪成竖屏片段</p>
+          <div class="links"><a href="/zh/tools/hotclip/">使用说明</a><a href="https://xixihhhh.github.io/hotclip/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/hotclip" aria-label="HotClip GitHub">GitHub</a></div>
+        </article>
+<article id="ai-short-drama-skill" class="tool" data-tool-card data-category="core" data-keywords="ai-short-drama-skill dramake drama agent skills scripts edit-timeline.csv Python FFmpeg storyboard roughcut edl manifest jianying ai short drama 短剧 编剧 导演 角色 剪映 预剪 分镜 先预剪，再决定要生成哪些镜头 Preview a short drama before generating footage MIT">
+          <h3><a href="/zh/tools/ai-short-drama-skill/">Dramake</a></h3>
+          <p>先预剪，再决定要生成哪些镜头</p>
+          <div class="links"><a href="/zh/tools/ai-short-drama-skill/">使用说明</a><a href="https://xixihhhh.github.io/ai-short-drama-skill/zh.html">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/ai-short-drama-skill" aria-label="Dramake GitHub">GitHub</a></div>
+        </article>
+<article id="cutbridge" class="tool" data-tool-card data-category="core" data-keywords="cutbridge CapCut Jianying DaVinci Resolve FCPXML EDL xmeml NLE OTIO SRT timeline converter conform diff format lint Premiere Pro 剪映 达芬奇 草稿 转换 时间线 互转 保真 转换剪辑时间线并核对损失 Convert and compare editing timelines MIT">
+          <h3><a href="/zh/tools/cutbridge/">CutBridge</a></h3>
+          <p>转换剪辑时间线并核对损失</p>
+          <div class="links"><a href="/zh/tools/cutbridge/">使用说明</a><a href="https://xixihhhh.github.io/cutbridge/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/cutbridge" aria-label="CutBridge GitHub">GitHub</a></div>
+        </article>
+<article id="nodereel" class="tool" data-tool-card data-category="core" data-keywords="nodereel node graph automation video audio workflow AI DAG cache CSV batch sha256 CAS SQLite FFmpeg BYOK templates mcp 画布 节点 批量 任务 缓存 多模态 修改工作流后，只重跑受影响的节点 Rerun the parts of a workflow that changed MIT">
+          <h3><a href="/zh/tools/nodereel/">NodeReel</a></h3>
+          <p>修改工作流后，只重跑受影响的节点</p>
+          <div class="links"><a href="/zh/tools/nodereel/">使用说明</a><a href="https://xixihhhh.github.io/nodereel/">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/nodereel" aria-label="NodeReel GitHub">GitHub</a></div>
+        </article>
+<article id="screenforge" class="tool" data-tool-card data-category="core" data-keywords="screenforge automatic zoom screen studio alternative recording recorder product demo spring editor MP4 4K FCPXML WebM FFmpeg MCP 录屏 自动缩放 教程 演示 剪静音 录屏后调整自动缩放和镜头节奏 Edit a screen recording with automatic zoom MIT">
+          <h3><a href="/zh/tools/screenforge/">ScreenForge</a></h3>
+          <p>录屏后调整自动缩放和镜头节奏</p>
+          <div class="links"><a href="/zh/tools/screenforge/">使用说明</a><a href="https://xixihhhh.github.io/screenforge/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/screenforge" aria-label="ScreenForge GitHub">GitHub</a></div>
+        </article>
+<article id="muxgate" class="tool" data-tool-card data-category="core" data-keywords="muxgate Go multimodal gateway OpenAI API media proxy OpenAPI image video audio webhook router budget Vault queue ComfyUI cache 网关 兼容代理 图像 队列 缓存 预算 核对媒体任务和缓存复用 Inspect media jobs and cache reuse MIT">
+          <h3><a href="/zh/tools/muxgate/">MuxGate</a></h3>
+          <p>核对媒体任务和缓存复用</p>
+          <div class="links"><a href="/zh/tools/muxgate/">使用说明</a><a href="https://xixihhhh.github.io/muxgate/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/muxgate" aria-label="MuxGate GitHub">GitHub</a></div>
+        </article></div>
+    </section>
+<section data-tier-section="engineering" class="tier" id="engineering">
+      <span id="devtools" class="legacy"></span>
+      <h2>工程工具</h2>
+      <div class="entries"><article id="mcptape" class="tool" data-tool-card data-category="engineering" data-keywords="mcptape mcp inspector stdio doctor tools proxy security audit HTML token report SARIF firewall devtools config 体检 配置 安全 调试 报告 修改前先检查 MCP 配置 Inspect an MCP setup before making changes MIT">
+          <h3><a href="/zh/tools/mcptape/">MCPTape</a></h3>
+          <p>修改前先检查 MCP 配置</p>
+          <div class="links"><a href="/zh/tools/mcptape/">使用说明</a><a href="https://xixihhhh.github.io/mcptape/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/mcptape" aria-label="MCPTape GitHub">GitHub</a></div>
+        </article>
+<article id="uiproof" class="tool" data-tool-card data-category="engineering" data-keywords="uiproof ui visual regression playwright chrome accessibility diff contrast responsive matrix WCAG screenshot browser MCP 页面 视觉 证据 对比 亮暗 可访问性 截图 把两次浏览器操作放在一份报告里对照 Compare two browser states in one report MIT">
+          <h3><a href="/zh/tools/uiproof/">UIProof</a></h3>
+          <p>把两次浏览器操作放在一份报告里对照</p>
+          <div class="links"><a href="/zh/tools/uiproof/">使用说明</a><a href="https://xixihhhh.github.io/uiproof/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/uiproof" aria-label="UIProof GitHub">GitHub</a></div>
+        </article></div>
+    </section>
+<section data-tier-section="labs" class="tier" id="labs">
+      <span id="everyday" class="legacy"></span>
+      <h2>Labs · 日常离线工具</h2>
+      <div class="entries"><article id="cleanscan" class="tool" data-tool-card data-category="labs" data-keywords="cleanscan 净扫台 试卷去手写 重练卷 扫描 文档 印章 透视 合同 错题 A4 scanner handwriting exam PDF PWA HEIC ZIP 净扫台 · 试卷去手写与重练卷 Clean up a worksheet for another attempt MIT">
+          <h3><a href="/zh/tools/cleanscan/">CleanScan</a></h3>
+          <p>净扫台 · 试卷去手写与重练卷</p>
+          <div class="links"><a href="/zh/tools/cleanscan/">使用说明</a><a href="https://xixihhhh.github.io/cleanscan/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/cleanscan" aria-label="CleanScan GitHub">GitHub</a></div>
+        </article>
+<article id="subhunter" class="tool" data-tool-card data-category="labs" data-keywords="subhunter 刺客猎手 自动扣费 订阅 账单 微信 支付宝 续费 涨价 CSV ZIP XLSX recurring payment bank statements subscription tracker PWA 刺客猎手 · 查找重复扣费和订阅涨价 Spot recurring charges in a statement MIT">
+          <h3><a href="/zh/tools/subhunter/">SubHunter</a></h3>
+          <p>刺客猎手 · 查找重复扣费和订阅涨价</p>
+          <div class="links"><a href="/zh/tools/subhunter/">使用说明</a><a href="https://xixihhhh.github.io/subhunter/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/subhunter" aria-label="SubHunter GitHub">GitHub</a></div>
+        </article>
+<article id="fapiaodesk" class="tool" data-tool-card data-category="labs" data-keywords="fapiaodesk 报销台 发票 查重 抬头 数电票 行程单 审核 财务 Excel PDF OFD XML QR receipt reimbursement PWA ZIP invoice 报销台 · 数电票查重与 A4 拼版 Review invoices before submitting expenses MIT">
+          <h3><a href="/zh/tools/fapiaodesk/">FapiaoDesk</a></h3>
+          <p>报销台 · 数电票查重与 A4 拼版</p>
+          <div class="links"><a href="/zh/tools/fapiaodesk/">使用说明</a><a href="https://xixihhhh.github.io/fapiaodesk/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/fapiaodesk" aria-label="FapiaoDesk GitHub">GitHub</a></div>
+        </article>
+<article id="culldesk" class="tool" data-tool-card data-category="labs" data-keywords="culldesk 挑片台 连拍 摄影 同步放大 RAW HEIC JPEG ARW CR2 NEF DNG XMP look loupe burst photo culling PWA 挑片台 · 对比连拍，挑出清晰的一张 Pick frames from a burst of photos MIT">
+          <h3><a href="/zh/tools/culldesk/">CullDesk</a></h3>
+          <p>挑片台 · 对比连拍，挑出清晰的一张</p>
+          <div class="links"><a href="/zh/tools/culldesk/">使用说明</a><a href="https://xixihhhh.github.io/culldesk/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/culldesk" aria-label="CullDesk GitHub">GitHub</a></div>
+        </article>
+<article id="loopdeck" class="tool" data-tool-card data-category="labs" data-keywords="loopdeck 扒练台 舞蹈 镜像 练习 分轨 节拍 循环 变速 dance mirror practice AB loop BPM WAV stems demucs audio PWA 扒练台 · 镜像慢放与分段循环 Practice a short section on repeat MIT">
+          <h3><a href="/zh/tools/loopdeck/">LoopDeck</a></h3>
+          <p>扒练台 · 镜像慢放与分段循环</p>
+          <div class="links"><a href="/zh/tools/loopdeck/">使用说明</a><a href="https://xixihhhh.github.io/loopdeck/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/loopdeck" aria-label="LoopDeck GitHub">GitHub</a></div>
+        </article>
+<article id="thumblab" class="tool" data-tool-card data-category="labs" data-keywords="thumblab 封测实验室 封面 缩略图 小红书 抖音 B站 YouTube thumbnail visual audit A/B safe zones contrast preview PWA CTR 封测实验室 · 检查封面文字会不会被挡住 Preview a thumbnail at feed size MIT">
+          <h3><a href="/zh/tools/thumblab/">ThumbLab</a></h3>
+          <p>封测实验室 · 检查封面文字会不会被挡住</p>
+          <div class="links"><a href="/zh/tools/thumblab/">使用说明</a><a href="https://xixihhhh.github.io/thumblab/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/thumblab" aria-label="ThumbLab GitHub">GitHub</a></div>
+        </article></div>
+    </section>
+  </section>
+  <section id="principles" class="block"><h2>用例与实测</h2><div class="topics"><a class="story" href="/zh/alternatives/screen-studio/"><span>录屏工具对比</span><strong>ScreenForge 与 Screen Studio 怎么选 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></strong></a><a class="story" href="/zh/benchmarks/timeline-fidelity/"><span>可复现实测</span><strong>转换时间线会丢掉什么？ <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></strong></a><a class="story" href="/zh/workflows/video-pipeline/"><span>离线工作流</span><strong>断网复核剪辑与智能体任务 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></strong></a></div></section>
+  <section id="pipeline" class="block">
+    <h2>看懂一份镜头清单</h2>
+    <p>选择一个示例，查看源片段与剪辑时间边界。示例用于说明格式，实际互通方向请看保真度实测。</p>
+    <div class="tabs" role="group" aria-label="示例来源"><button type="button" class="is-active" data-pipe-stage="hotclip" aria-pressed="true">HotClip</button><button type="button" class="" data-pipe-stage="dramake" aria-pressed="false">Dramake</button><button type="button" class="" data-pipe-stage="clipforge" aria-pressed="false">ClipForge</button></div>
+    <div class="codebox manifest"><div><span id="manifest-preview-label">shot-manifest.json</span><pre><code id="manifest-preview-code">{"schema_version":"1.0","source_tool":"hotclip","fps":30,"shots":[]}</code></pre></div>
+    <button id="manifest-copy-btn" class="copy-btn" type="button" data-copy-btn data-copy-target="manifest-preview-code">复制</button></div>
+  </section>
+  <section class="block" id="agents">
+      <h2>按需安装工具</h2>
+      <p>在单品说明中核对依赖、版本和 SHA-256。可单独安装一个工具，也可安装全部命令行工具。</p>
+      <div class="install-grid">
+        <div><h3><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3>
+          <div class="codebox"><pre><code id="brew-try">brew install xixihhhh/tap/taskproof</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-try">复制</button></div>
+          <details><summary>全部八个命令行工具与桌面应用</summary>
+          <div class="codebox"><pre><code id="brew-set">brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/cutbridge xixihhhh/tap/nodereel xixihhhh/tap/screenforge xixihhhh/tap/muxgate xixihhhh/tap/mcptape xixihhhh/tap/uiproof</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-set">复制</button></div>
+          <div class="codebox"><pre><code id="brew-apps">brew install --cask xixihhhh/tap/clipforge xixihhhh/tap/hotclip</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-apps">复制</button></div></details>
+        </div>
+        <div><h3><a href="https://github.com/xixihhhh/scoop-bucket">Scoop <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></h3>
+          <div class="codebox"><pre><code id="scoop">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
+scoop install xixihhhh/muxgate</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop">复制</button></div>
+        </div>
+      </div>
+      <h3>连接智能体</h3>
+      <p>仅选择需要的服务，允许客户端运行前先核对命令和发布来源。</p>
+      <div class="tabs" role="tablist" aria-label="智能体客户端">
+      <button type="button" role="tab" id="tab-claude" aria-selected="true" aria-controls="panel-claude" tabindex="0">Claude Code</button><button type="button" role="tab" id="tab-codex" aria-selected="false" aria-controls="panel-codex" tabindex="-1">OpenAI Codex</button><button type="button" role="tab" id="tab-cursor" aria-selected="false" aria-controls="panel-cursor" tabindex="-1">Cursor</button><button type="button" role="tab" id="tab-skills" aria-selected="false" aria-controls="panel-skills" tabindex="-1">skills.sh</button>
+      </div>
+      <div role="tabpanel" id="panel-claude" aria-labelledby="tab-claude" ><div class="codebox"><pre><code id="cmd-claude">claude mcp add taskproof -- npx -y --package https://github.com/xixihhhh/taskproof/releases/download/v0.1.0/taskproof-0.1.0.tgz taskproof mcp
+claude mcp add revcut -- npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.1.0/revcut-0.1.0.tgz revcut mcp
+claude mcp add cutbridge -- npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.4.0/cutbridge-0.4.0.tgz cutbridge mcp
+claude mcp add uiproof -- npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof mcp</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="cmd-claude">复制</button></div></div>
+<div role="tabpanel" id="panel-codex" aria-labelledby="tab-codex" hidden><div class="codebox"><pre><code id="cmd-codex">codex mcp add taskproof -- npx -y --package https://github.com/xixihhhh/taskproof/releases/download/v0.1.0/taskproof-0.1.0.tgz taskproof mcp
+codex mcp add revcut -- npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.1.0/revcut-0.1.0.tgz revcut mcp
+codex mcp add cutbridge -- npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.4.0/cutbridge-0.4.0.tgz cutbridge mcp
+codex mcp add uiproof -- npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof mcp</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="cmd-codex">复制</button></div></div>
+<div role="tabpanel" id="panel-cursor" aria-labelledby="tab-cursor" hidden><div class="codebox"><pre><code id="cmd-cursor">{
+  &quot;mcpServers&quot;: {
+    &quot;taskproof&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;--package&quot;,
+        &quot;https://github.com/xixihhhh/taskproof/releases/download/v0.1.0/taskproof-0.1.0.tgz&quot;,
+        &quot;taskproof&quot;,
+        &quot;mcp&quot;
+      ]
     },
-    "mainEntity": {
-      "@type": "ItemList",
-      "itemListElement": [
-        {
-          "@type": "SoftwareApplication",
-          "position": 1,
-          "name": "NodeReel",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/nodereel/",
-          "codeRepository": "https://github.com/xixihhhh/nodereel"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 2,
-          "name": "ScreenForge",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/screenforge/",
-          "codeRepository": "https://github.com/xixihhhh/screenforge"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 3,
-          "name": "ClipForge",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://www.gnu.org/licenses/agpl-3.0.html",
-          "url": "https://xixihhhh.github.io/clipforge/",
-          "codeRepository": "https://github.com/xixihhhh/clipforge"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 4,
-          "name": "HotClip",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://www.gnu.org/licenses/agpl-3.0.html",
-          "url": "https://xixihhhh.github.io/hotclip/",
-          "codeRepository": "https://github.com/xixihhhh/hotclip"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 5,
-          "name": "Dramake",
-          "alternateName": "ai-short-drama-skill",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/ai-short-drama-skill/",
-          "codeRepository": "https://github.com/xixihhhh/ai-short-drama-skill"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 6,
-          "name": "mcptape",
-          "applicationCategory": "DeveloperApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/mcptape/",
-          "codeRepository": "https://github.com/xixihhhh/mcptape"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 7,
-          "name": "MuxGate",
-          "applicationCategory": "DeveloperApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/muxgate/",
-          "codeRepository": "https://github.com/xixihhhh/muxgate"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 8,
-          "name": "uiproof",
-          "applicationCategory": "DeveloperApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/uiproof/",
-          "codeRepository": "https://github.com/xixihhhh/uiproof"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 9,
-          "name": "CutBridge",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/cutbridge/",
-          "codeRepository": "https://github.com/xixihhhh/cutbridge"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 10,
-          "name": "CleanScan",
-          "alternateName": "净扫台",
-          "applicationCategory": "UtilitiesApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/cleanscan/",
-          "codeRepository": "https://github.com/xixihhhh/cleanscan"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 11,
-          "name": "SubHunter",
-          "alternateName": "刺客猎手",
-          "applicationCategory": "FinanceApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/subhunter/",
-          "codeRepository": "https://github.com/xixihhhh/subhunter"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 12,
-          "name": "FapiaoDesk",
-          "alternateName": "报销台",
-          "applicationCategory": "FinanceApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/fapiaodesk/",
-          "codeRepository": "https://github.com/xixihhhh/fapiaodesk"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 13,
-          "name": "CullDesk",
-          "alternateName": "挑片台",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/culldesk/",
-          "codeRepository": "https://github.com/xixihhhh/culldesk"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 14,
-          "name": "LoopDeck",
-          "alternateName": "扒练台",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/loopdeck/",
-          "codeRepository": "https://github.com/xixihhhh/loopdeck"
-        },
-        {
-          "@type": "SoftwareApplication",
-          "position": 15,
-          "name": "ThumbLab",
-          "alternateName": "封测实验室",
-          "applicationCategory": "MultimediaApplication",
-          "license": "https://opensource.org/licenses/MIT",
-          "url": "https://xixihhhh.github.io/thumblab/",
-          "codeRepository": "https://github.com/xixihhhh/thumblab"
-        }
+    &quot;revcut&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;--package&quot;,
+        &quot;https://github.com/xixihhhh/revcut/releases/download/v0.1.0/revcut-0.1.0.tgz&quot;,
+        &quot;revcut&quot;,
+        &quot;mcp&quot;
+      ]
+    },
+    &quot;cutbridge&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;--package&quot;,
+        &quot;https://github.com/xixihhhh/cutbridge/releases/download/v0.4.0/cutbridge-0.4.0.tgz&quot;,
+        &quot;cutbridge&quot;,
+        &quot;mcp&quot;
+      ]
+    },
+    &quot;uiproof&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;--package&quot;,
+        &quot;https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz&quot;,
+        &quot;uiproof&quot;,
+        &quot;mcp&quot;
       ]
     }
   }
-  </script>
-</head>
-<body id="top">
-  <a class="skip-link" href="#main">跳至正文</a>
-
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href="#top" aria-label="Open AI Video Suite by xixihhhh">
-        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect width="32" height="32" rx="7" fill="currentColor" opacity="0.1"/>
-          <path d="M7 11V7H11M21 7H25V11M7 21V25H11M21 25H25V21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
-          <circle cx="12" cy="16" r="2.6" fill="var(--accent)"/>
-          <rect x="17" y="13.5" width="5.5" height="5" rx="1" fill="currentColor"/>
-        </svg>
-        <span>Open AI Video Suite</span>
-        <span class="brand-handle">/ xixihhhh</span>
-      </a>
-
-      <nav class="nav-links" aria-label="主导航">
-        <a class="nav-link" href="https://xixihhhh.github.io/nodereel/" target="_blank" rel="noopener">
-          <span class="nav-dot" style="background:var(--studio-nodereel)"></span>NodeReel
-        </a>
-        <a class="nav-link" href="https://xixihhhh.github.io/screenforge/" target="_blank" rel="noopener">
-          <span class="nav-dot" style="background:var(--studio-screenforge)"></span>ScreenForge
-        </a>
-        <span class="nav-sep" aria-hidden="true"></span>
-        <a class="nav-link" href="#suite">视频套件</a>
-        <a class="nav-link" href="#devtools">工程工具</a>
-        <a class="nav-link" href="#everyday">效率应用</a>
-        <a class="nav-link" href="#pipeline">协作流</a>
-        <a class="nav-link" href="#agents">Agent 接入</a>
-      </nav>
-
-      <div class="nav-controls">
-        <a class="control-btn" href="./index.html" lang="en" hreflang="en">EN</a>
-        <button id="theme-toggle" class="control-btn" type="button" aria-label="切换明暗主题" aria-pressed="false">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11z"/>
-          </svg>
-        </button>
-        <a class="control-btn nav-github-desktop" href="https://github.com/xixihhhh" target="_blank" rel="noopener" aria-label="xixihhhh GitHub 主页">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/>
-          </svg>
-          <span>GitHub</span>
-        </a>
-        <button id="menu-toggle" class="control-btn menu-btn" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobile-drawer">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <nav id="mobile-drawer" class="mobile-drawer" aria-label="移动端导航">
-      <div class="mobile-drawer-list">
-        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/nodereel/" target="_blank" rel="noopener">
-          <span>NodeReel</span><span class="mobile-drawer-meta">多模态节点工作流 OS ↗</span>
-        </a>
-        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/screenforge/" target="_blank" rel="noopener">
-          <span>ScreenForge</span><span class="mobile-drawer-meta">开源 Screen Studio ↗</span>
-        </a>
-        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">
-          <span>ClipForge</span><span class="mobile-drawer-meta">AI 带货工厂 ↗</span>
-        </a>
-        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">
-          <span>HotClip</span><span class="mobile-drawer-meta">本地 AI 切片 ↗</span>
-        </a>
-        <a class="mobile-drawer-link" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">
-          <span>Dramake</span><span class="mobile-drawer-meta">AI 短剧导演 ↗</span>
-        </a>
-        <a class="mobile-drawer-link" href="#studios"><span>旗舰创作工作台（NEW）</span><span class="mobile-drawer-meta">00</span></a>
-        <a class="mobile-drawer-link" href="#suite"><span>AI 视频三仓</span><span class="mobile-drawer-meta">01</span></a>
-        <a class="mobile-drawer-link" href="#devtools"><span>AI 工程与开发者工具</span><span class="mobile-drawer-meta">02</span></a>
-        <a class="mobile-drawer-link" href="#everyday"><span>零上传日常效率应用</span><span class="mobile-drawer-meta">03</span></a>
-        <a class="mobile-drawer-link" href="#pipeline"><span>shot-manifest.json v1.0</span><span class="mobile-drawer-meta">04</span></a>
-        <a class="mobile-drawer-link" href="#agents"><span>Coding Agent 接入</span><span class="mobile-drawer-meta">05</span></a>
-        <a class="mobile-drawer-link" href="https://github.com/xixihhhh" target="_blank" rel="noopener">
-          <span>GitHub 主页</span><span class="mobile-drawer-meta">@xixihhhh ↗</span>
-        </a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow"><span class="tally-dot" aria-hidden="true"></span>重磅上新 v0.1.0：NodeReel &amp; ScreenForge · 本地优先 · 无水印</p>
-          <h1>留在你本机的开源 AI 创作工作台与工具矩阵。</h1>
-          <p class="hero-lead">由 <strong>xixihhhh</strong> 打造的 15 仓本地优先开源矩阵：领衔发布 <strong>NodeReel</strong>（42 节点多模态工作流 OS）与 <strong>ScreenForge</strong>（跨平台开源 Screen Studio），协同 <strong>HotClip · Dramake · ClipForge</strong>、4 款 AI 工程工具与 6 款离线 PWA，以开放 <code>shot-manifest.json</code> v1.0 协议打通全链路。</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#directory">浏览全部 15 款工具</a>
-            <a class="btn btn-secondary" href="#studios">体验 NodeReel 与 ScreenForge</a>
-          </div>
-          <div class="hero-facts">
-            <span>15 个本地优先开源仓 · MIT 与 AGPL-3.0</span>
-            <span>零云端上传 · 严格 BYOK</span>
-            <span>离线工作台与 PWA · 6-Formula Homebrew Tap · MCP</span>
-          </div>
-        </div>
-
-        <aside class="console-frame" aria-label="Open AI Video Suite 协议工作流预览">
-          <div class="console-head">
-            <span class="console-title"><span class="tally-dot" aria-hidden="true"></span>shot-manifest.json</span>
-            <span class="console-spec">v1.0 · 9:16 · 30 fps</span>
-          </div>
-          <div class="console-lanes">
-            <div class="lane-row">
-              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-hotclip)"></span>01 HotClip</span>
-              <span class="lane-desc">10 路证据链 + 本地 ASR 切片</span>
-              <span class="lane-out">高光切点</span>
-            </div>
-            <div class="lane-row">
-              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-dramake)"></span>02 Dramake</span>
-              <span class="lane-desc">角色圣经、多模型路由与四道质检</span>
-              <span class="lane-out">校验通过</span>
-            </div>
-            <div class="lane-row">
-              <span class="lane-tag"><span class="nav-dot" style="background:var(--stage-clipforge)"></span>03 ClipForge</span>
-              <span class="lane-desc">商品锁真、动效卡与 N×M 变体</span>
-              <span class="lane-out">剪映 / 成片</span>
-            </div>
-          </div>
-          <pre class="console-code"><code>{
-  <span class="tok-k">"schema_version"</span>: <span class="tok-s">"1.0"</span>,
-  <span class="tok-k">"source_tool"</span>: <span class="tok-s">"hotclip"</span>, <span class="tok-c">// | "dramake" | "clipforge"</span>
-  <span class="tok-k">"aspect_ratio"</span>: <span class="tok-s">"9:16"</span>,
-  <span class="tok-k">"tracks"</span>: [<span class="tok-s">"video"</span>, <span class="tok-s">"audio"</span>, <span class="tok-s">"subtitle"</span>, <span class="tok-s">"overlay"</span>],
-  <span class="tok-k">"shots"</span>: [{ <span class="tok-k">"source_in_s"</span>: <span class="tok-n">1428.4</span>, <span class="tok-k">"score"</span>: <span class="tok-n">94</span> }]
 }</code></pre>
-        </aside>
-      </div>
-    </section>
-
-    <section id="directory" class="directory-section" aria-label="15 款工具交互式分类筛选与即时搜索">
-      <div class="wrap">
-        <div class="directory-bar">
-          <div class="filter-pills" role="group" aria-label="按分类筛选工具">
-            <button class="filter-pill is-active" type="button" data-filter-pill="all" aria-pressed="true">
-              <span>全部</span><span class="pill-count">15</span>
-            </button>
-            <button class="filter-pill" type="button" data-filter-pill="studios" aria-pressed="false">
-              <span>旗舰工作台</span><span class="pill-count">2</span>
-            </button>
-            <button class="filter-pill" type="button" data-filter-pill="video" aria-pressed="false">
-              <span>AI 视频</span><span class="pill-count">3</span>
-            </button>
-            <button class="filter-pill" type="button" data-filter-pill="devtools" aria-pressed="false">
-              <span>AI 工程工具</span><span class="pill-count">4</span>
-            </button>
-            <button class="filter-pill" type="button" data-filter-pill="pwa" aria-pressed="false">
-              <span>离线 PWA</span><span class="pill-count">6</span>
-            </button>
-          </div>
-
-          <div class="directory-search-group">
-            <div class="search-wrap">
-              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="7"/>
-                <path d="m20 20-3.5-3.5"/>
-              </svg>
-              <input
-                id="tool-search"
-                class="search-input"
-                type="search"
-                autocomplete="off"
-                spellcheck="false"
-                placeholder="搜索 15 款工具与格式（nodereel、screenforge、workflow、ffmpeg、sqlite、.arw、mcp）…"
-                aria-label="按名称、功能或文件格式搜索全部 15 款工具"
-              >
-              <kbd id="tool-search-kbd" class="search-kbd" aria-hidden="true">/</kbd>
-              <button id="tool-search-clear" class="search-clear" type="button" aria-label="清空搜索" hidden>Esc</button>
-            </div>
-            <span id="tool-match-count" class="match-badge" aria-live="polite" aria-atomic="true">15 / 15 款工具</span>
-          </div>
-        </div>
-
-        <div id="tool-empty-state" class="empty-state" hidden>
-          <p>当前分类下未找到匹配 <strong id="tool-empty-query"></strong> 的工具。可尝试搜索 <code>nodereel</code>、<code>screenforge</code>、<code>workflow</code>、<code>ffmpeg</code>、<code>.arw</code> 或 <code>mcp</code>。</p>
-          <button id="tool-reset-btn" class="btn btn-secondary" type="button">重置筛选</button>
-        </div>
-      </div>
-    </section>
-
-    <section id="studios" class="section" data-tier-section="studios">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="section-index">00 / 旗舰创作工作台 · 重磅上新 v0.1.0</p>
-            <h2>两款重量级本地优先创作系统。</h2>
-          </div>
-          <p class="section-intro">浏览器零上传离线 PWA + 本地 SQLite 与 FFmpeg 渲染工作台双模无缝切换，原生上架 Homebrew Tap、直出 FCPXML v1.10 / <code>shot-manifest.json</code> 并内置 stdio MCP Server。</p>
-        </div>
-
-        <div class="studios-grid">
-          <!-- NodeReel -->
-          <article class="suite-card" data-tool-card data-category="studios" data-keywords="nodereel 节点 工作流 多模态 node workflow os multimodal comfy comfyui weavy flora n8n dag sqlite sql.js cas sha-256 cache 42 nodes ffmpeg ffprobe batch matrix csv fcpxml shot-manifest zip mcp 10-tool brew homebrew cli studio offline pwa 0b privacy audit mit v0.1.0" style="--card-accent:var(--studio-nodereel)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--studio-nodereel)"></span>多模态工作流 OS · 42 节点 · CAS</span>
-              <span class="license-tag">MIT · v0.1.0</span>
-            </div>
-            <h3>NodeReel <span class="repo-slug">xixihhhh/nodereel</span></h3>
-            <p class="card-role">本地优先多模态节点工作流操作系统 — 开源版 Weavy / Flora × ComfyUI × n8n，60fps 无限画布、SQLite + SHA-256 CAS 缓存与本地 FFmpeg。</p>
-            <p class="card-replaces">替代：Weavy / Flora（$60–$400/月）· 零云端上传</p>
-            <ul class="card-points">
-              <li><strong>42 个生产节点 + 5 套预置流水线</strong>：7 类强类型端口 DAG 覆盖 BYOK 多模态 AI、9 个本地 FFmpeg 视频节点、LUFS 音频、分支控制与 <code>shot-manifest.json</code> / <code>FCPXML v1.10</code>。</li>
-              <li><strong>SQLite + SHA-256 内容寻址缓存（<code>0ms · $0.00</code>）</strong>：修改下游字幕或尺寸后重跑，上游昂贵 AI 节点 100% 秒级命中缓存，支持 CSV × 变体批量矩阵扇出。</li>
-              <li>浏览器离线 PWA（<code>0 B</code> 隐私审计）+ <code>nodereel studio</code> 本地 SQLite/SSE 服务，自带缩略导航图、<code>⌘K</code> 命令面板与 <strong>10 工具 stdio MCP</strong>。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">42 生产节点</span>
-              <span class="surface-chip">SQLite + CAS</span>
-              <span class="surface-chip">本地 FFmpeg</span>
-              <span class="surface-chip">10 工具 MCP</span>
-              <span class="surface-chip">Homebrew Tap</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz nodereel studio --port 4180</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz nodereel studio --port 4180" aria-label="复制 NodeReel 本地工作台命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/nodereel/" target="_blank" rel="noopener">打开离线工作台 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/nodereel" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ScreenForge -->
-          <article class="suite-card" data-tool-card data-category="studios" data-keywords="screenforge 录屏 演示 自动缩放 screen studio recorder product demo spring physics auto-zoom zoom nle 5-track timeline silence cut rms webcam pip keystroke hud 4k 60fps mp4 ffmpeg gif webm fcpxml shot-manifest srt vtt sqlite mcp 8-tool brew homebrew cli studio offline pwa 0b privacy audit mit v0.1.0" style="--card-accent:var(--studio-screenforge)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--studio-screenforge)"></span>弹簧自动缩放 NLE · 4K FFmpeg</span>
-              <span class="license-tag">MIT · v0.1.0</span>
-            </div>
-            <h3>ScreenForge <span class="repo-slug">xixihhhh/screenforge</span></h3>
-            <p class="card-role">开源跨平台 Screen Studio — 120Hz 二阶弹簧物理自动缩放 5 轨非编时间轴、一键静音删空与 4K 60fps 本地 FFmpeg 渲染。</p>
-            <p class="card-replaces">替代：Screen Studio（$229/年 · 仅限 macOS）· 跨平台 MIT 开源</p>
-            <ul class="card-points">
-              <li><strong>120Hz 二阶弹簧自动缩放 + 真 5 轨交互时间轴</strong>：拖拽缩放关键帧零露边、定向运动模糊、缩放时自动避让缩小的摄像头画中画与快捷键 HUD（<code>⌘K</code>）。</li>
-              <li><strong>一键 PCM RMS 自动剪静音</strong>：无损折叠冷场停顿并精确统计省时秒数，内置 8 款影棚壁纸，离线直出 WebM、<code>FCPXML v1.10</code>、<code>shot-manifest.json</code> 与 SRT。</li>
-              <li>浏览器离线 PWA（<code>0 B</code> 隐私审计）+ <code>screenforge studio</code> 本地 SQLite 与真实 4K 60fps MP4 / 双遍调色板 GIF 渲染队列（SSE 进度）及 <strong>8 工具 MCP</strong>。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">弹簧自动缩放</span>
-              <span class="surface-chip">5 轨时间轴</span>
-              <span class="surface-chip">4K FFmpeg</span>
-              <span class="surface-chip">8 工具 MCP</span>
-              <span class="surface-chip">Homebrew Tap</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz screenforge studio --port 4190</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz screenforge studio --port 4190" aria-label="复制 ScreenForge 本地工作台命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/screenforge/" target="_blank" rel="noopener">打开离线工作台 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/screenforge" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div class="brew-strip" aria-label="通过 Homebrew Tap 一键安装 NodeReel 与 ScreenForge">
-          <div class="brew-strip-meta">
-            <strong>通过 Homebrew Tap 一键安装两款旗舰创作工作台</strong>
-            <span>macOS / Linux · <code>xixihhhh/homebrew-tap</code> v0.1.0</span>
-          </div>
-          <div class="install-bar">
-            <code class="install-cmd">brew install xixihhhh/tap/nodereel screenforge</code>
-            <button class="copy-btn" type="button" data-copy-btn data-copy="brew install xixihhhh/tap/nodereel screenforge" aria-label="复制 NodeReel 与 ScreenForge Homebrew 安装命令">
-              <span data-copy-label>复制</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="suite" class="section" data-tier-section="video">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="section-index">01 / 三仓矩阵</p>
-            <h2>三款独立工具，一套开放协议。</h2>
-          </div>
-          <p class="section-intro">每个仓库都可在本地独立运行，也可通过统一时间线清单串联为完整生产流水线。</p>
-        </div>
-
-        <div class="suite-grid">
-          <!-- ClipForge -->
-          <article class="suite-card" data-tool-card data-category="video" data-keywords="clipforge ai video 带货 短视频 ecommerce ugc i2v product lock tts lip sync overlay jianying 剪映 capcut draft otio edl srt shot-manifest mp4 mcp skill docker electron nextjs homebrew cask scoop agpl" style="--card-accent:var(--stage-clipforge)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-clipforge)"></span>阶段 03 · 批量产片</span>
-              <span class="license-tag">AGPL-3.0</span>
-            </div>
-            <h3>ClipForge <span class="repo-slug">xixihhhh/clipforge</span></h3>
-            <p class="card-role">开源 AI 带货短视频与 UGC 工厂：本地自部署、无水印、商品原图不变形。</p>
-            <ul class="card-points">
-              <li>商品原图锁定图生视频，换场景打光也不改变商品本体细节。</li>
-              <li>内置 10 款动效贴片、5 款本地 TTS、数字人口型与广告合规自检。</li>
-              <li>一键合成 N×M 变体矩阵，并导出可继续精修的剪映 / CapCut 草稿。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">Next.js</span>
-              <span class="surface-chip">Electron</span>
-              <span class="surface-chip">Docker</span>
-              <span class="surface-chip">40 工具 MCP</span>
-              <span class="surface-chip">Agent Skill</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx skills add xixihhhh/clipforge</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/clipforge" aria-label="复制 ClipForge 安装命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">访问官网 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/clipforge" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- HotClip -->
-          <article class="suite-card" data-tool-card data-category="video" data-keywords="hotclip ai video 切片 直播 播客 opus clip clipper podcast livestream asr sensevoice paraformer danmaku 弹幕 vad 9:16 reframe captions jianying 剪映 capcut fcpxml edl srt review.html shot-manifest mp4 mcp skill electron cli homebrew cask scoop agpl" style="--card-accent:var(--stage-hotclip)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-hotclip)"></span>阶段 01 · 切片找爆点</span>
-              <span class="license-tag">AGPL-3.0</span>
-            </div>
-            <h3>HotClip <span class="repo-slug">xixihhhh/hotclip</span></h3>
-            <p class="card-role">本地优先的开源 Opus Clip 替代方案，专注直播回放、播客与长视频切片。</p>
-            <ul class="card-points">
-              <li>10 路多模态证据链，融合本地 ASR、弹幕热度、响度、镜头与互动信号。</li>
-              <li>支持跨时段多段拼接、VAD 安全切点、舒适横转竖 9:16 与动态逐词字幕。</li>
-              <li>一次产出竖屏成片、离线 review.html、剪映草稿、FCPXML v1.10 与清单文件。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">Electron 桌面端</span>
-              <span class="surface-chip">CLI</span>
-              <span class="surface-chip">12 工具 MCP</span>
-              <span class="surface-chip">Agent Skill</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx skills add xixihhhh/hotclip</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/hotclip" aria-label="复制 HotClip 安装命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">访问官网 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/hotclip" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Dramake -->
-          <article class="suite-card" data-tool-card data-category="video" data-keywords="dramake ai-short-drama-skill ai video 短剧 导演 分镜 short drama director storyboard character bible seedance wan minimax kling routing qa python cli edl jianying 剪映 shot-manifest mcp skill claude codex cursor mit" style="--card-accent:var(--stage-dramake)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--stage-dramake)"></span>阶段 02 · 导演与质检</span>
-              <span class="license-tag">MIT</span>
-            </div>
-            <h3>Dramake <span class="repo-slug">ai-short-drama-skill</span></h3>
-            <p class="card-role">面向 Claude Code、Codex 与 Cursor 的文字转 AI 短剧导演 Skill。</p>
-            <ul class="card-points">
-              <li>涵盖剧本改编、角色/道具/声音连续性圣经，以及双时间尺度分镜规划。</li>
-              <li>模型中立路由（Seedance 2.5 / Wan 3 / MiniMax H3 / 本地模型），带预算闸门。</li>
-              <li>离线 Python 确定性校验、四道防穿帮质检、粗剪预览、EDL 与剪映草稿桥接。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">多端 Agent Skill</span>
-              <span class="surface-chip">Python CLI</span>
-              <span class="surface-chip">dramake-mcp</span>
-              <span class="surface-chip">四道质检</span>
-              <span class="surface-chip">EDL / 剪映</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx skills add xixihhhh/ai-short-drama-skill --skill dramake" aria-label="复制 Dramake 安装命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">访问官网 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/ai-short-drama-skill" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div class="pkg-panel" aria-label="桌面端与 CLI 包管理器一键安装">
-          <div class="pkg-panel-head">
-            <h3>桌面端与 CLI 包管理器一键安装 · Homebrew &amp; Scoop</h3>
-            <p>支持通过 <a href="https://github.com/xixihhhh/homebrew-tap" target="_blank" rel="noopener">xixihhhh/homebrew-tap</a>（macOS / Linux）一键安装全部 6 款 CLI 与本地工作台（NodeReel、ScreenForge + 4 款 AI 工程工具）及 ClipForge / HotClip 桌面端，或通过 <a href="https://github.com/xixihhhh/scoop-bucket" target="_blank" rel="noopener">xixihhhh/scoop-bucket</a>（Windows）直装。</p>
-          </div>
-          <div class="cmd-grid">
-            <div class="cmd-card">
-              <div class="code-bar">
-                <span class="code-bar-meta">macOS / Linux · Homebrew 6 Formulas &amp; 2 Casks</span>
-                <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-brew">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <pre><code id="cmd-pkg-brew">brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge
-brew install --cask xixihhhh/tap/clipforge
-brew install --cask xixihhhh/tap/hotclip</code></pre>
-            </div>
-            <div class="cmd-card">
-              <div class="code-bar">
-                <span class="code-bar-meta">Windows · Scoop Bucket（x64 / arm64）</span>
-                <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-pkg-scoop">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <pre><code id="cmd-pkg-scoop">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
-scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip</code></pre>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="devtools" class="section" data-tier-section="devtools">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="section-index">02 / AI 工程与开发者工具</p>
-            <h2>四款 MIT v0.3.0 工程与 Agent 利器。</h2>
-          </div>
-          <p class="section-intro">零依赖 CLI、单二进制 Go 媒体与 OpenAI 生图网关、双主题 Chromium 验收台与精准帧率桥接器，全线已上架 Homebrew Tap。</p>
-        </div>
-
-        <div class="devtools-grid">
-          <!-- mcptape -->
-          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="mcptape mcp 代理 防火墙 体检 proxy token diet firewall security vcr doctor apply restore html report sarif sse devtools oscilloscope chaos mux claude codex cursor windsurf vscode json-rpc brew homebrew cli mit v0.3.0" style="--card-accent:var(--tool-mcptape)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-mcptape)"></span>MCP 体检 · 防火墙 · VCR</span>
-              <span class="license-tag">MIT · v0.3.0</span>
-            </div>
-            <h3>mcptape <span class="repo-slug">xixihhhh/mcptape</span></h3>
-            <p class="card-role">MCP 配置自动体检修复、Token 瘦身代理、声明式参数防火墙、多服务复用器与实时 SSE 示波器。</p>
-            <ul class="card-points">
-              <li><strong>配置自动体检修复（<code>doctor</code> / <code>apply --write --restore</code>）</strong>：自动扫描 Claude Code / Cursor / Codex / Windsurf 配置并带 <code>.bak</code> 备份一键包裹。</li>
-              <li><strong>离线交互式 HTML 审计报告（<code>audit --html</code>）</strong>：零 CDN 单文件 Token 税与安全态势页，叠加 Schema 瘦身与 SARIF 2.1.0。</li>
-              <li>内置参数正则防火墙、限流、SHA-256 防投毒契约锁、混沌故障注入与离线 CI VCR 回放。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">Homebrew Tap</span>
-              <span class="surface-chip">Config Doctor</span>
-              <span class="surface-chip">HTML / SARIF</span>
-              <span class="surface-chip">实时 SSE UI</span>
-              <span class="surface-chip">零运行时依赖</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape doctor</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape doctor" aria-label="复制 mcptape 快速开始命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/mcptape/" target="_blank" rel="noopener">访问官网 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/mcptape" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- MuxGate -->
-          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="muxgate go 媒体网关 缓存 熔断 binary async media gateway video image audio openai /v1/images/generations baseurl drop-in proxy sha-256 cache vault shot-manifest webhook prometheus metrics sse docker sdk mcp brew homebrew scoop mit v0.3.0" style="--card-accent:var(--tool-muxgate)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-muxgate)"></span>异步媒体网关 · OpenAI 代理</span>
-              <span class="license-tag">MIT · v0.3.0</span>
-            </div>
-            <h3>MuxGate <span class="repo-slug">xixihhhh/muxgate</span></h3>
-            <p class="card-role">单静态 Go 媒体网关 + 即插即用 OpenAI <code>/v1/images/generations</code> 代理，内置 SHA-256 缓存、本地资产库与美元熔断。</p>
-            <ul class="card-points">
-              <li><strong>即插即用 <code>POST /v1/images/generations</code></strong>：改一行 <code>baseURL</code> 无缝接入 OpenAI SDK / LangChain / Vercel AI SDK（<code>url</code>/<code>b64_json</code>、<code>X-MuxGate-Cache: HIT|MISS</code>）。</li>
-              <li>直接吞吐 <code>shot-manifest.json</code> v1.0 批处理，支持 SHA-256 去重缓存、原子落盘 <code>/assets/</code> 保险库与 Prometheus <code>/metrics</code>。</li>
-              <li>支持 HMAC-SHA256 异步 Webhook（3 次重试）、多项目美元配额熔断、OpenAPI 3.1、TS/Py SDK 与 10 工具 MCP。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">Homebrew / Scoop</span>
-              <span class="surface-chip">OpenAI 代理</span>
-              <span class="surface-chip">单二进制 Go</span>
-              <span class="surface-chip">10 工具 MCP</span>
-              <span class="surface-chip">TS / Py SDK</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">brew install xixihhhh/tap/muxgate</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="brew install xixihhhh/tap/muxgate &amp;&amp; muxgate serve --mode dry-run" aria-label="复制 MuxGate Homebrew 安装命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/muxgate/" target="_blank" rel="noopener">访问官网 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/muxgate" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- uiproof -->
-          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="uiproof ui 视觉验收 无障碍 暗黑模式 响应式 visual proof chromium playwright cdp dual theme light dark wcag a11y contrast responsive matrix 375 768 1280 1440 touch target overflow pii shield baseline studio mcp github action brew homebrew cli mit v0.3.0" style="--card-accent:var(--tool-uiproof)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-uiproof)"></span>双主题 · 断点矩阵 · 无障碍</span>
-              <span class="license-tag">MIT · v0.3.0</span>
-            </div>
-            <h3>uiproof <span class="repo-slug">xixihhhh/uiproof</span></h3>
-            <p class="card-role">面向 Coding Agent 的真实 Chromium 明暗双主题与四断点矩阵验收台、WCAG 2.1 AA 探针与隐私脱敏盾。</p>
-            <ul class="card-points">
-              <li><strong>明暗双主题 CDP 验收（<code>--themes light,dark</code>）</strong>：一条命令同步核验浅色与深色模式，自动揪出深色背景低对比度文字。</li>
-              <li><strong>四断点响应式矩阵（<code>uiproof matrix</code>）</strong>：单浏览器会话连测 <code>375/768/1280/1440px</code> 横向溢出与 <code>&lt;44px</code> 触控目标并合成四屏验收大图。</li>
-              <li>本地 SHA-256 黄金基线（<code>--mask</code>）、三模式离线对比台、PII 自动打码、GitHub Action 与 <strong>8 工具 stdio MCP</strong>。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">Homebrew Tap</span>
-              <span class="surface-chip">明暗双主题</span>
-              <span class="surface-chip">四断点矩阵</span>
-              <span class="surface-chip">8 工具 MCP</span>
-              <span class="surface-chip">零外传隐私</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof matrix http://localhost:3000</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof matrix http://localhost:3000" aria-label="复制 uiproof 快速开始命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/uiproof/" target="_blank" rel="noopener">访问官网 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/uiproof" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- CutBridge -->
-          <article class="suite-card" data-tool-card data-category="devtools" data-keywords="cutbridge 剪辑 工程 桥接 帧率 涟漪 nle timeline converter diff linter conform fps 24 25 29.97 30 50 60 ripple edit capcut jianying 剪映 davinci 达芬奇 resolve fcpxml premiere xmeml otio edl srt vtt ass csv shot-manifest cinema ui mcp skill brew homebrew cli mit v0.3.0" style="--card-accent:var(--tool-cutbridge)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--tool-cutbridge)"></span>帧率转换 · 涟漪剪辑 · Diff</span>
-              <span class="license-tag">MIT · v0.3.0</span>
-            </div>
-            <h3>CutBridge <span class="repo-slug">xixihhhh/cutbridge</span></h3>
-            <p class="card-role">视频时间轴的 Pandoc + <code>git diff</code> + 有理数帧率重定时与多轨涟漪引擎，无损互通剪映、达芬奇、Premiere 与 OTIO。</p>
-            <ul class="card-points">
-              <li><strong>精准帧率重定时（<code>cutbridge conform</code>）</strong>：按有理分数精确重算 <code>24/25/29.97/30/50/60fps</code> 片段、关键帧、转场与字幕，音画 <code>0.00ms</code> 零漂移。</li>
-              <li><strong>多轨涟漪剪辑（<code>cutbridge ripple</code>）</strong>：按帧精确插空或涟漪删除，同步联动视频、音频、标记与字幕轨道。</li>
-              <li>无损互通 FCPXML v1.10/xmeml/OTIO/EDL、8 条交付前质检、电影调色室 UI 与 <strong>11 工具 stdio MCP</strong>。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">Homebrew Tap</span>
-              <span class="surface-chip">精准帧率转换</span>
-              <span class="surface-chip">多轨涟漪剪辑</span>
-              <span class="surface-chip">11 工具 MCP</span>
-              <span class="surface-chip">零原生依赖</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.3.0/cutbridge-0.3.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.3.0/cutbridge-0.3.0.tgz cutbridge convert ./draft --to fcpxml -o ./resolve.fcpxml" aria-label="复制 CutBridge 快速开始命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/cutbridge/" target="_blank" rel="noopener">访问官网 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/cutbridge" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div class="brew-strip" aria-label="通过 Homebrew Tap 一键安装全部 6 款 CLI 与工作台">
-          <div class="brew-strip-meta">
-            <strong>通过 Homebrew Tap 一键安装全部 6 款 CLI 与创作工作台</strong>
-            <span>macOS / Linux · <code>xixihhhh/homebrew-tap</code>（NodeReel · ScreenForge · 4 款工程工具）</span>
-          </div>
-          <div class="install-bar">
-            <code class="install-cmd">brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge</code>
-            <button class="copy-btn" type="button" data-copy-btn data-copy="brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge" aria-label="复制全部 6 款 Homebrew 一键安装命令">
-              <span data-copy-label>复制</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="everyday" class="section" data-tier-section="pwa">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="section-index">03 / 零上传日常效率应用</p>
-            <h2>六款零上传离线 PWA。</h2>
-          </div>
-          <p class="section-intro">打开网页即用或安装为离线 PWA，全线内置可点击的<strong>实时零上传隐私审计弹窗</strong>（<code>0 B</code> 上传）、自动中英识别与 <code>390px</code> 移动端单手交互。</p>
-        </div>
-
-        <div class="apps-grid">
-          <!-- CleanScan -->
-          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="cleanscan 净扫台 试卷 扫描 错题 留白 打包 scanner exam handwriting eraser pdf .pdf .heic .heif .png .jpg .zip batch zip comparison card re-practice worksheet a4 b5 16k blank answer space header bar auto-quad red seal 红章 retouch brush camscanner 扫描全能王 试卷宝 offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-cleanscan)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-cleanscan)"></span>试卷扫描 · 重练卷 · ZIP</span>
-              <span class="license-tag">MIT · v0.4.0</span>
-            </div>
-            <h3>CleanScan 净扫台 <span class="repo-slug">xixihhhh/cleanscan</span></h3>
-            <p class="card-role">离线 PWA 多页 PDF / 试卷去手写还原、错题重练卷留白排版、批量 ZIP 导出与红章精准保护。</p>
-            <p class="card-replaces">替代：扫描全能王 / 夸克扫描王 / 试卷宝</p>
-            <ul class="card-points">
-              <li><strong>纯本地批量 ZIP 打包（<code>--zip</code>）</strong>：零依赖打包全部净化页（<code>PNG</code>/<code>JPG</code>），可选附带前后对比长图直发打印店或 WPS。</li>
-              <li><strong>错题重练卷模式</strong>：支持 <code>A4 / B5 / 16K</code> 纸型、每题下方 <code>0% / 30% / 50%</code> 横线/空白答题区与姓名日期得分试卷抬眉。</li>
-              <li>本地 2× 多页 <code>.pdf</code> + iPhone <code>.HEIC</code> 直读、红章保护、自动寻角、修补画笔与实时 <code>0 B</code> 隐私审计。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">批量 ZIP</span>
-              <span class="surface-chip">A4/B5/16K 留白卷</span>
-              <span class="surface-chip">PDF + HEIC</span>
-              <span class="surface-chip">0 B 隐私审计</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan" aria-label="复制 CleanScan CLI 命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">打开离线应用 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/cleanscan" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- SubHunter -->
-          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="subhunter 刺客猎手 账单 续费 汇率 预测 规则 finance subscription assassin price hike wechat 微信 .zip .xlsx alipay 支付宝 .csv bank gb18030 custom rules merge alias ignore pin json multi-currency cny usd eur hkd jpy gbp fx forecast 30 day audit csv markdown .ics rocket money offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-subhunter)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-subhunter)"></span>账单规则 · 多币种预测</span>
-              <span class="license-tag">MIT · v0.4.0</span>
-            </div>
-            <h3>SubHunter 刺客猎手 <span class="repo-slug">xixihhhh/subhunter</span></h3>
-            <p class="card-role">离线 PWA 账单刺客侦探：自定义本地规则引擎、多币种未来 30 天扣款预测与加密微信 <code>.zip</code>/<code>.xlsx</code> 直解。</p>
-            <p class="card-replaces">替代：Rocket Money · 无需银行密码</p>
-            <ul class="card-points">
-              <li><strong>自定义本地规则引擎</strong>：商户合并改名、忽略误报、手动锁定月/季/年周期，支持一键导出/导入 <code>subhunter-rules.json</code>。</li>
-              <li><strong>多币种折算 + 未来 30 天预警</strong>：汇总 <code>CNY/USD/EUR/HKD/JPY/GBP</code>（可改离线汇率），一键导出 <strong>Excel CSV 与 Markdown 审计报告</strong>。</li>
-              <li>内存直解 6 位密码微信 <code>.zip</code> + <code>.xlsx</code>、支付宝 GB18030 与银行 CSV，内置实时 <code>0 B</code> 隐私审计。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">自定义规则</span>
-              <span class="surface-chip">多币种 + 30天预测</span>
-              <span class="surface-chip">CSV / MD 导出</span>
-              <span class="surface-chip">加密微信 .zip</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz subhunter scan ./bills/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz subhunter scan ./bills/" aria-label="复制 SubHunter CLI 命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">打开离线应用 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/subhunter" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- FapiaoDesk -->
-          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="fapiaodesk 报销台 发票 财务 交单 风控 规则 reimbursement finance chinese e-invoice 数电票 .pdf .xml .ofd .zip .xlsx cjk pdfjs encrypted pdf screenshot qr jsqr finance bundle zip policy engine rules cross-year stale cap tax-id knapsack dp a4 imposition wps 发票助手 offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-fapiaodesk)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-fapiaodesk)"></span>财务交单包 · 风控规则</span>
-              <span class="license-tag">MIT · v0.4.0</span>
-            </div>
-            <h3>FapiaoDesk 报销台 <span class="repo-slug">xixihhhh/fapiaodesk</span></h3>
-            <p class="card-role">离线 PWA 数电票报销台：一键打包财务交单 <code>.zip</code>、企业报销风控规则引擎与中文 PDF/截图扫码/OFD 解析。</p>
-            <p class="card-replaces">替代：WPS 发票助手 · 企业税号不外传</p>
-            <ul class="card-points">
-              <li><strong>一键财务交单压缩包（快捷键 <code>B</code> / <code>pack --zip</code>）</strong>：自动打包三表 <code>.xlsx</code> + 无损 A4 拼版 PDF + 按「日期_类别_金额_销方」重命名的全部原件。</li>
-              <li><strong>企业报销风控规则引擎</strong>：内置标准互联网 / 严格财务 / 自定义模板，自动拦截跨年票、超期票、餐旅限额与缺失税号。</li>
-              <li>离线中文 <code>pdfjs</code> + 加密 PDF 本地解 + 截图扫二维码（<code>jsqr</code>）+ XML/OFD，<code>&lt;2ms</code> 动态规划凑额与 <code>0 B</code> 审计。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">一键财务 ZIP</span>
-              <span class="surface-chip">风控规则引擎</span>
-              <span class="surface-chip">中文 PDF + 扫码</span>
-              <span class="surface-chip">0 B 隐私审计</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk pack --zip ./invoices/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk pack --zip ./invoices/" aria-label="复制 FapiaoDesk CLI 命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">打开离线应用 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/fapiaodesk" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- CullDesk -->
-          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="culldesk 挑片台 摄影 相机 原片 打包 photography photo culler burst stacker zero-wasm raw camera .arw .cr2 .nef .raf .dng .heic .heif .webp .jpg .xmp .zip picked batch zip exif dhash sharpness eye loupe 200% blinkies lightroom aftershoot narrative select offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-culldesk)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-culldesk)"></span>相机 RAW · HEIC · 打包 ZIP</span>
-              <span class="license-tag">MIT · v0.4.0</span>
-            </div>
-            <h3>CullDesk 挑片台 <span class="repo-slug">xixihhhh/culldesk</span></h3>
-            <p class="card-role">离线 PWA 连拍叠牌挑片：零 WASM 相机 <code>.ARW/.CR2/.NEF/.RAF/.DNG</code> 极速预览、iPhone <code>.HEIC</code> 与入选照片 ZIP 打包。</p>
-            <p class="card-replaces">替代：AfterShoot（$120/年）与 Narrative Select（$180/年）</p>
-            <ul class="card-points">
-              <li><strong>零 WASM 相机 RAW 预览引擎（<code>&lt;10ms</code>）</strong>：纯 TS 直抽 <code>.ARW</code>/<code>.CR2</code>/<code>.NEF</code>/<code>.RAF</code>/<code>.DNG</code> 高清内嵌预览图与完整 EXIF，清晰展示 <code>RAW</code> 角标。</li>
-              <li><strong>一键打包入选照片 <code>.zip</code></strong>：可选导出原片/RAW 或瘦身 WebP/JPEG，并自动打包 Lightroom <code>.xmp</code> 与 <code>cull-manifest.json</code>。</li>
-              <li>本地 iPhone <code>.HEIC</code> 解码、64 位 dHash 自动叠牌、200% 同步放大镜、Blinkies 过曝警示（<code>H</code>）与 <code>0 B</code> 审计。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">零 WASM RAW</span>
-              <span class="surface-chip">入选打包 ZIP</span>
-              <span class="surface-chip">iPhone .HEIC</span>
-              <span class="surface-chip">0 B 隐私审计</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz culldesk scan ./trip-photos/</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz culldesk scan ./trip-photos/" aria-label="复制 CullDesk CLI 命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">打开离线应用 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/culldesk" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- LoopDeck -->
-          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="loopdeck 扒练台 学舞 扒谱 测速 节拍 倒计时 dance mirror music stem mixer auto bpm detector 60 190 tempo octave metronome count-in 4 3 2 1 overlay webcam mirror 4-fader touch .wav .mp3 .mp4 .mov demucs pitch-lock a-b loop moises offline pwa 0b privacy audit cli mit v0.4.0" style="--card-accent:var(--app-loopdeck)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-loopdeck)"></span>自动测速 · 4·3·2·1 · 镜面</span>
-              <span class="license-tag">MIT · v0.4.0</span>
-            </div>
-            <h3>LoopDeck 扒练台 <span class="repo-slug">xixihhhh/loopdeck</span></h3>
-            <p class="card-role">离线 PWA 60fps 舞蹈镜面、纯本地自动 BPM 测速、全舞台 <code>4·3·2·1</code> 倒计时浮层与触控四轨分轨推子。</p>
-            <p class="card-replaces">替代：Moises.ai（$48–$300/年）与收费镜面学舞 App</p>
-            <ul class="card-points">
-              <li><strong>纯本地自动 BPM 测速器</strong>：能量瞬态自相关算法覆盖 <code>60..190 BPM</code>，自带置信度与 <code>½×</code>/<code>2×</code> 倍速校准，一键同步节拍器。</li>
-              <li><strong>全舞台 <code>4 · 3 · 2 · 1</code> 预备拍浮层</strong>：3 米外练舞一眼看清的超大视觉倒数 + 双波纹节拍环，与音频时钟精准同步。</li>
-              <li>60fps 舞蹈镜面（<code>M</code>）、摄像头镜像对照（<code>W</code>）、触控四轨推子、变速不变调 WAV 导出与 <code>0 B</code> 隐私审计。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">自动 BPM 测速</span>
-              <span class="surface-chip">全舞台 4·3·2·1</span>
-              <span class="surface-chip">摄像头镜像</span>
-              <span class="surface-chip">0 B 隐私审计</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz loopdeck</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz loopdeck" aria-label="复制 LoopDeck CLI 命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">打开离线应用 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/loopdeck" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- ThumbLab -->
-          <article class="suite-card" data-tool-card data-category="pwa" data-keywords="thumblab 封测实验室 封面 对决 色盲 灰度 thumbnail cover ctr feed simulator a/b arena battle verdict card vision inspector grayscale luminance colorblind deuteranopia protanopia tritanopia .heic .png .jpg .mp4 .webm youtube bilibili xiaohongshu 小红书 douyin 抖音 tiktok reels wechat 公众号 squint wcag dark mode auto-fix pikzels 1of10 thumbsup mcp offline pwa 0b privacy audit cli mit v0.3.0" style="--card-accent:var(--app-thumblab)">
-            <div class="card-meta">
-              <span class="stage-pill"><span class="nav-dot" style="background:var(--app-thumblab)"></span>A/B 对决 · 视觉模拟 · CTR</span>
-              <span class="license-tag">MIT · v0.3.0</span>
-            </div>
-            <h3>ThumbLab 封测实验室 <span class="repo-slug">xixihhhh/thumblab</span></h3>
-            <p class="card-role">离线 PWA 6 平台封面信息流模拟器、A/B/C 封面竞技场、灰度明度/色盲视觉透视与 CTR 审计台。</p>
-            <p class="card-replaces">替代：Pikzels（$14–$40/月）、1of10（$19–$89/月）与 ThumbsUp</p>
-            <ul class="card-points">
-              <li><strong>A/B/C 封面竞技场（<code>thumblab compare</code>）</strong>：拖入或粘贴 2–3 张候选封面跨 1/6 平台实时 PK，输出分差、WINNER 胜出徽章与 <code>1200×675</code> 对决战报图。</li>
-              <li><strong>专业视觉检验器</strong>：在信息流与眯眼实验室实时切换 <strong>Rec.709 灰度明度</strong>与<strong>红/绿/蓝色盲模拟</strong>，检查层级与辨识度。</li>
-              <li>6 平台真机遮挡与 120px 眯眼审计、一键优化、本地 <code>.HEIC</code>、<code>0 B</code> 隐私审计与 <strong>3 工具 stdio MCP</strong>。</li>
-            </ul>
-            <div class="card-surfaces">
-              <span class="surface-chip">A/B/C 对决场</span>
-              <span class="surface-chip">灰度/色盲透视</span>
-              <span class="surface-chip">6 平台信息流</span>
-              <span class="surface-chip">3 工具 MCP</span>
-            </div>
-            <div class="card-footer">
-              <div class="install-bar">
-                <code class="install-cmd">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.3.0/thumblab-0.3.0.tgz thumblab compare a.png b.png</code>
-                <button class="copy-btn" type="button" data-copy-btn data-copy="npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.3.0/thumblab-0.3.0.tgz thumblab compare a.png b.png" aria-label="复制 ThumbLab CLI 命令">
-                  <span data-copy-label>复制</span>
-                </button>
-              </div>
-              <div class="card-links">
-                <a class="btn btn-primary" href="https://xixihhhh.github.io/thumblab/" target="_blank" rel="noopener">打开离线应用 ↗</a>
-                <a class="btn btn-secondary" href="https://github.com/xixihhhh/thumblab" target="_blank" rel="noopener">GitHub ↗</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="pipeline" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="section-index">04 / 开放接力协议</p>
-            <h2>HotClip → Dramake → ClipForge</h2>
-          </div>
-          <p class="section-intro">三个仓库共享 <code>shot-manifest.json</code> v1.0 标准清单。点击下方任意阶段即可切换查看对应交接结构。</p>
-        </div>
-
-        <div class="pipeline-flow" role="group" aria-label="三仓接力阶段">
-          <button class="pipe-node is-active" type="button" data-pipe-stage="hotclip" aria-pressed="true" style="--node-color:var(--stage-hotclip)">
-            <div class="pipe-node-top">
-              <span>阶段 01 · 切片找爆点</span>
-              <span>hotclip</span>
-            </div>
-            <h3>素材切片提取</h3>
-            <p>导入直播回放、播客或长视频，基于本地 ASR 与 10 路多模态证据定位高光爆点，并输出带词级时间戳的切片清单。</p>
-            <div class="pipe-io">输出 → 切点、词级字幕、爆款评分</div>
-          </button>
-
-          <div class="pipe-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 12h14M13 6l6 6-6 6"/>
-            </svg>
-          </div>
-
-          <button class="pipe-node" type="button" data-pipe-stage="dramake" aria-pressed="false" style="--node-color:var(--stage-dramake)">
-            <div class="pipe-node-top">
-              <span>阶段 02 · 编排与质检</span>
-              <span>dramake</span>
-            </div>
-            <h3>短剧导演编排</h3>
-            <p>将爆点或故事扩写为角色、道具与音色圣经，编排分镜并路由至最适配的视频模型，通过离线 Python 校验与四道防穿帮质检。</p>
-            <div class="pipe-io">输出 → 验收镜头、粗剪预览、EDL</div>
-          </button>
-
-          <div class="pipe-arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 12h14M13 6l6 6-6 6"/>
-            </svg>
-          </div>
-
-          <button class="pipe-node" type="button" data-pipe-stage="clipforge" aria-pressed="false" style="--node-color:var(--stage-clipforge)">
-            <div class="pipe-node-top">
-              <span>阶段 03 · 批量变体成片</span>
-              <span>clipforge</span>
-            </div>
-            <h3>变体生产与导出</h3>
-            <p>导入清单或商品原图，叠加 10 款动效贴片与本地 TTS / 数字人口型，批量编译 N×M 变体并导出成片与剪映、FCPXML 工程。</p>
-            <div class="pipe-io">输出 → N×M 成片、剪映草稿、FCPXML</div>
-          </button>
-        </div>
-
-        <div class="manifest-panel">
-          <div class="manifest-spec">
-            <h3>shot-manifest.json v1.0 交换规范</h3>
-            <p>用一份结构清晰的 JSON 清单保存源素材时间码、成片时间轴、音画轨道、钩子与词级字幕，不绑定任何云端平台。</p>
-            <ul class="field-list">
-              <li><code>schema_version</code><span>固定为 <code>"1.0"</code>，保证跨仓前后兼容。</span></li>
-              <li><code>source_tool</code><span>标记来源工具：<code>"hotclip"</code>、<code>"dramake"</code> 或 <code>"clipforge"</code>。</span></li>
-              <li><code>tracks[]</code><span>声明视频、音频、配音、BGM、字幕与动效贴片轨道。</span></li>
-              <li><code>shots[]</code><span>包含源出入点、时间轴位置、变速、转场、提示词、钩子与字幕。</span></li>
-            </ul>
-            <div class="exports-row" aria-label="支持导出的开放格式">
-              <span class="surface-chip">MP4 9:16 / 3:4</span>
-              <span class="surface-chip">剪映 / CapCut 草稿</span>
-              <span class="surface-chip">FCPXML v1.10</span>
-              <span class="surface-chip">CMX 3600 EDL</span>
-              <span class="surface-chip">review.html</span>
-              <span class="surface-chip">UTF-8 SRT</span>
-            </div>
-          </div>
-
-          <div class="manifest-code-wrap">
-            <div class="code-bar">
-              <span id="manifest-preview-label" class="code-bar-meta">shot-manifest.json  ·  source_tool: hotclip</span>
-              <button id="manifest-copy-btn" class="copy-btn" type="button" data-copy-btn data-copy-target="manifest-preview-code" aria-label="复制 shot-manifest.json 示例">
-                <span data-copy-label>复制 JSON</span>
-              </button>
-            </div>
-            <pre class="manifest-code"><code id="manifest-preview-code">{
-  "schema_version": "1.0",
-  "source_tool": "hotclip",
-  "fps": 30,
-  "aspect_ratio": "9:16",
-  "tracks": [
-    { "id": "v1", "kind": "video" },
-    { "id": "a1", "kind": "audio" },
-    { "id": "s1", "kind": "subtitle" }
-  ],
-  "shots": [
-    {
-      "id": "hc_01",
-      "source_uri": "file:///vods/livestream-replay.mp4",
-      "source_in_s": 1428.4,
-      "source_out_s": 1456.8,
-      "timeline_in_s": 0,
-      "timeline_out_s": 28.4,
-      "score": 94,
-      "hook": "Setup + payoff stitched from 10-signal danmaku peak"
-    }
-  ]
-}</code></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="agents" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="section-index">05 / 面向 Coding Agents</p>
-            <h2>原生支持 Claude Code、Codex 与 Cursor。</h2>
-          </div>
-          <p class="section-intro">三个仓库均内置标准 <code>SKILL.md</code>、官方插件清单与免克隆本地 MCP Server。</p>
-        </div>
-
-        <div class="agent-shell">
-          <div class="agent-tabs" role="tablist" aria-label="选择 Coding Agent 安装方式">
-            <button id="tab-claude" class="agent-tab" role="tab" type="button" aria-selected="true" aria-controls="panel-claude" tabindex="0">Claude Code</button>
-            <button id="tab-codex" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-codex" tabindex="-1">OpenAI Codex</button>
-            <button id="tab-cursor" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-cursor" tabindex="-1">Cursor</button>
-            <button id="tab-skills" class="agent-tab" role="tab" type="button" aria-selected="false" aria-controls="panel-skills" tabindex="-1">skills.sh</button>
-          </div>
-
-          <!-- Claude Code -->
-          <div id="panel-claude" class="agent-panel" role="tabpanel" aria-labelledby="tab-claude">
-            <div class="agent-panel-head">
-              <h3>Claude Code 原生插件市场与 MCP</h3>
-              <p>通过仓库自带的 <code>.claude-plugin/marketplace.json</code> 一键订阅，或命令行注册本地 MCP。</p>
-            </div>
-            <div class="cmd-grid">
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">插件市场订阅（Claude Code）</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-plugin">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-claude-plugin">/plugin marketplace add xixihhhh/clipforge
-/plugin marketplace add xixihhhh/hotclip
-/plugin marketplace add xixihhhh/ai-short-drama-skill</code></pre>
-              </div>
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">本地 MCP 注册（NodeReel · ScreenForge · 视频三仓）</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-claude-mcp">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-claude-mcp">claude mcp add nodereel -- npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz nodereel mcp
-claude mcp add screenforge -- npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz screenforge mcp
-claude mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.2/clipforge-mcp-0.3.2.tgz clipforge-mcp
-claude mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.39.0/hotclip-mcp-0.39.0.tgz
-claude mcp add dramake -- python3 mcp/dramake_mcp.py</code></pre>
-              </div>
-            </div>
-          </div>
-
-          <!-- OpenAI Codex -->
-          <div id="panel-codex" class="agent-panel" role="tabpanel" aria-labelledby="tab-codex" hidden>
-            <div class="agent-panel-head">
-              <h3>OpenAI Codex Skill 与 MCP</h3>
-              <p>完整兼容 <code>skills/*/SKILL.md</code> 与通用 <code>.agents/plugins/marketplace.json</code> 清单。</p>
-            </div>
-            <div class="cmd-grid">
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">安装三仓 Skill</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-skills">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-codex-skills">npx skills add xixihhhh/nodereel
-npx skills add xixihhhh/screenforge
-npx skills add xixihhhh/clipforge
-npx skills add xixihhhh/hotclip
-npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
-              </div>
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">在 Codex CLI 注册本地 MCP</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-codex-mcp">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-codex-mcp">codex mcp add nodereel -- npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz nodereel mcp
-codex mcp add screenforge -- npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz screenforge mcp
-codex mcp add clipforge -- npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.2/clipforge-mcp-0.3.2.tgz clipforge-mcp
-codex mcp add hotclip -- npx -y https://github.com/xixihhhh/hotclip/releases/download/v0.39.0/hotclip-mcp-0.39.0.tgz
-codex mcp add dramake -- python3 mcp/dramake_mcp.py</code></pre>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cursor -->
-          <div id="panel-cursor" class="agent-panel" role="tabpanel" aria-labelledby="tab-cursor" hidden>
-            <div class="agent-panel-head">
-              <h3>Cursor Skill 与项目 <code>.mcp.json</code></h3>
-              <p>安装三仓 Skill 并在工作区根目录接入全部三套本地 stdio MCP Server（含 <code>dramake-mcp</code>）。</p>
-            </div>
-            <div class="cmd-grid">
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">安装 Agent Skills</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-cursor-skills">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-cursor-skills">npx skills add xixihhhh/nodereel
-npx skills add xixihhhh/screenforge
-npx skills add xixihhhh/clipforge
-npx skills add xixihhhh/hotclip
-npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
-              </div>
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">.mcp.json 配置</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-cursor-mcp">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-cursor-mcp">{
-  "mcpServers": {
-    "nodereel": {
-      "command": "npx",
-      "args": ["-y", "--package", "https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz", "nodereel", "mcp"]
-    },
-    "screenforge": {
-      "command": "npx",
-      "args": ["-y", "--package", "https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz", "screenforge", "mcp"]
-    },
-    "clipforge": {
-      "command": "npx",
-      "args": ["-y", "--package", "https://github.com/xixihhhh/clipforge/releases/download/v0.13.2/clipforge-mcp-0.3.2.tgz", "clipforge-mcp"]
-    },
-    "hotclip": {
-      "command": "npx",
-      "args": ["-y", "https://github.com/xixihhhh/hotclip/releases/download/v0.39.0/hotclip-mcp-0.39.0.tgz"]
-    },
-    "dramake": {
-      "command": "python3",
-      "args": ["mcp/dramake_mcp.py"]
-    }
-  }
-}</code></pre>
-              </div>
-            </div>
-          </div>
-
-          <!-- skills.sh -->
-          <div id="panel-skills" class="agent-panel" role="tabpanel" aria-labelledby="tab-skills" hidden>
-            <div class="agent-panel-head">
-              <h3>通过 <code>skills.sh</code> 一键安装</h3>
-              <p>支持整套安装三仓核心 Skill，或按需拆分安装 Dramake 独立子模块。</p>
-            </div>
-            <div class="cmd-grid">
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">三仓核心 Skill</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-skills-core">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-skills-core">npx skills add xixihhhh/nodereel
-npx skills add xixihhhh/screenforge
-npx skills add xixihhhh/clipforge
-npx skills add xixihhhh/hotclip
-npx skills add xixihhhh/ai-short-drama-skill --skill dramake
-# 英文入口：
-npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code></pre>
-              </div>
-              <div class="cmd-card">
-                <div class="code-bar">
-                  <span class="code-bar-meta">Dramake 模块化子 Skill</span>
-                  <button class="copy-btn" type="button" data-copy-btn data-copy-target="cmd-skills-mod">
-                    <span data-copy-label>复制</span>
-                  </button>
-                </div>
-                <pre><code id="cmd-skills-mod">npx skills add xixihhhh/ai-short-drama-skill --skill dramake-character-bible
-npx skills add xixihhhh/ai-short-drama-skill --skill dramake-storyboard
-npx skills add xixihhhh/ai-short-drama-skill --skill dramake-anti-slop-review
-npx skills add xixihhhh/ai-short-drama-skill --skill dramake-delivery-qa</code></pre>
-              </div>
-            </div>
-          </div>
-
-          <div class="locale-strip" aria-label="三仓多语种文档支持">
-            <span><strong>三仓五语种文档同步覆盖</strong> — README 与接入文档均已覆盖中、英、日、韩、西五语种（<code>dramake-mcp</code> 支持通过 <code>python3 mcp/dramake_mcp.py</code> 本地离线启动）。</span>
-            <div class="locale-pills">
-              <span class="surface-chip">简体中文</span>
-              <span class="surface-chip">English</span>
-              <span class="surface-chip">日本語</span>
-              <span class="surface-chip">한국어</span>
-              <span class="surface-chip">Español</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="principles" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="section-index">06 / 共享设计原则</p>
-            <h2>三个仓库共同遵守的工程底线。</h2>
-          </div>
-        </div>
-
-        <div class="principles-grid">
-          <div class="principle">
-            <p class="principle-num">01</p>
-            <h3>100% 本地优先</h3>
-            <p>原始视频、转写文本、成片与草稿全部留在你的本机磁盘，未发布素材与商品图无需强制上传云端。</p>
-          </div>
-          <div class="principle">
-            <p class="principle-num">02</p>
-            <h3>零水印无套路</h3>
-            <p>不加水印、不设月底清零的积分制、不卡视频时长上限，也无需注册账号才能导出成片。</p>
-          </div>
-          <div class="principle">
-            <p class="principle-num">03</p>
-            <h3>严格 BYOK</h3>
-            <p>使用你自己的模型 API Key 且费用可控；亦可完全对接 Ollama、本地 ASR/TTS、ComfyUI / WanGP 与 FFmpeg 离线运行。</p>
-          </div>
-          <div class="principle">
-            <p class="principle-num">04</p>
-            <h3>开放标准格式</h3>
-            <p>全链路支持 <code>shot-manifest.json</code> v1.0、可编辑剪映草稿、FCPXML v1.10、CMX 3600 EDL 与 UTF-8 SRT。</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="#top">
-            <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <rect width="32" height="32" rx="7" fill="currentColor" opacity="0.1"/>
-              <path d="M7 11V7H11M21 7H25V11M7 21V25H11M21 25H25V21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
-              <circle cx="12" cy="16" r="2.6" fill="var(--accent)"/>
-              <rect x="17" y="13.5" width="5.5" height="5" rx="1" fill="currentColor"/>
-            </svg>
-            <span>Open AI Video Suite</span>
-          </a>
-          <p>由 <a href="https://github.com/xixihhhh" target="_blank" rel="noopener"><strong>xixihhhh</strong></a> 维护。ClipForge 与 HotClip 采用 AGPL-3.0 协议，NodeReel、ScreenForge、Dramake、4 款工程工具及 6 款离线日常应用均采用 MIT 协议。</p>
-        </div>
-
-        <div class="footer-col">
-          <h4>旗舰工作台、视频与工程工具</h4>
-          <ul>
-            <li><a href="https://xixihhhh.github.io/nodereel/" target="_blank" rel="noopener">NodeReel</a> · <a href="https://xixihhhh.github.io/screenforge/" target="_blank" rel="noopener">ScreenForge</a></li>
-            <li><a href="https://xixihhhh.github.io/clipforge/" target="_blank" rel="noopener">ClipForge</a> · <a href="https://xixihhhh.github.io/hotclip/" target="_blank" rel="noopener">HotClip</a> · <a href="https://xixihhhh.github.io/ai-short-drama-skill/" target="_blank" rel="noopener">Dramake</a></li>
-            <li><a href="https://xixihhhh.github.io/mcptape/" target="_blank" rel="noopener">mcptape</a> · <a href="https://xixihhhh.github.io/muxgate/" target="_blank" rel="noopener">MuxGate</a> · <a href="https://xixihhhh.github.io/uiproof/" target="_blank" rel="noopener">uiproof</a> · <a href="https://xixihhhh.github.io/cutbridge/" target="_blank" rel="noopener">CutBridge</a></li>
-            <li><a href="./index.html" hreflang="en">English Hub</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>离线日常应用</h4>
-          <ul>
-            <li><a href="https://xixihhhh.github.io/cleanscan/" target="_blank" rel="noopener">CleanScan 净扫台</a> · <a href="https://xixihhhh.github.io/subhunter/" target="_blank" rel="noopener">SubHunter 刺客猎手</a></li>
-            <li><a href="https://xixihhhh.github.io/fapiaodesk/" target="_blank" rel="noopener">FapiaoDesk 报销台</a> · <a href="https://xixihhhh.github.io/culldesk/" target="_blank" rel="noopener">CullDesk 挑片台</a></li>
-            <li><a href="https://xixihhhh.github.io/loopdeck/" target="_blank" rel="noopener">LoopDeck 扒练台</a> · <a href="https://xixihhhh.github.io/thumblab/" target="_blank" rel="noopener">ThumbLab 封测实验室</a></li>
-            <li><a href="#everyday">全部 6 款离线 PWA ↑</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>GitHub 与 AI 索引</h4>
-          <ul>
-            <li><a href="https://github.com/xixihhhh" target="_blank" rel="noopener">GitHub 主页 (@xixihhhh)</a></li>
-            <li><a href="https://github.com/xixihhhh/clipforge/discussions" target="_blank" rel="noopener">ClipForge 讨论区</a></li>
-            <li><a href="https://github.com/xixihhhh/hotclip/discussions" target="_blank" rel="noopener">HotClip 讨论区</a></li>
-            <li><a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>Open AI Video Suite &amp; Local-First Studio by xixihhhh · AGPL-3.0 &amp; MIT</span>
-        <span>15 个开源仓库 · shot-manifest.json v1.0</span>
-      </div>
-    </div>
-  </footer>
-
-  <div id="copy-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-  <script src="./assets/app.js" defer></script>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="cmd-cursor">复制</button></div></div>
+<div role="tabpanel" id="panel-skills" aria-labelledby="tab-skills" hidden><div class="codebox"><pre><code id="cmd-skills">npx skills add xixihhhh/ai-short-drama-skill --skill dramake</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="cmd-skills">复制</button></div></div>
+  </section></main>
+<footer class="wrap footer">
+  <a class="brand" href="/zh.html">xixihhhh <span>Studio</span></a>
+  <nav><a href="/zh.html#directory">全部工具</a><a href="https://github.com/xixihhhh/homebrew-tap">Homebrew</a><a href="https://github.com/xixihhhh/scoop-bucket">Scoop</a><a href="/llms.txt">llms.txt</a><a href="/sitemap.xml">Sitemap</a><a href="https://github.com/xixihhhh">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>
+</footer>
+<div class="sr-only" id="copy-live-region" aria-live="polite" aria-atomic="true"></div>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>
