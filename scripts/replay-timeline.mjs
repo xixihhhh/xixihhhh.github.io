@@ -1,5 +1,5 @@
 // Run from a checkout of this hub alongside hotclip, cutbridge and clipforge.
-// Node 24, no install step, network requests, media writes or model calls.
+// Node 24 or 26, no install step, network requests, media writes or model calls.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { registerHooks, stripTypeScriptTypes } from 'node:module';
@@ -38,6 +38,11 @@ function readPinned(url) {
 }
 registerHooks({
   resolve(specifier, context, next) {
+    // The CI checkout has Git objects only. Resolve entry points without
+    // asking Node to stat a working-tree file before the load hook runs.
+    if (isSource(specifier) && specifier.endsWith('.ts')) {
+      return { url:specifier, format:'module', shortCircuit:true };
+    }
     if (isSource(context.parentURL) && specifier.startsWith('.')) {
       const url = new URL(specifier.replace(/\.js$/, '')+'.ts', context.parentURL);
       if (isSource(url.href)) return { url:url.href, format:'module', shortCircuit:true };
@@ -48,7 +53,8 @@ registerHooks({
     if (isSource(url) && url.endsWith('.ts')) {
       return {
         format:'module',
-        source:stripTypeScriptTypes(readPinned(url), { mode:'transform' }),
+        // Node 26 removed transform mode. These adapters only need type erasure.
+        source:stripTypeScriptTypes(readPinned(url), { mode:'strip' }),
         shortCircuit:true,
       };
     }
