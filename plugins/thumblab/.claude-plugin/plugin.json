@@ -1,0 +1,12 @@
+{
+  "name": "thumblab",
+  "version": "0.3.0",
+  "description": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/thumblab/",
+  "repository": "https://github.com/xixihhhh/thumblab",
+  "license": "MIT"
+}

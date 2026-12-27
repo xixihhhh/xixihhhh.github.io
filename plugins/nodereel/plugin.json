@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "nodereel",
+  "version": "0.3.0",
+  "description": "Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/nodereel/",
+  "repository": "https://github.com/xixihhhh/nodereel",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "NodeReel",
+        "shortDescription": "Rerun the parts of a workflow that changed",
+        "longDescription": "Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.",
+        "developerName": "xixihhhh",
+        "category": "Media",
+        "websiteURL": "https://xixihhhh.github.io/tools/nodereel/"
+      }
+    }
+  }
+}

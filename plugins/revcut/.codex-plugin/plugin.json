@@ -1,0 +1,22 @@
+{
+  "name": "revcut",
+  "version": "0.2.0",
+  "description": "Compare edits and review changed lines before reusing a translation or take. A 30-minute stress fixture verified 600 takes one at a time.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/revcut/",
+  "repository": "https://github.com/xixihhhh/revcut",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "RevCut",
+    "shortDescription": "Reconcile a recut with approved translations",
+    "longDescription": "Compare edits and review changed lines before reusing a translation or take. A 30-minute stress fixture verified 600 takes one at a time.",
+    "developerName": "xixihhhh",
+    "category": "Media",
+    "websiteURL": "https://xixihhhh.github.io/tools/revcut/"
+  }
+}

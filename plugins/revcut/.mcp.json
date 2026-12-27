@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "revcut": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "https://github.com/xixihhhh/revcut/releases/download/v0.2.0/revcut-0.2.0.tgz",
+        "revcut",
+        "mcp"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "dramake",
+  "version": "1.2.0",
+  "description": "Check the story, timing and subtitle placement with a local rough cut and a phone-sized storyboard.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/ai-short-drama-skill/",
+  "repository": "https://github.com/xixihhhh/ai-short-drama-skill",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "Dramake",
+    "shortDescription": "Preview a short drama before generating footage",
+    "longDescription": "Check the story, timing and subtitle placement with a local rough cut and a phone-sized storyboard.",
+    "developerName": "xixihhhh",
+    "category": "Media",
+    "websiteURL": "https://xixihhhh.github.io/tools/ai-short-drama-skill/"
+  }
+}

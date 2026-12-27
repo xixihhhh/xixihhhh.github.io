@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "uiproof": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz",
+        "uiproof",
+        "mcp"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      }
+    }
+  }
+}

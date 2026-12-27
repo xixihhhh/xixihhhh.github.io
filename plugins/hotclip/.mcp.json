@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "hotclip": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "https://github.com/xixihhhh/hotclip/releases/download/v0.40.0/hotclip-mcp-0.40.0.tgz",
+        "hotclip-mcp"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      }
+    }
+  }
+}

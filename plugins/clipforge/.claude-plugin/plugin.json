@@ -1,0 +1,12 @@
+{
+  "name": "clipforge",
+  "version": "0.14.0",
+  "description": "Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/clipforge/",
+  "repository": "https://github.com/xixihhhh/clipforge",
+  "license": "AGPL-3.0-only"
+}

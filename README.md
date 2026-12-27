@@ -18,17 +18,40 @@ Open-source video tools and agent verification. Try [TaskProof](https://xixihhhh
 
 Each guide links to the relevant project and lists the sample's limits. The benchmark compares software adapters on fixed fixtures. Check your target editor and real media separately before delivery.
 
+## Install one plugin
+
+The [Claude Code marketplace](.claude-plugin/marketplace.json) and [Codex marketplace](.agents/plugins/marketplace.json) list the same [17 plugins](catalog/plugins.json). Each includes a local skill. Eleven also offer a stdio MCP connection. Review a plugin's [files](plugins/) before installing it. For example, to install TaskProof in Claude Code, run
+
+```sh
+claude plugin marketplace add xixihhhh/xixihhhh.github.io
+claude plugin install taskproof@xixihhhh-studio
+```
+
+For Codex, run
+
+```sh
+codex plugin marketplace add xixihhhh/xixihhhh.github.io
+codex plugin add taskproof@xixihhhh-studio
+```
+
+Replace `taskproof` with the desired plugin name. Node-based servers use versioned GitHub release archives on first connection. Check their hashes against [the catalog](catalog/releases.json). ClipForge 0.14.0 uses its separately versioned MCP package 0.3.4. Dramake includes the Python server, scripts and project templates from its release. MuxGate needs a local `muxgate` executable and starts in dry-run mode. Check external service settings and costs before sending any media.
+
+按需安装一个插件即可。首次连接前请核对命令、版本和摘要。Dramake 需要 Python 3.10 或更高版本，MuxGate 需先安装本机命令行工具。项目自建目录不代表第三方官方收录。
+
 ## Build and check
 
 The committed HTML is served directly by GitHub Pages. Node.js 24 is sufficient for the generator. Search, theme controls and copying commands are optional enhancements. Titles, explanations, install commands and launch links are present in the HTML.
 
 ```sh
+node scripts/build-plugin-index.mjs
 node scripts/build-pages.mjs
 node scripts/build-sitemap.mjs
+node scripts/build-plugin-index.mjs --check
 node scripts/build-pages.mjs --check
 node scripts/build-sitemap.mjs --check
 ```
 
+- The plugin generator reads both catalogs. Preserve each upstream `LICENSE`. When updating Dramake, copy the files listed in [its source receipt](plugins/dramake/sources.json) from the new tag, verify the release commit, and refresh their SHA-256 values. Run `claude plugin validate --strict .` and test both clients in clean profiles.
 - Edit [catalog/sites.json](catalog/sites.json) for bilingual descriptions, project pages, release tags and source commits. Add an external page only if it publishes a distinct, indexable HTML document on this host.
 - In [catalog/releases.json](catalog/releases.json), use the tagged release's exact filenames, byte counts and SHA-256 values. Compare downloaded archives with their published digests. The release detail pages link to the upstream files.
 - Edit [scripts/topics.mjs](scripts/topics.mjs) for guides and references. Run `node scripts/render-og.mjs` with Chrome installed to refresh the 1280 × 630 share image. Set `CHROME_BIN` if necessary.
@@ -44,8 +67,8 @@ node scripts/replay-timeline.mjs > /tmp/studio-timeline-results.json
 diff -u catalog/timeline-results.json /tmp/studio-timeline-results.json
 ```
 
-The replay reads source from the recorded Git commits, checks that the tags resolve to them and runs locally with Node.js 24. On a deliberate version update, review the measured differences, update the results and the assertions together, then regenerate the pages. The command accepts an optional workspace directory as its first argument.
+The replay reads source from the recorded Git commits, checks that the tags resolve to them and runs locally with Node.js 24 or 26. On a deliberate version update, review the measured differences, update the results and the assertions together, then regenerate the pages. The command accepts an optional workspace directory as its first argument.
 
 ## 维护说明
 
-在 `catalog/sites.json` 编辑中英文正文与子站路径，在 `catalog/releases.json` 同步正式附件及其摘要。按上方顺序生成两种语言的首页、工具页、专题页与根站图。页面上的演示数据只对应列出的样例和版本。提交前运行两项 `--check`，上线后再用 `--live` 检查各仓的真实页面。工具自身的离线缓存和隐私说明由各项目维护。
+在 `catalog/sites.json` 编辑中英文正文与子站路径，在 `catalog/releases.json` 同步正式附件及其摘要。按上方顺序生成插件目录、两种语言的首页、工具页、专题页与根站图。页面上的演示数据只对应列出的样例和版本。提交前运行三项 `--check`，上线后再用 `--live` 检查各仓的真实页面。工具自身的离线缓存和隐私说明由各项目维护。

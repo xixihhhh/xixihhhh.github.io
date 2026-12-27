@@ -1,0 +1,21 @@
+{
+  "name": "cleanscan",
+  "version": "0.4.0",
+  "description": "Compare the original worksheet with a cleaned copy, protect printed text and export a practice sheet.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/cleanscan/",
+  "repository": "https://github.com/xixihhhh/cleanscan",
+  "license": "MIT",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "CleanScan",
+    "shortDescription": "Clean up a worksheet for another attempt",
+    "longDescription": "Compare the original worksheet with a cleaned copy, protect printed text and export a practice sheet.",
+    "developerName": "xixihhhh",
+    "category": "Productivity",
+    "websiteURL": "https://xixihhhh.github.io/tools/cleanscan/"
+  }
+}

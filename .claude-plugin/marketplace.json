@@ -1,0 +1,131 @@
+{
+  "name": "xixihhhh-studio",
+  "owner": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "metadata": {
+    "description": "Local video production, agent checks and everyday offline tools. Install one tool at a time."
+  },
+  "plugins": [
+    {
+      "name": "taskproof",
+      "source": "./plugins/taskproof",
+      "version": "0.2.0",
+      "description": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "revcut",
+      "source": "./plugins/revcut",
+      "version": "0.2.0",
+      "description": "Compare edits and review changed lines before reusing a translation or take. A 30-minute stress fixture verified 600 takes one at a time.",
+      "category": "Media"
+    },
+    {
+      "name": "clipforge",
+      "source": "./plugins/clipforge",
+      "version": "0.14.0",
+      "description": "Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.",
+      "category": "Media"
+    },
+    {
+      "name": "hotclip",
+      "source": "./plugins/hotclip",
+      "version": "0.40.0",
+      "description": "Turn a recording into captioned clips. Share a portable review folder that keeps feedback attached to the video, subtitles and edit revision.",
+      "category": "Media"
+    },
+    {
+      "name": "dramake",
+      "source": "./plugins/dramake",
+      "version": "1.2.0",
+      "description": "Check the story, timing and subtitle placement with a local rough cut and a phone-sized storyboard.",
+      "category": "Media"
+    },
+    {
+      "name": "cutbridge",
+      "source": "./plugins/cutbridge",
+      "version": "0.5.0",
+      "description": "Convert a supported CapCut or Final Cut edit, then use verify-sync to check for late audio, a swapped microphone or an ambiguous match.",
+      "category": "Media"
+    },
+    {
+      "name": "nodereel",
+      "source": "./plugins/nodereel",
+      "version": "0.3.0",
+      "description": "Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.",
+      "category": "Media"
+    },
+    {
+      "name": "screenforge",
+      "source": "./plugins/screenforge",
+      "version": "0.3.0",
+      "description": "Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.",
+      "category": "Media"
+    },
+    {
+      "name": "muxgate",
+      "source": "./plugins/muxgate",
+      "version": "0.5.0",
+      "description": "Use a project and order key to recover the same media job on a retry. Check the response mode before treating output as a live delivery.",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "mcptape",
+      "source": "./plugins/mcptape",
+      "version": "0.3.0",
+      "description": "Review an offline HTML report and preview a configuration diff before writing to a local client.",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "uiproof",
+      "source": "./plugins/uiproof",
+      "version": "0.3.0",
+      "description": "Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "cleanscan",
+      "source": "./plugins/cleanscan",
+      "version": "0.4.0",
+      "description": "Compare the original worksheet with a cleaned copy, protect printed text and export a practice sheet.",
+      "category": "Productivity"
+    },
+    {
+      "name": "subhunter",
+      "source": "./plugins/subhunter",
+      "version": "0.4.0",
+      "description": "Find repeat payments and price changes in exported statements without connecting a bank account.",
+      "category": "Productivity"
+    },
+    {
+      "name": "fapiaodesk",
+      "source": "./plugins/fapiaodesk",
+      "version": "0.4.0",
+      "description": "Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.",
+      "category": "Productivity"
+    },
+    {
+      "name": "culldesk",
+      "source": "./plugins/culldesk",
+      "version": "0.4.0",
+      "description": "Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.",
+      "category": "Productivity"
+    },
+    {
+      "name": "loopdeck",
+      "source": "./plugins/loopdeck",
+      "version": "0.4.0",
+      "description": "Mark a loop, adjust playback speed and compare your timing with the beat.",
+      "category": "Productivity"
+    },
+    {
+      "name": "thumblab",
+      "source": "./plugins/thumblab",
+      "version": "0.3.0",
+      "description": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+      "category": "Productivity"
+    }
+  ]
+}

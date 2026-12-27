@@ -241,13 +241,16 @@ function directory(zh) {
 }
 function install(zh) {
   const a=(en,cn)=>t(zh,en,cn);
+  const {name:market,plugins}=read('catalog/plugins.json');
+  assert.equal(plugins.length,projects.length);
+  const servers=plugins.filter(p=>p.mcp).length;
   const tap = projects.filter(p=>p.brew === 'formula').map(p=>'xixihhhh/tap/'+p.slug).join(' ');
   const mcp = ['taskproof','revcut','cutbridge','uiproof'].map(project).filter(p=>packageAsset(p));
   const commands = mcp.map(p=>[p.slug,command(p,'mcp')]);
   const cursor = Object.fromEntries(commands.map(([key,value])=>[key,{command:'npx',args:value.split(' ').slice(1)}]));
   const panels=[
-    ['claude','Claude Code',commands.map(([key,value])=>'claude mcp add '+key+' -- '+value).join('\n')],
-    ['codex','OpenAI Codex',commands.map(([key,value])=>'codex mcp add '+key+' -- '+value).join('\n')],
+    ['claude','Claude Code','claude plugin marketplace add xixihhhh/xixihhhh.github.io\nclaude plugin install taskproof@'+market],
+    ['codex','OpenAI Codex','codex plugin marketplace add xixihhhh/xixihhhh.github.io\ncodex plugin add taskproof@'+market],
     ['cursor','Cursor',JSON.stringify({mcpServers:cursor},null,2)],
     ['skills','skills.sh','npx skills add xixihhhh/ai-short-drama-skill --skill '+ (zh ? 'dramake' : 'dramake-en')],
   ];
@@ -266,11 +269,14 @@ function install(zh) {
         </div>
       </div>
       <h3>${a('Connect an agent','连接智能体')}</h3>
-      <p>${a('Pick the servers you need. Check the release and inspect the command before allowing a client to run it.','仅选择需要的服务，允许客户端运行前先核对命令和发布来源。')}</p>
+      <p><a class="inline" href="${owner}/xixihhhh.github.io/tree/main/plugins">${a('Browse '+plugins.length+' plugins','查看 '+plugins.length+' 个插件')}</a> · ${a(servers+' include local MCP servers. The example installs TaskProof. Replace taskproof with the plugin you want and review its launch command first.',servers+' 个插件提供本地 MCP 服务。示例安装 TaskProof，换成需要的插件名即可。启用前请先核对启动命令。')}</p>
       <div class="tabs" role="tablist" aria-label="${a('Agent client','智能体客户端')}">
       ${panels.map(([id,name],i)=>`<button type="button" role="tab" id="tab-${id}" aria-selected="${i===0}" aria-controls="panel-${id}" tabindex="${i===0?0:-1}">${name}</button>`).join('')}
       </div>
       ${panels.map(([id,,text],i)=>`<div role="tabpanel" id="panel-${id}" aria-labelledby="tab-${id}" ${i?'hidden':''}>${code(text,zh,'cmd-'+id)}</div>`).join('\n')}
+      <details><summary>${a('Connect MCP without a plugin','直接连接 MCP 服务')}</summary>
+        ${['claude','codex'].map(client=>code(client+' mcp add taskproof -- '+command(project('taskproof'),'mcp'),zh,'direct-'+client)).join('')}
+      </details>
   </section>`;
 }
 function pipeline(zh) {
@@ -329,6 +335,12 @@ for (const zh of [false, true]) {
         : p.slug === 'muxgate'
           ? a('Install with the project tap and start a local dry run.','通过项目的 Homebrew 仓库安装，再启动本地演示。')
           : a('Use the pinned release with Node.js '+(p.node||'20+')+'. Review the source and digest before running.','使用 Node.js '+(p.node||'20+')+' 运行指定版本，请先核对来源和摘要。');
+    const sampleLink = {
+      taskproof: [repo(p)+'/tree/'+p.version+'/examples/cart',a('Inspect the cart adapter','查看购物车适配器示例')],
+      hotclip: [repo(p)+'/blob/'+p.version+'/docs/review.md',a('Read the portable review guide','查看便携审片交接步骤')],
+      clipforge: [origin+'/clipforge/videos/demo-coffee-film.mp4',a('Play the four-shot coffee example','播放咖啡四镜样片')],
+      uiproof: [origin+'/uiproof/assets/demo-report.html',a('Open the example report','打开示例报告')],
+    }[p.slug];
     const page = `<article class="reading">
       <a class="back" href="${local('/',zh)}#${p.tier}">‹ ${a(...groups[p.tier])}</a>
       <header class="intro"><span class="product">${p.name}</span>
@@ -337,7 +349,7 @@ for (const zh of [false, true]) {
       </header>
       <section class="read-section"><h2>${esc(intro)}</h2>
         <p>${esc(copy.try)}</p>
-        ${p.slug === 'uiproof' ? `<a class="inline" href="${origin}/uiproof/assets/demo-report.html">${a('Open the example report','打开示例报告')} ${icon}</a>`:''}
+        ${sampleLink ? `<a class="inline" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>`:''}
         ${p.slug === 'cutbridge' ? `<a class="inline" href="${origin}/cutbridge/demo-diff.html">${a('Inspect a timeline diff','查看时间线差异')} ${icon}</a>`:''}
         <dl class="facts">
           <div><dt>${a('Input','输入')}</dt><dd>${esc(copy.input)}</dd></div>
@@ -350,7 +362,7 @@ for (const zh of [false, true]) {
         ${code(command(p, !zh && p.slug==='subhunter' ? 'demo cn --lang en' : p.action),zh,'first-run')}
         ${p.brew === 'formula' && p.slug !== 'muxgate' ? code('brew install xixihhhh/tap/'+p.slug,zh,'brew-run'):''}
         ${p.brew === 'cask' ? code('brew install --cask xixihhhh/tap/'+p.slug,zh,'cask-run'):''}
-        ${p.slug === 'clipforge' && p.version ? code('docker pull --platform linux/amd64 ghcr.io/xixihhhh/clipforge:'+p.version.slice(1),zh,'docker-pull') : ''}
+        ${['clipforge','muxgate'].includes(p.slug) ? code('docker pull '+(p.slug==='clipforge' ? '--platform linux/amd64 ' : '')+'ghcr.io/xixihhhh/'+p.slug+':'+p.version.slice(1),zh,'docker-pull') : ''}
         ${p.scoop ? code('scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket\nscoop install xixihhhh/'+p.slug,zh,'scoop-run'):''}
         <p><a class="inline" href="${release(p)}">${p.name} · ${chips} ${icon}</a></p>
         ${artifacts(p).length ? `<details><summary>${a('Release files and SHA-256','发布文件和 SHA-256')}</summary>

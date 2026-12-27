@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "thumblab",
+  "version": "0.3.0",
+  "description": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/thumblab/",
+  "repository": "https://github.com/xixihhhh/thumblab",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ThumbLab",
+        "shortDescription": "Preview a thumbnail at feed size",
+        "longDescription": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+        "developerName": "xixihhhh",
+        "category": "Productivity",
+        "websiteURL": "https://xixihhhh.github.io/tools/thumblab/"
+      }
+    }
+  }
+}

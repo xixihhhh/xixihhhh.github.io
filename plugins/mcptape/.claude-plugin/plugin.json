@@ -1,0 +1,12 @@
+{
+  "name": "mcptape",
+  "version": "0.3.0",
+  "description": "Review an offline HTML report and preview a configuration diff before writing to a local client.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/mcptape/",
+  "repository": "https://github.com/xixihhhh/mcptape",
+  "license": "MIT"
+}

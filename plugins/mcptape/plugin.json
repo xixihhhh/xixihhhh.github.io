@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mcptape",
+  "version": "0.3.0",
+  "description": "Review an offline HTML report and preview a configuration diff before writing to a local client.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/mcptape/",
+  "repository": "https://github.com/xixihhhh/mcptape",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MCPTape",
+        "shortDescription": "Inspect an MCP setup before making changes",
+        "longDescription": "Review an offline HTML report and preview a configuration diff before writing to a local client.",
+        "developerName": "xixihhhh",
+        "category": "Developer Tools",
+        "websiteURL": "https://xixihhhh.github.io/tools/mcptape/"
+      }
+    }
+  }
+}

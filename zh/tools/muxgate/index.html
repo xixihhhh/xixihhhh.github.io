@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MuxGate — 核对媒体任务和缓存复用</title>
-  <meta name="description" content="给本地网关连续发送两次相同的测试请求，核对缓存行为，再选择是否接入外部服务。">
+  <meta name="description" content="同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/muxgate/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/muxgate/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/muxgate/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
   <meta property="og:title" content="MuxGate — 核对媒体任务和缓存复用">
-  <meta property="og:description" content="给本地网关连续发送两次相同的测试请求，核对缓存行为，再选择是否接入外部服务。">
+  <meta property="og:description" content="同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/muxgate/">
   <meta property="og:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
   <meta property="og:image:alt" content="MuxGate — 核对媒体任务和缓存复用">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MuxGate — 核对媒体任务和缓存复用">
-  <meta name="twitter:description" content="给本地网关连续发送两次相同的测试请求，核对缓存行为，再选择是否接入外部服务。">
+  <meta name="twitter:description" content="同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/muxgate/#app",
       "name": "MuxGate",
-      "description": "给本地网关连续发送两次相同的测试请求，核对缓存行为，再选择是否接入外部服务。",
+      "description": "同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。",
       "url": "https://xixihhhh.github.io/zh/tools/muxgate/",
       "image": "https://xixihhhh.github.io/muxgate/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,17 +90,17 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 核心生态 · 开放视频与智能体验证</a>
       <header class="intro"><span class="product">MuxGate</span>
-        <h1>核对媒体任务和缓存复用</h1><p>给本地网关连续发送两次相同的测试请求，核对缓存行为，再选择是否接入外部服务。</p>
+        <h1>核对媒体任务和缓存复用</h1><p>同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/muxgate/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/muxgate">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>在 dry-run 模式中重复发送同一条 mock-image 请求。查看 X-Muxgate-Cache 从 MISS 变为 HIT，素材编号保持一致。</p>
+        <p>重复发送模拟图片请求，核对 X-MuxGate-Mode 和缓存结果。沿用同一订单号却改变生成输入时会返回 HTTP 409。</p>
 
 
         <dl class="facts">
           <div><dt>输入</dt><dd>支持的媒体 API 请求、配置和可选的上游连接。</dd></div>
           <div><dt>输出</dt><dd>任务状态、响应或已保存素材，以及缓存判定。</dd></div>
-          <div><dt>使用边界</dt><dd>每个数据目录只用一个写入进程。演示模式使用样本，真实模式会向模型服务发出请求。预算估算不等同于上游账单。</dd></div>
+          <div><dt>使用边界</dt><dd>同一数据目录只运行一个写入进程。提交结果不明时请先与服务方核对，预算估算不能代替账单。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
@@ -110,14 +110,15 @@ muxgate serve --mode dry-run</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
 
 
-
+        <div class="codebox"><pre><code id="docker-pull">docker pull ghcr.io/xixihhhh/muxgate:0.5.0</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="docker-pull">复制</button></div>
         <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
 scoop install xixihhhh/muxgate</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">复制</button></div>
-        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.4.0">MuxGate · v0.4.0 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.5.0">MuxGate · v0.5.0 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_darwin_amd64.tar.gz">muxgate_0.4.0_darwin_amd64.tar.gz</a><code>a5bdbb1e38370422d73a9fc0b7ebf1ff0d8207e5a55531c4ab7e0a6a4aea3f96</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_darwin_arm64.tar.gz">muxgate_0.4.0_darwin_arm64.tar.gz</a><code>b3448815e49c0e5e742d36946205a707a33a6078ae68bd6850936b647e7f8e68</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_linux_amd64.tar.gz">muxgate_0.4.0_linux_amd64.tar.gz</a><code>dbb2769a5a9c5487e57c22311ba12a5d4d4d3ace8e43dd1d8421ad00edf97d0d</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_linux_arm64.tar.gz">muxgate_0.4.0_linux_arm64.tar.gz</a><code>bc0cd30b20f0952d2e879aa6cf5b957764495bf7698d98ac7d57a4f611a797be</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_windows_amd64.zip">muxgate_0.4.0_windows_amd64.zip</a><code>899b02cfef3f14533d0806a1dfddc8f2a112f89968af8e4a1bb90a1037ddd387</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.4.0/muxgate_0.4.0_windows_arm64.zip">muxgate_0.4.0_windows_arm64.zip</a><code>0c73d84bd84772c50e52bee2f3377e50c0288b75f57b953c56af9a4c07b70571</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_darwin_amd64.tar.gz">muxgate_0.5.0_darwin_amd64.tar.gz</a><code>af969c181a619ba227f04404745cddc38a718e8fe2faa0449629e17123ace3f7</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_darwin_arm64.tar.gz">muxgate_0.5.0_darwin_arm64.tar.gz</a><code>5dcda9819c0a5fef35c9eed2cc0b51c4c420d63a2440397cbeeccd52842e9c02</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_linux_amd64.tar.gz">muxgate_0.5.0_linux_amd64.tar.gz</a><code>49851007160da9674badc302951ffab132c2921f578a676bbedbcf16be18d329</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_linux_arm64.tar.gz">muxgate_0.5.0_linux_arm64.tar.gz</a><code>859a836d480866ab968a8bce123e4a89abade996d51d4e7be0b9a173155d5d2e</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_windows_amd64.zip">muxgate_0.5.0_windows_amd64.zip</a><code>1b63e6171b2685b5b0f57e63d106a134c1bc60b7c2035a49f71380c43b125070</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_windows_arm64.zip">muxgate_0.5.0_windows_arm64.zip</a><code>80364c833a9288bcbf95cccd666c706546e20e394d01fa0cdf47e7c674b426b4</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>2d1a178ffcdd81f21a5cac1b0d45165be44833b3f6f1c6c1cef1010339779cfc</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/muxgate/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

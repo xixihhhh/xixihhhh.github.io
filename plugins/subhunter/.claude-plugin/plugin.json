@@ -1,0 +1,12 @@
+{
+  "name": "subhunter",
+  "version": "0.4.0",
+  "description": "Find repeat payments and price changes in exported statements without connecting a bank account.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/subhunter/",
+  "repository": "https://github.com/xixihhhh/subhunter",
+  "license": "MIT"
+}

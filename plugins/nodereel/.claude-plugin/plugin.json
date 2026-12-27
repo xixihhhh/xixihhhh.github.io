@@ -1,0 +1,12 @@
+{
+  "name": "nodereel",
+  "version": "0.3.0",
+  "description": "Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/nodereel/",
+  "repository": "https://github.com/xixihhhh/nodereel",
+  "license": "MIT"
+}

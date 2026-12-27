@@ -1,0 +1,12 @@
+{
+  "name": "loopdeck",
+  "version": "0.4.0",
+  "description": "Mark a loop, adjust playback speed and compare your timing with the beat.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/loopdeck/",
+  "repository": "https://github.com/xixihhhh/loopdeck",
+  "license": "MIT"
+}

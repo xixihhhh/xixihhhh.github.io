@@ -1,0 +1,22 @@
+{
+  "name": "taskproof",
+  "version": "0.2.0",
+  "description": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/taskproof/",
+  "repository": "https://github.com/xixihhhh/taskproof",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "TaskProof",
+    "shortDescription": "Check what the agent actually changed",
+    "longDescription": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+    "developerName": "xixihhhh",
+    "category": "Developer Tools",
+    "websiteURL": "https://xixihhhh.github.io/tools/taskproof/"
+  }
+}

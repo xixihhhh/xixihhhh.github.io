@@ -1,0 +1,12 @@
+{
+  "name": "uiproof",
+  "version": "0.3.0",
+  "description": "Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/uiproof/",
+  "repository": "https://github.com/xixihhhh/uiproof",
+  "license": "MIT"
+}

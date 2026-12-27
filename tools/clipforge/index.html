@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ClipForge — Make a product video from one photo</title>
-  <meta name="description" content="See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.">
+  <meta name="description" content="Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/clipforge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/clipforge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/clipforge/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
   <meta property="og:title" content="ClipForge — Make a product video from one photo">
-  <meta property="og:description" content="See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.">
+  <meta property="og:description" content="Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/clipforge/">
   <meta property="og:image" content="https://xixihhhh.github.io/clipforge/social-preview.png">
   <meta property="og:image:alt" content="ClipForge — Make a product video from one photo">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ClipForge — Make a product video from one photo">
-  <meta name="twitter:description" content="See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.">
+  <meta name="twitter:description" content="Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/clipforge/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/clipforge/#app",
       "name": "ClipForge",
-      "description": "See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.",
+      "description": "Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.",
       "url": "https://xixihhhh.github.io/tools/clipforge/",
       "image": "https://xixihhhh.github.io/clipforge/social-preview.png",
-      "softwareVersion": "0.13.3",
+      "softwareVersion": "0.14.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/clipforge/releases/tag/v0.13.3",
+      "downloadUrl": "https://github.com/xixihhhh/clipforge/releases/tag/v0.14.0",
       "license": "https://www.gnu.org/licenses/agpl-3.0.html",
       "author": {
         "@type": "Person",
@@ -90,35 +90,35 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Core Ecosystem — Open Video & Agent Verification</a>
       <header class="intro"><span class="product">ClipForge</span>
-        <h1>Make a product video from one photo</h1><p>See the product photo, storyboard and finished short together. Try a local quick cut before choosing a generation model.</p>
+        <h1>Make a product video from one photo</h1><p>Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/clipforge/en.html">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/clipforge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Start with the coffee sample. Compare the image and quick cut, then inspect the optional generated version.</p>
-
+        <p>Try the four-shot coffee example. Extract the ZIP, open review.html and select the adjacent final.mp4. Send feedback JSON back to the matching export.</p>
+        <a class="inline" href="https://xixihhhh.github.io/clipforge/videos/demo-coffee-film.mp4">Play the four-shot coffee example <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
           <div><dt>Input</dt><dd>A product image, link, topic or supported shot manifest.</dd></div>
-          <div><dt>Output</dt><dd>A short video, captions and an editable local project.</dd></div>
-          <div><dt>Limits</dt><dd>Quick cuts can be local. Connected providers may receive selected inputs and charge for generation. Check settings before sending media.</dd></div>
+          <div><dt>Output</dt><dd>An editable project and a review ZIP with final.mp4, review.html and review-meta.json.</dd></div>
+          <div><dt>Limits</dt><dd>A file digest checks the cut. Reviewer identity needs separate verification. Local quick cuts use your assets. Cloud generation can send inputs to providers and incur charges.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>The app download is separate. This command starts the MCP server.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/clipforge-mcp-0.3.3.tgz clipforge-mcp</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/clipforge-mcp-0.3.4.tgz clipforge-mcp</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
 
         <div class="codebox"><pre><code id="cask-run">brew install --cask xixihhhh/tap/clipforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="cask-run">Copy</button></div>
-        <div class="codebox"><pre><code id="docker-pull">docker pull --platform linux/amd64 ghcr.io/xixihhhh/clipforge:0.13.3</code></pre>
+        <div class="codebox"><pre><code id="docker-pull">docker pull --platform linux/amd64 ghcr.io/xixihhhh/clipforge:0.14.0</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="docker-pull">Copy</button></div>
         <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
 scoop install xixihhhh/clipforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">Copy</button></div>
-        <p><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.13.3">ClipForge · v0.13.3 · AGPL-3.0-only · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.14.0">ClipForge · v0.14.0 · AGPL-3.0-only · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/ClipForge-0.13.3-arm64.dmg">ClipForge-0.13.3-arm64.dmg</a><code>1bee35be1414c8f985a68dd8f04c3c20d9df70a32223d4d615b977b7c28cabe7</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/ClipForge-0.13.3.AppImage">ClipForge-0.13.3.AppImage</a><code>38f2b374c3535588e947e440400965619d6e758dd856211f35da33c2eadbfbfa</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/clipforge-mcp-0.3.3.tgz">clipforge-mcp-0.3.3.tgz</a><code>152223fab26f937f5421d91cb9a720d83adcfcdac646d3d0c919fa5e66332efc</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.13.3/ClipForge.Setup.0.13.3.exe">ClipForge.Setup.0.13.3.exe</a><code>0384ff7aca110898af9afc71c0bb56c55e333d03149fdd3dd16aae094182994d</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/ClipForge-0.14.0-arm64.dmg">ClipForge-0.14.0-arm64.dmg</a><code>606db8aca108c163d24b3f5c9a1f0cda4a849be3f42e13358d1b18b9e36b6080</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/ClipForge-0.14.0.AppImage">ClipForge-0.14.0.AppImage</a><code>7c7beb98f4ae04d13bc9dd25ab5bc2968a6a65306a15c784a5011c702954d3db</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/clipforge-kitten-tts.zip">clipforge-kitten-tts.zip</a><code>9ef37ea4428b8ee632e5e94526844e8e4fe86df7d2b70438fbdff674986afeae</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/clipforge-mcp-0.3.4.tgz">clipforge-mcp-0.3.4.tgz</a><code>89d7b34bc0064d12711f07e75a1fc38774e25f6a830b3108c143fc74d3c44970</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/clipforge-script-judges.zip">clipforge-script-judges.zip</a><code>a2d4b6768cecc859683a241a3d26747754a4d5770050a55f128079190fe5751e</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/clipforge-skill.zip">clipforge-skill.zip</a><code>82b8af908bc304b87948cc809078688a6ad70c65fd41f26275004bad2caf8973</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/ClipForge.Setup.0.14.0.exe">ClipForge.Setup.0.14.0.exe</a><code>22532f14fb8fa4c2642ddbf02e13515696d30cc4aabf5cce54ad095108828eb3</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/clipforge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

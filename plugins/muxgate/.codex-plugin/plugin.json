@@ -1,0 +1,22 @@
+{
+  "name": "muxgate",
+  "version": "0.5.0",
+  "description": "Use a project and order key to recover the same media job on a retry. Check the response mode before treating output as a live delivery.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/muxgate/",
+  "repository": "https://github.com/xixihhhh/muxgate",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "MuxGate",
+    "shortDescription": "Inspect media jobs and cache reuse",
+    "longDescription": "Use a project and order key to recover the same media job on a retry. Check the response mode before treating output as a live delivery.",
+    "developerName": "xixihhhh",
+    "category": "Developer Tools",
+    "websiteURL": "https://xixihhhh.github.io/tools/muxgate/"
+  }
+}

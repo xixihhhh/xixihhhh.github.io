@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fapiaodesk",
+  "version": "0.4.0",
+  "description": "Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/fapiaodesk/",
+  "repository": "https://github.com/xixihhhh/fapiaodesk",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FapiaoDesk",
+        "shortDescription": "Review invoices before submitting expenses",
+        "longDescription": "Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.",
+        "developerName": "xixihhhh",
+        "category": "Productivity",
+        "websiteURL": "https://xixihhhh.github.io/tools/fapiaodesk/"
+      }
+    }
+  }
+}

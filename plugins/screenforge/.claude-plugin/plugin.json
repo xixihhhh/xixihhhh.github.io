@@ -1,0 +1,12 @@
+{
+  "name": "screenforge",
+  "version": "0.3.0",
+  "description": "Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/screenforge/",
+  "repository": "https://github.com/xixihhhh/screenforge",
+  "license": "MIT"
+}

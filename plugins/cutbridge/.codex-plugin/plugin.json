@@ -1,0 +1,22 @@
+{
+  "name": "cutbridge",
+  "version": "0.5.0",
+  "description": "Convert a supported CapCut or Final Cut edit, then use verify-sync to check for late audio, a swapped microphone or an ambiguous match.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/cutbridge/",
+  "repository": "https://github.com/xixihhhh/cutbridge",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "CutBridge",
+    "shortDescription": "Convert timelines and check the exported audio",
+    "longDescription": "Convert a supported CapCut or Final Cut edit, then use verify-sync to check for late audio, a swapped microphone or an ambiguous match.",
+    "developerName": "xixihhhh",
+    "category": "Media",
+    "websiteURL": "https://xixihhhh.github.io/tools/cutbridge/"
+  }
+}

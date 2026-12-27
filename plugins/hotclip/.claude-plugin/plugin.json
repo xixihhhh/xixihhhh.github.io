@@ -1,0 +1,12 @@
+{
+  "name": "hotclip",
+  "version": "0.40.0",
+  "description": "Turn a recording into captioned clips. Share a portable review folder that keeps feedback attached to the video, subtitles and edit revision.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/hotclip/",
+  "repository": "https://github.com/xixihhhh/hotclip",
+  "license": "AGPL-3.0-only"
+}

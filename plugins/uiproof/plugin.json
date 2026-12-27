@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "uiproof",
+  "version": "0.3.0",
+  "description": "Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/uiproof/",
+  "repository": "https://github.com/xixihhhh/uiproof",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "UIProof",
+        "shortDescription": "Compare two browser states in one report",
+        "longDescription": "Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.",
+        "developerName": "xixihhhh",
+        "category": "Developer Tools",
+        "websiteURL": "https://xixihhhh.github.io/tools/uiproof/"
+      }
+    }
+  }
+}

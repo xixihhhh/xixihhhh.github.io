@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "culldesk",
+  "version": "0.4.0",
+  "description": "Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/culldesk/",
+  "repository": "https://github.com/xixihhhh/culldesk",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CullDesk",
+        "shortDescription": "Pick frames from a burst of photos",
+        "longDescription": "Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.",
+        "developerName": "xixihhhh",
+        "category": "Productivity",
+        "websiteURL": "https://xixihhhh.github.io/tools/culldesk/"
+      }
+    }
+  }
+}

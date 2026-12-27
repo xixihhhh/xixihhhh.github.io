@@ -25,6 +25,7 @@ jobs:
       - name: Check the committed bilingual pages and metadata
         run: |
           node --check assets/app.js
+          node scripts/build-plugin-index.mjs --check
           node scripts/build-pages.mjs --check
           node scripts/build-sitemap.mjs --check
       - name: Replay the benchmark using only the published release tags

@@ -1,0 +1,12 @@
+{
+  "name": "taskproof",
+  "version": "0.2.0",
+  "description": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/taskproof/",
+  "repository": "https://github.com/xixihhhh/taskproof",
+  "license": "MIT"
+}

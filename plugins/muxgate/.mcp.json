@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "muxgate": {
+      "type": "stdio",
+      "command": "muxgate",
+      "args": [
+        "mcp",
+        "--mode",
+        "dry-run",
+        "--data-dir",
+        "${CLAUDE_PLUGIN_DATA}/mcp"
+      ]
+    }
+  }
+}

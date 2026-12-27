@@ -1,0 +1,162 @@
+// Build both marketplaces from the same release receipts. No network or install step.
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const read = path => JSON.parse(readFileSync(join(root, path), 'utf8'));
+const { projects, origin } = read('catalog/sites.json');
+const releases = read('catalog/releases.json');
+const check = process.argv.includes('--check');
+const owner = { name: 'xixihhhh', url: 'https://github.com/xixihhhh' };
+const market = 'xixihhhh-studio';
+const codex = { name: market, interface: { displayName: 'xixihhhh Studio' }, plugins: [] };
+const claude = { name: market, owner, metadata: {
+  description: 'Local video production, agent checks and everyday offline tools. Install one tool at a time.',
+}, plugins: [] };
+const index = [];
+const esc = s => JSON.stringify(s);
+const sha256 = path => createHash('sha256').update(readFileSync(path)).digest('hex');
+
+function emit(path, data) {
+  const file = join(root, path);
+  const contents = (typeof data === 'string' ? data.trimEnd() : JSON.stringify(data, null, 2)) + '\n';
+  if (check) assert.equal(readFileSync(file, 'utf8'), contents, 'Regenerate ' + path);
+  else {
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, contents);
+  }
+}
+
+// A proxy or CLI is not automatically a standalone MCP server.
+const npmServers = new Set(['taskproof', 'revcut', 'clipforge', 'hotclip', 'cutbridge',
+  'nodereel', 'screenforge', 'uiproof', 'thumblab']);
+const instructions = {
+  taskproof: 'Start with the built-in demo. Compare the persisted role, outgoing events and missing-evidence cases. Only use an external .mjs adapter after the user has reviewed and approved the module. Keep unverified results separate from passes.',
+  revcut: 'Compare two edits using cue IDs and source ranges. Preserve original takes, list ambiguous matches and ask a reviewer to confirm changed lines. Never sign a decision for the reviewer. Use aligned SRTs for a text-only pass.',
+  clipforge: 'Start with local assets and check the storyboard. For offline review, keep review.html, final.mp4 and review-meta.json together. Revalidate the selected file before importing feedback. Ask before sending media to any provider.',
+  hotclip: 'Find candidate ranges and check caption timing. Preview the cut before export. Share only a fresh portable review folder and verify returned feedback against the same delivery. Ask before downloading remote media or using a paid model.',
+  dramake: 'Use init_project with a new absolute output directory. Validate the shot plan, check continuity and estimate cost before rendering authorized clips. Keep internal QA notes separate from the delivery. Do not submit paid jobs.',
+  cutbridge: 'Inspect the source and work on a copy. Check the conversion loss report and ambiguous relinks. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.',
+  nodereel: 'Validate the graph before running it. Use a dry run for planning. Check the output receipt and actual files separately from cache hits. Restore snapshots without executing a workflow unless asked. Confirm any provider use and budget.',
+  screenforge: 'Use an authorized capture. Preview each mask through the full zoom and trim. Inspect the rendered pixels, audio, captions and webcam separately. Keep the source recording and editable project private.',
+  muxgate: 'Keep the gateway in dry-run mode. Distinguish simulated responses from provider output. Reuse the same project and order key for equivalent retries. Reconcile unknown outcomes before authorizing another request.',
+  mcptape: 'Use audit --offline --config with a single explicitly selected configuration. Do not run commands from an untrusted config or disclose credentials. Report risk counts and mark token costs unmeasured in offline mode.',
+  uiproof: 'Check authorized pages with synthetic data in an isolated browser. Compare issues across viewports and themes. Keep detailed reports local. Review each screenshot and URL before sharing anything.',
+  cleanscan: 'Work on a copy of the page. Compare the original and cleaned worksheet at readable scale. Preserve question text, symbols and diagrams. Flag ambiguous marks before exporting a fresh PDF.',
+  subhunter: 'Use a local, redacted statement. Group recurring transactions by merchant, currency and billing interval. Separate likely duplicates and upcoming renewals from confirmed charges. Never cancel or change a subscription.',
+  fapiaodesk: 'Review local copies of invoices for unreadable fields, mismatched buyers and duplicates. Keep originals intact. Check the export against the expense policy and ask before sharing any documents.',
+  culldesk: 'Group similar images and compare focus and exposure on the same crop. Keep originals and avoid destructive moves. Confirm the chosen frames before exporting copies or XMP sidecars.',
+  loopdeck: 'Use an authorized local track. Mark an A/B range, reduce speed and check the loop point before exporting a practice copy. Report estimated tempo and identify which stems are actually available.',
+  thumblab: 'Compare candidate covers at small sizes and check platform overlays, crop boundaries and contrast. Treat the scores as layout diagnostics. Actual click-through rates require audience data.',
+};
+
+function launch(name, bin, url, client) {
+  const prefix = client === 'claude' ? 'CLAUDE_PLUGIN_' : 'PLUGIN_';
+  const dir = key => '$' + '{' + prefix + key + '}';
+  if (name === 'dramake') return {
+    type: 'stdio', command: 'python3', args: ['-I', '-B', dir('ROOT') + '/mcp/dramake_mcp.py'],
+  };
+  if (name === 'muxgate') return {
+    type: 'stdio', command: 'muxgate', args: ['mcp', '--mode', 'dry-run', '--data-dir', dir('DATA') + '/mcp'],
+  };
+  if (!npmServers.has(name)) return null;
+  const args = ['-y', '--package', url, bin];
+  if (!bin.endsWith('-mcp')) args.push('mcp');
+  if (name === 'nodereel') args.push('--workspace', dir('DATA') + '/workspace');
+  return { type: 'stdio', command: 'npx', args, env: {
+    npm_config_ignore_scripts: 'true', npm_config_audit: 'false', npm_config_fund: 'false',
+  } };
+}
+
+for (const p of projects) {
+  const name = p.slug === 'ai-short-drama-skill' ? 'dramake' : p.slug;
+  assert.match(name, /^[a-z][a-z0-9-]+$/);
+  assert.ok(instructions[name] && !index.some(item => item.name === name), name);
+  const directory = 'plugins/' + name;
+  const prefix = './' + directory;
+  const release = releases[p.slug];
+  assert.equal(release.tag, p.version);
+  assert.equal(release.revision, p.revision);
+  assert.match(p.version, /^v\d+\.\d+\.\d+$/);
+  const version = p.version.slice(1);
+  const repository = owner.url + '/' + p.slug;
+  const homepage = origin + '/tools/' + p.slug + '/';
+  const category = p.tier === 'engineering' || ['taskproof', 'muxgate'].includes(name) ? 'Developer Tools'
+    : p.tier === 'labs' ? 'Productivity' : 'Media';
+  const tarball = release.assets.find(a => a.file.endsWith('.tgz'));
+  const bin = p.brew === 'cask' ? name + '-mcp' : name;
+  let url;
+  if (tarball) {
+    assert.match(tarball.file, /^[a-z-]+[0-9]+\.[0-9]+\.[0-9]+\.tgz$/);
+    assert.match(tarball.sha256, /^[a-f0-9]{64}$/);
+    url = repository + '/releases/download/' + p.version + '/' + tarball.file;
+  }
+  if (npmServers.has(name)) assert.ok(url && tarball.file.startsWith(bin + '-'), name);
+  const server = launch(name, bin, url, 'portable');
+  const requirements = name === 'dramake' ? 'Python 3.10+. FFmpeg and ffprobe are needed for media checks.'
+    : name === 'muxgate' ? 'Install MuxGate ' + p.version + ' on PATH using the Studio tap or Scoop bucket. MCP starts in dry-run mode.'
+    : 'Node.js ' + (p.node || '20+') + ' and npm. The first download requires a network connection.';
+  const meta = { name, version, description: p.en.summary, author: owner, homepage, repository, license: p.license };
+  const ui = { displayName: p.name, shortDescription: p.en.title, longDescription: p.en.summary,
+    developerName: owner.name, category, websiteURL: homepage };
+  const content = (file, value) => emit(directory + '/' + file, value);
+  const licenseText = readFileSync(join(root, directory, 'LICENSE'), 'utf8');
+  assert.ok(licenseText.includes(p.license === 'MIT' ? 'MIT' : 'GNU AFFERO GENERAL PUBLIC LICENSE'));
+  if (name === 'dramake') {
+    const sources = read(directory + '/sources.json');
+    assert.equal(sources.revision, p.revision, 'Refresh the Dramake runtime snapshot');
+    for (const [file, digest] of Object.entries(sources.sha256)) {
+      assert.ok(/^(mcp|skills\/dramake\/(assets\/templates|scripts))\//.test(file) && !file.includes('..'));
+      assert.equal(sha256(join(root, directory, file)), digest, file);
+    }
+  }
+  content('plugin.json', { $schema: 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json',
+    ...meta, extensions: { 'com.openai': { interface: ui } } });
+  content('.claude-plugin/plugin.json', meta);
+  content('.codex-plugin/plugin.json', { ...meta, skills: './skills',
+    ...(server ? { mcpServers: './mcp.json' } : {}), interface: ui });
+  if (server) {
+    content('mcp.json', { $schema: 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json',
+      mcpServers: { [name]: server } });
+    content('.mcp.json', { mcpServers: { [name]: launch(name, bin, url, 'claude') } });
+  } else {
+    for (const file of ['mcp.json', '.mcp.json']) assert.ok(!existsSync(join(root, directory, file)), name);
+  }
+  const receipt = '[Release ' + p.version + '](' + repository + '/releases/tag/' + p.version + ') · ' +
+    '[Source](' + repository + '/tree/' + p.revision + ') · [License](LICENSE)';
+  const checksum = tarball ? '\n\n[' + tarball.file + '](' + url + ') · SHA-256 ' + tarball.sha256 : '';
+  content('README.md', ['# ' + p.name, p.en.summary, p.zh.summary, requirements, p.en.limits,
+    (server ? 'Includes a local stdio MCP server configuration. Review the command before enabling it.'
+      : 'This plugin provides a skill for the local CLI.'),
+    '[Guide](' + homepage + ') · [中文说明](' + origin + '/zh/tools/' + p.slug + '/)', receipt + checksum].join('\n\n'));
+  const skill = ['---', 'name: ' + name, 'description: ' + esc('Use ' + p.name + ' to ' +
+    p.en.title.charAt(0).toLowerCase() + p.en.title.slice(1) + '. ' + p.zh.title + '。'),
+    'metadata:', '  version: ' + version, '---', '', '# ' + p.name, '', instructions[name], '',
+    '## Inputs and results', '', p.en.input, '', p.en.output, '', p.en.limits,
+    '', '## Local setup', '', requirements];
+  if (server) {
+    skill.push('', 'Use the ' + name + ' server after checking that the client is connected. Inspect the available tools before calling one.');
+  } else {
+    assert.ok(tarball);
+    const action = name === 'mcptape' ? '--help' : p.action;
+    skill.push('', 'Check the release hash and run in an empty working directory. Use sample data first.', '',
+      '~~~sh', 'npx -y --ignore-scripts --package ' + url + ' ' + bin + ' ' + action, '~~~');
+  }
+  skill.push('', 'Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.',
+    '', '[Guide](' + homepage + ') · [Release and checksums](' + repository + '/releases/tag/' + p.version + ')');
+  content('skills/' + name + '/SKILL.md', skill.join('\n'));
+  claude.plugins.push({ name, source: prefix, version, description: p.en.summary, category });
+  codex.plugins.push({ name, source: { source: 'local', path: prefix },
+    policy: { installation: 'AVAILABLE', authentication: 'ON_INSTALL' }, category });
+  index.push({ name, project: p.slug, version, source: prefix, revision: p.revision,
+    mcp: Boolean(server), ...(tarball ? { file: tarball.file, sha256: tarball.sha256 } : {}) });
+}
+
+assert.deepEqual(readdirSync(join(root, 'plugins')).sort(), index.map(item => item.name).sort());
+emit('.claude-plugin/marketplace.json', claude);
+emit('.agents/plugins/marketplace.json', codex);
+emit('catalog/plugins.json', { name: market, plugins: index });
+console.log('Checked ' + index.length + ' plugins, including ' + index.filter(item => item.mcp).length + ' local MCP configurations.');
