@@ -49,10 +49,13 @@ export function topicPages({ zh, code, project, details, live, repo, esc, releas
             [a('Price','费用'),a('MIT software. Bring your own machine and dependencies.','MIT 许可，自备设备和运行环境。'),a('Personal plan from US$9/month billed yearly, or US$29 billed monthly.','个人方案年付折合每月 9 美元起，按月订阅为每月 29 美元。')],
           ])+
           `<p>${a('Checked 27 December 2026. Screen Studio information comes from the vendor’s','2026 年 12 月 27 日核对。Screen Studio 信息来自官方')} ${link('https://screen.studio/',a('product page','产品页'))} ${a('and','与')} ${link('https://screen.studio/pricing',a('pricing page','定价页'))}. ${a('No head-to-head speed or quality test was conducted.','未进行两款软件的速度或画质对测。')}</p>`)+
+        block(a('Check the encoder and voice track','核对实际编码与人声响度'),
+          `<p>${a('In ScreenForge, choose a browser, macOS or phone frame. Import click events only from an authorized page. Move the source mask before previewing a zoom.','在 ScreenForge 里选择浏览器、macOS 或手机边框。只导入已获授权的页面点击记录，在预览缩放前先调整源画面的遮罩。')}</p>
+           <p>${a('For local H.264 export, --encoder auto tries compatible hardware and can fall back to software. Check the actual encoder in the JSON receipt. The podcast-16lufs preset targets −16 LUFS. Measure the export before delivery.','本机导出 H.264 时，--encoder auto 会探测硬件支持，必要时回退到软件编码。请在 JSON 回执中核对实际编码器。podcast-16lufs 预设以 −16 LUFS 为目标，交付前再测一遍成片。')}</p>`)+
         block(a('Repeat the sample export','复跑示例工程'),
           `<p>${a('Install the CLI, open an empty directory and create the sample first. These commands write project files to the current folder.','安装命令行工具后，进入空目录创建样例。以下命令将工程文件写入当前目录。')} ${docs('screenforge')}</p>`+
           code('brew install xixihhhh/tap/screenforge\n'+frame,'example-screen')+
-          `<p>${a('The demo project lasts 16 seconds. Its FCPXML 1.10 sequence runs at 60 fps. The shot manifest lists three zoom clips. Both files reference sample media, so relink your own recordings before rendering.','示例工程时长 16 秒，FCPXML 1.10 序列每秒 60 帧。镜头清单记录了 3 段缩放。文件引用的是示例素材，渲染前请重新关联自己的录屏。')}</p>
+          `<p>${a('The demo project lasts 16 seconds. Its FCPXML 1.10 sequence runs at 60 fps. The shot manifest keeps one main shot with three zoom intervals in its ScreenForge metadata. Both files reference sample media, so relink your own recordings before rendering.','示例工程时长 16 秒，FCPXML 1.10 序列每秒 60 帧。镜头清单里是一个主镜头，ScreenForge 元数据记录了 3 段缩放。文件引用的是示例素材，渲染前请重新关联自己的录屏。')}</p>
           <p>${a('The separate browser test used a four-second red-to-blue clip with sound. Chrome produced 120 frames and changed color at frame 60, counting from zero. Keep the originals between sessions. Input tracking is limited to the page and audio capture depends on permissions.','网页预览另用 4 秒带声红蓝样片测试。Chrome 导出 120 帧，按零起算在第 60 帧转为蓝色。跨会话请保留原片，输入事件限于页面内，系统声音取决于授权。')}
           ${sources(['screenforge'])} · ${link(repo(screen)+'/blob/'+screen.version+'/tests/chrome/studio.chrome.ts',a('Test scripts','测试脚本'))}</p>`),
     },
@@ -113,13 +116,17 @@ assert (timeline.duration().to_seconds(), len(clips), len(markers)) == (24, 14, 
         block(a('Prepare once while connected','联网时先准备环境'),
           `<p>${a('Install Git, Python 3, FFmpeg and Node.js 24. Use the project tap on supported macOS or Linux hosts. Download the repositories listed in the benchmark and clone Dramake alongside them.','安装 Git、Python 3、FFmpeg 与 Node.js 24。以下安装命令适用于支持 Homebrew 的 macOS 或 Linux。先按实测页准备四个仓库，再把 Dramake 下载到同一父目录。')}</p>
           <p>${link(zh?'/zh/benchmarks/timeline-fidelity/':'/benchmarks/timeline-fidelity/',a('Get the timeline fixtures','准备时间线样本'))}</p>`+
-          code('brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/screenforge\ngit clone --depth 1 --branch '+project('ai-short-drama-skill').version+' https://github.com/xixihhhh/ai-short-drama-skill.git','workflow-prepare'))+
+          code('brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/cutbridge xixihhhh/tap/screenforge\ngit clone --depth 1 --branch '+project('ai-short-drama-skill').version+' https://github.com/xixihhhh/ai-short-drama-skill.git','workflow-prepare'))+
         block(a('Render a local rough cut','先在本地生成粗剪'),
           `<p>${docs('ai-short-drama-skill')} · ${a('Disconnect and run the following commands. Open storyboard.html and compare the rough cut with the supplied edit list.','断网后执行以下命令。打开 storyboard.html，对照剪辑表检查粗剪结果。')}</p>`+
-          code('cd ai-short-drama-skill\npython3 scripts/render_roughcut.py --timeline examples/quick-try/edit-timeline.csv --out-dir ../rough-cut\ncd ..','workflow-rough'))+
+          code('cd ai-short-drama-skill\nbible=skills/dramake/assets/examples/continuity-bible.json\npython3 scripts/validate_plan.py --continuity-bible "$bible" --report-json ../continuity.json --report-markdown ../continuity.md\npython3 scripts/render_roughcut.py --timeline examples/quick-try/edit-timeline.csv --continuity-bible "$bible" --episode-id ep01 --out-dir ../rough-cut\ncd ..','workflow-rough'))+
+        block(a('Follow one line through a cut','跨镜台词如何保留身份'),
+          `<p>${docs('ai-short-drama-skill')} → ${docs('cutbridge')} → ${docs('revcut')} · ${a('The line ep01.promise crosses the cut at 2.5 seconds. Read both fragments in the edit and find the one complete line in dialogues.v1.json. Use the two translations supplied with this site.','台词 ep01.promise 跨过 2.5 秒的剪点。对照两个镜头里的片段和 dialogues.v1.json 中的完整原句，再导入本站附带的中英文字幕。')}</p>`+
+          code('cutbridge convert rough-cut/shot-manifest.json -o recut.shot-manifest.json --dialogues recut.dialogues.v1.json --loss loss.json\nrevcut import --base rough-cut/shot-manifest.json --revised recut.dialogues.v1.json --track en=xixihhhh.github.io/catalog/last-letter.en.srt --track zh=xixihhhh.github.io/catalog/last-letter.zh.srt --subtitles-only --project language-project.json\nrevcut plan --project language-project.json --out language-review.json','workflow-dialogue')+
+          `<p>${a('The review contains two original lines in two languages. Check all four entries. Matching IDs do not grant translation or voice approval.','两句原文对应两种语言，复核计划里共有四条记录。ID 一致只能确认台词身份，译文和配音仍需人工审定。')}</p>`)+
         block(a('Verify the cuts and language changes','检查跳剪与多语改版'),
           `<p>${docs('hotclip')} → ${docs('cutbridge')} → ${docs('clipforge')} · ${a('Run the shared jump-cut fixture. Separately, use the RevCut example to see how an edited line changes approval status.','用同一跳剪样本检查字幕。另用 RevCut 自带样本观察台词修改如何影响审批。')}</p>`+
-          code(replay+'\nrevcut demo','workflow-jump')+
+          code(replay+'\nrevcut demo --out localized-demo','workflow-jump')+
           `<p>${docs('revcut')} · ${a('Do not reuse a voice track when its text approval has been revoked.','译文审批失效时，先处理待审台词，再决定是否沿用配音。')}</p>`)+
         block(a('Verify state, then export a walkthrough','复核状态，再导出演示工程'),
           `<p>${docs('taskproof')} · ${a('Compare the stored role with the expected viewer role. The demo includes a deliberately incorrect release. Then use the independent ScreenForge sample to export an editable timeline.','核对重新读取的角色是否为只读成员。演示包含一个故意出错的版本。随后使用独立的 ScreenForge 样例导出可编辑时间线。')}</p>`+

@@ -1,17 +1,30 @@
 # UIProof
 
-Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.
+Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.
 
-比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。
+用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-The checks cover the selected states and viewports. A passing report does not certify full accessibility or database state.
+Local browser measurements reflect the sampled flow and viewport. Redact screenshots and URLs before sharing. Use field data to evaluate real visitors.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
+### Claude Code
+
+~~~text
+/plugin install uiproof --marketplace xixihhhh/xixihhhh.github.io
+~~~
+
+### OpenAI Codex
+
+~~~sh
+codex plugin marketplace add xixihhhh/xixihhhh.github.io
+codex plugin add uiproof@xixihhhh-studio
+~~~
+
 [Guide](https://xixihhhh.github.io/tools/uiproof/) · [中文说明](https://xixihhhh.github.io/zh/tools/uiproof/)
 
-[Release v0.3.0](https://github.com/xixihhhh/uiproof/releases/tag/v0.3.0) · [Source](https://github.com/xixihhhh/uiproof/tree/fd4e72fde618a1f7338bd0b4c30bf2dfc3bfa168) · [License](LICENSE)
+[Release v0.4.0](https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0) · [Source](https://github.com/xixihhhh/uiproof/tree/3f5dde15dedc4cba7126ab52d7644ba3aec39e2d) · [License](LICENSE)
 
-[uiproof-0.3.0.tgz](https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz) · SHA-256 4e5a816a5dee82ce1cc28944d3681c09d4b7997794b4c747be1e143345027c16
+[uiproof-0.4.0.tgz](https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz) · SHA-256 5b693be371a9f06570bb394caf691cc778d6d92fd41b7a218831912d59720af7

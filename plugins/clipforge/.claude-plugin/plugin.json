@@ -1,7 +1,7 @@
 {
   "name": "clipforge",
-  "version": "0.14.0",
-  "description": "Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.",
+  "version": "0.15.0",
+  "description": "Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

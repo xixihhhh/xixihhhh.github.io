@@ -1,17 +1,30 @@
 # MCPTape
 
-Review an offline HTML report and preview a configuration diff before writing to a local client.
+Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.
 
-在本机阅读 HTML 审计报告。需要修改客户端配置时，先预览差异。
+把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-A demo uses fixtures. Auditing a real server can start local processes. Review the configuration and preview patches before applying them.
+Review exports for sensitive data before sharing. Usage estimates do not establish billing. Live verification can start configured processes.
 
 This plugin provides a skill for the local CLI.
 
+### Claude Code
+
+~~~text
+/plugin install mcptape --marketplace xixihhhh/xixihhhh.github.io
+~~~
+
+### OpenAI Codex
+
+~~~sh
+codex plugin marketplace add xixihhhh/xixihhhh.github.io
+codex plugin add mcptape@xixihhhh-studio
+~~~
+
 [Guide](https://xixihhhh.github.io/tools/mcptape/) · [中文说明](https://xixihhhh.github.io/zh/tools/mcptape/)
 
-[Release v0.3.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.3.0) · [Source](https://github.com/xixihhhh/mcptape/tree/99b48401eeaa690321a9cac10bc47aad40c33797) · [License](LICENSE)
+[Release v0.4.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0) · [Source](https://github.com/xixihhhh/mcptape/tree/3a72b6e742fbac9ba57b8200eac10a8655ccb9b9) · [License](LICENSE)
 
-[mcptape-0.3.0.tgz](https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz) · SHA-256 d9bb4c05a33edaf9cda475c422d111f9448456c9d3c8d7a3e9a21322c918fd1f
+[mcptape-0.4.0.tgz](https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz) · SHA-256 8c85c640399502839f086203203c5d8c78dde4ee2442bd1b70bde1bb3d054049

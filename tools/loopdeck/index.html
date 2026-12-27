@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LoopDeck — Practice a short section on repeat</title>
-  <meta name="description" content="Mark a loop, adjust playback speed and compare your timing with the beat.">
+  <title>LoopDeck — Snap a practice loop to four or eight beats</title>
+  <meta name="description" content="Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/loopdeck/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/loopdeck/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/loopdeck/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="LoopDeck — Practice a short section on repeat">
-  <meta property="og:description" content="Mark a loop, adjust playback speed and compare your timing with the beat.">
+  <meta property="og:title" content="LoopDeck — Snap a practice loop to four or eight beats">
+  <meta property="og:description" content="Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/loopdeck/">
   <meta property="og:image" content="https://xixihhhh.github.io/loopdeck/assets/social-preview.png">
-  <meta property="og:image:alt" content="LoopDeck — Practice a short section on repeat">
+  <meta property="og:image:alt" content="LoopDeck — Snap a practice loop to four or eight beats">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LoopDeck — Practice a short section on repeat">
-  <meta name="twitter:description" content="Mark a loop, adjust playback speed and compare your timing with the beat.">
+  <meta name="twitter:title" content="LoopDeck — Snap a practice loop to four or eight beats">
+  <meta name="twitter:description" content="Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/loopdeck/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/loopdeck/#app",
       "name": "LoopDeck",
-      "description": "Mark a loop, adjust playback speed and compare your timing with the beat.",
+      "description": "Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.",
       "url": "https://xixihhhh.github.io/tools/loopdeck/",
       "image": "https://xixihhhh.github.io/loopdeck/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/loopdeck/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/loopdeck/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,31 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#labs">‹ Labs — Offline Everyday Utilities</a>
       <header class="intro"><span class="product">LoopDeck</span>
-        <h1>Practice a short section on repeat</h1><p>Mark a loop, adjust playback speed and compare your timing with the beat.</p>
+        <h1>Snap a practice loop to four or eight beats</h1><p>Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/loopdeck/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/loopdeck">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Set A and B around a short phrase, slow it down and tap along to check the detected tempo.</p>
+        <p>Switch from four beats to an eight-count, align the downbeat and snap A and B. Map a key or MIDI CC or Note-On event to the next bar.</p>
 
 
         <dl class="facts">
           <div><dt>Input</dt><dd>Local audio or video, optional separate stems or the demo track.</dd></div>
           <div><dt>Output</dt><dd>An A–B practice loop, saved practice settings and an optional WAV excerpt.</dd></div>
-          <div><dt>Limits</dt><dd>Tempo is an estimate. Isolated stem controls need separate tracks. Local stem preparation requires additional software.</dd></div>
+          <div><dt>Limits</dt><dd>Beat detection is approximate. Bindings stay on this device. Without MIDI permission or browser support, use keyboard shortcuts. Isolated tracks require separate stems.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz loopdeck demo --out ./sample-stems --track urban-120</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/loopdeck/releases/download/v0.5.0/loopdeck-0.5.0.tgz loopdeck demo --out ./sample-stems --track urban-120</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/tag/v0.4.0">LoopDeck · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/tag/v0.5.0">LoopDeck · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-0.4.0.tgz">loopdeck-0.4.0.tgz</a><code>38a4f3f314911bb59bd4893fa619eab37999b2dbaffd81cefda0aff2ad37322a</code></li><li><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/download/v0.4.0/loopdeck-offline-web-studio-v0.4.0.tar.gz">loopdeck-offline-web-studio-v0.4.0.tar.gz</a><code>7fa5cc81b97691a45344a92a59a3558f3999389a64d614a3b4410917d37900fd</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/download/v0.5.0/loopdeck-0.5.0.tgz">loopdeck-0.5.0.tgz</a><code>b500a00ab67e22fd3e114f576369774065d5199cd152a81499c059751a9c402f</code></li><li><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/download/v0.5.0/loopdeck-demo-stems-v0.5.0.tar.gz">loopdeck-demo-stems-v0.5.0.tar.gz</a><code>fde0f2456522a2e817af0206b737c9e5ce2ca2b3dd9add842bc82678c49bc72c</code></li><li><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/download/v0.5.0/loopdeck-offline-web-studio-v0.5.0.tar.gz">loopdeck-offline-web-studio-v0.5.0.tar.gz</a><code>bb7fcd8d2325d6fbed469d70995f70c76f9629d9a071d023f9ade0d932c633d5</code></li><li><a class="inline" href="https://github.com/xixihhhh/loopdeck/releases/download/v0.5.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>fef3a1a8811dd205278cb8337b7a645e1e16e5457721900ebc818b63c0fde337</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/loopdeck/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

@@ -8,6 +8,25 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = name => JSON.parse(readFileSync(join(root, name), 'utf8'));
 const { projects, topics, origin } = read('catalog/sites.json');
 const releases = read('catalog/releases.json');
+const examples = read('catalog/manifest-examples.json');
+for (const key of ['hotclip', 'dramake', 'clipforge']) {
+  const doc = examples[key];
+  assert.equal(doc.source_tool, key);
+  assert.equal(doc.schema_version, '1.0');
+  assert.ok(doc.tracks.length && doc.shots.length && doc.fps > 0 && doc.aspect_ratio);
+  for (const shot of doc.shots) {
+    assert.ok(shot.speed > 0 && shot.source_uri && shot.id, 'Incomplete shot in ' + key);
+    assert.ok(doc.tracks.some(t => t.id === shot.track_id && t.kind === 'video'));
+    const span = shot.timeline_out_s - shot.timeline_in_s;
+    assert.ok(span > 0 && Math.abs((shot.source_out_s - shot.source_in_s) / shot.speed - span) < 0.001);
+  }
+}
+const masterLine = examples.dramake.dialogues.cues[0];
+const pieces = examples.dramake.shots.flatMap(shot => shot.subtitles || [])
+  .filter(line => line.dialogue_id === masterLine.dialogueId);
+assert.deepEqual(pieces.map(p => [p.fragment_index, p.start_s, p.end_s]),
+  [[0, masterLine.startUs / 1e6, 2.5], [1, 2.5, masterLine.endUs / 1e6]]);
+assert.ok(pieces.every(p => p.text === masterLine.text));
 const owner = 'https://github.com/xixihhhh';
 const repo = p => owner + '/' + p.slug;
 const license = p => p.license === 'MIT' ? 'https://opensource.org/licenses/MIT' : 'https://www.gnu.org/licenses/agpl-3.0.html';
@@ -230,7 +249,7 @@ function directory(zh) {
       <div class="entries">${list.map(p => {
         const copy = zh ? p.zh : p.en;
         return `<article id="${p.slug}" class="tool" data-tool-card data-category="${p.tier}" data-keywords="${esc(p.slug+' '+p.keywords+' '+p.zh.title+' '+p.en.title+' '+p.license)}">
-          <h3><a href="${details(p,zh)}">${p.name}</a></h3>
+          <h3><a href="${details(p,zh)}">${p.name}</a> <a class="release" href="${release(p)}" aria-label="${p.name} ${p.version}">${p.version}</a></h3>
           <p>${esc(copy.title)}</p>
           <div class="links"><a href="${details(p,zh)}">${a('Guide','使用说明')}</a><a href="${live(p,zh)}">${heading(p,zh)} ${icon}</a><a href="${repo(p)}" aria-label="${p.name} GitHub">GitHub</a></div>
         </article>`;
@@ -283,9 +302,10 @@ function pipeline(zh) {
   const a=(en,cn)=>t(zh,en,cn);
   return `<section id="pipeline" class="block">
     <h2>${a('Read a shot manifest','看懂一份镜头清单')}</h2>
-    <p>${a('Select an example to see the source clip and edit boundaries. These snippets illustrate the format. The benchmark covers tested transfers.','选择一个示例，查看源片段与剪辑时间边界。示例用于说明格式，实际互通方向请看保真度实测。')}</p>
+    <p>${a('Choose Dramake and follow ep01.promise across the 2.5-second cut. Both shots show part of the same line. The dialogue table keeps the full 1.6–3.4 second cue.','切到 Dramake，查看 ep01.promise 如何跨过 2.5 秒的剪点。两个镜头各保留自己的显示区间，台词表保留 1.6 到 3.4 秒的完整原句。')}</p>
+    <script id="manifest-examples" type="application/json">${JSON.stringify(examples).replaceAll('<', '\\u003c')}</script>
     <div class="tabs" role="group" aria-label="${a('Example source','示例来源')}">${['HotClip','Dramake','ClipForge'].map((name,i)=>`<button type="button" class="${i?'':'is-active'}" data-pipe-stage="${name.toLowerCase()}" aria-pressed="${i===0}">${name}</button>`).join('')}</div>
-    <div class="codebox manifest"><div><span id="manifest-preview-label">shot-manifest.json</span><pre><code id="manifest-preview-code">{"schema_version":"1.0","source_tool":"hotclip","fps":30,"shots":[]}</code></pre></div>
+    <div class="codebox manifest"><div><span id="manifest-preview-label">shot-manifest.json</span><pre><code id="manifest-preview-code">${esc(JSON.stringify(examples.hotclip,null,2))}</code></pre></div>
     <button id="manifest-copy-btn" class="copy-btn" type="button" data-copy-btn data-copy-target="manifest-preview-code">${a('Copy','复制')}</button></div>
   </section>`;
 }
@@ -336,10 +356,14 @@ for (const zh of [false, true]) {
           ? a('Install with the project tap and start a local dry run.','通过项目的 Homebrew 仓库安装，再启动本地演示。')
           : a('Use the pinned release with Node.js '+(p.node||'20+')+'. Review the source and digest before running.','使用 Node.js '+(p.node||'20+')+' 运行指定版本，请先核对来源和摘要。');
     const sampleLink = {
-      taskproof: [repo(p)+'/tree/'+p.version+'/examples/cart',a('Inspect the cart adapter','查看购物车适配器示例')],
-      hotclip: [repo(p)+'/blob/'+p.version+'/docs/review.md',a('Read the portable review guide','查看便携审片交接步骤')],
+      taskproof: [origin+'/taskproof/embed.html#'+a('en','zh'),a('Try the payment exercise','打开支付实训卡片')],
+      hotclip: [repo(p)+'/tree/'+p.version+'/docs/recipes',a('Compare all four recipes','对照四套官方配方')],
+      'ai-short-drama-skill': [repo(p)+'/blob/'+p.version+'/skills/dramake/references/'+(zh?'':'en/')+'episode-continuity.md',a('Run the two-episode example','试跑两集连续性样例')],
       clipforge: [origin+'/clipforge/videos/demo-coffee-film.mp4',a('Play the four-shot coffee example','播放咖啡四镜样片')],
-      uiproof: [origin+'/uiproof/assets/demo-report.html',a('Open the example report','打开示例报告')],
+      cutbridge: [origin+'/cutbridge/sync-report.html',a('Inspect the sync evidence','打开音画同步报告')],
+      uiproof: [origin+'/uiproof/assets/vitals-report.html',a('Compare light and dark themes','对照亮暗主题报告')],
+      cleanscan: [origin+'/cleanscan/?mode=composer',a('Open the worksheet composer','打开错题排版')],
+      fapiaodesk: [repo(p)+'/tree/'+p.version+'/tests/fixtures/travel',a('Get the four travel fixtures','下载四份出行样例')],
     }[p.slug];
     const page = `<article class="reading">
       <a class="back" href="${local('/',zh)}#${p.tier}">‹ ${a(...groups[p.tier])}</a>

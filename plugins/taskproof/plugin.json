@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "taskproof",
-  "version": "0.2.0",
-  "description": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+  "version": "0.3.0",
+  "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "TaskProof",
-        "shortDescription": "Check what the agent actually changed",
-        "longDescription": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+        "shortDescription": "Check what an agent saved after a task",
+        "longDescription": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
         "developerName": "xixihhhh",
         "category": "Developer Tools",
         "websiteURL": "https://xixihhhh.github.io/tools/taskproof/"

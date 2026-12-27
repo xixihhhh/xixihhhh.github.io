@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cleanscan",
-  "version": "0.4.0",
-  "description": "Compare the original worksheet with a cleaned copy, protect printed text and export a practice sheet.",
+  "version": "0.5.0",
+  "description": "Import a folder, reorder scans and apply one cleanup preset to the queue. Set blank, dotted or ruled answer areas and save a lossless A4 PDF.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "CleanScan",
-        "shortDescription": "Clean up a worksheet for another attempt",
-        "longDescription": "Compare the original worksheet with a cleaned copy, protect printed text and export a practice sheet.",
+        "shortDescription": "Turn a folder of worksheets into an A4 booklet",
+        "longDescription": "Import a folder, reorder scans and apply one cleanup preset to the queue. Set blank, dotted or ruled answer areas and save a lossless A4 PDF.",
         "developerName": "xixihhhh",
         "category": "Productivity",
         "websiteURL": "https://xixihhhh.github.io/tools/cleanscan/"

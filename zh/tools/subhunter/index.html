@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SubHunter — 刺客猎手 · 查找重复扣费和订阅涨价</title>
-  <meta name="description" content="用导出的账单识别重复扣费和续费变化，无需连接银行账户。">
+  <title>SubHunter — 刺客猎手 · 找出重复扣费，导出续费提醒</title>
+  <meta name="description" content="在本机读取招商银行、工商银行和 PayPal 明细，核对重复扣费。选中需要跟进的订阅，导出提前七天和一天提醒的日历。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/subhunter/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/subhunter/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/subhunter/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="SubHunter — 刺客猎手 · 查找重复扣费和订阅涨价">
-  <meta property="og:description" content="用导出的账单识别重复扣费和续费变化，无需连接银行账户。">
+  <meta property="og:title" content="SubHunter — 刺客猎手 · 找出重复扣费，导出续费提醒">
+  <meta property="og:description" content="在本机读取招商银行、工商银行和 PayPal 明细，核对重复扣费。选中需要跟进的订阅，导出提前七天和一天提醒的日历。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/subhunter/">
   <meta property="og:image" content="https://xixihhhh.github.io/subhunter/assets/social-preview.png">
-  <meta property="og:image:alt" content="SubHunter — 刺客猎手 · 查找重复扣费和订阅涨价">
+  <meta property="og:image:alt" content="SubHunter — 刺客猎手 · 找出重复扣费，导出续费提醒">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SubHunter — 刺客猎手 · 查找重复扣费和订阅涨价">
-  <meta name="twitter:description" content="用导出的账单识别重复扣费和续费变化，无需连接银行账户。">
+  <meta name="twitter:title" content="SubHunter — 刺客猎手 · 找出重复扣费，导出续费提醒">
+  <meta name="twitter:description" content="在本机读取招商银行、工商银行和 PayPal 明细，核对重复扣费。选中需要跟进的订阅，导出提前七天和一天提醒的日历。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/subhunter/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/subhunter/#app",
       "name": "SubHunter",
-      "description": "用导出的账单识别重复扣费和续费变化，无需连接银行账户。",
+      "description": "在本机读取招商银行、工商银行和 PayPal 明细，核对重复扣费。选中需要跟进的订阅，导出提前七天和一天提醒的日历。",
       "url": "https://xixihhhh.github.io/zh/tools/subhunter/",
       "image": "https://xixihhhh.github.io/subhunter/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/subhunter/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/subhunter/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,31 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#labs">‹ Labs · 日常离线工具</a>
       <header class="intro"><span class="product">SubHunter</span>
-        <h1>刺客猎手 · 查找重复扣费和订阅涨价</h1><p>用导出的账单识别重复扣费和续费变化，无需连接银行账户。</p>
+        <h1>刺客猎手 · 找出重复扣费，导出续费提醒</h1><p>在本机读取招商银行、工商银行和 PayPal 明细，核对重复扣费。选中需要跟进的订阅，导出提前七天和一天提醒的日历。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/subhunter/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/subhunter">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>在示例中找到试用价结束后涨价的商户，再核对后续几个月的扣费。</p>
+        <p>从模拟账单里比较同一商户的两笔扣费，只勾选年费和试用转付费项目，导出 ICS 日历。</p>
 
 
         <dl class="facts">
           <div><dt>输入</dt><dd>受支持的 CSV、XLSX 或支付账单压缩包，也可用内置合成记录。</dd></div>
-          <div><dt>输出</dt><dd>疑似订阅、续费估算和可导出的核对表。</dd></div>
-          <div><dt>使用边界</dt><dd>识别结果受商户名和历史数据影响，请逐项复核。工具不会替你取消订阅。</dd></div>
+          <div><dt>输出</dt><dd>本机订阅清单、价格变化提示，以及可选的 .ics 日历，列出预计续费日期和金额。</dd></div>
+          <div><dt>使用边界</dt><dd>预计续费来自历史周期，请和商户核实。导入提醒不会取消订阅，也不会改变付款设置。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz subhunter demo cn --lang zh</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/subhunter/releases/download/v0.5.0/subhunter-0.5.0.tgz subhunter demo cn --lang zh</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/tag/v0.4.0">SubHunter · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/tag/v0.5.0">SubHunter · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-0.4.0.tgz">subhunter-0.4.0.tgz</a><code>fd3d8ea9a5834efab2e10cbf66cf78c9fb40ee0ca4f8e12068ed15e74877114f</code></li><li><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/download/v0.4.0/subhunter-web-offline-v0.4.0.zip">subhunter-web-offline-v0.4.0.zip</a><code>194ca71b94676fb38439003a8b2fa948913bc0930fcc05b865874b35f71132cb</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/download/v0.5.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>47e061f3ef7cbd70e41b4a8e82a5fa33725fbd0783d9ab43200f4d1df54a8b39</code></li><li><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/download/v0.5.0/subhunter-0.5.0.tgz">subhunter-0.5.0.tgz</a><code>bd117f92f8239959da8fed06021ed8c69cbde1a5385dd55afe637d162ffa9001</code></li><li><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/download/v0.5.0/subhunter-cli-v0.5.0.tar.gz">subhunter-cli-v0.5.0.tar.gz</a><code>8ddbf6fcc1fa8693bcf1c437cd58092cb9ca3fa9ff119fb48454312c89aecfb8</code></li><li><a class="inline" href="https://github.com/xixihhhh/subhunter/releases/download/v0.5.0/subhunter-web-offline-v0.5.0.zip">subhunter-web-offline-v0.5.0.zip</a><code>644ca41b266ef76e6aefa34a93e2f196a52d65586644e7b3d55eced065008f4a</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/subhunter/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

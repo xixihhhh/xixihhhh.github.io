@@ -1,8 +1,8 @@
 ---
 name: uiproof
-description: "Use UIProof to compare two browser states in one report. 把两次浏览器操作放在一份报告里对照。"
+description: "Use UIProof to compare light and dark themes and catch layout shifts. 对照亮暗双主题，找出页面跳动。"
 metadata:
-  version: 0.3.0
+  version: 0.4.0
 ---
 
 # UIProof
@@ -13,9 +13,9 @@ Check authorized pages with synthetic data in an isolated browser. Compare issue
 
 Two pages or local HTML fixtures, viewports and a sequence of browser actions.
 
-A proof strip, interactive HTML report and machine-readable findings.
+A local interactive report, before and after captures, layout-shift evidence and a Markdown summary for code review.
 
-The checks cover the selected states and viewports. A passing report does not certify full accessibility or database state.
+Local browser measurements reflect the sampled flow and viewport. Redact screenshots and URLs before sharing. Use field data to evaluate real visitors.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the uiproof server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/uiproof/) · [Release and checksums](https://github.com/xixihhhh/uiproof/releases/tag/v0.3.0)
+[Guide](https://xixihhhh.github.io/tools/uiproof/) · [Release and checksums](https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0)

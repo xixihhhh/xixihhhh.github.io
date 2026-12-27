@@ -1,7 +1,7 @@
 {
   "name": "dramake",
-  "version": "1.2.0",
-  "description": "Check the story, timing and subtitle placement with a local rough cut and a phone-sized storyboard.",
+  "version": "1.3.0",
+  "description": "Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "Dramake",
-    "shortDescription": "Preview a short drama before generating footage",
-    "longDescription": "Check the story, timing and subtitle placement with a local rough cut and a phone-sized storyboard.",
+    "shortDescription": "Catch continuity errors between episodes",
+    "longDescription": "Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/ai-short-drama-skill/"

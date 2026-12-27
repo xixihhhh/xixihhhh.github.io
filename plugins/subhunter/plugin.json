@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "subhunter",
-  "version": "0.4.0",
-  "description": "Find repeat payments and price changes in exported statements without connecting a bank account.",
+  "version": "0.5.0",
+  "description": "Read supported CMB, ICBC and PayPal Activity statements locally. Check recurring charges and export selected renewals to a calendar with reminders seven days and one day ahead.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "SubHunter",
-        "shortDescription": "Spot recurring charges in a statement",
-        "longDescription": "Find repeat payments and price changes in exported statements without connecting a bank account.",
+        "shortDescription": "Find repeat charges and export renewal reminders",
+        "longDescription": "Read supported CMB, ICBC and PayPal Activity statements locally. Check recurring charges and export selected renewals to a calendar with reminders seven days and one day ahead.",
         "developerName": "xixihhhh",
         "category": "Productivity",
         "websiteURL": "https://xixihhhh.github.io/tools/subhunter/"

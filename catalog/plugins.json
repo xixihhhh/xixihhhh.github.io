@@ -4,168 +4,168 @@
     {
       "name": "taskproof",
       "project": "taskproof",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "source": "./plugins/taskproof",
-      "revision": "707ef34d27e4b9d0a5de5e963c3458e3de5698be",
+      "revision": "8bab6780d9e1c828b7a5456b4703eb05d3923449",
       "mcp": true,
-      "file": "taskproof-0.2.0.tgz",
-      "sha256": "0ae4043cea3fcc6887d4dc9e54d8f52be05b5b7a4e2872af0feff70d464990be"
+      "file": "taskproof-0.3.0.tgz",
+      "sha256": "09b18b8183cfebe23eae87f8b4fa1d2587675df836dbdde8ce4f0fa3a1a25dbe"
     },
     {
       "name": "revcut",
       "project": "revcut",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "source": "./plugins/revcut",
-      "revision": "d34574c73caaf5168bfd23faff47597763e3baf8",
+      "revision": "b46bf6614bde1e11b3cbb5f521e92d7706d41af6",
       "mcp": true,
-      "file": "revcut-0.2.0.tgz",
-      "sha256": "468f6686a4afb6a4cd150a679b3135ea7c891926b3aaf5f4cc0c8702839f62ff"
+      "file": "revcut-0.3.0.tgz",
+      "sha256": "282077140b528b044fd20e890a50cb29837c8d74770a0b3b5f7df22e0bcf10c5"
     },
     {
       "name": "clipforge",
       "project": "clipforge",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "source": "./plugins/clipforge",
-      "revision": "080c46daf4f7481d42b7b5860ae880e1a4ef9bc5",
+      "revision": "efdf6282fb6e63e9d516bfb238bd8f1af5efc5f4",
       "mcp": true,
-      "file": "clipforge-mcp-0.3.4.tgz",
-      "sha256": "89d7b34bc0064d12711f07e75a1fc38774e25f6a830b3108c143fc74d3c44970"
+      "file": "clipforge-mcp-0.3.5.tgz",
+      "sha256": "0b9d4bbe896eedc4b6fa7816b4242ad232510d6aef665c99003c21836be5587e"
     },
     {
       "name": "hotclip",
       "project": "hotclip",
-      "version": "0.40.0",
+      "version": "0.41.1",
       "source": "./plugins/hotclip",
-      "revision": "1b13fc187aa592c0ea61cafa595140b7e0562141",
+      "revision": "5a59171a2e7b6e26e44c70d41c2a853bad6a9820",
       "mcp": true,
-      "file": "hotclip-mcp-0.40.0.tgz",
-      "sha256": "16369d3ee0e38a61487e41a7f0d9a7a5ff4b4db2af9270748a8608627430bdf9"
+      "file": "hotclip-mcp-0.41.1.tgz",
+      "sha256": "ab77e3c38f3fe1fcf47bd4e2e1b20d44cc57ef34f67296a90e04e2b0f4491019"
     },
     {
       "name": "dramake",
       "project": "ai-short-drama-skill",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "source": "./plugins/dramake",
-      "revision": "fb71e6138a7fd158fbabf990d2feb209943dd4df",
+      "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb",
       "mcp": true
     },
     {
       "name": "cutbridge",
       "project": "cutbridge",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": "./plugins/cutbridge",
-      "revision": "8562d7fe617c22680502ebd955031bef009a3c0f",
+      "revision": "2519b3904668ad37029a433af5a56e1cf1ca69d7",
       "mcp": true,
-      "file": "cutbridge-0.5.0.tgz",
-      "sha256": "21b740947a209efedfec0407c41fd171d2e1d47d2a48f74d1a53c09169b781a0"
+      "file": "cutbridge-0.6.0.tgz",
+      "sha256": "642ab90252e1d811ecdb8891ac555b29c2caf176c88b276d41b9278fb33163b8"
     },
     {
       "name": "nodereel",
       "project": "nodereel",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": "./plugins/nodereel",
-      "revision": "e9d55b469165be614cf1ed005d22461529e38e8f",
+      "revision": "71cad04804594613b73a30ea7db4dc28e440d5e2",
       "mcp": true,
-      "file": "nodereel-0.3.0.tgz",
-      "sha256": "b1f9b781621ee5f693288efbb1a275ea4019269a084739d376ca238f6141a4c3"
+      "file": "nodereel-0.4.0.tgz",
+      "sha256": "4c15034734a4d660ac41e42668b58bf8c03147033866d58b0960dda6437d6a07"
     },
     {
       "name": "screenforge",
       "project": "screenforge",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": "./plugins/screenforge",
-      "revision": "9d6a7235566432d6e67c94fbd8bb84ff1ef3e559",
+      "revision": "bdbf036f75cb1c0afee4ff3ccc753e1591298ced",
       "mcp": true,
-      "file": "screenforge-0.3.0.tgz",
-      "sha256": "cb06c37d4fe57fff268990f02e9df686da7bb3d66edfa8f84e26a3386ab8aa52"
+      "file": "screenforge-0.4.0.tgz",
+      "sha256": "05507cce31f2de4414cae76d1aa58b3f3f702629c710748fce9fa6f155f5a286"
     },
     {
       "name": "muxgate",
       "project": "muxgate",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": "./plugins/muxgate",
-      "revision": "fc506bffb3dc608f5fdd934ce56f0a1f0930aa12",
+      "revision": "f9a0c71294d25ec1a0f2c3a3d48059c80578273d",
       "mcp": true
     },
     {
       "name": "mcptape",
       "project": "mcptape",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": "./plugins/mcptape",
-      "revision": "99b48401eeaa690321a9cac10bc47aad40c33797",
+      "revision": "3a72b6e742fbac9ba57b8200eac10a8655ccb9b9",
       "mcp": false,
-      "file": "mcptape-0.3.0.tgz",
-      "sha256": "d9bb4c05a33edaf9cda475c422d111f9448456c9d3c8d7a3e9a21322c918fd1f"
+      "file": "mcptape-0.4.0.tgz",
+      "sha256": "8c85c640399502839f086203203c5d8c78dde4ee2442bd1b70bde1bb3d054049"
     },
     {
       "name": "uiproof",
       "project": "uiproof",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": "./plugins/uiproof",
-      "revision": "fd4e72fde618a1f7338bd0b4c30bf2dfc3bfa168",
+      "revision": "3f5dde15dedc4cba7126ab52d7644ba3aec39e2d",
       "mcp": true,
-      "file": "uiproof-0.3.0.tgz",
-      "sha256": "4e5a816a5dee82ce1cc28944d3681c09d4b7997794b4c747be1e143345027c16"
+      "file": "uiproof-0.4.0.tgz",
+      "sha256": "5b693be371a9f06570bb394caf691cc778d6d92fd41b7a218831912d59720af7"
     },
     {
       "name": "cleanscan",
       "project": "cleanscan",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": "./plugins/cleanscan",
-      "revision": "943127683301ae9c5ae2c7a92171c28b314e1a8f",
+      "revision": "d7c2c163d4a64584bf2cae62de70fde62e85efc7",
       "mcp": false,
-      "file": "cleanscan-cli-v0.4.0.tgz",
-      "sha256": "ffe45e012f3368360a261af6fe6eb4b218d36bb28b7d915f71d045370fa2a36f"
+      "file": "cleanscan-cli-v0.5.0.tgz",
+      "sha256": "c86c4cdb1cb291ced9a491d220763167c993ae723f504423657d63b023b7277b"
     },
     {
       "name": "subhunter",
       "project": "subhunter",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": "./plugins/subhunter",
-      "revision": "c0b443ec8b3697a736d6840e061f3721bfb64098",
+      "revision": "152d54906d2735f81945b135775d9e9ccfafd721",
       "mcp": false,
-      "file": "subhunter-0.4.0.tgz",
-      "sha256": "fd3d8ea9a5834efab2e10cbf66cf78c9fb40ee0ca4f8e12068ed15e74877114f"
+      "file": "subhunter-0.5.0.tgz",
+      "sha256": "bd117f92f8239959da8fed06021ed8c69cbde1a5385dd55afe637d162ffa9001"
     },
     {
       "name": "fapiaodesk",
       "project": "fapiaodesk",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": "./plugins/fapiaodesk",
-      "revision": "5c1c65f9fdf60408daa488bde4509bd186dab5cb",
+      "revision": "3b5dee9c91ac05841092180838f4ddb607d4e005",
       "mcp": false,
-      "file": "fapiaodesk-0.4.0.tgz",
-      "sha256": "d9b88f89ff9027f72d6aa9b1668d74092e423c5935e564aa2d7e1fd7e116941f"
+      "file": "fapiaodesk-0.5.0.tgz",
+      "sha256": "01705d712fd0d98eca76fcc9b7fff34b7b4c148a5777cbda28b2dbf334df642c"
     },
     {
       "name": "culldesk",
       "project": "culldesk",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": "./plugins/culldesk",
-      "revision": "9ffc7e7756c2bb249708cdaab1573e6278d09fc4",
+      "revision": "02e85f8d50cddddee1411c3db2344e56f6801884",
       "mcp": false,
-      "file": "culldesk-0.4.0.tgz",
-      "sha256": "bfda1af27b74cf29adc0e23ee2a3787e5726e08f434f151fb011bc9e1c736d76"
+      "file": "culldesk-0.5.0.tgz",
+      "sha256": "2e8dcbdbf0bfe3b0936098d6a4ebb29a7289508f02a16b4fc49ca353322dcd4a"
     },
     {
       "name": "loopdeck",
       "project": "loopdeck",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": "./plugins/loopdeck",
-      "revision": "67d5e12b7ea30e7f6114a9d757e02b508b925578",
+      "revision": "35d545e1cac49f462f561c9585c3798de1c786ef",
       "mcp": false,
-      "file": "loopdeck-0.4.0.tgz",
-      "sha256": "38a4f3f314911bb59bd4893fa619eab37999b2dbaffd81cefda0aff2ad37322a"
+      "file": "loopdeck-0.5.0.tgz",
+      "sha256": "b500a00ab67e22fd3e114f576369774065d5199cd152a81499c059751a9c402f"
     },
     {
       "name": "thumblab",
       "project": "thumblab",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": "./plugins/thumblab",
-      "revision": "b151a2ba381029eda7e89e75892dbd522d8e673d",
+      "revision": "eb54a8e4489cd3ac2cc48d33223b688aba5048ed",
       "mcp": true,
-      "file": "thumblab-0.3.0.tgz",
-      "sha256": "8c9e24d02c392351f60ea54d9150684ec15ebe18994e176617a11c39676e104a"
+      "file": "thumblab-0.4.0.tgz",
+      "sha256": "04a2de38006776c3ae62edf43ee17e0459a62b0de780b75609d05afbb54b5b77"
     }
   ]
 }

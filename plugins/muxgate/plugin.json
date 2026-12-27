@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "muxgate",
-  "version": "0.5.0",
-  "description": "Use a project and order key to recover the same media job on a retry. Check the response mode before treating output as a live delivery.",
+  "version": "0.6.0",
+  "description": "Try the submission switch in dry-run mode. The gateway supports Luma, Runway and explicitly configured Sora-compatible endpoints with per-job key selection.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "MuxGate",
-        "shortDescription": "Inspect media jobs and cache reuse",
-        "longDescription": "Use a project and order key to recover the same media job on a retry. Check the response mode before treating output as a live delivery.",
+        "shortDescription": "Pause new media jobs and review the ledger",
+        "longDescription": "Try the submission switch in dry-run mode. The gateway supports Luma, Runway and explicitly configured Sora-compatible endpoints with per-job key selection.",
         "developerName": "xixihhhh",
         "category": "Developer Tools",
         "websiteURL": "https://xixihhhh.github.io/tools/muxgate/"

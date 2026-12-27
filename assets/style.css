@@ -131,6 +131,8 @@ nav a, .controls, .links, .back { font-size: .895rem; font-weight: 530; }
 .entries { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(28px, 5vw, 68px); }
 .tool { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; align-items: center; padding-block: 22px; border-top: 1px solid var(--line); }
 .tool h3 { font-weight: 670; font-size: 1.23rem; letter-spacing: -.03em; }
+.tool .release { display: inline-block; margin-left: .25rem; color: var(--muted); font: .78rem var(--mono); letter-spacing: 0; }
+.tool .release:hover, .tool .release:focus-visible { color: var(--brand); text-decoration: underline; }
 .tool p { grid-column: 1 / -1; font-size: .95rem; }
 .links { grid-column: 2; grid-row: 1; gap: 15px; flex-wrap: wrap; color: var(--brand); }
 .links a { font-size: .84rem; padding-block: 4px; }

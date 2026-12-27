@@ -1,7 +1,8 @@
 {
-  "revision": "fb71e6138a7fd158fbabf990d2feb209943dd4df",
+  "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb",
   "sha256": {
-    "mcp/dramake_mcp.py": "df7f7286dc5d775c7282e2cfe720544601c6faa30bca0963c437766d2e1c4b57",
+    "mcp/dramake_mcp.py": "0b15764981cba01701bd9663bee315de503bc89056abf70d12d9368a0859f80d",
+    "skills/dramake/assets/examples/continuity-bible.json": "f496c4a14ebc3f8b335b4405d035af37e642d4ac1db90f23f19bfb926c3dbb6d",
     "skills/dramake/assets/templates/audio-continuity.csv": "fb8eacbdb96fb05b7cd7492430eafef8c961be57f180bf4e9460bb20f9eeb292",
     "skills/dramake/assets/templates/block-manifest.csv": "0c4960b640ba1df6e76a41cf6b126bded7903992930bb1c01498dae7332baeb1",
     "skills/dramake/assets/templates/candidate-scorecard.csv": "6d0568dc85a78ee7681264e4f99088fa4ed8edaf700beaf46b0f9630e3c9248d",
@@ -27,12 +28,13 @@
     "skills/dramake/assets/templates/story-memory.csv": "a55d58dea38cca9dea11d41df6896e3c96f3e606e8db20dcbffb8e7ea8632249",
     "skills/dramake/assets/templates/voice-bible.csv": "e20e93e7534f245f36d061747353f3128c7e7d866d293722f281404efe8487a7",
     "skills/dramake/scripts/check_export.py": "27d13c3b9adc0c47a782ac2c9e945580b324a9bcaa57bf57ea6cc7fe210f62a1",
+    "skills/dramake/scripts/continuity_bible.py": "1209c4b4446a664c796c513296a0a852d7446d639d13323a236a3f915c60ff92",
     "skills/dramake/scripts/estimate_cost.py": "94393c0c2e28ac60af967a4c9b882fe9263326b531ac3113b6f06150cde905a4",
     "skills/dramake/scripts/init_project.py": "99573303d4c3871938862452969511fea2e303cdab2af483e7e304c324fb9f3c",
     "skills/dramake/scripts/reference_frames.py": "0dcc513dc083417518f385d03155e7105966a940ab9c3cab833834ab5733c627",
-    "skills/dramake/scripts/render_roughcut.py": "7ea4cc601b25e4632283fc331f1ff2b24e8e81106480d1847410dc93f4a47f61",
+    "skills/dramake/scripts/render_roughcut.py": "e287e5870dbedf4a6e462a65600b6adaace105cc9bf5701da2710be39c2196e9",
     "skills/dramake/scripts/scene_cuts.py": "60135f2cbb37402661f5e69226c51495d16bec12a8ea3b9c326a6e131a70cfe7",
-    "skills/dramake/scripts/timeline_delivery.py": "ff00f32438b559190dbcdb466a9a0fb202413d977cc7a6064e9e115ebad7bfaf",
-    "skills/dramake/scripts/validate_plan.py": "67f2f0ff886aeb42b74693184c68f2b7b985f1b71c40ca44a7ec77a72f515a6b"
+    "skills/dramake/scripts/timeline_delivery.py": "f3b315df831d8c44b58e838dfd6785f330ac3a1dde516308bd372d0c598804d3",
+    "skills/dramake/scripts/validate_plan.py": "c021dc2d01cf05cd9e57ad68d3afe8a7babae1b77b82b470911c669e3779123c"
   }
 }

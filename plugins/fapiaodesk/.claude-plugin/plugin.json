@@ -1,7 +1,7 @@
 {
   "name": "fapiaodesk",
-  "version": "0.4.0",
-  "description": "Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.",
+  "version": "0.5.0",
+  "description": "Review 12306 rail tickets and multi-leg air itineraries alongside other invoices. Check duplicates and refunds, then export a claim workbook and printable A4 cover.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

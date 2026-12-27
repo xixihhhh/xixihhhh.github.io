@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "loopdeck",
-  "version": "0.4.0",
-  "description": "Mark a loop, adjust playback speed and compare your timing with the beat.",
+  "version": "0.5.0",
+  "description": "Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "LoopDeck",
-        "shortDescription": "Practice a short section on repeat",
-        "longDescription": "Mark a loop, adjust playback speed and compare your timing with the beat.",
+        "shortDescription": "Snap a practice loop to four or eight beats",
+        "longDescription": "Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.",
         "developerName": "xixihhhh",
         "category": "Productivity",
         "websiteURL": "https://xixihhhh.github.io/tools/loopdeck/"

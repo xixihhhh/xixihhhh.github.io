@@ -107,13 +107,18 @@
       <a class="back" href="/zh.html#principles">‹ 用例与实测</a>
       <header class="intro"><span class="product">离线工作流</span><h1>断网复核剪辑与智能体任务</h1><p>先在本机预剪，再核对时间轴和智能体实际修改的状态。可以从样例开始，无需提供私人素材或接入付费服务。</p></header>
       <section class="read-section"><h2>联网时先准备环境</h2><p>安装 Git、Python 3、FFmpeg 与 Node.js 24。以下安装命令适用于支持 Homebrew 的 macOS 或 Linux。先按实测页准备四个仓库，再把 Dramake 下载到同一父目录。</p>
-          <p><a class="inline" href="/zh/benchmarks/timeline-fidelity/">准备时间线样本</a></p><div class="codebox"><pre><code id="workflow-prepare">brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/screenforge
-git clone --depth 1 --branch v1.2.0 https://github.com/xixihhhh/ai-short-drama-skill.git</code></pre>
+          <p><a class="inline" href="/zh/benchmarks/timeline-fidelity/">准备时间线样本</a></p><div class="codebox"><pre><code id="workflow-prepare">brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/cutbridge xixihhhh/tap/screenforge
+git clone --depth 1 --branch v1.3.0 https://github.com/xixihhhh/ai-short-drama-skill.git</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-prepare">复制</button></div></section><section class="read-section"><h2>先在本地生成粗剪</h2><p><a class="inline" href="/zh/tools/ai-short-drama-skill/">Dramake</a> · 断网后执行以下命令。打开 storyboard.html，对照剪辑表检查粗剪结果。</p><div class="codebox"><pre><code id="workflow-rough">cd ai-short-drama-skill
-python3 scripts/render_roughcut.py --timeline examples/quick-try/edit-timeline.csv --out-dir ../rough-cut
+bible=skills/dramake/assets/examples/continuity-bible.json
+python3 scripts/validate_plan.py --continuity-bible &quot;$bible&quot; --report-json ../continuity.json --report-markdown ../continuity.md
+python3 scripts/render_roughcut.py --timeline examples/quick-try/edit-timeline.csv --continuity-bible &quot;$bible&quot; --episode-id ep01 --out-dir ../rough-cut
 cd ..</code></pre>
-    <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-rough">复制</button></div></section><section class="read-section"><h2>检查跳剪与多语改版</h2><p><a class="inline" href="/zh/tools/hotclip/">HotClip</a> → <a class="inline" href="/zh/tools/cutbridge/">CutBridge</a> → <a class="inline" href="/zh/tools/clipforge/">ClipForge</a> · 用同一跳剪样本检查字幕。另用 RevCut 自带样本观察台词修改如何影响审批。</p><div class="codebox"><pre><code id="workflow-jump">node xixihhhh.github.io/scripts/replay-timeline.mjs
-revcut demo</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-rough">复制</button></div></section><section class="read-section"><h2>跨镜台词如何保留身份</h2><p><a class="inline" href="/zh/tools/ai-short-drama-skill/">Dramake</a> → <a class="inline" href="/zh/tools/cutbridge/">CutBridge</a> → <a class="inline" href="/zh/tools/revcut/">RevCut</a> · 台词 ep01.promise 跨过 2.5 秒的剪点。对照两个镜头里的片段和 dialogues.v1.json 中的完整原句，再导入本站附带的中英文字幕。</p><div class="codebox"><pre><code id="workflow-dialogue">cutbridge convert rough-cut/shot-manifest.json -o recut.shot-manifest.json --dialogues recut.dialogues.v1.json --loss loss.json
+revcut import --base rough-cut/shot-manifest.json --revised recut.dialogues.v1.json --track en=xixihhhh.github.io/catalog/last-letter.en.srt --track zh=xixihhhh.github.io/catalog/last-letter.zh.srt --subtitles-only --project language-project.json
+revcut plan --project language-project.json --out language-review.json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-dialogue">复制</button></div><p>两句原文对应两种语言，复核计划里共有四条记录。ID 一致只能确认台词身份，译文和配音仍需人工审定。</p></section><section class="read-section"><h2>检查跳剪与多语改版</h2><p><a class="inline" href="/zh/tools/hotclip/">HotClip</a> → <a class="inline" href="/zh/tools/cutbridge/">CutBridge</a> → <a class="inline" href="/zh/tools/clipforge/">ClipForge</a> · 用同一跳剪样本检查字幕。另用 RevCut 自带样本观察台词修改如何影响审批。</p><div class="codebox"><pre><code id="workflow-jump">node xixihhhh.github.io/scripts/replay-timeline.mjs
+revcut demo --out localized-demo</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-jump">复制</button></div><p><a class="inline" href="/zh/tools/revcut/">RevCut</a> · 译文审批失效时，先处理待审台词，再决定是否沿用配音。</p></section><section class="read-section"><h2>复核状态，再导出演示工程</h2><p><a class="inline" href="/zh/tools/taskproof/">TaskProof</a> · 核对重新读取的角色是否为只读成员。演示包含一个故意出错的版本。随后使用独立的 ScreenForge 样例导出可编辑时间线。</p><div class="codebox"><pre><code id="workflow-task">taskproof demo
 screenforge init-demo walkthrough.sforge.json
 screenforge export-fcpxml walkthrough.sforge.json -o walkthrough.fcpxml

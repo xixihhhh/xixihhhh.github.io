@@ -1,17 +1,30 @@
 # ClipForge
 
-Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.
+Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.
 
-从商品图制作短片，导出便携审片 ZIP。批注和审阅决定会核对视频文件与工程版本，避免把旧意见套到新片上。
+从咖啡广告、软件发布预告或播客金句卡开始，改价格和字幕时复用已有镜头。也可用自己的 OpenRouter 密钥生成图片、视频或配音。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-A file digest checks the cut. Reviewer identity needs separate verification. Local quick cuts use your assets. Cloud generation can send inputs to providers and incur charges.
+Changing a caption leaves spoken prices and burnt-in text intact. Check the selected model and costs before remote generation. Resume an interrupted job with its original provider ID.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
+### Claude Code
+
+~~~text
+/plugin install clipforge --marketplace xixihhhh/xixihhhh.github.io
+~~~
+
+### OpenAI Codex
+
+~~~sh
+codex plugin marketplace add xixihhhh/xixihhhh.github.io
+codex plugin add clipforge@xixihhhh-studio
+~~~
+
 [Guide](https://xixihhhh.github.io/tools/clipforge/) · [中文说明](https://xixihhhh.github.io/zh/tools/clipforge/)
 
-[Release v0.14.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.14.0) · [Source](https://github.com/xixihhhh/clipforge/tree/080c46daf4f7481d42b7b5860ae880e1a4ef9bc5) · [License](LICENSE)
+[Release v0.15.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.0) · [Source](https://github.com/xixihhhh/clipforge/tree/efdf6282fb6e63e9d516bfb238bd8f1af5efc5f4) · [License](LICENSE)
 
-[clipforge-mcp-0.3.4.tgz](https://github.com/xixihhhh/clipforge/releases/download/v0.14.0/clipforge-mcp-0.3.4.tgz) · SHA-256 89d7b34bc0064d12711f07e75a1fc38774e25f6a830b3108c143fc74d3c44970
+[clipforge-mcp-0.3.5.tgz](https://github.com/xixihhhh/clipforge/releases/download/v0.15.0/clipforge-mcp-0.3.5.tgz) · SHA-256 0b9d4bbe896eedc4b6fa7816b4242ad232510d6aef665c99003c21836be5587e

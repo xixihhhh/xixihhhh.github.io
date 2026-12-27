@@ -1,7 +1,7 @@
 {
   "name": "hotclip",
-  "version": "0.40.0",
-  "description": "Turn a recording into captioned clips. Share a portable review folder that keeps feedback attached to the video, subtitles and edit revision.",
+  "version": "0.41.1",
+  "description": "Choose a weekly recap, two-speaker podcast, gaming picture-in-picture or course chapter. Correct the captions while keeping the approved cuts and pauses.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

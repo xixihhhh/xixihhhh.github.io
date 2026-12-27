@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RevCut — 母片改版后，逐句核对译文和配音</title>
-  <meta name="description" content="对照两版剪辑，逐句确认译文和配音能否沿用。30 分钟压力样本已逐条校验 600 句配音。">
+  <title>RevCut — 剪辑改版后，哪些配音可以沿用</title>
+  <meta name="description" content="对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/revcut/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/revcut/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/revcut/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="RevCut — 母片改版后，逐句核对译文和配音">
-  <meta property="og:description" content="对照两版剪辑，逐句确认译文和配音能否沿用。30 分钟压力样本已逐条校验 600 句配音。">
+  <meta property="og:title" content="RevCut — 剪辑改版后，哪些配音可以沿用">
+  <meta property="og:description" content="对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/revcut/">
   <meta property="og:image" content="https://xixihhhh.github.io/revcut/assets/social-preview.png">
-  <meta property="og:image:alt" content="RevCut — 母片改版后，逐句核对译文和配音">
+  <meta property="og:image:alt" content="RevCut — 剪辑改版后，哪些配音可以沿用">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="RevCut — 母片改版后，逐句核对译文和配音">
-  <meta name="twitter:description" content="对照两版剪辑，逐句确认译文和配音能否沿用。30 分钟压力样本已逐条校验 600 句配音。">
+  <meta name="twitter:title" content="RevCut — 剪辑改版后，哪些配音可以沿用">
+  <meta name="twitter:description" content="对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/revcut/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/revcut/#app",
       "name": "RevCut",
-      "description": "对照两版剪辑，逐句确认译文和配音能否沿用。30 分钟压力样本已逐条校验 600 句配音。",
+      "description": "对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。",
       "url": "https://xixihhhh.github.io/zh/tools/revcut/",
       "image": "https://xixihhhh.github.io/revcut/assets/social-preview.png",
-      "softwareVersion": "0.2.0",
+      "softwareVersion": "0.3.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/revcut/releases/tag/v0.2.0",
+      "downloadUrl": "https://github.com/xixihhhh/revcut/releases/tag/v0.3.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,32 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 核心生态 · 开放视频与智能体验证</a>
       <header class="intro"><span class="product">RevCut</span>
-        <h1>母片改版后，逐句核对译文和配音</h1><p>对照两版剪辑，逐句确认译文和配音能否沿用。30 分钟压力样本已逐条校验 600 句配音。</p>
+        <h1>剪辑改版后，哪些配音可以沿用</h1><p>对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/revcut/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/revcut">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>听第 7 句，九折改成了八折。三语样例共 27 条，其中 15 条可沿用，12 条需要复核。</p>
+        <p>在样例里听第七句，折扣从九折变为八折。对照三条语言轨，逐项查看哪些译文和录音要重新确认，再决定是否混音。</p>
 
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>两版时间线、稳定的台词编号或源区间，以及原有审阅记录。可通过 CutBridge 0.5 剪辑桥导入可读的剪映、FCPXML 或 OTIO 工程。</dd></div>
-          <div><dt>输出</dt><dd>配音前可单独审阅对齐的 SRT。确认逐句音频后可导出各语种音轨、字幕和核验记录。</dd></div>
-          <div><dt>使用边界</dt><dd>交付音轨需要逐句 WAV、FFmpeg 和 ffprobe。单个成片无法还原原有审批记录。</dd></div>
+          <div><dt>输入</dt><dd>两版母片时间线、对应译文、可选的逐句配音与 M&amp;E 音乐音效轨。可直接导入镜头清单或 dialogues.v1.json。</dd></div>
+          <div><dt>输出</dt><dd>逐句复核计划、字幕、48 kHz 干声和混音。确认后可输出 FCPXML、OTIO 或镜头清单。</dd></div>
+          <div><dt>使用边界</dt><dd>音轨交付需要逐句 WAV、FFmpeg 和 ffprobe。沿用审批前需人工确认，导出后请核对削波数量并在目标软件试听。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 22.14+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.2.0/revcut-0.2.0.tgz revcut demo</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz revcut demo --out revcut-quickstart</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/revcut</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.2.0">RevCut · v0.2.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.3.0">RevCut · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.2.0/course.zip">course.zip</a><code>c4612766694b1890c888fadb52898d060a1648b7d16a9fa019077d58d62ecf82</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.2.0/project.schema.json">project.schema.json</a><code>0c0b6492b38e822f30eeaabab227369ca94b23bd1cef1a987a2c914f42001e35</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.2.0/revcut-0.2.0.tgz">revcut-0.2.0.tgz</a><code>468f6686a4afb6a4cd150a679b3135ea7c891926b3aaf5f4cc0c8702839f62ff</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.2.0/revcut-0.2.0.tgz.sha256">revcut-0.2.0.tgz.sha256</a><code>748f0229811ca7262c0c47be6a5789fd411673ec13b1c5521da9c96cd9c76f43</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/course.zip">course.zip</a><code>c4612766694b1890c888fadb52898d060a1648b7d16a9fa019077d58d62ecf82</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/project.schema.json">project.schema.json</a><code>0c0b6492b38e822f30eeaabab227369ca94b23bd1cef1a987a2c914f42001e35</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz">revcut-0.3.0.tgz</a><code>282077140b528b044fd20e890a50cb29837c8d74770a0b3b5f7df22e0bcf10c5</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz.sha256">revcut-0.3.0.tgz.sha256</a><code>e142e184f6ee0b2ca6ba5f7e8520fa4738af9bee84773dcea5ed67bac7a12b47</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/revcut/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

@@ -1,17 +1,30 @@
 # HotClip
 
-Turn a recording into captioned clips. Share a portable review folder that keeps feedback attached to the video, subtitles and edit revision.
+Choose a weekly recap, two-speaker podcast, gaming picture-in-picture or course chapter. Correct the captions while keeping the approved cuts and pauses.
 
-把长录像剪成带字幕的短片。便携审片文件夹会核对视频、字幕和剪辑版本，防止同名换片后沿用旧审批。
+从周报、双人播客、游戏画中画和课程章节中选一套配方。固定剪点后单独校正字幕，保留原来的停顿。
 
-Node.js 20+ and npm. The first download requires a network connection.
+Node.js 20+ and npm. Keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Check hotclip-mcp --doctor before rendering. The first download needs a network connection.
 
-An older delivery needs its own review. Local transcription requires a model. Remote downloads and cloud models need a connection.
+For script-disabled MCP installs, keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Transcription needs a model. A new delivery requires a fresh review.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
+### Claude Code
+
+~~~text
+/plugin install hotclip --marketplace xixihhhh/xixihhhh.github.io
+~~~
+
+### OpenAI Codex
+
+~~~sh
+codex plugin marketplace add xixihhhh/xixihhhh.github.io
+codex plugin add hotclip@xixihhhh-studio
+~~~
+
 [Guide](https://xixihhhh.github.io/tools/hotclip/) · [中文说明](https://xixihhhh.github.io/zh/tools/hotclip/)
 
-[Release v0.40.0](https://github.com/xixihhhh/hotclip/releases/tag/v0.40.0) · [Source](https://github.com/xixihhhh/hotclip/tree/1b13fc187aa592c0ea61cafa595140b7e0562141) · [License](LICENSE)
+[Release v0.41.1](https://github.com/xixihhhh/hotclip/releases/tag/v0.41.1) · [Source](https://github.com/xixihhhh/hotclip/tree/5a59171a2e7b6e26e44c70d41c2a853bad6a9820) · [License](LICENSE)
 
-[hotclip-mcp-0.40.0.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.40.0/hotclip-mcp-0.40.0.tgz) · SHA-256 16369d3ee0e38a61487e41a7f0d9a7a5ff4b4db2af9270748a8608627430bdf9
+[hotclip-mcp-0.41.1.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.41.1/hotclip-mcp-0.41.1.tgz) · SHA-256 ab77e3c38f3fe1fcf47bd4e2e1b20d44cc57ef34f67296a90e04e2b0f4491019

@@ -1,7 +1,7 @@
 {
   "name": "culldesk",
-  "version": "0.4.0",
-  "description": "Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.",
+  "version": "0.5.0",
+  "description": "Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

@@ -6,6 +6,7 @@
   "plugins": [
     {
       "name": "taskproof",
+      "version": "0.3.0",
       "source": {
         "source": "local",
         "path": "./plugins/taskproof"
@@ -18,6 +19,7 @@
     },
     {
       "name": "revcut",
+      "version": "0.3.0",
       "source": {
         "source": "local",
         "path": "./plugins/revcut"
@@ -30,6 +32,7 @@
     },
     {
       "name": "clipforge",
+      "version": "0.15.0",
       "source": {
         "source": "local",
         "path": "./plugins/clipforge"
@@ -42,6 +45,7 @@
     },
     {
       "name": "hotclip",
+      "version": "0.41.1",
       "source": {
         "source": "local",
         "path": "./plugins/hotclip"
@@ -54,6 +58,7 @@
     },
     {
       "name": "dramake",
+      "version": "1.3.0",
       "source": {
         "source": "local",
         "path": "./plugins/dramake"
@@ -66,6 +71,7 @@
     },
     {
       "name": "cutbridge",
+      "version": "0.6.0",
       "source": {
         "source": "local",
         "path": "./plugins/cutbridge"
@@ -78,6 +84,7 @@
     },
     {
       "name": "nodereel",
+      "version": "0.4.0",
       "source": {
         "source": "local",
         "path": "./plugins/nodereel"
@@ -90,6 +97,7 @@
     },
     {
       "name": "screenforge",
+      "version": "0.4.0",
       "source": {
         "source": "local",
         "path": "./plugins/screenforge"
@@ -102,6 +110,7 @@
     },
     {
       "name": "muxgate",
+      "version": "0.6.0",
       "source": {
         "source": "local",
         "path": "./plugins/muxgate"
@@ -114,6 +123,7 @@
     },
     {
       "name": "mcptape",
+      "version": "0.4.0",
       "source": {
         "source": "local",
         "path": "./plugins/mcptape"
@@ -126,6 +136,7 @@
     },
     {
       "name": "uiproof",
+      "version": "0.4.0",
       "source": {
         "source": "local",
         "path": "./plugins/uiproof"
@@ -138,6 +149,7 @@
     },
     {
       "name": "cleanscan",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/cleanscan"
@@ -150,6 +162,7 @@
     },
     {
       "name": "subhunter",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/subhunter"
@@ -162,6 +175,7 @@
     },
     {
       "name": "fapiaodesk",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/fapiaodesk"
@@ -174,6 +188,7 @@
     },
     {
       "name": "culldesk",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/culldesk"
@@ -186,6 +201,7 @@
     },
     {
       "name": "loopdeck",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/loopdeck"
@@ -198,6 +214,7 @@
     },
     {
       "name": "thumblab",
+      "version": "0.4.0",
       "source": {
         "source": "local",
         "path": "./plugins/thumblab"

@@ -1,7 +1,7 @@
 {
   "name": "screenforge",
-  "version": "0.3.0",
-  "description": "Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.",
+  "version": "0.4.0",
+  "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

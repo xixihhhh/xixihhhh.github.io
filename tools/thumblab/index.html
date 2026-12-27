@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ThumbLab — Preview a thumbnail at feed size</title>
-  <meta name="description" content="Compare cover layouts and see which text overlaps platform controls before publishing.">
+  <title>ThumbLab — Preview covers under Twitch and Shorts overlays</title>
+  <meta name="description" content="Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/thumblab/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/thumblab/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/thumblab/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="ThumbLab — Preview a thumbnail at feed size">
-  <meta property="og:description" content="Compare cover layouts and see which text overlaps platform controls before publishing.">
+  <meta property="og:title" content="ThumbLab — Preview covers under Twitch and Shorts overlays">
+  <meta property="og:description" content="Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/thumblab/">
   <meta property="og:image" content="https://xixihhhh.github.io/thumblab/assets/social-preview.png">
-  <meta property="og:image:alt" content="ThumbLab — Preview a thumbnail at feed size">
+  <meta property="og:image:alt" content="ThumbLab — Preview covers under Twitch and Shorts overlays">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ThumbLab — Preview a thumbnail at feed size">
-  <meta name="twitter:description" content="Compare cover layouts and see which text overlaps platform controls before publishing.">
+  <meta name="twitter:title" content="ThumbLab — Preview covers under Twitch and Shorts overlays">
+  <meta name="twitter:description" content="Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/thumblab/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/thumblab/#app",
       "name": "ThumbLab",
-      "description": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+      "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
       "url": "https://xixihhhh.github.io/tools/thumblab/",
       "image": "https://xixihhhh.github.io/thumblab/assets/social-preview.png",
-      "softwareVersion": "0.3.0",
+      "softwareVersion": "0.4.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/thumblab/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/thumblab/releases/tag/v0.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,31 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#labs">‹ Labs — Offline Everyday Utilities</a>
       <header class="intro"><span class="product">ThumbLab</span>
-        <h1>Preview a thumbnail at feed size</h1><p>Compare cover layouts and see which text overlaps platform controls before publishing.</p>
+        <h1>Preview covers under Twitch and Shorts overlays</h1><p>Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/thumblab/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/thumblab">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Place a title near a corner. Switch platforms and check whether time badges or interface elements hide it.</p>
+        <p>Load a sample, move the title near a corner and compare the two overlays at feed size. Check whether a badge covers a key word.</p>
 
 
         <dl class="facts">
           <div><dt>Input</dt><dd>One to three cover images or a local video frame.</dd></div>
-          <div><dt>Output</dt><dd>Platform previews and a downloadable comparison of visual checks.</dd></div>
+          <div><dt>Output</dt><dd>Platform previews, a downloadable comparison and local layout checks through the CLI or MCP.</dd></div>
           <div><dt>Limits</dt><dd>Scores measure layout and legibility. They do not measure real click-through rates or replace a live audience experiment.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.3.0/thumblab-0.3.0.tgz thumblab --help</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.4.0/thumblab-0.4.0.tgz thumblab --help</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/tag/v0.3.0">ThumbLab · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/tag/v0.4.0">ThumbLab · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/download/v0.3.0/thumblab-0.3.0.tgz">thumblab-0.3.0.tgz</a><code>8c9e24d02c392351f60ea54d9150684ec15ebe18994e176617a11c39676e104a</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/download/v0.4.0/social-preview.png">social-preview.png</a><code>c52a2564b4f8bda5c8c73541fd00e5f6a1062f236d857b7b57b43ff11b851a4a</code></li><li><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/download/v0.4.0/thumblab-0.4.0.tgz">thumblab-0.4.0.tgz</a><code>04a2de38006776c3ae62edf43ee17e0459a62b0de780b75609d05afbb54b5b77</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/thumblab/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

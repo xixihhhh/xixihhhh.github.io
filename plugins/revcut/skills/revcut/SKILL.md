@@ -1,8 +1,8 @@
 ---
 name: revcut
-description: "Use RevCut to reconcile a recut with approved translations. 母片改版后，逐句核对译文和配音。"
+description: "Use RevCut to keep the right voice takes after a recut. 剪辑改版后，哪些配音可以沿用。"
 metadata:
-  version: 0.2.0
+  version: 0.3.0
 ---
 
 # RevCut
@@ -11,11 +11,11 @@ Compare two edits using cue IDs and source ranges. Preserve original takes, list
 
 ## Inputs and results
 
-Two timelines, stable cue IDs or source ranges, and previous reviews. CutBridge 0.5 can import readable CapCut, FCPXML and OTIO edits.
+Two versions of the master, aligned translations and optional voice takes and M&E audio. Import a shot manifest or dialogues.v1.json.
 
-Review aligned SRTs before recording, or confirm per-line audio to export checked language stems and subtitles.
+A review plan, subtitles and separate 48 kHz dry and mixed audio. Export a checked edit to FCPXML, OTIO or a shot manifest.
 
-Audio delivery needs per-line WAVs, FFmpeg and ffprobe. A single rendered video cannot reconstruct past approvals.
+Audio delivery needs individual WAV takes, FFmpeg and ffprobe. A reviewer must confirm reuse. Check clipping and playback in the destination editor.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the revcut server after checking that the client is connected. Inspect the a
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/revcut/) · [Release and checksums](https://github.com/xixihhhh/revcut/releases/tag/v0.2.0)
+[Guide](https://xixihhhh.github.io/tools/revcut/) · [Release and checksums](https://github.com/xixihhhh/revcut/releases/tag/v0.3.0)

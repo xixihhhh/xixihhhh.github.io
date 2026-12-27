@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FapiaoDesk — 报销台 · 数电票查重与 A4 拼版</title>
-  <meta name="description" content="核对票号、抬头和本地报销规则，把确认过的票据整理成表格和打印包。">
+  <title>FapiaoDesk — 报销台 · 核对火车票与多航段机票，打印粘贴单</title>
+  <meta name="description" content="把 12306 铁路客票和多航段航空行程单放在一起，核对重复报销、退票和合计，再导出明细和 A4 粘贴单。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/fapiaodesk/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/fapiaodesk/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/fapiaodesk/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="FapiaoDesk — 报销台 · 数电票查重与 A4 拼版">
-  <meta property="og:description" content="核对票号、抬头和本地报销规则，把确认过的票据整理成表格和打印包。">
+  <meta property="og:title" content="FapiaoDesk — 报销台 · 核对火车票与多航段机票，打印粘贴单">
+  <meta property="og:description" content="把 12306 铁路客票和多航段航空行程单放在一起，核对重复报销、退票和合计，再导出明细和 A4 粘贴单。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/fapiaodesk/">
   <meta property="og:image" content="https://xixihhhh.github.io/fapiaodesk/assets/social-preview.png">
-  <meta property="og:image:alt" content="FapiaoDesk — 报销台 · 数电票查重与 A4 拼版">
+  <meta property="og:image:alt" content="FapiaoDesk — 报销台 · 核对火车票与多航段机票，打印粘贴单">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FapiaoDesk — 报销台 · 数电票查重与 A4 拼版">
-  <meta name="twitter:description" content="核对票号、抬头和本地报销规则，把确认过的票据整理成表格和打印包。">
+  <meta name="twitter:title" content="FapiaoDesk — 报销台 · 核对火车票与多航段机票，打印粘贴单">
+  <meta name="twitter:description" content="把 12306 铁路客票和多航段航空行程单放在一起，核对重复报销、退票和合计，再导出明细和 A4 粘贴单。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/fapiaodesk/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/fapiaodesk/#app",
       "name": "FapiaoDesk",
-      "description": "核对票号、抬头和本地报销规则，把确认过的票据整理成表格和打印包。",
+      "description": "把 12306 铁路客票和多航段航空行程单放在一起，核对重复报销、退票和合计，再导出明细和 A4 粘贴单。",
       "url": "https://xixihhhh.github.io/zh/tools/fapiaodesk/",
       "image": "https://xixihhhh.github.io/fapiaodesk/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,31 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#labs">‹ Labs · 日常离线工具</a>
       <header class="intro"><span class="product">FapiaoDesk</span>
-        <h1>报销台 · 数电票查重与 A4 拼版</h1><p>核对票号、抬头和本地报销规则，把确认过的票据整理成表格和打印包。</p>
+        <h1>报销台 · 核对火车票与多航段机票，打印粘贴单</h1><p>把 12306 铁路客票和多航段航空行程单放在一起，核对重复报销、退票和合计，再导出明细和 A4 粘贴单。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/fapiaodesk/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/fapiaodesk">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>在样例中切换报销主体，查看抬头不符的记录，选好票据后导出。</p>
-
+        <p>导入四份出行样例，核对对应的两次行程。逐项检查乘客、票价、燃油和机场费用，再预览分类合计和签字栏。</p>
+        <a class="inline" href="https://github.com/xixihhhh/fapiaodesk/tree/v0.5.0/tests/fixtures/travel">下载四份出行样例 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>受支持的数电票、二维码截图或行程单，内置示例票据。</dd></div>
-          <div><dt>输出</dt><dd>重复票、规则提示、报销表格和 A4 打印文件，可打包下载。</dd></div>
-          <div><dt>使用边界</dt><dd>本地规则不能替代公司审批。遇到无法识别的文件，请直接核对原件。</dd></div>
+          <div><dt>输入</dt><dd>可识别的数电票、XML 或 XBRL 客票、可检索 PDF 行程单，以及可选的历史报销记录。</dd></div>
+          <div><dt>输出</dt><dd>Excel 明细、含原件的 ZIP，以及可单独导出的 PDF 或 HTML 粘贴单，包含大写金额。</dd></div>
+          <div><dt>使用边界</dt><dd>遇到税额缺失或标为估算的项目，请对照原件。报销资格与审批结果以单位核定为准。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk demo ./invoices/</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.5.0/fapiaodesk-0.5.0.tgz fapiaodesk demo ./invoices/</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.4.0">FapiaoDesk · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.5.0">FapiaoDesk · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz">fapiaodesk-0.4.0.tgz</a><code>d9b88f89ff9027f72d6aa9b1668d74092e423c5935e564aa2d7e1fd7e116941f</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/download/v0.5.0/fapiaodesk-0.5.0.tgz">fapiaodesk-0.5.0.tgz</a><code>01705d712fd0d98eca76fcc9b7fff34b7b4c148a5777cbda28b2dbf334df642c</code></li><li><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/download/v0.5.0/fapiaodesk-0.5.0.tgz.sha256">fapiaodesk-0.5.0.tgz.sha256</a><code>36b52015c7edf4602689b1b78791c4c0df13d36041420e1fb3aa31c015a61a23</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/fapiaodesk/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

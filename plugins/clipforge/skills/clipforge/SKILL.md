@@ -1,8 +1,8 @@
 ---
 name: clipforge
-description: "Use ClipForge to make a product video from one photo. 用一张商品图制作带货短片。"
+description: "Use ClipForge to remix product, software and podcast videos. 用商品、软件发布和播客样片试剪。"
 metadata:
-  version: 0.14.0
+  version: 0.15.0
 ---
 
 # ClipForge
@@ -13,9 +13,9 @@ Start with local assets and check the storyboard. For offline review, keep revie
 
 A product image, link, topic or supported shot manifest.
 
-An editable project and a review ZIP with final.mp4, review.html and review-meta.json.
+An editable draft, local video preview and portable review package. A revision ZIP includes SRT, WebVTT, draft files and a per-shot diff.
 
-A file digest checks the cut. Reviewer identity needs separate verification. Local quick cuts use your assets. Cloud generation can send inputs to providers and incur charges.
+Changing a caption leaves spoken prices and burnt-in text intact. Check the selected model and costs before remote generation. Resume an interrupted job with its original provider ID.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the clipforge server after checking that the client is connected. Inspect th
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/clipforge/) · [Release and checksums](https://github.com/xixihhhh/clipforge/releases/tag/v0.14.0)
+[Guide](https://xixihhhh.github.io/tools/clipforge/) · [Release and checksums](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.0)

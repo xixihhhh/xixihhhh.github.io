@@ -1,7 +1,7 @@
 {
   "name": "uiproof",
-  "version": "0.3.0",
-  "description": "Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.",
+  "version": "0.4.0",
+  "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "UIProof",
-    "shortDescription": "Compare two browser states in one report",
-    "longDescription": "Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.",
+    "shortDescription": "Compare light and dark themes and catch layout shifts",
+    "longDescription": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
     "developerName": "xixihhhh",
     "category": "Developer Tools",
     "websiteURL": "https://xixihhhh.github.io/tools/uiproof/"

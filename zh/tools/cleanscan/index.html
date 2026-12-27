@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CleanScan — 净扫台 · 试卷去手写与重练卷</title>
-  <meta name="description" content="拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。">
+  <title>CleanScan — 净扫台 · 批量整理试卷，生成 A4 练习册</title>
+  <meta name="description" content="整夹导入试卷，拖动排序，批量套用清理参数。错题本可留白或添加点阵、横线，导出无损 A4 练习册。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/cleanscan/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/cleanscan/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/cleanscan/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="CleanScan — 净扫台 · 试卷去手写与重练卷">
-  <meta property="og:description" content="拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。">
+  <meta property="og:title" content="CleanScan — 净扫台 · 批量整理试卷，生成 A4 练习册">
+  <meta property="og:description" content="整夹导入试卷，拖动排序，批量套用清理参数。错题本可留白或添加点阵、横线，导出无损 A4 练习册。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/cleanscan/">
   <meta property="og:image" content="https://xixihhhh.github.io/cleanscan/assets/social-preview.png">
-  <meta property="og:image:alt" content="CleanScan — 净扫台 · 试卷去手写与重练卷">
+  <meta property="og:image:alt" content="CleanScan — 净扫台 · 批量整理试卷，生成 A4 练习册">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CleanScan — 净扫台 · 试卷去手写与重练卷">
-  <meta name="twitter:description" content="拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。">
+  <meta name="twitter:title" content="CleanScan — 净扫台 · 批量整理试卷，生成 A4 练习册">
+  <meta name="twitter:description" content="整夹导入试卷，拖动排序，批量套用清理参数。错题本可留白或添加点阵、横线，导出无损 A4 练习册。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/cleanscan/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/cleanscan/#app",
       "name": "CleanScan",
-      "description": "拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。",
+      "description": "整夹导入试卷，拖动排序，批量套用清理参数。错题本可留白或添加点阵、横线，导出无损 A4 练习册。",
       "url": "https://xixihhhh.github.io/zh/tools/cleanscan/",
       "image": "https://xixihhhh.github.io/cleanscan/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/cleanscan/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/cleanscan/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,31 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#labs">‹ Labs · 日常离线工具</a>
       <header class="intro"><span class="product">CleanScan</span>
-        <h1>净扫台 · 试卷去手写与重练卷</h1><p>拖动对照滑块查看去笔迹效果，保护误删的印刷字，导出一份可打印的重练卷。</p>
+        <h1>净扫台 · 批量整理试卷，生成 A4 练习册</h1><p>整夹导入试卷，拖动排序，批量套用清理参数。错题本可留白或添加点阵、横线，导出无损 A4 练习册。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/cleanscan/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/cleanscan">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>先在样例试卷上移动滑块，标记需要保留的文字，确认后导出 PDF。</p>
-
+        <p>把第三页拖到最前，放大对照清理前后的题干。打开错题排版，选 6 毫米点阵，确认预览后再导出。</p>
+        <a class="inline" href="https://xixihhhh.github.io/cleanscan/?mode=composer">打开错题排版 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
           <div><dt>输入</dt><dd>扫描件、手机照片或支持的 PDF。试用内置试卷无需提供私人文件。</dd></div>
-          <div><dt>输出</dt><dd>处理后的页面、可打印的练习卷或批量图片 ZIP。</dd></div>
+          <div><dt>输出</dt><dd>清理后的 PNG 和可打印 PDF。错题页预览与输出使用同一套排版，间距可选 2 至 12 毫米。</dd></div>
           <div><dt>使用边界</dt><dd>颜色相近的手写字与印刷字可能混淆，请保留原件并核对结果。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz cleanscan demo -o ./demo-out</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/cleanscan/releases/download/v0.5.0/cleanscan-cli-v0.5.0.tgz cleanscan demo -o ./demo-out</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/tag/v0.4.0">CleanScan · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/tag/v0.5.0">CleanScan · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-cli-v0.4.0.tgz">cleanscan-cli-v0.4.0.tgz</a><code>ffe45e012f3368360a261af6fe6eb4b218d36bb28b7d915f71d045370fa2a36f</code></li><li><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/download/v0.4.0/cleanscan-offline-web-v0.4.0.zip">cleanscan-offline-web-v0.4.0.zip</a><code>4d1ebfce8cd43a94d0d8fc5307441af087b5f4aa7b2b62ff0e1f343e0e393705</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/download/v0.5.0/cleanscan-cli-v0.5.0.tgz">cleanscan-cli-v0.5.0.tgz</a><code>c86c4cdb1cb291ced9a491d220763167c993ae723f504423657d63b023b7277b</code></li><li><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/download/v0.5.0/cleanscan-offline-web-v0.5.0.zip">cleanscan-offline-web-v0.5.0.zip</a><code>f2ee6552e36757f5cf0ce79f59b95562cd8d0e95ad32d3f6ff6fc4799b1c2db2</code></li><li><a class="inline" href="https://github.com/xixihhhh/cleanscan/releases/download/v0.5.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>bafe23ae954bddc7609cbb566c11a413f5305cd3876c6eadc04a6db65606ce4e</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/cleanscan/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

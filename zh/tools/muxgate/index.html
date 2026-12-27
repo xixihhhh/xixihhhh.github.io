@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MuxGate — 核对媒体任务和缓存复用</title>
-  <meta name="description" content="同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。">
+  <title>MuxGate — 一键暂停新任务，核对媒体订单与账本</title>
+  <meta name="description" content="先在模拟模式试用暂停接单开关。支持 Luma、Runway 和单独配置的 Sora 兼容端点，可轮换密钥并按任务核对账本。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/muxgate/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/muxgate/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/muxgate/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="MuxGate — 核对媒体任务和缓存复用">
-  <meta property="og:description" content="同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。">
+  <meta property="og:title" content="MuxGate — 一键暂停新任务，核对媒体订单与账本">
+  <meta property="og:description" content="先在模拟模式试用暂停接单开关。支持 Luma、Runway 和单独配置的 Sora 兼容端点，可轮换密钥并按任务核对账本。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/muxgate/">
   <meta property="og:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
-  <meta property="og:image:alt" content="MuxGate — 核对媒体任务和缓存复用">
+  <meta property="og:image:alt" content="MuxGate — 一键暂停新任务，核对媒体订单与账本">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MuxGate — 核对媒体任务和缓存复用">
-  <meta name="twitter:description" content="同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。">
+  <meta name="twitter:title" content="MuxGate — 一键暂停新任务，核对媒体订单与账本">
+  <meta name="twitter:description" content="先在模拟模式试用暂停接单开关。支持 Luma、Runway 和单独配置的 Sora 兼容端点，可轮换密钥并按任务核对账本。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/muxgate/#app",
       "name": "MuxGate",
-      "description": "同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。",
+      "description": "先在模拟模式试用暂停接单开关。支持 Luma、Runway 和单独配置的 Sora 兼容端点，可轮换密钥并按任务核对账本。",
       "url": "https://xixihhhh.github.io/zh/tools/muxgate/",
       "image": "https://xixihhhh.github.io/muxgate/assets/social-preview.png",
-      "softwareVersion": "0.5.0",
+      "softwareVersion": "0.6.0",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.5.0",
+      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.6.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,17 +90,17 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 核心生态 · 开放视频与智能体验证</a>
       <header class="intro"><span class="product">MuxGate</span>
-        <h1>核对媒体任务和缓存复用</h1><p>同一项目用相同订单号重试时可以找回原任务。核对响应中的运行模式，区分模拟素材和真实交付。</p>
+        <h1>一键暂停新任务，核对媒体订单与账本</h1><p>先在模拟模式试用暂停接单开关。支持 Luma、Runway 和单独配置的 Sora 兼容端点，可轮换密钥并按任务核对账本。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/muxgate/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/muxgate">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>重复发送模拟图片请求，核对 X-MuxGate-Mode 和缓存结果。沿用同一订单号却改变生成输入时会返回 HTTP 409。</p>
+        <p>先提交一笔模拟订单，再以管理员身份暂停接单并重试。核对拒绝记录，恢复接单后按项目筛选并导出账本。</p>
 
 
         <dl class="facts">
           <div><dt>输入</dt><dd>支持的媒体 API 请求、配置和可选的上游连接。</dd></div>
-          <div><dt>输出</dt><dd>任务状态、响应或已保存素材，以及缓存判定。</dd></div>
-          <div><dt>使用边界</dt><dd>同一数据目录只运行一个写入进程。提交结果不明时请先与服务方核对，预算估算不能代替账单。</dd></div>
+          <div><dt>输出</dt><dd>任务状态、订单编号和可筛选的 CSV 账本。暂停接单的设置在重启后保留。</dd></div>
+          <div><dt>使用边界</dt><dd>暂停接单不会取消已受理的任务。默认 OpenAI 地址拒绝新的 Sora 订单。结果不明确时先对照服务方账单，避免重复下单。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
@@ -110,15 +110,15 @@ muxgate serve --mode dry-run</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
 
 
-        <div class="codebox"><pre><code id="docker-pull">docker pull ghcr.io/xixihhhh/muxgate:0.5.0</code></pre>
+        <div class="codebox"><pre><code id="docker-pull">docker pull ghcr.io/xixihhhh/muxgate:0.6.0</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="docker-pull">复制</button></div>
         <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
 scoop install xixihhhh/muxgate</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">复制</button></div>
-        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.5.0">MuxGate · v0.5.0 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.6.0">MuxGate · v0.6.0 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_darwin_amd64.tar.gz">muxgate_0.5.0_darwin_amd64.tar.gz</a><code>af969c181a619ba227f04404745cddc38a718e8fe2faa0449629e17123ace3f7</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_darwin_arm64.tar.gz">muxgate_0.5.0_darwin_arm64.tar.gz</a><code>5dcda9819c0a5fef35c9eed2cc0b51c4c420d63a2440397cbeeccd52842e9c02</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_linux_amd64.tar.gz">muxgate_0.5.0_linux_amd64.tar.gz</a><code>49851007160da9674badc302951ffab132c2921f578a676bbedbcf16be18d329</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_linux_arm64.tar.gz">muxgate_0.5.0_linux_arm64.tar.gz</a><code>859a836d480866ab968a8bce123e4a89abade996d51d4e7be0b9a173155d5d2e</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_windows_amd64.zip">muxgate_0.5.0_windows_amd64.zip</a><code>1b63e6171b2685b5b0f57e63d106a134c1bc60b7c2035a49f71380c43b125070</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/muxgate_0.5.0_windows_arm64.zip">muxgate_0.5.0_windows_arm64.zip</a><code>80364c833a9288bcbf95cccd666c706546e20e394d01fa0cdf47e7c674b426b4</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.5.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>2d1a178ffcdd81f21a5cac1b0d45165be44833b3f6f1c6c1cef1010339779cfc</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.6.0/muxgate_0.6.0_darwin_amd64.tar.gz">muxgate_0.6.0_darwin_amd64.tar.gz</a><code>a6d77297636f9e6a9ae0aa00061e6db0662d0395ce0721e65176e554998a57da</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.6.0/muxgate_0.6.0_darwin_arm64.tar.gz">muxgate_0.6.0_darwin_arm64.tar.gz</a><code>acd35efbeddb1898b41b36d67bd433dc3a00037c1c75d2e86b6a7f3382a0fb16</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.6.0/muxgate_0.6.0_linux_amd64.tar.gz">muxgate_0.6.0_linux_amd64.tar.gz</a><code>325cc84149459f76db1eaf4eae7aa9a9d48537e1989f00b50b41358dcda7d9b9</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.6.0/muxgate_0.6.0_linux_arm64.tar.gz">muxgate_0.6.0_linux_arm64.tar.gz</a><code>9469abfa0c78da86a77d092c00b5f07fe62ddce1fa8b14d1d3230f0cf3cdb450</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.6.0/muxgate_0.6.0_windows_amd64.zip">muxgate_0.6.0_windows_amd64.zip</a><code>026a59a53c6106a1c5f9397e6fc8aadc5451fbdea20495bd85920c0182a04378</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.6.0/muxgate_0.6.0_windows_arm64.zip">muxgate_0.6.0_windows_arm64.zip</a><code>6cc4c1f7ab4530517c420f0cd3eb39245639a35d5d60d249de102e16216ec054</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.6.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>26a2fef5c57f437b3baf408ffa1f1395d43c82f4a1998851ea27d445d5449867</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/muxgate/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

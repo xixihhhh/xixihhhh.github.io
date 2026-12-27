@@ -1,8 +1,8 @@
 ---
 name: thumblab
-description: "Use ThumbLab to preview a thumbnail at feed size. 封测实验室 · 检查封面文字会不会被挡住。"
+description: "Use ThumbLab to preview covers under Twitch and Shorts overlays. 封测实验室 · 预览 Twitch 和 Shorts 网格遮挡。"
 metadata:
-  version: 0.3.0
+  version: 0.4.0
 ---
 
 # ThumbLab
@@ -13,7 +13,7 @@ Compare candidate covers at small sizes and check platform overlays, crop bounda
 
 One to three cover images or a local video frame.
 
-Platform previews and a downloadable comparison of visual checks.
+Platform previews, a downloadable comparison and local layout checks through the CLI or MCP.
 
 Scores measure layout and legibility. They do not measure real click-through rates or replace a live audience experiment.
 
@@ -25,4 +25,4 @@ Use the thumblab server after checking that the client is connected. Inspect the
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/thumblab/) · [Release and checksums](https://github.com/xixihhhh/thumblab/releases/tag/v0.3.0)
+[Guide](https://xixihhhh.github.io/tools/thumblab/) · [Release and checksums](https://github.com/xixihhhh/thumblab/releases/tag/v0.4.0)

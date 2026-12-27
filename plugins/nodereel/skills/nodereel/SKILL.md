@@ -1,8 +1,8 @@
 ---
 name: nodereel
-description: "Use NodeReel to rerun the parts of a workflow that changed. 修改工作流后，只重跑受影响的节点。"
+description: "Use NodeReel to run four local templates without model keys. 免密钥试跑四套本机模板。"
 metadata:
-  version: 0.3.0
+  version: 0.4.0
 ---
 
 # NodeReel
@@ -13,9 +13,9 @@ Validate the graph before running it. Use a dry run for planning. Check the outp
 
 A typed node graph, local media references and optional batch rows.
 
-A run history with node results, cache decisions and generated artifacts.
+The first three templates create an MP4 and a ZIP. The ComfyUI bridge prepares a workflow, frame contact sheet and checklist in a ZIP.
 
-Web previews and dry runs use sample data. Local exports need FFmpeg and ffprobe. A configured model service can receive inputs and charge for requests.
+Local rendering needs FFmpeg and ffprobe. Only queue trusted graphs. Inspect returned images yourself. External providers can charge for use.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the nodereel server after checking that the client is connected. Inspect the
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/nodereel/) · [Release and checksums](https://github.com/xixihhhh/nodereel/releases/tag/v0.3.0)
+[Guide](https://xixihhhh.github.io/tools/nodereel/) · [Release and checksums](https://github.com/xixihhhh/nodereel/releases/tag/v0.4.0)

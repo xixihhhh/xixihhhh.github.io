@@ -1,23 +1,23 @@
 {
   "taskproof": {
-    "tag": "v0.2.0",
-    "revision": "707ef34d27e4b9d0a5de5e963c3458e3de5698be",
+    "tag": "v0.3.0",
+    "revision": "8bab6780d9e1c828b7a5456b4703eb05d3923449",
     "assets": [
       {
         "file": "SHA256SUMS",
-        "sha256": "de8987848e48f674d9a60cb5620e931a412ed5973e26f4c4815c718ee6529e6f",
+        "sha256": "58e6fe8a1a3626d40cb9d80ed16ae912a6ec82a6cf5b8a00bd71ce1b5de1c449",
         "bytes": 86
       },
       {
-        "file": "taskproof-0.2.0.tgz",
-        "sha256": "0ae4043cea3fcc6887d4dc9e54d8f52be05b5b7a4e2872af0feff70d464990be",
-        "bytes": 72994
+        "file": "taskproof-0.3.0.tgz",
+        "sha256": "09b18b8183cfebe23eae87f8b4fa1d2587675df836dbdde8ce4f0fa3a1a25dbe",
+        "bytes": 94543
       }
     ]
   },
   "revcut": {
-    "tag": "v0.2.0",
-    "revision": "d34574c73caaf5168bfd23faff47597763e3baf8",
+    "tag": "v0.3.0",
+    "revision": "b46bf6614bde1e11b3cbb5f521e92d7706d41af6",
     "assets": [
       {
         "file": "course.zip",
@@ -30,314 +30,419 @@
         "bytes": 7476
       },
       {
-        "file": "revcut-0.2.0.tgz",
-        "sha256": "468f6686a4afb6a4cd150a679b3135ea7c891926b3aaf5f4cc0c8702839f62ff",
-        "bytes": 2900420
+        "file": "revcut-0.3.0.tgz",
+        "sha256": "282077140b528b044fd20e890a50cb29837c8d74770a0b3b5f7df22e0bcf10c5",
+        "bytes": 2916339
       },
       {
-        "file": "revcut-0.2.0.tgz.sha256",
-        "sha256": "748f0229811ca7262c0c47be6a5789fd411673ec13b1c5521da9c96cd9c76f43",
+        "file": "revcut-0.3.0.tgz.sha256",
+        "sha256": "e142e184f6ee0b2ca6ba5f7e8520fa4738af9bee84773dcea5ed67bac7a12b47",
         "bytes": 83
       }
     ]
   },
   "clipforge": {
-    "tag": "v0.14.0",
-    "revision": "080c46daf4f7481d42b7b5860ae880e1a4ef9bc5",
+    "tag": "v0.15.0",
+    "revision": "efdf6282fb6e63e9d516bfb238bd8f1af5efc5f4",
     "assets": [
       {
-        "file": "ClipForge-0.14.0-arm64.dmg",
-        "sha256": "606db8aca108c163d24b3f5c9a1f0cda4a849be3f42e13358d1b18b9e36b6080",
-        "bytes": 163936128
+        "file": "ClipForge-0.15.0-arm64.dmg",
+        "sha256": "b4b45d16b20e7b4e7f0aca8140e85f3933b1cc3ff036a141b8900ff2d9faec56",
+        "bytes": 169944152
       },
       {
-        "file": "ClipForge-0.14.0.AppImage",
-        "sha256": "7c7beb98f4ae04d13bc9dd25ab5bc2968a6a65306a15c784a5011c702954d3db",
-        "bytes": 171093644
+        "file": "ClipForge-0.15.0.AppImage",
+        "sha256": "16944ecd18c76877c415869a70878f454c78561412816cb94f07efa945a6f219",
+        "bytes": 177115408
       },
       {
         "file": "clipforge-kitten-tts.zip",
-        "sha256": "9ef37ea4428b8ee632e5e94526844e8e4fe86df7d2b70438fbdff674986afeae",
+        "sha256": "f8550ad9a5dfcc79cd17457162b72c573debc73c005c28684de8409cde7fe4ae",
         "bytes": 4552
       },
       {
-        "file": "clipforge-mcp-0.3.4.tgz",
-        "sha256": "89d7b34bc0064d12711f07e75a1fc38774e25f6a830b3108c143fc74d3c44970",
-        "bytes": 58226
+        "file": "clipforge-mcp-0.3.5.tgz",
+        "sha256": "0b9d4bbe896eedc4b6fa7816b4242ad232510d6aef665c99003c21836be5587e",
+        "bytes": 59240
       },
       {
         "file": "clipforge-script-judges.zip",
-        "sha256": "a2d4b6768cecc859683a241a3d26747754a4d5770050a55f128079190fe5751e",
+        "sha256": "bccf280894f5dd8d2c0997aac9466f0272661d525335201f466abf36a4a06e2d",
         "bytes": 3199
       },
       {
         "file": "clipforge-skill.zip",
-        "sha256": "82b8af908bc304b87948cc809078688a6ad70c65fd41f26275004bad2caf8973",
-        "bytes": 12424
+        "sha256": "f8fd93e9b41b348188cd2f285b0aeaba1e0af596b0f054a09ca0a4a4c2425129",
+        "bytes": 12589
       },
       {
-        "file": "ClipForge.Setup.0.14.0.exe",
-        "sha256": "22532f14fb8fa4c2642ddbf02e13515696d30cc4aabf5cce54ad095108828eb3",
-        "bytes": 168101675
+        "file": "ClipForge.Setup.0.15.0.exe",
+        "sha256": "498a9587b368133aaa30bde2298b48cdab6e9835a0363e2a7a870b786c74ca56",
+        "bytes": 174115934
       }
     ]
   },
   "hotclip": {
-    "tag": "v0.40.0",
-    "revision": "1b13fc187aa592c0ea61cafa595140b7e0562141",
+    "tag": "v0.41.1",
+    "revision": "5a59171a2e7b6e26e44c70d41c2a853bad6a9820",
     "assets": [
       {
-        "file": "HotClip-0.40.0-linux-x86_64.AppImage",
-        "sha256": "55288c633edbd9b41a09cd12e73a6ab0fc725f8f4af5b6b8486d99a4efa854a1",
-        "bytes": 279855607
+        "file": "HotClip-0.41.1-linux-x86_64.AppImage",
+        "sha256": "47af2e019dbf78287b20b410f428c723fcd4a519c8bb3d6a329bf5e0a7f43c3c",
+        "bytes": 279863854
       },
       {
-        "file": "HotClip-0.40.0-mac-arm64.dmg",
-        "sha256": "dcf9346c995748e18eafd4e571a99f05ef89431fe01796b38939292993174ccc",
-        "bytes": 251586121
+        "file": "HotClip-0.41.1-mac-arm64.dmg",
+        "sha256": "2340e211706a102df30f111225bcbfa9f011e94bc28cd46fbb59d99a7ebcb8a7",
+        "bytes": 251596706
       },
       {
-        "file": "HotClip-0.40.0-mac-arm64.dmg.blockmap",
-        "sha256": "0d785641d446b089828bd09cf7d33b5cf4514184befade300fbe009f120da5a1",
-        "bytes": 250737
+        "file": "HotClip-0.41.1-mac-arm64.dmg.blockmap",
+        "sha256": "be39d69e28546745f48d1b57ca260a8c1f1a32de95cea97dbe4b6257b8403167",
+        "bytes": 253019
       },
       {
-        "file": "HotClip-0.40.0-win-x64.exe",
-        "sha256": "44e89164932897c4b894c75ada4db7766fa866cdbe20a757f477757955cf5b26",
-        "bytes": 284526377
+        "file": "HotClip-0.41.1-win-x64.exe",
+        "sha256": "4efddd83d3ec7351dff7d697c7d5fc871d0d4b4ede934d3fb7e34cd305e65577",
+        "bytes": 284534142
       },
       {
-        "file": "HotClip-0.40.0-win-x64.exe.blockmap",
-        "sha256": "734fe905b63757aa50e48ac4ba82e6a12748b7683e6225f25a4bd1c0b7e3dfef",
-        "bytes": 288363
+        "file": "HotClip-0.41.1-win-x64.exe.blockmap",
+        "sha256": "eb19d9d0033e0f8c8dd2c3a630985b36ad4e48e5754d41fd755bb23cc8b27d42",
+        "bytes": 288359
       },
       {
-        "file": "HotClip-0.40.0-win-x64.zip",
-        "sha256": "cc1a7d6b927432b675b1080cdf29db325b55e8ad5c46cb66c03db7a2622ab814",
-        "bytes": 366853760
+        "file": "HotClip-0.41.1-win-x64.zip",
+        "sha256": "584e1c77ca5d15ab174b0badeb62467222366d7c486333cbcb1798af0a5f8822",
+        "bytes": 366862736
       },
       {
-        "file": "hotclip-mcp-0.40.0.tgz",
-        "sha256": "16369d3ee0e38a61487e41a7f0d9a7a5ff4b4db2af9270748a8608627430bdf9",
-        "bytes": 247971
+        "file": "hotclip-mcp-0.41.1.tgz",
+        "sha256": "ab77e3c38f3fe1fcf47bd4e2e1b20d44cc57ef34f67296a90e04e2b0f4491019",
+        "bytes": 493741
       },
       {
         "file": "latest-linux.yml",
-        "sha256": "64d80d123ac6b8d9d7f3535df17c51531ba3ef0f8e66f7e125bea2c5c3a6e1ef",
+        "sha256": "fa455de0b44df98ab253dad76fd425ddaf193bc656f4107a77c6cd977d91d02e",
         "bytes": 395
       },
       {
         "file": "latest-mac.yml",
-        "sha256": "9e491272d9370121882547a7dfba799a73a4588b4ad963f6ce2793029161f440",
+        "sha256": "86ec7f9519cba35bc7525edf9e7eccd0e4e9d41c716442e3674e223e2b397b96",
         "bytes": 354
       },
       {
         "file": "latest.yml",
-        "sha256": "3b3cfa0466e3eaf35e3c7d3d79dfd735271079f14ba0b865738372fd8fad93f1",
+        "sha256": "ba59cfc242281d9e453289f5f1741b01acdeaf18094813520ea0ab5000212d85",
         "bytes": 350
       }
     ]
   },
   "ai-short-drama-skill": {
-    "tag": "v1.2.0",
-    "revision": "fb71e6138a7fd158fbabf990d2feb209943dd4df",
+    "tag": "v1.3.0",
+    "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb",
     "assets": [
       {
+        "file": "dialogues.v1.json",
+        "sha256": "7312bfb5bf93f23f16a0b5300f5a58c668a29ff19c785fe9b92344502c639e6d",
+        "bytes": 1418
+      },
+      {
         "file": "dramake.skill",
-        "sha256": "2c7d357eac4db150f9c3bfc161a1045760b222f79be563c45acc9fd66d59e1ca",
-        "bytes": 210446
+        "sha256": "d4f4c570b7e55847dc8bf4220f50a67b11094fa657b2dac4a07a0bb5fa30a615",
+        "bytes": 225639
+      },
+      {
+        "file": "last-letter.mp4",
+        "sha256": "928a874b008ddf5654e55f11eab88153de9d2932fa37effa45f8a216b2b4c15c",
+        "bytes": 677810
+      },
+      {
+        "file": "SHA256SUMS",
+        "sha256": "ca0a7082296cf83c4c50ec55702942345210d1a46c081497a7fafb3d762dec37",
+        "bytes": 331
+      },
+      {
+        "file": "shot-manifest.json",
+        "sha256": "b5ce284d6ebe0bdfd80852db95685487712d07d28a2cf8723b51d18e2b2c0cd1",
+        "bytes": 6374
       }
     ]
   },
   "cutbridge": {
-    "tag": "v0.5.0",
-    "revision": "8562d7fe617c22680502ebd955031bef009a3c0f",
+    "tag": "v0.6.0",
+    "revision": "2519b3904668ad37029a433af5a56e1cf1ca69d7",
     "assets": [
       {
-        "file": "cutbridge-0.5.0.tgz",
-        "sha256": "21b740947a209efedfec0407c41fd171d2e1d47d2a48f74d1a53c09169b781a0",
-        "bytes": 761226
+        "file": "cutbridge-0.6.0.tgz",
+        "sha256": "642ab90252e1d811ecdb8891ac555b29c2caf176c88b276d41b9278fb33163b8",
+        "bytes": 814434
       },
       {
-        "file": "cutbridge-0.5.0.tgz.sha256",
-        "sha256": "97b94d55bca4935b98c05808593c0fe3258c6ee166c733ea542c271394a3bbb7",
+        "file": "cutbridge-0.6.0.tgz.sha256",
+        "sha256": "eb2f5096a74a8279bcd35e9187e7bcffb7893fbc8979f613aa94aaeba4e40106",
         "bytes": 86
       }
     ]
   },
   "nodereel": {
-    "tag": "v0.3.0",
-    "revision": "e9d55b469165be614cf1ed005d22461529e38e8f",
+    "tag": "v0.4.0",
+    "revision": "71cad04804594613b73a30ea7db4dc28e440d5e2",
     "assets": [
       {
-        "file": "nodereel-0.3.0.tgz",
-        "sha256": "b1f9b781621ee5f693288efbb1a275ea4019269a084739d376ca238f6141a4c3",
-        "bytes": 967349
+        "file": "nodereel-0.4.0.tgz",
+        "sha256": "4c15034734a4d660ac41e42668b58bf8c03147033866d58b0960dda6437d6a07",
+        "bytes": 1008185
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "750688fffc55c878cb0c5b19429e6fcf107263d1c136f16ba8a18b42b68e01a5",
+        "sha256": "53b495d90329f15853e5581a83cb82450677b724f16921f401cbb90194be958c",
         "bytes": 85
       }
     ]
   },
   "screenforge": {
-    "tag": "v0.3.0",
-    "revision": "9d6a7235566432d6e67c94fbd8bb84ff1ef3e559",
+    "tag": "v0.4.0",
+    "revision": "bdbf036f75cb1c0afee4ff3ccc753e1591298ced",
     "assets": [
       {
-        "file": "screenforge-0.3.0.tgz",
-        "sha256": "cb06c37d4fe57fff268990f02e9df686da7bb3d66edfa8f84e26a3386ab8aa52",
-        "bytes": 1122940
+        "file": "screenforge-0.4.0.tgz",
+        "sha256": "05507cce31f2de4414cae76d1aa58b3f3f702629c710748fce9fa6f155f5a286",
+        "bytes": 1142700
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "d334f5dbe8f3566c9d0769584d98308c0756010498213f91243bc281763d4c0f",
+        "sha256": "c6d85e613dacd9afc4d90b4cd22858df555165be04bc12b6143e8704c596cd40",
         "bytes": 88
       }
     ]
   },
   "muxgate": {
-    "tag": "v0.5.0",
-    "revision": "fc506bffb3dc608f5fdd934ce56f0a1f0930aa12",
+    "tag": "v0.6.0",
+    "revision": "f9a0c71294d25ec1a0f2c3a3d48059c80578273d",
     "assets": [
       {
-        "file": "muxgate_0.5.0_darwin_amd64.tar.gz",
-        "sha256": "af969c181a619ba227f04404745cddc38a718e8fe2faa0449629e17123ace3f7",
-        "bytes": 3501650
+        "file": "muxgate_0.6.0_darwin_amd64.tar.gz",
+        "sha256": "a6d77297636f9e6a9ae0aa00061e6db0662d0395ce0721e65176e554998a57da",
+        "bytes": 3970108
       },
       {
-        "file": "muxgate_0.5.0_darwin_arm64.tar.gz",
-        "sha256": "5dcda9819c0a5fef35c9eed2cc0b51c4c420d63a2440397cbeeccd52842e9c02",
-        "bytes": 3260983
+        "file": "muxgate_0.6.0_darwin_arm64.tar.gz",
+        "sha256": "acd35efbeddb1898b41b36d67bd433dc3a00037c1c75d2e86b6a7f3382a0fb16",
+        "bytes": 3636759
       },
       {
-        "file": "muxgate_0.5.0_linux_amd64.tar.gz",
-        "sha256": "49851007160da9674badc302951ffab132c2921f578a676bbedbcf16be18d329",
-        "bytes": 3437699
+        "file": "muxgate_0.6.0_linux_amd64.tar.gz",
+        "sha256": "325cc84149459f76db1eaf4eae7aa9a9d48537e1989f00b50b41358dcda7d9b9",
+        "bytes": 3904118
       },
       {
-        "file": "muxgate_0.5.0_linux_arm64.tar.gz",
-        "sha256": "859a836d480866ab968a8bce123e4a89abade996d51d4e7be0b9a173155d5d2e",
-        "bytes": 3131417
+        "file": "muxgate_0.6.0_linux_arm64.tar.gz",
+        "sha256": "9469abfa0c78da86a77d092c00b5f07fe62ddce1fa8b14d1d3230f0cf3cdb450",
+        "bytes": 3500028
       },
       {
-        "file": "muxgate_0.5.0_windows_amd64.zip",
-        "sha256": "1b63e6171b2685b5b0f57e63d106a134c1bc60b7c2035a49f71380c43b125070",
-        "bytes": 3514268
+        "file": "muxgate_0.6.0_windows_amd64.zip",
+        "sha256": "026a59a53c6106a1c5f9397e6fc8aadc5451fbdea20495bd85920c0182a04378",
+        "bytes": 3988820
       },
       {
-        "file": "muxgate_0.5.0_windows_arm64.zip",
-        "sha256": "80364c833a9288bcbf95cccd666c706546e20e394d01fa0cdf47e7c674b426b4",
-        "bytes": 3165465
+        "file": "muxgate_0.6.0_windows_arm64.zip",
+        "sha256": "6cc4c1f7ab4530517c420f0cd3eb39245639a35d5d60d249de102e16216ec054",
+        "bytes": 3546417
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "2d1a178ffcdd81f21a5cac1b0d45165be44833b3f6f1c6c1cef1010339779cfc",
+        "sha256": "26a2fef5c57f437b3baf408ffa1f1395d43c82f4a1998851ea27d445d5449867",
         "bytes": 594
       }
     ]
   },
   "mcptape": {
-    "tag": "v0.3.0",
-    "revision": "99b48401eeaa690321a9cac10bc47aad40c33797",
+    "tag": "v0.4.0",
+    "revision": "3a72b6e742fbac9ba57b8200eac10a8655ccb9b9",
     "assets": [
       {
-        "file": "mcptape-0.3.0.tgz",
-        "sha256": "d9bb4c05a33edaf9cda475c422d111f9448456c9d3c8d7a3e9a21322c918fd1f",
-        "bytes": 452484
+        "file": "mcptape-0.4.0.tgz",
+        "sha256": "8c85c640399502839f086203203c5d8c78dde4ee2442bd1b70bde1bb3d054049",
+        "bytes": 847241
+      },
+      {
+        "file": "mcptape-0.4.0.tgz.sha256",
+        "sha256": "5037bcddd9669e595b58d2a0dff7d652bc82d444525e3d83a945df36da07b4c5",
+        "bytes": 84
       }
     ]
   },
   "uiproof": {
-    "tag": "v0.3.0",
-    "revision": "fd4e72fde618a1f7338bd0b4c30bf2dfc3bfa168",
+    "tag": "v0.4.0",
+    "revision": "3f5dde15dedc4cba7126ab52d7644ba3aec39e2d",
     "assets": [
       {
-        "file": "uiproof-0.3.0.tgz",
-        "sha256": "4e5a816a5dee82ce1cc28944d3681c09d4b7997794b4c747be1e143345027c16",
-        "bytes": 361317
+        "file": "demo-report.html",
+        "sha256": "7589f4c49b784d2f654397b5eae06d87b0f4fb0e9e0cf75e3d314380b8fd3f8d",
+        "bytes": 9116219
+      },
+      {
+        "file": "proof-strip.png",
+        "sha256": "8ebed58cc23fa5684fd44a06091b08cc37aa0fcb2293ce444f988ddb83399f7c",
+        "bytes": 1830477
+      },
+      {
+        "file": "uiproof-0.4.0.tgz",
+        "sha256": "5b693be371a9f06570bb394caf691cc778d6d92fd41b7a218831912d59720af7",
+        "bytes": 397377
+      },
+      {
+        "file": "uiproof-0.4.0.tgz.sha256",
+        "sha256": "c95d7840954c657ab7605d4884c8c490f4f96ba34a5102fe18bfdaf567b1a855",
+        "bytes": 84
+      },
+      {
+        "file": "vitals-report.html",
+        "sha256": "3310f765374b1e269ce85af2cab7ec2824cd10aff258a72789e181234a7029a4",
+        "bytes": 127616
       }
     ]
   },
   "cleanscan": {
-    "tag": "v0.4.0",
-    "revision": "943127683301ae9c5ae2c7a92171c28b314e1a8f",
+    "tag": "v0.5.0",
+    "revision": "d7c2c163d4a64584bf2cae62de70fde62e85efc7",
     "assets": [
       {
-        "file": "cleanscan-cli-v0.4.0.tgz",
-        "sha256": "ffe45e012f3368360a261af6fe6eb4b218d36bb28b7d915f71d045370fa2a36f",
-        "bytes": 4076142
+        "file": "cleanscan-cli-v0.5.0.tgz",
+        "sha256": "c86c4cdb1cb291ced9a491d220763167c993ae723f504423657d63b023b7277b",
+        "bytes": 4085876
       },
       {
-        "file": "cleanscan-offline-web-v0.4.0.zip",
-        "sha256": "4d1ebfce8cd43a94d0d8fc5307441af087b5f4aa7b2b62ff0e1f343e0e393705",
-        "bytes": 3996959
+        "file": "cleanscan-offline-web-v0.5.0.zip",
+        "sha256": "f2ee6552e36757f5cf0ce79f59b95562cd8d0e95ad32d3f6ff6fc4799b1c2db2",
+        "bytes": 4002583
+      },
+      {
+        "file": "SHA256SUMS.txt",
+        "sha256": "bafe23ae954bddc7609cbb566c11a413f5305cd3876c6eadc04a6db65606ce4e",
+        "bytes": 190
       }
     ]
   },
   "subhunter": {
-    "tag": "v0.4.0",
-    "revision": "c0b443ec8b3697a736d6840e061f3721bfb64098",
+    "tag": "v0.5.0",
+    "revision": "152d54906d2735f81945b135775d9e9ccfafd721",
     "assets": [
       {
-        "file": "subhunter-0.4.0.tgz",
-        "sha256": "fd3d8ea9a5834efab2e10cbf66cf78c9fb40ee0ca4f8e12068ed15e74877114f",
-        "bytes": 150374
+        "file": "SHA256SUMS.txt",
+        "sha256": "47e061f3ef7cbd70e41b4a8e82a5fa33725fbd0783d9ab43200f4d1df54a8b39",
+        "bytes": 279
       },
       {
-        "file": "subhunter-web-offline-v0.4.0.zip",
-        "sha256": "194ca71b94676fb38439003a8b2fa948913bc0930fcc05b865874b35f71132cb",
-        "bytes": 2127324
+        "file": "subhunter-0.5.0.tgz",
+        "sha256": "bd117f92f8239959da8fed06021ed8c69cbde1a5385dd55afe637d162ffa9001",
+        "bytes": 156577
+      },
+      {
+        "file": "subhunter-cli-v0.5.0.tar.gz",
+        "sha256": "8ddbf6fcc1fa8693bcf1c437cd58092cb9ca3fa9ff119fb48454312c89aecfb8",
+        "bytes": 158823
+      },
+      {
+        "file": "subhunter-web-offline-v0.5.0.zip",
+        "sha256": "644ca41b266ef76e6aefa34a93e2f196a52d65586644e7b3d55eced065008f4a",
+        "bytes": 2131772
       }
     ]
   },
   "fapiaodesk": {
-    "tag": "v0.4.0",
-    "revision": "5c1c65f9fdf60408daa488bde4509bd186dab5cb",
+    "tag": "v0.5.0",
+    "revision": "3b5dee9c91ac05841092180838f4ddb607d4e005",
     "assets": [
       {
-        "file": "fapiaodesk-0.4.0.tgz",
-        "sha256": "d9b88f89ff9027f72d6aa9b1668d74092e423c5935e564aa2d7e1fd7e116941f",
-        "bytes": 355722
+        "file": "fapiaodesk-0.5.0.tgz",
+        "sha256": "01705d712fd0d98eca76fcc9b7fff34b7b4c148a5777cbda28b2dbf334df642c",
+        "bytes": 404827
+      },
+      {
+        "file": "fapiaodesk-0.5.0.tgz.sha256",
+        "sha256": "36b52015c7edf4602689b1b78791c4c0df13d36041420e1fb3aa31c015a61a23",
+        "bytes": 87
       }
     ]
   },
   "culldesk": {
-    "tag": "v0.4.0",
-    "revision": "9ffc7e7756c2bb249708cdaab1573e6278d09fc4",
+    "tag": "v0.5.0",
+    "revision": "02e85f8d50cddddee1411c3db2344e56f6801884",
     "assets": [
       {
-        "file": "culldesk-0.4.0.tgz",
-        "sha256": "bfda1af27b74cf29adc0e23ee2a3787e5726e08f434f151fb011bc9e1c736d76",
-        "bytes": 5040833
+        "file": "culldesk-0.5.0.tgz",
+        "sha256": "2e8dcbdbf0bfe3b0936098d6a4ebb29a7289508f02a16b4fc49ca353322dcd4a",
+        "bytes": 5049681
+      },
+      {
+        "file": "culldesk-0.5.0.tgz.sha256",
+        "sha256": "e582c3d734d0a5b74526c09ae511d772cc08fbeba9765aef30bd16c186c71623",
+        "bytes": 85
+      },
+      {
+        "file": "culldesk-compare-loupe.png",
+        "sha256": "a2616f79dd9cf1a2ca7a72745bc476c2363ab0720b8e7e2b545f5345cebd0159",
+        "bytes": 763234
+      },
+      {
+        "file": "culldesk-stacks-darkroom.png",
+        "sha256": "bac78887466dd46882557af1e0b94b6e3828af49f9ddd91325d66806cf9e2094",
+        "bytes": 756278
+      },
+      {
+        "file": "demo.gif",
+        "sha256": "fc056b8734ce2a48bedbb13db33b65ed491c5211e439e24a869f2b9618fc8d1f",
+        "bytes": 1535705
+      },
+      {
+        "file": "social-preview.png",
+        "sha256": "e494d280fdec99d0cd87b9f20ccf009851d60300845c4068c4253d8908a49f9c",
+        "bytes": 317254
       }
     ]
   },
   "loopdeck": {
-    "tag": "v0.4.0",
-    "revision": "67d5e12b7ea30e7f6114a9d757e02b508b925578",
+    "tag": "v0.5.0",
+    "revision": "35d545e1cac49f462f561c9585c3798de1c786ef",
     "assets": [
       {
-        "file": "loopdeck-0.4.0.tgz",
-        "sha256": "38a4f3f314911bb59bd4893fa619eab37999b2dbaffd81cefda0aff2ad37322a",
-        "bytes": 1808569
+        "file": "loopdeck-0.5.0.tgz",
+        "sha256": "b500a00ab67e22fd3e114f576369774065d5199cd152a81499c059751a9c402f",
+        "bytes": 1815605
       },
       {
-        "file": "loopdeck-offline-web-studio-v0.4.0.tar.gz",
-        "sha256": "7fa5cc81b97691a45344a92a59a3558f3999389a64d614a3b4410917d37900fd",
-        "bytes": 1751093
+        "file": "loopdeck-demo-stems-v0.5.0.tar.gz",
+        "sha256": "fde0f2456522a2e817af0206b737c9e5ce2ca2b3dd9add842bc82678c49bc72c",
+        "bytes": 2816746
+      },
+      {
+        "file": "loopdeck-offline-web-studio-v0.5.0.tar.gz",
+        "sha256": "bb7fcd8d2325d6fbed469d70995f70c76f9629d9a071d023f9ade0d932c633d5",
+        "bytes": 1754516
+      },
+      {
+        "file": "SHA256SUMS.txt",
+        "sha256": "fef3a1a8811dd205278cb8337b7a645e1e16e5457721900ebc818b63c0fde337",
+        "bytes": 293
       }
     ]
   },
   "thumblab": {
-    "tag": "v0.3.0",
-    "revision": "b151a2ba381029eda7e89e75892dbd522d8e673d",
+    "tag": "v0.4.0",
+    "revision": "eb54a8e4489cd3ac2cc48d33223b688aba5048ed",
     "assets": [
       {
-        "file": "thumblab-0.3.0.tgz",
-        "sha256": "8c9e24d02c392351f60ea54d9150684ec15ebe18994e176617a11c39676e104a",
-        "bytes": 54158
+        "file": "social-preview.png",
+        "sha256": "c52a2564b4f8bda5c8c73541fd00e5f6a1062f236d857b7b57b43ff11b851a4a",
+        "bytes": 164120
+      },
+      {
+        "file": "thumblab-0.4.0.tgz",
+        "sha256": "04a2de38006776c3ae62edf43ee17e0459a62b0de780b75609d05afbb54b5b77",
+        "bytes": 55857
       }
     ]
   }

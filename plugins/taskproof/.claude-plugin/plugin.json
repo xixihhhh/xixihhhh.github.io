@@ -1,7 +1,7 @@
 {
   "name": "taskproof",
-  "version": "0.2.0",
-  "description": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+  "version": "0.3.0",
+  "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

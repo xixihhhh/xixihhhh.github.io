@@ -11,120 +11,120 @@
     {
       "name": "taskproof",
       "source": "./plugins/taskproof",
-      "version": "0.2.0",
-      "description": "Inspect a saved role after reload. A reviewed external adapter can run the same task in your terminal, GitHub Actions or an MCP client.",
+      "version": "0.3.0",
+      "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
       "category": "Developer Tools"
     },
     {
       "name": "revcut",
       "source": "./plugins/revcut",
-      "version": "0.2.0",
-      "description": "Compare edits and review changed lines before reusing a translation or take. A 30-minute stress fixture verified 600 takes one at a time.",
+      "version": "0.3.0",
+      "description": "Review changed lines before mixing the approved voices with music and effects. Duck the bed during speech and send timing and markers back to the editor.",
       "category": "Media"
     },
     {
       "name": "clipforge",
       "source": "./plugins/clipforge",
-      "version": "0.14.0",
-      "description": "Build a short from a product photo and share a portable review ZIP. Feedback stays tied to the exact video and project revision.",
+      "version": "0.15.0",
+      "description": "Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.",
       "category": "Media"
     },
     {
       "name": "hotclip",
       "source": "./plugins/hotclip",
-      "version": "0.40.0",
-      "description": "Turn a recording into captioned clips. Share a portable review folder that keeps feedback attached to the video, subtitles and edit revision.",
+      "version": "0.41.1",
+      "description": "Choose a weekly recap, two-speaker podcast, gaming picture-in-picture or course chapter. Correct the captions while keeping the approved cuts and pauses.",
       "category": "Media"
     },
     {
       "name": "dramake",
       "source": "./plugins/dramake",
-      "version": "1.2.0",
-      "description": "Check the story, timing and subtitle placement with a local rough cut and a phone-sized storyboard.",
+      "version": "1.3.0",
+      "description": "Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.",
       "category": "Media"
     },
     {
       "name": "cutbridge",
       "source": "./plugins/cutbridge",
-      "version": "0.5.0",
-      "description": "Convert a supported CapCut or Final Cut edit, then use verify-sync to check for late audio, a swapped microphone or an ambiguous match.",
+      "version": "0.6.0",
+      "description": "Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.",
       "category": "Media"
     },
     {
       "name": "nodereel",
       "source": "./plugins/nodereel",
-      "version": "0.3.0",
-      "description": "Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.",
+      "version": "0.4.0",
+      "description": "Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.",
       "category": "Media"
     },
     {
       "name": "screenforge",
       "source": "./plugins/screenforge",
-      "version": "0.3.0",
-      "description": "Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.",
+      "version": "0.4.0",
+      "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
       "category": "Media"
     },
     {
       "name": "muxgate",
       "source": "./plugins/muxgate",
-      "version": "0.5.0",
-      "description": "Use a project and order key to recover the same media job on a retry. Check the response mode before treating output as a live delivery.",
+      "version": "0.6.0",
+      "description": "Try the submission switch in dry-run mode. The gateway supports Luma, Runway and explicitly configured Sora-compatible endpoints with per-job key selection.",
       "category": "Developer Tools"
     },
     {
       "name": "mcptape",
       "source": "./plugins/mcptape",
-      "version": "0.3.0",
-      "description": "Review an offline HTML report and preview a configuration diff before writing to a local client.",
+      "version": "0.4.0",
+      "description": "Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.",
       "category": "Developer Tools"
     },
     {
       "name": "uiproof",
       "source": "./plugins/uiproof",
-      "version": "0.3.0",
-      "description": "Inspect a modal in light and dark mode, look for contrast and keyboard issues, then review the pixel changes.",
+      "version": "0.4.0",
+      "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
       "category": "Developer Tools"
     },
     {
       "name": "cleanscan",
       "source": "./plugins/cleanscan",
-      "version": "0.4.0",
-      "description": "Compare the original worksheet with a cleaned copy, protect printed text and export a practice sheet.",
+      "version": "0.5.0",
+      "description": "Import a folder, reorder scans and apply one cleanup preset to the queue. Set blank, dotted or ruled answer areas and save a lossless A4 PDF.",
       "category": "Productivity"
     },
     {
       "name": "subhunter",
       "source": "./plugins/subhunter",
-      "version": "0.4.0",
-      "description": "Find repeat payments and price changes in exported statements without connecting a bank account.",
+      "version": "0.5.0",
+      "description": "Read supported CMB, ICBC and PayPal Activity statements locally. Check recurring charges and export selected renewals to a calendar with reminders seven days and one day ahead.",
       "category": "Productivity"
     },
     {
       "name": "fapiaodesk",
       "source": "./plugins/fapiaodesk",
-      "version": "0.4.0",
-      "description": "Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.",
+      "version": "0.5.0",
+      "description": "Review 12306 rail tickets and multi-leg air itineraries alongside other invoices. Check duplicates and refunds, then export a claim workbook and printable A4 cover.",
       "category": "Productivity"
     },
     {
       "name": "culldesk",
       "source": "./plugins/culldesk",
-      "version": "0.4.0",
-      "description": "Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.",
+      "version": "0.5.0",
+      "description": "Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.",
       "category": "Productivity"
     },
     {
       "name": "loopdeck",
       "source": "./plugins/loopdeck",
-      "version": "0.4.0",
-      "description": "Mark a loop, adjust playback speed and compare your timing with the beat.",
+      "version": "0.5.0",
+      "description": "Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.",
       "category": "Productivity"
     },
     {
       "name": "thumblab",
       "source": "./plugins/thumblab",
-      "version": "0.3.0",
-      "description": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+      "version": "0.4.0",
+      "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
       "category": "Productivity"
     }
   ]

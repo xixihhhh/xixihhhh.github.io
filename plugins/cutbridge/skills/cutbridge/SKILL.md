@@ -1,8 +1,8 @@
 ---
 name: cutbridge
-description: "Use CutBridge to convert timelines and check the exported audio. 转换剪辑时间线，核对成片音轨。"
+description: "Use CutBridge to find audio drift and send markers to the editor. 找出音画偏差，把标记交给剪辑师。"
 metadata:
-  version: 0.5.0
+  version: 0.6.0
 ---
 
 # CutBridge
@@ -13,7 +13,7 @@ Inspect the source and work on a copy. Check the conversion loss report and ambi
 
 A supported draft, interchange file or shot manifest. For sync checks, provide the exported file and reference tracks.
 
-A converted timeline with markers for downgraded effects, or a sync report that flags uncertain matches for review.
+An editable timeline and loss report, plus a sync report with EDL, FCPXML or JSON review markers. The source edit stays intact.
 
 File checks use FFmpeg and ffprobe. Some effects need rebuilding. A structural match alone cannot verify a render in another editor.
 
@@ -25,4 +25,4 @@ Use the cutbridge server after checking that the client is connected. Inspect th
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/cutbridge/) · [Release and checksums](https://github.com/xixihhhh/cutbridge/releases/tag/v0.5.0)
+[Guide](https://xixihhhh.github.io/tools/cutbridge/) · [Release and checksums](https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.0)

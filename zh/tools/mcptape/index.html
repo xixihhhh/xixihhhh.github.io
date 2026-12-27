@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MCPTape — 修改前先检查 MCP 配置</title>
-  <meta name="description" content="在本机阅读 HTML 审计报告。需要修改客户端配置时，先预览差异。">
+  <title>MCPTape — 追踪 MCP 调用，定位前缀从哪里变化</title>
+  <meta name="description" content="把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/mcptape/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/mcptape/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/mcptape/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="MCPTape — 修改前先检查 MCP 配置">
-  <meta property="og:description" content="在本机阅读 HTML 审计报告。需要修改客户端配置时，先预览差异。">
+  <meta property="og:title" content="MCPTape — 追踪 MCP 调用，定位前缀从哪里变化">
+  <meta property="og:description" content="把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/mcptape/">
   <meta property="og:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
-  <meta property="og:image:alt" content="MCPTape — 修改前先检查 MCP 配置">
+  <meta property="og:image:alt" content="MCPTape — 追踪 MCP 调用，定位前缀从哪里变化">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MCPTape — 修改前先检查 MCP 配置">
-  <meta name="twitter:description" content="在本机阅读 HTML 审计报告。需要修改客户端配置时，先预览差异。">
+  <meta name="twitter:title" content="MCPTape — 追踪 MCP 调用，定位前缀从哪里变化">
+  <meta name="twitter:description" content="把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/mcptape/#app",
       "name": "MCPTape",
-      "description": "在本机阅读 HTML 审计报告。需要修改客户端配置时，先预览差异。",
+      "description": "把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。",
       "url": "https://xixihhhh.github.io/zh/tools/mcptape/",
       "image": "https://xixihhhh.github.io/mcptape/assets/social-preview.png",
-      "softwareVersion": "0.3.0",
+      "softwareVersion": "0.4.0",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,32 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#engineering">‹ 工程工具</a>
       <header class="intro"><span class="product">MCPTape</span>
-        <h1>修改前先检查 MCP 配置</h1><p>在本机阅读 HTML 审计报告。需要修改客户端配置时，先预览差异。</p>
+        <h1>追踪 MCP 调用，定位前缀从哪里变化</h1><p>把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/mcptape/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/mcptape">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>先运行内置演示，打开 report.html 查看结果，再决定是否检查自己的客户端配置。</p>
+        <p>运行审计示例并打开 report.html。有两次本地记录时，用 diff-prefix 找到首处差异，检查对应的工具声明和顺序。</p>
 
 
         <dl class="facts">
           <div><dt>输入</dt><dd>内置样本，或受支持的客户端配置和已连接的服务。</dd></div>
-          <div><dt>输出</dt><dd>本地检查报告、风险提示和可选的配置补丁。</dd></div>
-          <div><dt>使用边界</dt><dd>演示使用样本。连接真实服务可能启动本机进程，应用补丁前请先核对配置和改动。</dd></div>
+          <div><dt>输出</dt><dd>离线审计报告、脱敏记录、OTLP 追踪数据或带 UTF-8 字节偏移的前缀差异。</dd></div>
+          <div><dt>使用边界</dt><dd>分享前请检查脱敏结果。没有计费证据时只能估算用量，在线复核可能启动配置中的程序。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape audit --demo --html report.html</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz mcptape audit --demo --html report.html</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/mcptape</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.3.0">MCPTape · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0">MCPTape · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz">mcptape-0.3.0.tgz</a><code>d9bb4c05a33edaf9cda475c422d111f9448456c9d3c8d7a3e9a21322c918fd1f</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz">mcptape-0.4.0.tgz</a><code>8c85c640399502839f086203203c5d8c78dde4ee2442bd1b70bde1bb3d054049</code></li><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz.sha256">mcptape-0.4.0.tgz.sha256</a><code>5037bcddd9669e595b58d2a0dff7d652bc82d444525e3d83a945df36da07b4c5</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/mcptape/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

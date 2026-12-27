@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NodeReel — Rerun the parts of a workflow that changed</title>
-  <meta name="description" content="Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.">
+  <title>NodeReel — Run four local templates without model keys</title>
+  <meta name="description" content="Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/nodereel/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/nodereel/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/nodereel/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="NodeReel — Rerun the parts of a workflow that changed">
-  <meta property="og:description" content="Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.">
+  <meta property="og:title" content="NodeReel — Run four local templates without model keys">
+  <meta property="og:description" content="Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/nodereel/">
   <meta property="og:image" content="https://xixihhhh.github.io/nodereel/assets/social-preview.png">
-  <meta property="og:image:alt" content="NodeReel — Rerun the parts of a workflow that changed">
+  <meta property="og:image:alt" content="NodeReel — Run four local templates without model keys">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NodeReel — Rerun the parts of a workflow that changed">
-  <meta name="twitter:description" content="Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.">
+  <meta name="twitter:title" content="NodeReel — Run four local templates without model keys">
+  <meta name="twitter:description" content="Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/nodereel/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/nodereel/#app",
       "name": "NodeReel",
-      "description": "Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.",
+      "description": "Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.",
       "url": "https://xixihhhh.github.io/tools/nodereel/",
       "image": "https://xixihhhh.github.io/nodereel/assets/social-preview.png",
-      "softwareVersion": "0.3.0",
+      "softwareVersion": "0.4.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/nodereel/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/nodereel/releases/tag/v0.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,32 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Core Ecosystem — Open Video & Agent Verification</a>
       <header class="intro"><span class="product">NodeReel</span>
-        <h1>Rerun the parts of a workflow that changed</h1><p>Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.</p>
+        <h1>Run four local templates without model keys</h1><p>Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/nodereel/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/nodereel">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Validate the demo graph first. In Local Studio, run Local delivery twice. Compare cached nodes and open the video and ZIP from the run history.</p>
+        <p>Run Local delivery twice, then change a caption and compare the run history. Open the ComfyUI ZIP to inspect the graph and frame contact sheet before queuing anything.</p>
 
 
         <dl class="facts">
           <div><dt>Input</dt><dd>A typed node graph, local media references and optional batch rows.</dd></div>
-          <div><dt>Output</dt><dd>A run history with node results, cache decisions and generated artifacts.</dd></div>
-          <div><dt>Limits</dt><dd>Web previews and dry runs use sample data. Local exports need FFmpeg and ffprobe. A configured model service can receive inputs and charge for requests.</dd></div>
+          <div><dt>Output</dt><dd>The first three templates create an MP4 and a ZIP. The ComfyUI bridge prepares a workflow, frame contact sheet and checklist in a ZIP.</dd></div>
+          <div><dt>Limits</dt><dd>Local rendering needs FFmpeg and ffprobe. Only queue trusted graphs. Inspect returned images yourself. External providers can charge for use.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.3.0/nodereel-0.3.0.tgz nodereel validate ai-short-drama</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.4.0/nodereel-0.4.0.tgz nodereel validate ai-short-drama</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/nodereel</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/tag/v0.3.0">NodeReel · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/tag/v0.4.0">NodeReel · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.3.0/nodereel-0.3.0.tgz">nodereel-0.3.0.tgz</a><code>b1f9b781621ee5f693288efbb1a275ea4019269a084739d376ca238f6141a4c3</code></li><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>750688fffc55c878cb0c5b19429e6fcf107263d1c136f16ba8a18b42b68e01a5</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.4.0/nodereel-0.4.0.tgz">nodereel-0.4.0.tgz</a><code>4c15034734a4d660ac41e42668b58bf8c03147033866d58b0960dda6437d6a07</code></li><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.4.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>53b495d90329f15853e5581a83cb82450677b724f16921f401cbb90194be958c</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/nodereel/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

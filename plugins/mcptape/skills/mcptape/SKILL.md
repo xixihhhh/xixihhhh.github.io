@@ -1,8 +1,8 @@
 ---
 name: mcptape
-description: "Use MCPTape to inspect an MCP setup before making changes. 修改前先检查 MCP 配置。"
+description: "Use MCPTape to trace an MCP call and locate a prefix change. 追踪 MCP 调用，定位前缀从哪里变化。"
 metadata:
-  version: 0.3.0
+  version: 0.4.0
 ---
 
 # MCPTape
@@ -13,9 +13,9 @@ Use audit --offline --config with a single explicitly selected configuration. Do
 
 A bundled demo or a supported client configuration and connected server.
 
-A local audit report, findings and an optional configuration patch.
+An offline audit, redacted recordings, OTLP spans or a prefix diff with a UTF-8 byte offset.
 
-A demo uses fixtures. Auditing a real server can start local processes. Review the configuration and preview patches before applying them.
+Review exports for sensitive data before sharing. Usage estimates do not establish billing. Live verification can start configured processes.
 
 ## Local setup
 
@@ -24,9 +24,9 @@ Node.js 20+ and npm. The first download requires a network connection.
 Check the release hash and run in an empty working directory. Use sample data first.
 
 ~~~sh
-npx -y --ignore-scripts --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape --help
+npx -y --ignore-scripts --package https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz mcptape --help
 ~~~
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/mcptape/) · [Release and checksums](https://github.com/xixihhhh/mcptape/releases/tag/v0.3.0)
+[Guide](https://xixihhhh.github.io/tools/mcptape/) · [Release and checksums](https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0)

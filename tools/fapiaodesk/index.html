@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FapiaoDesk — Review invoices before submitting expenses</title>
-  <meta name="description" content="Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.">
+  <title>FapiaoDesk — Review travel tickets and print a claim cover</title>
+  <meta name="description" content="Review 12306 rail tickets and multi-leg air itineraries alongside other invoices. Check duplicates and refunds, then export a claim workbook and printable A4 cover.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/fapiaodesk/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/fapiaodesk/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/fapiaodesk/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="FapiaoDesk — Review invoices before submitting expenses">
-  <meta property="og:description" content="Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.">
+  <meta property="og:title" content="FapiaoDesk — Review travel tickets and print a claim cover">
+  <meta property="og:description" content="Review 12306 rail tickets and multi-leg air itineraries alongside other invoices. Check duplicates and refunds, then export a claim workbook and printable A4 cover.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/fapiaodesk/">
   <meta property="og:image" content="https://xixihhhh.github.io/fapiaodesk/assets/social-preview.png">
-  <meta property="og:image:alt" content="FapiaoDesk — Review invoices before submitting expenses">
+  <meta property="og:image:alt" content="FapiaoDesk — Review travel tickets and print a claim cover">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FapiaoDesk — Review invoices before submitting expenses">
-  <meta name="twitter:description" content="Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.">
+  <meta name="twitter:title" content="FapiaoDesk — Review travel tickets and print a claim cover">
+  <meta name="twitter:description" content="Review 12306 rail tickets and multi-leg air itineraries alongside other invoices. Check duplicates and refunds, then export a claim workbook and printable A4 cover.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/fapiaodesk/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/fapiaodesk/#app",
       "name": "FapiaoDesk",
-      "description": "Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.",
+      "description": "Review 12306 rail tickets and multi-leg air itineraries alongside other invoices. Check duplicates and refunds, then export a claim workbook and printable A4 cover.",
       "url": "https://xixihhhh.github.io/tools/fapiaodesk/",
       "image": "https://xixihhhh.github.io/fapiaodesk/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,31 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#labs">‹ Labs — Offline Everyday Utilities</a>
       <header class="intro"><span class="product">FapiaoDesk</span>
-        <h1>Review invoices before submitting expenses</h1><p>Check invoice identifiers and buyer names, apply local rules and assemble a reimbursement bundle.</p>
+        <h1>Review travel tickets and print a claim cover</h1><p>Review 12306 rail tickets and multi-leg air itineraries alongside other invoices. Check duplicates and refunds, then export a claim workbook and printable A4 cover.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/fapiaodesk/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/fapiaodesk">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Switch the buyer profile in the demo, review the flagged records and export the selected invoices.</p>
-
+        <p>Load the four travel fixtures and match their two journeys. Check passengers, fares, fuel and airport fees. Preview the category totals and signature lines.</p>
+        <a class="inline" href="https://github.com/xixihhhh/fapiaodesk/tree/v0.5.0/tests/fixtures/travel">Get the four travel fixtures <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
-          <div><dt>Input</dt><dd>Supported digital invoices, QR screenshots or itineraries. Sample records are included.</dd></div>
-          <div><dt>Output</dt><dd>Duplicate and policy flags, spreadsheet exports and printable A4 pages in a local bundle.</dd></div>
-          <div><dt>Limits</dt><dd>Rules are local checks. Confirm company requirements and investigate unreadable files before submitting expenses.</dd></div>
+          <div><dt>Input</dt><dd>Supported invoices, rail and air e-tickets in XML, XBRL or searchable PDF, and optional past claims.</dd></div>
+          <div><dt>Output</dt><dd>An Excel workbook, originals ZIP and optional A4 claim cover as PDF or HTML with totals in Chinese uppercase numerals.</dd></div>
+          <div><dt>Limits</dt><dd>Check original documents for missing or estimated tax amounts. Local matching cannot determine approval or reimbursement eligibility.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz fapiaodesk demo ./invoices/</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/fapiaodesk/releases/download/v0.5.0/fapiaodesk-0.5.0.tgz fapiaodesk demo ./invoices/</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.4.0">FapiaoDesk · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/tag/v0.5.0">FapiaoDesk · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/download/v0.4.0/fapiaodesk-0.4.0.tgz">fapiaodesk-0.4.0.tgz</a><code>d9b88f89ff9027f72d6aa9b1668d74092e423c5935e564aa2d7e1fd7e116941f</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/download/v0.5.0/fapiaodesk-0.5.0.tgz">fapiaodesk-0.5.0.tgz</a><code>01705d712fd0d98eca76fcc9b7fff34b7b4c148a5777cbda28b2dbf334df642c</code></li><li><a class="inline" href="https://github.com/xixihhhh/fapiaodesk/releases/download/v0.5.0/fapiaodesk-0.5.0.tgz.sha256">fapiaodesk-0.5.0.tgz.sha256</a><code>36b52015c7edf4602689b1b78791c4c0df13d36041420e1fb3aa31c015a61a23</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/fapiaodesk/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

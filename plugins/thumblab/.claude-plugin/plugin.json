@@ -1,7 +1,7 @@
 {
   "name": "thumblab",
-  "version": "0.3.0",
-  "description": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+  "version": "0.4.0",
+  "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

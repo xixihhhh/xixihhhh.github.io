@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CullDesk — Pick frames from a burst of photos</title>
-  <meta name="description" content="Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.">
+  <title>CullDesk — Sync camera clocks and rate a burst of photos</title>
+  <meta name="description" content="Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/culldesk/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/culldesk/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/culldesk/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="CullDesk — Pick frames from a burst of photos">
-  <meta property="og:description" content="Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.">
+  <meta property="og:title" content="CullDesk — Sync camera clocks and rate a burst of photos">
+  <meta property="og:description" content="Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/culldesk/">
   <meta property="og:image" content="https://xixihhhh.github.io/culldesk/assets/social-preview.png">
-  <meta property="og:image:alt" content="CullDesk — Pick frames from a burst of photos">
+  <meta property="og:image:alt" content="CullDesk — Sync camera clocks and rate a burst of photos">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CullDesk — Pick frames from a burst of photos">
-  <meta name="twitter:description" content="Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.">
+  <meta name="twitter:title" content="CullDesk — Sync camera clocks and rate a burst of photos">
+  <meta name="twitter:description" content="Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/culldesk/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/culldesk/#app",
       "name": "CullDesk",
-      "description": "Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.",
+      "description": "Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.",
       "url": "https://xixihhhh.github.io/tools/culldesk/",
       "image": "https://xixihhhh.github.io/culldesk/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/culldesk/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/culldesk/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,31 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#labs">‹ Labs — Offline Everyday Utilities</a>
       <header class="intro"><span class="product">CullDesk</span>
-        <h1>Pick frames from a burst of photos</h1><p>Compare focus and exposure at the same position across a burst, then export the selected originals or sidecars.</p>
+        <h1>Sync camera clocks and rate a burst of photos</h1><p>Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/culldesk/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/culldesk">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Start with a sample stack. Zoom into the same small detail in two frames and choose a keeper.</p>
+        <p>In Stacks, tune one camera’s clock until two angles align. Compare the same detail, mark a pick and inspect the XMP ZIP.</p>
 
 
         <dl class="facts">
           <div><dt>Input</dt><dd>A photo sequence or supported RAW files with embedded previews.</dd></div>
-          <div><dt>Output</dt><dd>Selected images, ratings, a local manifest or XMP sidecars.</dd></div>
+          <div><dt>Output</dt><dd>Selected photos, a culling list and a ZIP with one XMP sidecar per rated photo.</dd></div>
           <div><dt>Limits</dt><dd>For camera RAW files the loupe reads an embedded preview, when available. It does not develop the sensor data. HEIC uses a separate decoder.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz culldesk demo ./sample-trip</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/culldesk-0.5.0.tgz culldesk demo ./sample-trip</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/tag/v0.4.0">CullDesk · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/tag/v0.5.0">CullDesk · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/download/v0.4.0/culldesk-0.4.0.tgz">culldesk-0.4.0.tgz</a><code>bfda1af27b74cf29adc0e23ee2a3787e5726e08f434f151fb011bc9e1c736d76</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/culldesk-0.5.0.tgz">culldesk-0.5.0.tgz</a><code>2e8dcbdbf0bfe3b0936098d6a4ebb29a7289508f02a16b4fc49ca353322dcd4a</code></li><li><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/culldesk-0.5.0.tgz.sha256">culldesk-0.5.0.tgz.sha256</a><code>e582c3d734d0a5b74526c09ae511d772cc08fbeba9765aef30bd16c186c71623</code></li><li><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/culldesk-compare-loupe.png">culldesk-compare-loupe.png</a><code>a2616f79dd9cf1a2ca7a72745bc476c2363ab0720b8e7e2b545f5345cebd0159</code></li><li><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/culldesk-stacks-darkroom.png">culldesk-stacks-darkroom.png</a><code>bac78887466dd46882557af1e0b94b6e3828af49f9ddd91325d66806cf9e2094</code></li><li><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/demo.gif">demo.gif</a><code>fc056b8734ce2a48bedbb13db33b65ed491c5211e439e24a869f2b9618fc8d1f</code></li><li><a class="inline" href="https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/social-preview.png">social-preview.png</a><code>e494d280fdec99d0cd87b9f20ccf009851d60300845c4068c4253d8908a49f9c</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/culldesk/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

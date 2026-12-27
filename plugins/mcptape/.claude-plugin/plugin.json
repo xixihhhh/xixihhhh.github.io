@@ -1,7 +1,7 @@
 {
   "name": "mcptape",
-  "version": "0.3.0",
-  "description": "Review an offline HTML report and preview a configuration diff before writing to a local client.",
+  "version": "0.4.0",
+  "description": "Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

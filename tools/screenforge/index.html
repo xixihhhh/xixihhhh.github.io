@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ScreenForge — Edit a screen recording with automatic zoom</title>
-  <meta name="description" content="Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.">
+  <title>ScreenForge — Frame a recording and check the actual encoder</title>
+  <meta name="description" content="Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/screenforge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/screenforge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/screenforge/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="ScreenForge — Edit a screen recording with automatic zoom">
-  <meta property="og:description" content="Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.">
+  <meta property="og:title" content="ScreenForge — Frame a recording and check the actual encoder">
+  <meta property="og:description" content="Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/screenforge/">
   <meta property="og:image" content="https://xixihhhh.github.io/screenforge/assets/social-preview.png">
-  <meta property="og:image:alt" content="ScreenForge — Edit a screen recording with automatic zoom">
+  <meta property="og:image:alt" content="ScreenForge — Frame a recording and check the actual encoder">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ScreenForge — Edit a screen recording with automatic zoom">
-  <meta name="twitter:description" content="Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.">
+  <meta name="twitter:title" content="ScreenForge — Frame a recording and check the actual encoder">
+  <meta name="twitter:description" content="Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/screenforge/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/screenforge/#app",
       "name": "ScreenForge",
-      "description": "Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.",
+      "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
       "url": "https://xixihhhh.github.io/tools/screenforge/",
       "image": "https://xixihhhh.github.io/screenforge/assets/social-preview.png",
-      "softwareVersion": "0.3.0",
+      "softwareVersion": "0.4.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/screenforge/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,32 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Core Ecosystem — Open Video & Agent Verification</a>
       <header class="intro"><span class="product">ScreenForge</span>
-        <h1>Edit a screen recording with automatic zoom</h1><p>Mask part of a recording before camera movement and motion blur. Adjust the zoom, pointer, webcam and captions on a shared stage.</p>
+        <h1>Frame a recording and check the actual encoder</h1><p>Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/screenforge/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/screenforge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Draw a mask over a fixed region, trim the source and replay the zoom. Check the mask edges in the rendered preview.</p>
+        <p>Try the browser, macOS and phone frames. Drag a mask over private content, preview the zoom and check the export receipt for VideoToolbox, NVENC, VAAPI or software fallback.</p>
 
 
         <dl class="facts">
-          <div><dt>Input</dt><dd>A sample project or supported screen recording with cursor and timing data.</dd></div>
+          <div><dt>Input</dt><dd>An authorized screen recording, optional webcam and audio, and optional click telemetry in .sforge-telemetry.json.</dd></div>
           <div><dt>Output</dt><dd>A browser WebM preview, a local render or a timeline in FCPXML 1.10 and shot-manifest 1.0.</dd></div>
-          <div><dt>Limits</dt><dd>Masks cover the rendered image. Keep the original files private. Browser WebM preview is 30 fps up to 1280 px. Local MP4 needs FFmpeg and ffprobe.</dd></div>
+          <div><dt>Limits</dt><dd>Hardware availability depends on the host. Verify final loudness and visible masks. Source recordings and editable timelines can still expose covered content.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.3.0/screenforge-0.3.0.tgz screenforge init-demo walkthrough.sforge.json</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/screenforge-0.4.0.tgz screenforge init-demo walkthrough.sforge.json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/screenforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.3.0">ScreenForge · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0">ScreenForge · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.3.0/screenforge-0.3.0.tgz">screenforge-0.3.0.tgz</a><code>cb06c37d4fe57fff268990f02e9df686da7bb3d66edfa8f84e26a3386ab8aa52</code></li><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.3.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>d334f5dbe8f3566c9d0769584d98308c0756010498213f91243bc281763d4c0f</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/screenforge-0.4.0.tgz">screenforge-0.4.0.tgz</a><code>05507cce31f2de4414cae76d1aa58b3f3f702629c710748fce9fa6f155f5a286</code></li><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>c6d85e613dacd9afc4d90b4cd22858df555165be04bc12b6143e8704c596cd40</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/screenforge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

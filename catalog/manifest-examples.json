@@ -1,0 +1,218 @@
+{
+  "hotclip": {
+    "schema_version": "1.0",
+    "source_tool": "hotclip",
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "tracks": [
+      {
+        "id": "v1",
+        "kind": "video"
+      },
+      {
+        "id": "a1",
+        "kind": "audio"
+      },
+      {
+        "id": "s1",
+        "kind": "subtitle"
+      }
+    ],
+    "shots": [
+      {
+        "id": "hc_01",
+        "source_uri": "file:///vods/livestream-replay.mp4",
+        "source_in_s": 1428.4,
+        "source_out_s": 1456.8,
+        "timeline_in_s": 0,
+        "timeline_out_s": 28.4,
+        "score": 94,
+        "hook": "Setup + payoff stitched from 10-signal danmaku peak",
+        "speed": 1,
+        "track_id": "v1"
+      }
+    ]
+  },
+  "dramake": {
+    "schema_version": "1.0",
+    "source_tool": "dramake",
+    "project_id": "last-letter",
+    "fps": 24.0,
+    "aspect_ratio": "9:16",
+    "tracks": [
+      {
+        "id": "v1",
+        "kind": "video"
+      },
+      {
+        "id": "s1",
+        "kind": "subtitle"
+      }
+    ],
+    "shots": [
+      {
+        "id": "E01",
+        "track_id": "v1",
+        "source_uri": "last-letter.mp4",
+        "source_in_s": 0.0,
+        "source_out_s": 2.5,
+        "timeline_in_s": 0.0,
+        "timeline_out_s": 2.5,
+        "speed": 1.0,
+        "subtitles": [
+          {
+            "index": 1,
+            "dialogue_id": "ep01.promise",
+            "fragment_index": 0,
+            "start_s": 1.6,
+            "end_s": 2.5,
+            "text": "Keep the seal intact."
+          }
+        ]
+      },
+      {
+        "id": "E02",
+        "track_id": "v1",
+        "source_uri": "last-letter.mp4",
+        "source_in_s": 2.5,
+        "source_out_s": 5.0,
+        "timeline_in_s": 2.5,
+        "timeline_out_s": 5.0,
+        "speed": 1.0,
+        "subtitles": [
+          {
+            "index": 1,
+            "dialogue_id": "ep01.promise",
+            "fragment_index": 1,
+            "start_s": 2.5,
+            "end_s": 3.4,
+            "text": "Keep the seal intact."
+          }
+        ]
+      },
+      {
+        "id": "E03",
+        "track_id": "v1",
+        "source_uri": "last-letter.mp4",
+        "source_in_s": 5.0,
+        "source_out_s": 8.0,
+        "timeline_in_s": 5.0,
+        "timeline_out_s": 8.0,
+        "speed": 1.0,
+        "subtitles": [
+          {
+            "index": 2,
+            "dialogue_id": "ep01.reply",
+            "fragment_index": 0,
+            "start_s": 5.5,
+            "end_s": 7.0,
+            "text": "I promise."
+          }
+        ]
+      }
+    ],
+    "dialogues": {
+      "schema": "cutbridge.dialogues.v1",
+      "projectId": "last-letter",
+      "revision": "r1",
+      "fps": {
+        "num": 24,
+        "den": 1,
+        "dropFrame": false
+      },
+      "durationUs": 8000000,
+      "cues": [
+        {
+          "dialogueId": "ep01.promise",
+          "speaker": "voice-mei",
+          "semanticRevision": 1,
+          "text": "Keep the seal intact.",
+          "startUs": 1600000,
+          "endUs": 3400000,
+          "segments": [
+            {
+              "clipId": "E01",
+              "assetId": "source-fa10c93b7b0389301b5b4bf6",
+              "timelineUs": [
+                1600000,
+                2500000
+              ],
+              "sourceUs": [
+                1600000,
+                2500000
+              ]
+            },
+            {
+              "clipId": "E02",
+              "assetId": "source-fa10c93b7b0389301b5b4bf6",
+              "timelineUs": [
+                2500000,
+                3400000
+              ],
+              "sourceUs": [
+                2500000,
+                3400000
+              ]
+            }
+          ]
+        },
+        {
+          "dialogueId": "ep01.reply",
+          "speaker": "voice-jin",
+          "semanticRevision": 1,
+          "text": "I promise.",
+          "startUs": 5500000,
+          "endUs": 7000000,
+          "segments": [
+            {
+              "clipId": "E03",
+              "assetId": "source-fa10c93b7b0389301b5b4bf6",
+              "timelineUs": [
+                5500000,
+                7000000
+              ],
+              "sourceUs": [
+                5500000,
+                7000000
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "clipforge": {
+    "schema_version": "1.0",
+    "source_tool": "clipforge",
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "tracks": [
+      {
+        "id": "v1",
+        "kind": "video"
+      },
+      {
+        "id": "ov",
+        "kind": "overlay"
+      },
+      {
+        "id": "vo",
+        "kind": "audio",
+        "role": "voiceover"
+      }
+    ],
+    "shots": [
+      {
+        "id": "cf_sku_v03",
+        "source_uri": "exports/variants/hook-b_overlay-price-slam.mp4",
+        "source_in_s": 0,
+        "source_out_s": 15.0,
+        "timeline_in_s": 0,
+        "timeline_out_s": 15.0,
+        "hook": "Product-locked I2V + kinetic card -> Jianying draft",
+        "speed": 1,
+        "track_id": "v1"
+      }
+    ]
+  }
+}

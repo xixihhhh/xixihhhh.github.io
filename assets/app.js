@@ -302,104 +302,24 @@
   }
 
   // ── Interactive Pipeline Manifest Switcher ───────────────────────
-  const MANIFEST_EXAMPLES = {
-    hotclip: {
-      label: "shot-manifest.json  ·  source_tool: hotclip",
-      json: `{
-  "schema_version": "1.0",
-  "source_tool": "hotclip",
-  "fps": 30,
-  "aspect_ratio": "9:16",
-  "tracks": [
-    { "id": "v1", "kind": "video" },
-    { "id": "a1", "kind": "audio" },
-    { "id": "s1", "kind": "subtitle" }
-  ],
-  "shots": [
-    {
-      "id": "hc_01",
-      "source_uri": "file:///vods/livestream-replay.mp4",
-      "source_in_s": 1428.4,
-      "source_out_s": 1456.8,
-      "timeline_in_s": 0,
-      "timeline_out_s": 28.4,
-      "score": 94,
-      "hook": "Setup + payoff stitched from 10-signal danmaku peak"
-    }
-  ]
-}`
-    },
-    dramake: {
-      label: "shot-manifest.json  ·  source_tool: dramake",
-      json: `{
-  "schema_version": "1.0",
-  "source_tool": "dramake",
-  "fps": 24,
-  "aspect_ratio": "9:16",
-  "tracks": [
-    { "id": "v1", "kind": "video" },
-    { "id": "vo", "kind": "audio", "role": "voiceover" },
-    { "id": "s1", "kind": "subtitle" }
-  ],
-  "shots": [
-    {
-      "id": "ep01_b02_s01",
-      "source_uri": "deliverables/blocks/b02_seedance25.mp4",
-      "source_in_s": 0.4,
-      "source_out_s": 14.2,
-      "timeline_in_s": 0,
-      "timeline_out_s": 13.8,
-      "prompt": "Locked character bible + 4-gate anti-slop QA passed"
-    }
-  ]
-}`
-    },
-    clipforge: {
-      label: "shot-manifest.json  ·  source_tool: clipforge",
-      json: `{
-  "schema_version": "1.0",
-  "source_tool": "clipforge",
-  "fps": 30,
-  "aspect_ratio": "9:16",
-  "tracks": [
-    { "id": "v1", "kind": "video" },
-    { "id": "ov", "kind": "overlay" },
-    { "id": "vo", "kind": "audio", "role": "voiceover" }
-  ],
-  "shots": [
-    {
-      "id": "cf_sku_v03",
-      "source_uri": "exports/variants/hook-b_overlay-price-slam.mp4",
-      "source_in_s": 0,
-      "source_out_s": 15.0,
-      "timeline_in_s": 0,
-      "timeline_out_s": 15.0,
-      "hook": "Product-locked I2V + kinetic card -> Jianying draft"
-    }
-  ]
-}`
-    }
-  };
+  const samples = document.getElementById("manifest-examples");
+  const examples = samples ? JSON.parse(samples.textContent) : {};
 
   const pipeNodes = Array.from(document.querySelectorAll("[data-pipe-stage]"));
   const manifestCodeEl = document.getElementById("manifest-preview-code");
   const manifestLabelEl = document.getElementById("manifest-preview-label");
-  const manifestCopyBtn = document.getElementById("manifest-copy-btn");
 
   if (pipeNodes.length && manifestCodeEl && manifestLabelEl) {
     function selectPipeStage(stage) {
-      const sample = MANIFEST_EXAMPLES[stage];
+      const sample = examples[stage];
       if (!sample) return;
       pipeNodes.forEach((btn) => {
         const active = btn.dataset.pipeStage === stage;
         btn.classList.toggle("is-active", active);
         btn.setAttribute("aria-pressed", String(active));
       });
-      manifestLabelEl.textContent = sample.label;
-      manifestCodeEl.textContent = sample.json;
-      if (manifestCopyBtn) {
-        manifestCopyBtn.dataset.copy = sample.json;
-      }
+      manifestLabelEl.textContent = "shot-manifest.json  ·  source_tool: " + sample.source_tool;
+      manifestCodeEl.textContent = JSON.stringify(sample, null, 2);
     }
 
     selectPipeStage("hotclip");

@@ -1,7 +1,7 @@
 {
   "name": "thumblab",
-  "version": "0.3.0",
-  "description": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+  "version": "0.4.0",
+  "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "ThumbLab",
-    "shortDescription": "Preview a thumbnail at feed size",
-    "longDescription": "Compare cover layouts and see which text overlaps platform controls before publishing.",
+    "shortDescription": "Preview covers under Twitch and Shorts overlays",
+    "longDescription": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
     "developerName": "xixihhhh",
     "category": "Productivity",
     "websiteURL": "https://xixihhhh.github.io/tools/thumblab/"

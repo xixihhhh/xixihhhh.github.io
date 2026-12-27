@@ -34,9 +34,15 @@ codex plugin marketplace add xixihhhh/xixihhhh.github.io
 codex plugin add taskproof@xixihhhh-studio
 ```
 
-Replace `taskproof` with the desired plugin name. Node-based servers use versioned GitHub release archives on first connection. Check their hashes against [the catalog](catalog/releases.json). ClipForge 0.14.0 uses its separately versioned MCP package 0.3.4. Dramake includes the Python server, scripts and project templates from its release. MuxGate needs a local `muxgate` executable and starts in dry-run mode. Check external service settings and costs before sending any media.
+Replace `taskproof` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check their hashes against [the catalog](catalog/releases.json). ClipForge 0.15.0 uses MCP 0.3.5. HotClip 0.41.1 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. Dramake includes its Python server, project templates and a two-episode example. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
 
-按需安装一个插件即可。首次连接前请核对命令、版本和摘要。Dramake 需要 Python 3.10 或更高版本，MuxGate 需先安装本机命令行工具。项目自建目录不代表第三方官方收录。
+按需安装一个插件即可。首次连接前请核对命令、版本和摘要。HotClip 禁用安装脚本时可调用系统 ffprobe 和 FFmpeg，需支持 libx264 和字幕滤镜。Dramake 需要 Python 3.10 或更高版本，MuxGate 需先安装本机命令行工具。项目自建目录不代表第三方官方收录。
+
+## Follow one dialogue across cuts · 跨镜台词交接
+
+In the [offline workflow](https://xixihhhh.github.io/workflows/video-pipeline/), check the script, export the cut and import its two lines in two languages. The [English](catalog/last-letter.en.srt) and [Chinese](catalog/last-letter.zh.srt) tracks use the same episode clock. The first line runs from 1.6 to 3.4 seconds and crosses a cut at 2.5 seconds.
+
+按[离线工作流](https://xixihhhh.github.io/zh/workflows/video-pipeline/)核对剧本，导出镜头清单与完整台词表，再导入两条语言轨。台词身份与译文审批分别核对，避免沿用错误的批准记录。
 
 ## Build and check
 
@@ -55,6 +61,7 @@ node scripts/build-sitemap.mjs --check
 - Edit [catalog/sites.json](catalog/sites.json) for bilingual descriptions, project pages, release tags and source commits. Add an external page only if it publishes a distinct, indexable HTML document on this host.
 - In [catalog/releases.json](catalog/releases.json), use the tagged release's exact filenames, byte counts and SHA-256 values. Compare downloaded archives with their published digests. The release detail pages link to the upstream files.
 - Edit [scripts/topics.mjs](scripts/topics.mjs) for guides and references. Run `node scripts/render-og.mjs` with Chrome installed to refresh the 1280 × 630 share image. Set `CHROME_BIN` if necessary.
+- Check [the three copyable manifests](catalog/manifest-examples.json) against the released CutBridge schemas. Keep shot-level subtitle windows clipped to their shots and each complete cue in the dialogue table.
 - Run `node scripts/build-sitemap.mjs --check --live` **after deployment** to verify the live HTML status, canonical destinations and indexing directives. GitHub Pages serves project sites from separate repositories. The root sitemap also lists their reviewed pages.
 - For command-line delivery see the [Homebrew tap](https://github.com/xixihhhh/homebrew-tap) and [Scoop bucket](https://github.com/xixihhhh/scoop-bucket).
 

@@ -34,11 +34,11 @@ function emit(path, data) {
 const npmServers = new Set(['taskproof', 'revcut', 'clipforge', 'hotclip', 'cutbridge',
   'nodereel', 'screenforge', 'uiproof', 'thumblab']);
 const instructions = {
-  taskproof: 'Start with the built-in demo. Compare the persisted role, outgoing events and missing-evidence cases. Only use an external .mjs adapter after the user has reviewed and approved the module. Keep unverified results separate from passes.',
+  taskproof: 'Start with a built-in role, payment or tenant task. Compare the stored result and expected state. Use build --embed for a practice card or --walkthrough for a camera plan. Only run reviewed adapters. Keep unverified cases separate from passes.',
   revcut: 'Compare two edits using cue IDs and source ranges. Preserve original takes, list ambiguous matches and ask a reviewer to confirm changed lines. Never sign a decision for the reviewer. Use aligned SRTs for a text-only pass.',
   clipforge: 'Start with local assets and check the storyboard. For offline review, keep review.html, final.mp4 and review-meta.json together. Revalidate the selected file before importing feedback. Ask before sending media to any provider.',
-  hotclip: 'Find candidate ranges and check caption timing. Preview the cut before export. Share only a fresh portable review folder and verify returned feedback against the same delivery. Ask before downloading remote media or using a paid model.',
-  dramake: 'Use init_project with a new absolute output directory. Validate the shot plan, check continuity and estimate cost before rendering authorized clips. Keep internal QA notes separate from the delivery. Do not submit paid jobs.',
+  hotclip: 'Inspect the selected recipe and remove private inputs before sharing. Use captionsOnly with the approved clips and source-time SRT to fix words without moving cuts. Check the frame count and delivery ID. Ask before using remote media or paid models.',
+  dramake: 'Use validate_plan with continuity_bible for a timed script and storyboard. Try skills/dramake/assets/examples/continuity-bible.json. Report the episode, shot and last confirmed state. Use render_roughcut with the episode_id to keep complete lines in dialogues.v1.json. Never use a local-only ID to transfer approvals.',
   cutbridge: 'Inspect the source and work on a copy. Check the conversion loss report and ambiguous relinks. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.',
   nodereel: 'Validate the graph before running it. Use a dry run for planning. Check the output receipt and actual files separately from cache hits. Restore snapshots without executing a workflow unless asked. Confirm any provider use and budget.',
   screenforge: 'Use an authorized capture. Preview each mask through the full zoom and trim. Inspect the rendered pixels, audio, captions and webcam separately. Keep the source recording and editable project private.',
@@ -97,6 +97,7 @@ for (const p of projects) {
   if (npmServers.has(name)) assert.ok(url && tarball.file.startsWith(bin + '-'), name);
   const server = launch(name, bin, url, 'portable');
   const requirements = name === 'dramake' ? 'Python 3.10+. FFmpeg and ffprobe are needed for media checks.'
+    : name === 'hotclip' ? 'Node.js 20+ and npm. Keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Check hotclip-mcp --doctor before rendering. The first download needs a network connection.'
     : name === 'muxgate' ? 'Install MuxGate ' + p.version + ' on PATH using the Studio tap or Scoop bucket. MCP starts in dry-run mode.'
     : 'Node.js ' + (p.node || '20+') + ' and npm. The first download requires a network connection.';
   const meta = { name, version, description: p.en.summary, author: owner, homepage, repository, license: p.license };
@@ -108,8 +109,12 @@ for (const p of projects) {
   if (name === 'dramake') {
     const sources = read(directory + '/sources.json');
     assert.equal(sources.revision, p.revision, 'Refresh the Dramake runtime snapshot');
+    const example = 'skills/dramake/assets/examples/continuity-bible.json';
+    for (const file of [example, 'skills/dramake/scripts/continuity_bible.py', 'mcp/dramake_mcp.py']) {
+      assert.ok(Object.hasOwn(sources.sha256, file), 'Missing source receipt for ' + file);
+    }
     for (const [file, digest] of Object.entries(sources.sha256)) {
-      assert.ok(/^(mcp|skills\/dramake\/(assets\/templates|scripts))\//.test(file) && !file.includes('..'));
+      assert.ok(file === example || (/^(mcp|skills\/dramake\/(assets\/templates|scripts))\//.test(file) && !file.includes('..')));
       assert.equal(sha256(join(root, directory, file)), digest, file);
     }
   }
@@ -128,10 +133,15 @@ for (const p of projects) {
   const receipt = '[Release ' + p.version + '](' + repository + '/releases/tag/' + p.version + ') · ' +
     '[Source](' + repository + '/tree/' + p.revision + ') · [License](LICENSE)';
   const checksum = tarball ? '\n\n[' + tarball.file + '](' + url + ') · SHA-256 ' + tarball.sha256 : '';
+  const setup = [
+    '### Claude Code', '', '~~~text', '/plugin install ' + name + ' --marketplace xixihhhh/xixihhhh.github.io', '~~~',
+    '', '### OpenAI Codex', '', '~~~sh', 'codex plugin marketplace add xixihhhh/xixihhhh.github.io',
+    'codex plugin add ' + name + '@' + market, '~~~',
+  ].join('\n');
   content('README.md', ['# ' + p.name, p.en.summary, p.zh.summary, requirements, p.en.limits,
     (server ? 'Includes a local stdio MCP server configuration. Review the command before enabling it.'
       : 'This plugin provides a skill for the local CLI.'),
-    '[Guide](' + homepage + ') · [中文说明](' + origin + '/zh/tools/' + p.slug + '/)', receipt + checksum].join('\n\n'));
+    setup, '[Guide](' + homepage + ') · [中文说明](' + origin + '/zh/tools/' + p.slug + '/)', receipt + checksum].join('\n\n'));
   const skill = ['---', 'name: ' + name, 'description: ' + esc('Use ' + p.name + ' to ' +
     p.en.title.charAt(0).toLowerCase() + p.en.title.slice(1) + '. ' + p.zh.title + '。'),
     'metadata:', '  version: ' + version, '---', '', '# ' + p.name, '', instructions[name], '',
@@ -149,7 +159,7 @@ for (const p of projects) {
     '', '[Guide](' + homepage + ') · [Release and checksums](' + repository + '/releases/tag/' + p.version + ')');
   content('skills/' + name + '/SKILL.md', skill.join('\n'));
   claude.plugins.push({ name, source: prefix, version, description: p.en.summary, category });
-  codex.plugins.push({ name, source: { source: 'local', path: prefix },
+  codex.plugins.push({ name, version, source: { source: 'local', path: prefix },
     policy: { installation: 'AVAILABLE', authentication: 'ON_INSTALL' }, category });
   index.push({ name, project: p.slug, version, source: prefix, revision: p.revision,
     mcp: Boolean(server), ...(tarball ? { file: tarball.file, sha256: tarball.sha256 } : {}) });

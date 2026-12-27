@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MCPTape — Inspect an MCP setup before making changes</title>
-  <meta name="description" content="Review an offline HTML report and preview a configuration diff before writing to a local client.">
+  <title>MCPTape — Trace an MCP call and locate a prefix change</title>
+  <meta name="description" content="Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/mcptape/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/mcptape/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/mcptape/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="MCPTape — Inspect an MCP setup before making changes">
-  <meta property="og:description" content="Review an offline HTML report and preview a configuration diff before writing to a local client.">
+  <meta property="og:title" content="MCPTape — Trace an MCP call and locate a prefix change">
+  <meta property="og:description" content="Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/mcptape/">
   <meta property="og:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
-  <meta property="og:image:alt" content="MCPTape — Inspect an MCP setup before making changes">
+  <meta property="og:image:alt" content="MCPTape — Trace an MCP call and locate a prefix change">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MCPTape — Inspect an MCP setup before making changes">
-  <meta name="twitter:description" content="Review an offline HTML report and preview a configuration diff before writing to a local client.">
+  <meta name="twitter:title" content="MCPTape — Trace an MCP call and locate a prefix change">
+  <meta name="twitter:description" content="Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/mcptape/#app",
       "name": "MCPTape",
-      "description": "Review an offline HTML report and preview a configuration diff before writing to a local client.",
+      "description": "Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.",
       "url": "https://xixihhhh.github.io/tools/mcptape/",
       "image": "https://xixihhhh.github.io/mcptape/assets/social-preview.png",
-      "softwareVersion": "0.3.0",
+      "softwareVersion": "0.4.0",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,32 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#engineering">‹ Engineering Tools</a>
       <header class="intro"><span class="product">MCPTape</span>
-        <h1>Inspect an MCP setup before making changes</h1><p>Review an offline HTML report and preview a configuration diff before writing to a local client.</p>
+        <h1>Trace an MCP call and locate a prefix change</h1><p>Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/mcptape/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/mcptape">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Run the built-in audit and open report.html. Only inspect your own client configuration after reviewing the sample.</p>
+        <p>Run the audit demo and open report.html. With two local recordings, use diff-prefix to find the first difference and inspect the relevant tool declaration.</p>
 
 
         <dl class="facts">
           <div><dt>Input</dt><dd>A bundled demo or a supported client configuration and connected server.</dd></div>
-          <div><dt>Output</dt><dd>A local audit report, findings and an optional configuration patch.</dd></div>
-          <div><dt>Limits</dt><dd>A demo uses fixtures. Auditing a real server can start local processes. Review the configuration and preview patches before applying them.</dd></div>
+          <div><dt>Output</dt><dd>An offline audit, redacted recordings, OTLP spans or a prefix diff with a UTF-8 byte offset.</dd></div>
+          <div><dt>Limits</dt><dd>Review exports for sensitive data before sharing. Usage estimates do not establish billing. Live verification can start configured processes.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz mcptape audit --demo --html report.html</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz mcptape audit --demo --html report.html</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/mcptape</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.3.0">MCPTape · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0">MCPTape · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.3.0/mcptape-0.3.0.tgz">mcptape-0.3.0.tgz</a><code>d9bb4c05a33edaf9cda475c422d111f9448456c9d3c8d7a3e9a21322c918fd1f</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz">mcptape-0.4.0.tgz</a><code>8c85c640399502839f086203203c5d8c78dde4ee2442bd1b70bde1bb3d054049</code></li><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz.sha256">mcptape-0.4.0.tgz.sha256</a><code>5037bcddd9669e595b58d2a0dff7d652bc82d444525e3d83a945df36da07b4c5</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/mcptape/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

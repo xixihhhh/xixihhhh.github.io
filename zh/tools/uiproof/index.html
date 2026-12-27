@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UIProof — 把两次浏览器操作放在一份报告里对照</title>
-  <meta name="description" content="比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。">
+  <title>UIProof — 对照亮暗双主题，找出页面跳动</title>
+  <meta name="description" content="用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/uiproof/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/uiproof/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/uiproof/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="UIProof — 把两次浏览器操作放在一份报告里对照">
-  <meta property="og:description" content="比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。">
+  <meta property="og:title" content="UIProof — 对照亮暗双主题，找出页面跳动">
+  <meta property="og:description" content="用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/uiproof/">
   <meta property="og:image" content="https://xixihhhh.github.io/uiproof/assets/social-preview.png">
-  <meta property="og:image:alt" content="UIProof — 把两次浏览器操作放在一份报告里对照">
+  <meta property="og:image:alt" content="UIProof — 对照亮暗双主题，找出页面跳动">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="UIProof — 把两次浏览器操作放在一份报告里对照">
-  <meta name="twitter:description" content="比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。">
+  <meta name="twitter:title" content="UIProof — 对照亮暗双主题，找出页面跳动">
+  <meta name="twitter:description" content="用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/uiproof/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/uiproof/#app",
       "name": "UIProof",
-      "description": "比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。",
+      "description": "用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。",
       "url": "https://xixihhhh.github.io/zh/tools/uiproof/",
       "image": "https://xixihhhh.github.io/uiproof/assets/social-preview.png",
-      "softwareVersion": "0.3.0",
+      "softwareVersion": "0.4.0",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/uiproof/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,32 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#engineering">‹ 工程工具</a>
       <header class="intro"><span class="product">UIProof</span>
-        <h1>把两次浏览器操作放在一份报告里对照</h1><p>比较弹窗在亮暗主题下的变化，核对对比度、键盘焦点和像素差异。</p>
+        <h1>对照亮暗双主题，找出页面跳动</h1><p>用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/uiproof/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/uiproof">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>打开账单示例，先切换修复前后的弹窗，再查看差异图。</p>
-        <a class="inline" href="https://xixihhhh.github.io/uiproof/assets/demo-report.html">打开示例报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>打开双主题报告，对照延迟加载的面板和暗色示例，查看触发异常的检查点与当时的截图。</p>
+        <a class="inline" href="https://xixihhhh.github.io/uiproof/assets/vitals-report.html">对照亮暗主题报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
           <div><dt>输入</dt><dd>两个页面或本地 HTML 样例、视口尺寸和浏览器操作序列。</dd></div>
-          <div><dt>输出</dt><dd>对照截图、可互动的 HTML 报告和机器可读的检查结果。</dd></div>
-          <div><dt>使用边界</dt><dd>检查只覆盖指定状态和视口，不能证明完整无障碍合规，也不能验证后台保存结果。</dd></div>
+          <div><dt>输出</dt><dd>可离线打开的交互报告、前后截图、布局偏移记录和可用于代码评审的 Markdown 摘要。</dd></div>
+          <div><dt>使用边界</dt><dd>本机测量只反映这次操作和视口。分享前请核对截图及网址，真实访客体验还需线上数据。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz uiproof --help</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz uiproof --help</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/uiproof</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/tag/v0.3.0">UIProof · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0">UIProof · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.3.0/uiproof-0.3.0.tgz">uiproof-0.3.0.tgz</a><code>4e5a816a5dee82ce1cc28944d3681c09d4b7997794b4c747be1e143345027c16</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/demo-report.html">demo-report.html</a><code>7589f4c49b784d2f654397b5eae06d87b0f4fb0e9e0cf75e3d314380b8fd3f8d</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/proof-strip.png">proof-strip.png</a><code>8ebed58cc23fa5684fd44a06091b08cc37aa0fcb2293ce444f988ddb83399f7c</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz">uiproof-0.4.0.tgz</a><code>5b693be371a9f06570bb394caf691cc778d6d92fd41b7a218831912d59720af7</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz.sha256">uiproof-0.4.0.tgz.sha256</a><code>c95d7840954c657ab7605d4884c8c490f4f96ba34a5102fe18bfdaf567b1a855</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/vitals-report.html">vitals-report.html</a><code>3310f765374b1e269ce85af2cab7ec2824cd10aff258a72789e181234a7029a4</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/uiproof/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

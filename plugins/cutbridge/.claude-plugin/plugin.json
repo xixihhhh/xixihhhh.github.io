@@ -1,7 +1,7 @@
 {
   "name": "cutbridge",
-  "version": "0.5.0",
-  "description": "Convert a supported CapCut or Final Cut edit, then use verify-sync to check for late audio, a swapped microphone or an ambiguous match.",
+  "version": "0.6.0",
+  "description": "Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

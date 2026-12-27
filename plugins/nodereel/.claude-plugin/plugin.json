@@ -1,7 +1,7 @@
 {
   "name": "nodereel",
-  "version": "0.3.0",
-  "description": "Build a local MP4 and ZIP, check which nodes reran and restore a previous graph without starting another job.",
+  "version": "0.4.0",
+  "description": "Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

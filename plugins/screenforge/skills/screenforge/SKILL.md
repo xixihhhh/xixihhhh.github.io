@@ -1,8 +1,8 @@
 ---
 name: screenforge
-description: "Use ScreenForge to edit a screen recording with automatic zoom. 录屏后调整自动缩放和镜头节奏。"
+description: "Use ScreenForge to frame a recording and check the actual encoder. 给录屏加边框，核对编码器和人声音量。"
 metadata:
-  version: 0.3.0
+  version: 0.4.0
 ---
 
 # ScreenForge
@@ -11,11 +11,11 @@ Use an authorized capture. Preview each mask through the full zoom and trim. Ins
 
 ## Inputs and results
 
-A sample project or supported screen recording with cursor and timing data.
+An authorized screen recording, optional webcam and audio, and optional click telemetry in .sforge-telemetry.json.
 
 A browser WebM preview, a local render or a timeline in FCPXML 1.10 and shot-manifest 1.0.
 
-Masks cover the rendered image. Keep the original files private. Browser WebM preview is 30 fps up to 1280 px. Local MP4 needs FFmpeg and ffprobe.
+Hardware availability depends on the host. Verify final loudness and visible masks. Source recordings and editable timelines can still expose covered content.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the screenforge server after checking that the client is connected. Inspect 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/screenforge/) · [Release and checksums](https://github.com/xixihhhh/screenforge/releases/tag/v0.3.0)
+[Guide](https://xixihhhh.github.io/tools/screenforge/) · [Release and checksums](https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0)

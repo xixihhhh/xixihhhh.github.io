@@ -1,7 +1,7 @@
 {
   "name": "loopdeck",
-  "version": "0.4.0",
-  "description": "Mark a loop, adjust playback speed and compare your timing with the beat.",
+  "version": "0.5.0",
+  "description": "Set the downbeat on the waveform, adjust it by 10 ms and snap the loop to the grid. Map a keyboard page turner or an opt-in MIDI pedal to control playback.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

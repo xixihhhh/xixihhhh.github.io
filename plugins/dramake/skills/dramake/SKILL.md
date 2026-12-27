@@ -1,21 +1,21 @@
 ---
 name: dramake
-description: "Use Dramake to preview a short drama before generating footage. 先预剪，再决定要生成哪些镜头。"
+description: "Use Dramake to catch continuity errors between episodes. 跨集核对服装、伤痕、道具和台词。"
 metadata:
-  version: 1.2.0
+  version: 1.3.0
 ---
 
 # Dramake
 
-Use init_project with a new absolute output directory. Validate the shot plan, check continuity and estimate cost before rendering authorized clips. Keep internal QA notes separate from the delivery. Do not submit paid jobs.
+Use validate_plan with continuity_bible for a timed script and storyboard. Try skills/dramake/assets/examples/continuity-bible.json. Report the episode, shot and last confirmed state. Use render_roughcut with the episode_id to keep complete lines in dialogues.v1.json. Never use a local-only ID to transfer approvals.
 
 ## Inputs and results
 
-A story brief, shot list or edit-timeline.csv from a production pack.
+A continuity bible with timed script lines and storyboard observations, or a local edit timeline with SRT and a cue map.
 
-A rough-cut MP4, HTML storyboard and editable handoff files.
+JSON and Markdown conflict reports, a rough cut, a review board, shot-manifest.json and dialogues.v1.json.
 
-The offline example needs Python 3 and FFmpeg. Generating original footage is a separate step with its own model and cost.
+Python 3.10+ checks recorded facts. FFmpeg and ffprobe are needed for media. Inspect actual footage and confirm mapped dialogue IDs before reusing approvals.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the dramake server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.2.0)
+[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0)
