@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
-export function topicPages({ zh, code, project, details, live, repo, esc, release }) {
+export function topicPages({ zh, otioURL, code, project, details, live, repo, esc, release }) {
   const a=(en,cn)=>zh?cn:en;
   const link=(url,title)=>`<a class="inline" href="${esc(url)}">${esc(title)}</a>`;
   const docs=slug=>link(details(project(slug)), project(slug).name);
@@ -83,6 +83,7 @@ export function topicPages({ zh, code, project, details, live, repo, esc, releas
           `<p>${a('The Soft Glow Pro filter and Viral Arrow Bounce sticker require manual recreation. This is an adapter test. It does not open Resolve or Final Cut, render footage or measure A/V sync.','Soft Glow Pro 滤镜和 Viral Arrow Bounce 贴纸需要手工重做。本次只测格式转换，未打开达芬奇或 Final Cut，未渲染实际素材，也未测量音画同步。')}</p>`)+
         block(a('Independent OpenTimelineIO read-back','用 OpenTimelineIO 独立读回'),
           `<p>${a('The official Python OpenTimelineIO 0.18.1 reader opened the exported file and counted 24 seconds, 14 clips and 3 markers. This check uses the released CLI and its included project.','用 OpenTimelineIO 0.18.1 官方 Python 读取器打开导出文件，得到 24 秒、14 个片段和 3 个标记。这项检查使用正式命令行发布包和内置样例。')}</p>
+          <p>${link(otioURL,a('Compare all 13 ASWF OTIO fixtures','对照 13 个 ASWF OTIO 样本'))} ${a('The benchmark checks tracks, clips and duration. Check media separately before delivery.', '该基准核对轨道、片段和时长。交付前还需单独检查素材。')}</p>
           <p>${a('Download the archive from the verified release and compare its SHA-256 before extracting it in a new directory. Install the reader in a separate Python 3.12 environment.','下载正式发布包并对照 SHA-256，再解压到空目录。请在独立的 Python 3.12 环境安装读取器。')} ${docs('cutbridge')}</p>`+
           code('tar -xzf cutbridge-'+results.revisions.cutbridge.version+'.tgz\nnode package/dist/cli.js convert package/examples/sample-capcut-draft --to otio -o sample.otio --json\nnode package/dist/cli.js convert package/examples/hotclip.shot-manifest.json --to manifest -o roundtrip.shot-manifest.json --json\npython3 -m pip install opentimelineio==0.18.1','otio-export')+
           `<p>${a('Run in the Python interpreter from that same directory.','在同一目录下使用 Python 解释器运行以下代码。')}</p>`+
@@ -97,7 +98,7 @@ assert (timeline.duration().to_seconds(), len(clips), len(markers)) == (24, 14, 
         block(a('Check a rendered audio track separately','单独核对导出的音轨'),
           `<p>${a('Run the CutBridge fixtures from the extracted directory with FFmpeg and ffprobe. The clean sample passes. The late sample detects an 80 ms delay. Duplicate tracks require review. Each result applies to this synthetic recording.', '在解压目录中使用 FFmpeg 和 ffprobe 运行 CutBridge 样例。正常样本通过，延迟样本检出 80 毫秒偏差，重复音轨需要人工复核。结果只适用于这组合成录音。')}</p>`+
           code('node package/examples/verify-sync/create.mjs sync-demo\nnode package/dist/cli.js verify-sync sync-demo/clean.json --json','verify-sync')+
-          `<p>${link(repo(project('cutbridge'))+'/tree/'+project('cutbridge').version+'/examples/verify-sync',a('See all eight cases and exit codes','查看八组样例与退出码'))}</p>`)+
+          `<p>${link(repo(project('cutbridge'))+'/tree/'+project('cutbridge').version+'/examples/verify-sync',a('See all nine cases and exit codes','查看九组样例与退出码'))}</p>`)+
         block(a('Repeat it with Node.js 24 or 26','用 Node.js 24 或 26 复跑'),
           `<p>${a('Download the four repositories into an empty folder with Git. Each source checkout stays beside the hub. Only this step needs a network connection. The check reads the tagged Git objects, so later edits on main cannot change the result.','准备一个空目录，用 Git 下载同级的四个仓库。只有下载步骤需要联网。脚本直接读取标签对应的 Git 对象，主分支后续改动不影响本次结果。')}</p>`+
           code('git clone --depth 1 https://github.com/xixihhhh/xixihhhh.github.io.git\n'+clone,'get-sources')+

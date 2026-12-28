@@ -88,19 +88,19 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="reading">
-      <a class="back" href="/#engineering">‹ Engineering Tools</a>
+      <a class="back" href="/#engineering">‹ Agent verification</a>
       <header class="intro"><span class="product">MCPTape</span>
         <h1>Trace an MCP call and locate a prefix change</h1><p>Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/mcptape/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/mcptape">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Run the audit demo and open report.html. With two local recordings, use diff-prefix to find the first difference and inspect the relevant tool declaration.</p>
+        <p>Run audit --demo in an empty folder and open report.html. It uses synthetic data and does not read or change your client settings. With your own recordings, use diff-prefix to locate the first change.</p>
 
 
         <dl class="facts">
           <div><dt>Input</dt><dd>A bundled demo or a supported client configuration and connected server.</dd></div>
           <div><dt>Output</dt><dd>An offline audit, redacted recordings, OTLP spans or a prefix diff with a UTF-8 byte offset.</dd></div>
-          <div><dt>Limits</dt><dd>Review exports for sensitive data before sharing. Usage estimates do not establish billing. Live verification can start configured processes.</dd></div>
+          <div><dt>Limits</dt><dd>Without a bill, billing.usdDelta is null. Live checks can launch configured programs. Review redactions before sharing and check backups before editing settings.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>

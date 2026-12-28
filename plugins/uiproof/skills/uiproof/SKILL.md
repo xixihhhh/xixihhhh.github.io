@@ -15,7 +15,7 @@ Two pages or local HTML fixtures, viewports and a sequence of browser actions.
 
 A local interactive report, before and after captures, layout-shift evidence and a Markdown summary for code review.
 
-Local browser measurements reflect the sampled flow and viewport. Redact screenshots and URLs before sharing. Use field data to evaluate real visitors.
+The init command creates only a configuration file. Captures need a local browser. The deliberately broken vitals.yaml example exits 1. Check screenshots and URLs before sharing.
 
 ## Local setup
 

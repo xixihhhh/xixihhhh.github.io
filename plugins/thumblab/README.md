@@ -6,7 +6,7 @@ Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check loc
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-Scores measure layout and legibility. They do not measure real click-through rates or replace a live audience experiment.
+Layout, contrast and legibility checks do not predict impressions or click-through rates. Test with real viewers separately.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 

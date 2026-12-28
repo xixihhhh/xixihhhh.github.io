@@ -6,7 +6,7 @@ Embed a short evidence challenge in a lesson or pull request. Compare the visibl
 
 Node.js 22.15+ and npm. The first download requires a network connection.
 
-An external adapter runs local code. Use trusted modules in an isolated workspace. Missing observations leave the result unverified.
+The browser exercise uses preset cases. Real projects need a trusted state adapter. Missing observations leave the result unverified. Use this project’s release URL or tap. The bare npm and PyPI names belong to others.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 

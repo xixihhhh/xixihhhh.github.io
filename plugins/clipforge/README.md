@@ -1,12 +1,12 @@
 # ClipForge
 
-Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.
+Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.
 
-从咖啡广告、软件发布预告或播客金句卡开始，改价格和字幕时复用已有镜头。也可用自己的 OpenRouter 密钥生成图片、视频或配音。
+本地改字幕和剪映草稿无需模型密钥。重导前听一遍口播，再看画面里是否还留着旧价。
 
-Node.js 20+ and npm. The first download requires a network connection.
+Node.js 20+ and npm. First download requires a network connection. Video tasks need a running ClipForge instance at http://localhost:3000 or CLIPFORGE_BASE_URL.
 
-Changing a caption leaves spoken prices and burnt-in text intact. Check the selected model and costs before remote generation. Resume an interrupted job with its original provider ID.
+Caption edits leave the original sound and burnt-in text intact. Relink the media on a second machine, check it and export a new MP4. Optional model calls may cost money.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
@@ -25,6 +25,6 @@ codex plugin add clipforge@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/clipforge/) · [中文说明](https://xixihhhh.github.io/zh/tools/clipforge/)
 
-[Release v0.15.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.0) · [Source](https://github.com/xixihhhh/clipforge/tree/efdf6282fb6e63e9d516bfb238bd8f1af5efc5f4) · [License](LICENSE)
+[Release v0.15.1](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.1) · [Source](https://github.com/xixihhhh/clipforge/tree/56654e6128e3dbaf5141b856f94be0ad8853d40d) · [License](LICENSE)
 
-[clipforge-mcp-0.3.5.tgz](https://github.com/xixihhhh/clipforge/releases/download/v0.15.0/clipforge-mcp-0.3.5.tgz) · SHA-256 0b9d4bbe896eedc4b6fa7816b4242ad232510d6aef665c99003c21836be5587e
+[clipforge-mcp-0.3.6.tgz](https://github.com/xixihhhh/clipforge/releases/download/v0.15.1/clipforge-mcp-0.3.6.tgz) · SHA-256 fc9e6676088f7e6fdd658b393736fa14b0a30db60c7816e18f1bf0b5152fadbf

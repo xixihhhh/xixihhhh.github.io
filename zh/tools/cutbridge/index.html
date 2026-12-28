@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CutBridge — 找出音画偏差，把标记交给剪辑师</title>
-  <meta name="description" content="打开交互式 HTML 同步报告，在可疑切点对照波形和试听，再把复核标记导出给达芬奇、Final Cut 或剪映。">
+  <title>CutBridge — 核对时间线互转后保留了什么</title>
+  <meta name="description" content="对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/cutbridge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/cutbridge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/cutbridge/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="CutBridge — 找出音画偏差，把标记交给剪辑师">
-  <meta property="og:description" content="打开交互式 HTML 同步报告，在可疑切点对照波形和试听，再把复核标记导出给达芬奇、Final Cut 或剪映。">
+  <meta property="og:title" content="CutBridge — 核对时间线互转后保留了什么">
+  <meta property="og:description" content="对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/cutbridge/">
   <meta property="og:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
-  <meta property="og:image:alt" content="CutBridge — 找出音画偏差，把标记交给剪辑师">
+  <meta property="og:image:alt" content="CutBridge — 核对时间线互转后保留了什么">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CutBridge — 找出音画偏差，把标记交给剪辑师">
-  <meta name="twitter:description" content="打开交互式 HTML 同步报告，在可疑切点对照波形和试听，再把复核标记导出给达芬奇、Final Cut 或剪映。">
+  <meta name="twitter:title" content="CutBridge — 核对时间线互转后保留了什么">
+  <meta name="twitter:description" content="对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/cutbridge/#app",
       "name": "CutBridge",
-      "description": "打开交互式 HTML 同步报告，在可疑切点对照波形和试听，再把复核标记导出给达芬奇、Final Cut 或剪映。",
+      "description": "对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。",
       "url": "https://xixihhhh.github.io/zh/tools/cutbridge/",
       "image": "https://xixihhhh.github.io/cutbridge/assets/social-preview.png",
-      "softwareVersion": "0.6.0",
+      "softwareVersion": "0.6.1",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.0",
+      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -88,34 +88,37 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="reading">
-      <a class="back" href="/zh.html#core">‹ 核心生态 · 开放视频与智能体验证</a>
+      <a class="back" href="/zh.html#core">‹ 视频制作与交付</a>
       <header class="intro"><span class="product">CutBridge</span>
-        <h1>找出音画偏差，把标记交给剪辑师</h1><p>打开交互式 HTML 同步报告，在可疑切点对照波形和试听，再把复核标记导出给达芬奇、Final Cut 或剪映。</p>
+        <h1>核对时间线互转后保留了什么</h1><p>对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/cutbridge/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/cutbridge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>打开同步报告，比较第三段的延迟和第四段的话筒替换。第五段可用声音不足，先试听，再决定如何标注。</p>
-        <a class="inline" href="https://xixihhhh.github.io/cutbridge/sync-report.html">打开音画同步报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
-        <a class="inline" href="https://xixihhhh.github.io/cutbridge/demo-diff.html">查看时间线差异 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>对照 ASWF 的 13 个 OTIO 样本。9 个样本的轨道数、片段数和时长一致，其中只有 2 个零警告。另有 3 个往返结果不同，1 个未能读入。</p>
+        <a class="inline" href="https://xixihhhh.github.io/cutbridge/otio-benchmark.html?lang=zh">对照 13 个 ASWF OTIO 样本 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+         · <a class="inline" href="https://xixihhhh.github.io/cutbridge/sync-report.html">打开音画同步报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · <a class="inline" href="https://xixihhhh.github.io/cutbridge/demo-diff.html">查看时间线差异 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
         <dl class="facts">
           <div><dt>输入</dt><dd>可读草稿、交换文件或镜头清单。检查同步时另备成片和参考音轨。</dd></div>
           <div><dt>输出</dt><dd>可编辑时间线、转换损失清单和同步报告。复核标记可另存为 EDL、FCPXML 或 JSON，原剪辑不变。</dd></div>
-          <div><dt>使用边界</dt><dd>文件检查需要 FFmpeg 和 ffprobe。部分专有效果需要重做，数据结构一致也需在目标软件里检查实际渲染。</dd></div>
+          <div><dt>使用边界</dt><dd>时间线结构一致也可能缺片。对可信文件启用 --check-media，再到目标剪辑软件里回放，部分特效需要重做。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.0/cutbridge-0.6.0.tgz cutbridge --help</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
+        <p>转换后可在 handoff.fcpxml 里看到两段画面和两条字幕。内置样例没有附原片，下面的命令应报告缺片并返回 1。请只对可信工程检查本机路径。</p>
+        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="media-check">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/cutbridge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.0">CutBridge · v0.6.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1">CutBridge · v0.6.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.0/cutbridge-0.6.0.tgz">cutbridge-0.6.0.tgz</a><code>642ab90252e1d811ecdb8891ac555b29c2caf176c88b276d41b9278fb33163b8</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.0/cutbridge-0.6.0.tgz.sha256">cutbridge-0.6.0.tgz.sha256</a><code>eb2f5096a74a8279bcd35e9187e7bcffb7893fbc8979f613aa94aaeba4e40106</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz">cutbridge-0.6.1.tgz</a><code>3fef668ffabf28a6a5ace4d13d7b21a246582ac88ef364a7f8b3fd3110d3dfac</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz.sha256">cutbridge-0.6.1.tgz.sha256</a><code>c56dd13161d52af1b63e007fe17a87b907702abbd52cb98496f1c629598d3a5a</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/cutbridge/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

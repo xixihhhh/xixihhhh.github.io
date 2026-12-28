@@ -1,12 +1,12 @@
 # CutBridge
 
-Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.
+Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.
 
-打开交互式 HTML 同步报告，在可疑切点对照波形和试听，再把复核标记导出给达芬奇、Final Cut 或剪映。
+对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-File checks use FFmpeg and ffprobe. Some effects need rebuilding. A structural match alone cannot verify a render in another editor.
+A structural match does not establish that media are present. Use --check-media on trusted files and replay the export in your target editor. Some effects need rebuilding.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
@@ -25,6 +25,6 @@ codex plugin add cutbridge@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/cutbridge/) · [中文说明](https://xixihhhh.github.io/zh/tools/cutbridge/)
 
-[Release v0.6.0](https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.0) · [Source](https://github.com/xixihhhh/cutbridge/tree/2519b3904668ad37029a433af5a56e1cf1ca69d7) · [License](LICENSE)
+[Release v0.6.1](https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1) · [Source](https://github.com/xixihhhh/cutbridge/tree/b501692058a30fd1413fcdbb947e61826a96fd88) · [License](LICENSE)
 
-[cutbridge-0.6.0.tgz](https://github.com/xixihhhh/cutbridge/releases/download/v0.6.0/cutbridge-0.6.0.tgz) · SHA-256 642ab90252e1d811ecdb8891ac555b29c2caf176c88b276d41b9278fb33163b8
+[cutbridge-0.6.1.tgz](https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz) · SHA-256 3fef668ffabf28a6a5ace4d13d7b21a246582ac88ef364a7f8b3fd3110d3dfac

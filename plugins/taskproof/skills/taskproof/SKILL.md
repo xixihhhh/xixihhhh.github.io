@@ -15,7 +15,7 @@ A task definition, an initial state and the actions taken in a practice workspac
 
 A verdict with saved evidence. Export an interactive HTML card, a script-free SVG, an iframe snippet or a ScreenForge walkthrough plan.
 
-An external adapter runs local code. Use trusted modules in an isolated workspace. Missing observations leave the result unverified.
+The browser exercise uses preset cases. Real projects need a trusted state adapter. Missing observations leave the result unverified. Use this project’s release URL or tap. The bare npm and PyPI names belong to others.
 
 ## Local setup
 

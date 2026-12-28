@@ -15,7 +15,7 @@ A scan, phone photo or supported PDF. The built-in exam sample needs no personal
 
 Cleaned PNGs and a printable PDF. The worksheet preview and export share the same layout, with 2–12 mm grid spacing.
 
-Handwriting and printed text with similar ink can be confused. Check the result and keep the original.
+The browser app can work offline once cached. Images stay on your machine. Installing the CLI resolves fflate, jpeg-js and pngjs. Check for lost print when ink colors are similar.
 
 ## Local setup
 

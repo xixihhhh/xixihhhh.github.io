@@ -99,7 +99,8 @@ function command(p, action = p.action) {
   const file = packageAsset(p);
   if (!file) return '';
   const bin = p.brew === 'cask' ? p.slug + '-mcp' : p.slug;
-  return 'npx -y --package ' + download(p, file) + ' ' + bin + (action ? ' ' + action : '');
+  const flags = p.slug === 'cutbridge' || p.brew === 'cask' ? '--ignore-scripts ' : '';
+  return 'npx -y ' + flags + '--package ' + download(p, file) + ' ' + bin + (action ? ' ' + action : '');
 }
 
 function code(text, zh, id) {
@@ -187,46 +188,89 @@ function shell({ zh, path, title, description, graph, body, product }) {
 
 
 const groups = {
-  core: ['Core Ecosystem — Open Video & Agent Verification', '核心生态 · 开放视频与智能体验证'],
-  engineering: ['Engineering Tools', '工程工具'],
+  core: ['Video production and delivery', '视频制作与交付'],
+  engineering: ['Agent verification', '开发者验证工具'],
   labs: ['Labs — Offline Everyday Utilities', 'Labs · 日常离线工具'],
 };
 function heading(p, zh) {
   const isApp = p.tier === 'labs' || ['taskproof','revcut','nodereel','screenforge'].includes(p.slug);
   return isApp ? t(zh,'Open app','打开应用') : t(zh,'Project site','项目官网');
 }
+const challenge = origin + '/hotclip/review-challenge.html';
+const benchmark = origin + '/cutbridge/otio-benchmark.html';
+const coffee = origin + '/clipforge/videos/demo-coffee-film.mp4';
+const reviewURL = zh => zh ? challenge : challenge + '?lang=en';
+const otioURL = zh => zh ? benchmark + '?lang=zh' : benchmark;
+assert.deepEqual(projects.slice(0,3).map(p=>p.slug), ['hotclip','clipforge','cutbridge']);
+for (const url of [challenge,benchmark]) {
+  const { pathname } = new URL(url);
+  assert.ok(project(pathname.split('/')[1]).pages.includes(pathname), 'Missing demo in sitemap: '+pathname);
+}
+
 function featureDemo(zh) {
   const a = (en,cn) => t(zh,en,cn);
-  const demo = (slug, active, content) => `<section class="example" data-example="${slug}" id="example-${slug}" ${active ? '' : 'hidden'}>
-    ${content}
-    <a class="demo-link" href="${details(project(slug), zh)}">${slug === 'taskproof' ? a('Explore TaskProof','了解 TaskProof') : a('Explore RevCut','了解 RevCut')} ${icon}</a>
-  </section>`;
-  const role = (ok) => `<div class="attempt ${ok ? 'accepted' : 'rejected'}">
-    <div class="notice"><i>✓</i>${a('Member invited','邀请成功')}</div>
-    <div class="result"><span>${a('After reload','刷新后')}</span><b>${ok ? 'viewer' : 'admin'}</b></div>
-    <div class="verdict">${ok ? a('Pass · Viewer saved','通过 · 已保存只读权限') : a('Fail · Excess access','失败 · 权限超出预期')}</div>
-  </div>`;
+  const previews = [
+    ['hotclip', a('One edit or a new episode?', '校正字幕，还是换一期素材？'),
+      a('Keep the cuts for a caption fix. Pick new cuts for a new recording.', '同源校字保留剪点。换一期素材，沿用栏目版式。'),
+      ['A → A′', a('Same footage', '同源校字'), a('Keep cuts', '锁定剪点')],
+      ['A → B', a('New recording', '换新片源'), a('Reselect clips', '重新选段')]],
+    ['clipforge', a('Where is the old price?', '旧价格还在哪里？'),
+      a('After a caption change, listen to the original audio and read the text in the picture.', '改完字幕，对照原来的口播和画面里的字，再重导成片。'),
+      [a('Draft', '草稿'), a('Caption text', '字幕文字'), a('Updated', '已改字')],
+      [a('MP4', '成片'), a('Voice and picture', '口播与画面'), a('Check again', '人工核对')]],
+    ['cutbridge', a('Can this timeline play?', '时间线转好了，素材齐了吗？'),
+      a('Check the edit points first, then look for missing files on the machine that will play the cut.', '先比对剪点，再到播放工程的电脑上查缺片。两项要分别核对。'),
+      [a('Edit', '结构'), a('Clip boundaries', '片段出入点'), a('Compare', '比对时间')],
+      [a('Files', '素材'), a('Media paths', '原片路径'), a('Check locally', '本机核查')]],
+  ];
   return `<div class="demo">
-    <div class="switcher">
-      <button type="button" aria-pressed="true" data-example-btn="taskproof" aria-controls="example-taskproof">TaskProof</button>
-      <button type="button" aria-pressed="false" data-example-btn="revcut" aria-controls="example-revcut">RevCut</button>
-      <small>${a('Worked example','示例对照')}</small>
+    <div class="switcher" role="group" aria-label="${a('Delivery examples','交付示例')}">
+      ${previews.map(([slug],i)=>`<button type="button" aria-pressed="${i===0}" data-example-btn="${slug}" aria-controls="example-${slug}">${project(slug).name}</button>`).join('')}
     </div>
-    ${demo('taskproof', true, `<h2>${a('Two success messages. One pass.','两个成功提示，只有一次通过。')}</h2>
-      <p>${a('Invite a member with read-only access.','任务是邀请一位只读成员。')}</p>
-      <div class="twins">${role(false)}${role(true)}</div>`)}
-    ${demo('revcut', false, `<h2>${a('Which lines need a new take?','哪句配音要重新录？')}</h2>
-      <p>${a('Compare a shorter intro and an edited discount.','对照片头缩短和折扣变化两种改动。')}</p>
-      <div class="change-list">
-        <div><b>${a('Intro cut','片头缩短')}</b><s>00:02</s><strong>00:00</strong><em>${a('Retiming','调整时间')}</em></div>
-        <div><b>${a('Discount','折扣改动')}</b><s>${a('10% off','九折')}</s><strong>${a('20% off','八折')}</strong><em>${a('Review','重新审核')}</em></div>
-      </div>`)}
+    ${previews.map(([slug,title,summary,...rows],i)=>`<section class="example" data-example="${slug}" id="example-${slug}"${i?' hidden':''}>
+      <h2>${title}</h2>
+      <p>${summary}</p>
+      <div class="change-list">${rows.map(([key,item,action])=>`<div><b>${key}</b><span>${item}</span><em>${action}</em></div>`).join('')}</div>
+      <a class="demo-link" href="${details(project(slug),zh)}">${a('Open the '+project(slug).name+' guide','查看 '+project(slug).name+' 用法')} ${icon}</a>
+    </section>`).join('')}
   </div>`;
 }
+function localVideo(p, zh) {
+  const a = (en,cn) => t(zh,en,cn);
+  if (p.slug === 'hotclip') {
+    const cli = 'npx -y --ignore-scripts --package ' + download(p,packageAsset(p)) + ' hotclip';
+    return `<p>${a('With Node.js 20+ and npm, list the four built-in recipes. The first run downloads the package, prints the list and exits.', '先准备 Node.js 20 以上版本和 npm。首次运行会下载工具，列出四套内置配方后自动退出。')}</p>
+      ${code(cli+' list-recipes',zh,'first-run')}
+      <p><a class="inline" href="${repo(p)}/blob/${p.version}/docs/recipes/README.md#无需模型的本地复跑">${a('Run the two-episode example','复跑两期交付案例')} ${icon}</a></p>
+      <h3>${a('Cut your own recording','剪自己的素材')}</h3>
+      <p>${a('Put episode.mp4 (at least 32 seconds), its source-time episode.srt and the linked weekly-cuts.json in an empty folder. Install ffprobe and FFmpeg with libx264 and the subtitles filter. The command exports seconds 2–32 into this-week without transcription.', '在空目录放入至少 32 秒的 episode.mp4、按原片计时的 episode.srt 和下方选段文件。准备 ffprobe 和支持 libx264、subtitles 的 FFmpeg。命令会截取第 2 到 32 秒，输出到 this-week，无需转写。')}</p>
+      <a class="inline" href="https://raw.githubusercontent.com/xixihhhh/hotclip/${p.version}/docs/recipes/weekly-cuts.json">${a('Save as weekly-cuts.json','另存为 weekly-cuts.json')} ${icon}</a>
+      ${code(cli+' clip episode.mp4 --recipe weekly-recap --clips weekly-cuts.json --subtitles episode.srt --no-jump-cut --out this-week',zh,'local-cut')}`;
+  }
+  return `<p>${a('With curl and FFmpeg, run these commands in an empty folder. They download the same coffee ad and save four frames in coffee-grid.jpg. To check your own 15-second video, skip the download and replace coffee.mp4 with its path.', '准备 curl 和 FFmpeg，在空目录运行。下载同一支咖啡广告后，命令会抽取四帧，拼成 coffee-grid.jpg。自有的 15 秒短片可跳过下载，把第二行的 coffee.mp4 换成文件路径。')}</p>
+    ${code('curl -fL '+coffee+' -o coffee.mp4\nffmpeg -n -i coffee.mp4 -vf "fps=1/4,scale=240:-2,tile=4x1" -frames:v 1 -update 1 coffee-grid.jpg',zh,'first-run')}
+    <h3>${a('Check a local ClipForge project','用 ClipForge CLI 检查本机项目')}</h3>
+    <p>${a('Start a local ClipForge instance on port 3000 and export a video in the workbench. In the tagged source folder with Node.js 24, list projects, then replace PROJECT_ID with the ID of your exported project to check its video and sound.', '按安装说明启动本机 3000 端口的 ClipForge 实例，在工作台导出一条视频。用 Node.js 24 在对应版本的源码根目录列出项目，再把 PROJECT_ID 换成已出片的项目编号，检查画面和声音。')}</p>
+    <a class="inline" href="${repo(p)}/blob/${p.version}/install.md">${a('Local setup and requirements','本机实例与环境说明')} ${icon}</a>
+    ${code('node bin/clipforge.mjs list',zh,'local-list')}
+    ${code('node bin/clipforge.mjs qc --project PROJECT_ID',zh,'local-qc')}`;
+}
+
+function agentSetup(p, zh) {
+  const a = (en,cn) => t(zh,en,cn);
+  return `<section class="read-section" id="agent">
+    <h2>${a('3. Connect an agent','3. 接入 Agent')}</h2>
+    <p>${a('Add this command to your MCP client with Node.js 20+ and npm. Running the stdio server directly leaves it waiting for client input. This is expected. Press Ctrl+C to quit.', '准备 Node.js 20 以上版本和 npm，把下方启动命令交给 MCP 客户端。它会启动 stdio 服务。直接运行会等待客户端输入，并没有卡死，按 Ctrl+C 可退出。')}</p>
+    ${p.slug==='clipforge'?`<p>${a('Video tasks also need a running ClipForge instance. The default address is http://localhost:3000.', '执行视频任务还需要连接运行中的 ClipForge 实例，默认地址为 http://localhost:3000。')}</p>`:''}
+    ${code(command(p),zh,'mcp-run')}
+    <a class="inline" href="${local('/',zh)}#agents">${a('Install a Claude Code or Codex plugin','通过 Claude Code 或 Codex 安装插件')} ${icon}</a>
+  </section>`;
+}
+
 function directory(zh) {
   const a = (en,cn) => t(zh,en,cn);
   const oldLinks = {core: ['studios','suite'], engineering: ['devtools'], labs: ['everyday']};
-  const filters = [['all',a('All','全部')],['core',a('Core','核心生态')],['engineering',a('Engineering','工程')],['labs','Labs']];
+  const filters = [['all',a('All','全部')],['core',a('Video','视频')],['engineering',a('Developers','开发者')],['labs','Labs']];
   return `<section id="directory">
     <div class="toolbar">
       <div class="pills" role="group" aria-label="${a('Categories','工具分类')}">
@@ -264,12 +308,12 @@ function install(zh) {
   assert.equal(plugins.length,projects.length);
   const servers=plugins.filter(p=>p.mcp).length;
   const tap = projects.filter(p=>p.brew === 'formula').map(p=>'xixihhhh/tap/'+p.slug).join(' ');
-  const mcp = ['taskproof','revcut','cutbridge','uiproof'].map(project).filter(p=>packageAsset(p));
+  const mcp = ['cutbridge','revcut','taskproof','uiproof'].map(project).filter(p=>packageAsset(p));
   const commands = mcp.map(p=>[p.slug,command(p,'mcp')]);
   const cursor = Object.fromEntries(commands.map(([key,value])=>[key,{command:'npx',args:value.split(' ').slice(1)}]));
   const panels=[
-    ['claude','Claude Code','claude plugin marketplace add xixihhhh/xixihhhh.github.io\nclaude plugin install taskproof@'+market],
-    ['codex','OpenAI Codex','codex plugin marketplace add xixihhhh/xixihhhh.github.io\ncodex plugin add taskproof@'+market],
+    ['claude','Claude Code','claude plugin marketplace add xixihhhh/xixihhhh.github.io\nclaude plugin install hotclip@'+market],
+    ['codex','OpenAI Codex','codex plugin marketplace add xixihhhh/xixihhhh.github.io\ncodex plugin add hotclip@'+market],
     ['cursor','Cursor',JSON.stringify({mcpServers:cursor},null,2)],
     ['skills','skills.sh','npx skills add xixihhhh/ai-short-drama-skill --skill '+ (zh ? 'dramake' : 'dramake-en')],
   ];
@@ -278,7 +322,7 @@ function install(zh) {
       <p>${a('Check the project guide for prerequisites, versioned downloads and SHA-256. Choose a single formula or the full set.','在单品说明中核对依赖、版本和 SHA-256。可单独安装一个工具，也可安装全部命令行工具。')}</p>
       <div class="install-grid">
         <div><h3><a href="${owner}/homebrew-tap">Homebrew ${icon}</a></h3>
-          ${code('brew install xixihhhh/tap/taskproof',zh,'brew-try')}
+          ${code('brew install xixihhhh/tap/cutbridge',zh,'brew-try')}
           <details><summary>${a('All eight formulas and desktop casks','全部八个命令行工具与桌面应用')}</summary>
           ${code('brew install '+tap,zh,'brew-set')}
           ${code('brew install --cask xixihhhh/tap/clipforge xixihhhh/tap/hotclip',zh,'brew-apps')}</details>
@@ -288,13 +332,13 @@ function install(zh) {
         </div>
       </div>
       <h3>${a('Connect an agent','连接智能体')}</h3>
-      <p><a class="inline" href="${owner}/xixihhhh.github.io/tree/main/plugins">${a('Browse '+plugins.length+' plugins','查看 '+plugins.length+' 个插件')}</a> · ${a(servers+' include local MCP servers. The example installs TaskProof. Replace taskproof with the plugin you want and review its launch command first.',servers+' 个插件提供本地 MCP 服务。示例安装 TaskProof，换成需要的插件名即可。启用前请先核对启动命令。')}</p>
+      <p><a class="inline" href="${owner}/xixihhhh.github.io/tree/main/plugins">${a('Browse '+plugins.length+' plugins','查看 '+plugins.length+' 个插件')}</a> · ${a(servers+' include local MCP servers. The example installs HotClip. Replace hotclip with the plugin you want and review its launch command first.',servers+' 个插件提供本地 MCP 服务。示例安装 HotClip，换成需要的插件名即可。启用前请先核对启动命令。')}</p>
       <div class="tabs" role="tablist" aria-label="${a('Agent client','智能体客户端')}">
       ${panels.map(([id,name],i)=>`<button type="button" role="tab" id="tab-${id}" aria-selected="${i===0}" aria-controls="panel-${id}" tabindex="${i===0?0:-1}">${name}</button>`).join('')}
       </div>
       ${panels.map(([id,,text],i)=>`<div role="tabpanel" id="panel-${id}" aria-labelledby="tab-${id}" ${i?'hidden':''}>${code(text,zh,'cmd-'+id)}</div>`).join('\n')}
       <details><summary>${a('Connect MCP without a plugin','直接连接 MCP 服务')}</summary>
-        ${['claude','codex'].map(client=>code(client+' mcp add taskproof -- '+command(project('taskproof'),'mcp'),zh,'direct-'+client)).join('')}
+        ${['claude','codex'].map(client=>code(client+' mcp add hotclip -- '+command(project('hotclip')),zh,'direct-'+client)).join('')}
       </details>
   </section>`;
 }
@@ -313,18 +357,18 @@ function pipeline(zh) {
 
 for (const zh of [false, true]) {
   const a=(en,cn)=>t(zh,en,cn);
-  const stories = topicPages({ zh, code: (value, id) => code(value, zh, id), project, command, origin, details: p=>details(p, zh), live: p=>live(p,zh), repo, esc, release });
+  const stories = topicPages({ zh, otioURL:otioURL(zh), code: (value, id) => code(value, zh, id), project, command, origin, details: p=>details(p, zh), live: p=>live(p,zh), repo, esc, release });
   assert.deepEqual(stories.map(s=>s.path), topics);
   const links = stories.map(item=>`<a class="story" href="${local('/'+item.path+'/',zh)}"><span>${esc(item.label)}</span><strong>${esc(item.title)} ${icon}</strong></a>`).join('');
-  const title = a('xixihhhh Studio — Open video tools and agent verification','xixihhhh Studio · 开源视频工具与智能体验证');
-  const description = a('Edit video, review multilingual changes and verify agent actions. Explore 17 open-source projects, from TaskProof and RevCut to offline utilities.','剪辑视频、复核多语版本、验证智能体执行结果。浏览 TaskProof、RevCut 等 17 个开源项目、实测样例与离线工具。');
+  const title = a('Local video delivery tools · xixihhhh Studio','本地视频交付工具 · xixihhhh Studio');
+  const description = a('Reuse an episode layout with HotClip, review price changes with ClipForge and compare 13 ASWF OTIO samples with CutBridge. Try the examples in your browser.','用 HotClip 复用栏目版式，用 ClipForge 核对改价后的口播和画面，用 CutBridge 对照 13 个 ASWF OTIO 样本。打开浏览器即可试用。');
   const body = `<section class="hero">
     <div>
-      <h1>${a('Open video tools and agent verification','开源视频工具与智能体验证')}</h1>
-      <p>${a('Check the result behind a success message with TaskProof. Reconcile a new edit with approved voice tracks in RevCut.','用 TaskProof 核对成功提示背后的实际结果，用 RevCut 对照新版剪辑，找出需要重录的多语配音。')}</p>
+      <h1>${a('Which cut did you approve?','只改一处字幕，<br>还要再审片吗？')}</h1>
+      <p>${a('The sign says 07. The caption says 04. Try the old approval on the corrected cut, or check a timeline after conversion. Each takes about 15 seconds in your browser. No install.','站牌写着 07，字幕却是 04。试试把旧版批准导入修正版，或看看时间线互转后丢了什么。两项都能在浏览器里试，每项约 15&nbsp;秒，免安装。')}</p>
       <div class="hero-actions">
-        <a class="button" href="${live(project('taskproof'),zh)}">${a('Try TaskProof','试用 TaskProof')} ${icon}</a>
-        <a class="button outline" href="${live(project('revcut'),zh)}">${a('Try RevCut','试用 RevCut')} ${icon}</a>
+        <a class="button" href="${reviewURL(zh)}">${a('Try HotClip review','试试 HotClip 审片挑战')} ${icon}</a>
+        <a class="button outline" href="${otioURL(zh)}">${a('Check 13 ASWF OTIO samples','对照 13 个 ASWF OTIO 样本')} ${icon}</a>
       </div>
     </div>
     ${featureDemo(zh)}
@@ -346,49 +390,62 @@ for (const zh of [false, true]) {
     const copy = zh?p.zh:p.en;
     const path = details(p,false);
     const chips = [p.version,p.license,p.language].map(esc).join(' · ');
-    const intro = a('Try the sample','先用示例试一次');
+    const desktop = p.brew === 'cask';
+    const intro = desktop ? a('1. Try it in 15 seconds, no install','1. 免安装，在浏览器试 15 秒') : a('Try the sample','先用示例试一次');
     const dest = live(p,zh);
     const how = p.slug === 'ai-short-drama-skill'
       ? a('Run in the checked-out repository with Python 3 and FFmpeg available.','请在已下载的仓库根目录执行，并准备 Python 3 与 FFmpeg。')
-      : p.brew === 'cask'
-        ? a('The app download is separate. This command starts the MCP server.','桌面应用请在发布页下载。以下命令启动 MCP 服务。')
-        : p.slug === 'muxgate'
-          ? a('Install with the project tap and start a local dry run.','通过项目的 Homebrew 仓库安装，再启动本地演示。')
-          : a('Use the pinned release with Node.js '+(p.node||'20+')+'. Review the source and digest before running.','使用 Node.js '+(p.node||'20+')+' 运行指定版本，请先核对来源和摘要。');
+      : p.slug === 'muxgate'
+        ? a('Install with the project tap and start a local dry run.','通过项目的 Homebrew 仓库安装，再启动本地演示。')
+        : a('Use the pinned release with Node.js '+(p.node||'20+')+'. Review the source and digest before running.','使用 Node.js '+(p.node||'20+')+' 运行指定版本，请先核对来源和摘要。');
     const sampleLink = {
       taskproof: [origin+'/taskproof/embed.html#'+a('en','zh'),a('Try the payment exercise','打开支付实训卡片')],
-      hotclip: [repo(p)+'/tree/'+p.version+'/docs/recipes',a('Compare all four recipes','对照四套官方配方')],
+      hotclip: [reviewURL(zh),a('Try the HotClip review challenge','试试 HotClip 审片挑战')],
       'ai-short-drama-skill': [repo(p)+'/blob/'+p.version+'/skills/dramake/references/'+(zh?'':'en/')+'episode-continuity.md',a('Run the two-episode example','试跑两集连续性样例')],
-      clipforge: [origin+'/clipforge/videos/demo-coffee-film.mp4',a('Play the four-shot coffee example','播放咖啡四镜样片')],
-      cutbridge: [origin+'/cutbridge/sync-report.html',a('Inspect the sync evidence','打开音画同步报告')],
-      uiproof: [origin+'/uiproof/assets/vitals-report.html',a('Compare light and dark themes','对照亮暗主题报告')],
+      clipforge: [coffee,a('Play the four-shot coffee example','播放咖啡四镜样片')],
+      cutbridge: [otioURL(zh),a('Check 13 ASWF OTIO samples','对照 13 个 ASWF OTIO 样本')],
+      uiproof: [origin+'/uiproof/assets/vitals-report.html',a('Open the 128 KB report','打开 128 KB 轻量报告')],
       cleanscan: [origin+'/cleanscan/?mode=composer',a('Open the worksheet composer','打开错题排版')],
       fapiaodesk: [repo(p)+'/tree/'+p.version+'/tests/fixtures/travel',a('Get the four travel fixtures','下载四份出行样例')],
     }[p.slug];
-    const page = `<article class="reading">
-      <a class="back" href="${local('/',zh)}#${p.tier}">‹ ${a(...groups[p.tier])}</a>
-      <header class="intro"><span class="product">${p.name}</span>
-        <h1>${esc(copy.title)}</h1><p>${esc(copy.summary)}</p>
-        <div class="hero-actions"><a class="button" href="${dest}">${heading(p,zh)} ${icon}</a><a class="button outline" href="${repo(p)}">GitHub ${icon}</a></div>
-      </header>
-      <section class="read-section"><h2>${esc(intro)}</h2>
-        <p>${esc(copy.try)}</p>
-        ${sampleLink ? `<a class="inline" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>`:''}
-        ${p.slug === 'cutbridge' ? `<a class="inline" href="${origin}/cutbridge/demo-diff.html">${a('Inspect a timeline diff','查看时间线差异')} ${icon}</a>`:''}
-        <dl class="facts">
+    const [primaryURL, primaryText] = p.slug === 'uiproof' ? sampleLink : [dest,heading(p,zh)];
+    const facts = `<dl class="facts">
           <div><dt>${a('Input','输入')}</dt><dd>${esc(copy.input)}</dd></div>
           <div><dt>${a('Output','输出')}</dt><dd>${esc(copy.output)}</dd></div>
           <div><dt>${a('Limits','使用边界')}</dt><dd>${esc(copy.limits)}</dd></div>
-        </dl>
+        </dl>`;
+    const page = `<article class="reading">
+      <a class="back" href="${local('/',zh)}#${p.tier}">‹ ${a(...groups[p.tier])}</a>
+      <header class="intro"><span class="product">${p.name}</span>
+        <h1>${esc(copy.title)}</h1><p>${esc(copy.summary)}</p>${desktop?'':`
+        <div class="hero-actions"><a class="button" href="${primaryURL}">${primaryText} ${icon}</a><a class="button outline" href="${repo(p)}">GitHub ${icon}</a></div>`}
+      </header>
+      <section class="read-section"><h2>${esc(intro)}</h2>
+        <p>${esc(copy.try)}</p>
+        ${p.slug === 'uiproof' ? `<a class="inline" href="${dest}">${heading(p,zh)} ${icon}</a>` :
+          sampleLink ? `<a class="${desktop ? 'button try-link' : 'inline'}" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>`:''}
+        ${p.slug === 'cutbridge' ? ` · <a class="inline" href="${origin}/cutbridge/sync-report.html">${a('Inspect the sync evidence','打开音画同步报告')} ${icon}</a> · <a class="inline" href="${origin}/cutbridge/demo-diff.html">${a('Inspect a timeline diff','查看时间线差异')} ${icon}</a>`:''}
+        ${desktop?'':facts}
       </section>
-      <section class="read-section"><h2>${a('Run locally','本机运行')}</h2>
+      ${desktop ? `<section class="read-section" id="local">
+        <h2>${a('2. Work locally with the CLI','2. 用本地 CLI 处理素材')}</h2>
+        ${localVideo(p,zh)}
+        ${facts}
+      </section>
+      ${agentSetup(p,zh)}
+      <section class="read-section"><h2>${a('Downloads and checksums','下载与校验')}</h2>
+        <p><a class="inline" href="${dest}">${heading(p,zh)} ${icon}</a> · <a class="inline" href="${repo(p)}">GitHub ${icon}</a></p>
+        <p>${a('Verify the source, SHA-256 and publisher before installing. Stop if your system blocks the app.', '安装前核对来源、SHA-256 和发行者。遇到系统拦截请停止安装。')}</p>
+        <details><summary>${a('Installation options','安装选项')}</summary>` : `<section class="read-section"><h2>${a('Run locally','本机运行')}</h2>
         <p>${esc(how)}</p>
-        ${code(command(p, !zh && p.slug==='subhunter' ? 'demo cn --lang en' : p.action),zh,'first-run')}
-        ${p.brew === 'formula' && p.slug !== 'muxgate' ? code('brew install xixihhhh/tap/'+p.slug,zh,'brew-run'):''}
+        ${code(command(p, !zh && p.slug==='subhunter' ? 'demo cn --lang en' : p.action),zh,'first-run')}`}
+        ${p.slug==='cutbridge' ? `<p>${a('The example writes two clips and two titles to handoff.fcpxml. Now check its source files. The bundled example lacks the recording, so the next command should report missing media and exit 1. Only check paths from trusted projects.', '转换后可在 handoff.fcpxml 里看到两段画面和两条字幕。内置样例没有附原片，下面的命令应报告缺片并返回 1。请只对可信工程检查本机路径。')}</p>
+        ${code(command(p,'inspect --example hotclip --to manifest --check-media --fail-on-red --json'),zh,'media-check')}
+        `:''}${p.brew === 'formula' && p.slug !== 'muxgate' ? code('brew install xixihhhh/tap/'+p.slug,zh,'brew-run'):''}
         ${p.brew === 'cask' ? code('brew install --cask xixihhhh/tap/'+p.slug,zh,'cask-run'):''}
         ${['clipforge','muxgate'].includes(p.slug) ? code('docker pull '+(p.slug==='clipforge' ? '--platform linux/amd64 ' : '')+'ghcr.io/xixihhhh/'+p.slug+':'+p.version.slice(1),zh,'docker-pull') : ''}
         ${p.scoop ? code('scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket\nscoop install xixihhhh/'+p.slug,zh,'scoop-run'):''}
-        <p><a class="inline" href="${release(p)}">${p.name} · ${chips} ${icon}</a></p>
+        ${desktop?'</details>\n        ':''}<p><a class="inline" href="${release(p)}">${p.name} · ${chips} ${icon}</a></p>
         ${artifacts(p).length ? `<details><summary>${a('Release files and SHA-256','发布文件和 SHA-256')}</summary>
           <p>${a('Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.','运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。')}</p>
           <ul class="downloads">${artifacts(p).map(file=>`<li><a class="inline" href="${download(p,file)}">${esc(file.file)}</a><code>${file.sha256}</code></li>`).join('')}</ul>
@@ -414,7 +471,7 @@ for (const zh of [false, true]) {
     write(local(path,zh)+'index.html',shell({zh,path,title,description:story.desc,graph,body:page}));
   }
 }
-const llms=['# xixihhhh Studio','','> Open-source video tools, agent verification, engineering tools and offline browser utilities. Check the linked release and execution limits for each project.','','## Reproducible examples',''];
+const llms=['# xixihhhh Studio','','> Open-source tools for local video delivery. Check each project’s release and execution limits.','','## Browser examples','','- [HotClip review challenge]('+challenge+')','- [CutBridge · 13 ASWF OTIO samples]('+benchmark+')','','## Reproducible examples',''];
 for (const [i,title] of ['ScreenForge and Screen Studio','Timeline fidelity','Offline video and task workflow'].entries()) {
   llms.push('- ['+title+']('+origin+'/'+topics[i]+'/)');
 }

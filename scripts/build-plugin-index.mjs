@@ -36,10 +36,10 @@ const npmServers = new Set(['taskproof', 'revcut', 'clipforge', 'hotclip', 'cutb
 const instructions = {
   taskproof: 'Start with a built-in role, payment or tenant task. Compare the stored result and expected state. Use build --embed for a practice card or --walkthrough for a camera plan. Only run reviewed adapters. Keep unverified cases separate from passes.',
   revcut: 'Compare two edits using cue IDs and source ranges. Preserve original takes, list ambiguous matches and ask a reviewer to confirm changed lines. Never sign a decision for the reviewer. Use aligned SRTs for a text-only pass.',
-  clipforge: 'Start with local assets and check the storyboard. For offline review, keep review.html, final.mp4 and review-meta.json together. Revalidate the selected file before importing feedback. Ask before sending media to any provider.',
+  clipforge: 'Check the local storyboard first. Caption edits leave the original voice and burnt-in text intact. Relink the source media and review the new export before accepting feedback. Keep review.html, final.mp4 and review-meta.json together. Ask before sending media to a provider.',
   hotclip: 'Inspect the selected recipe and remove private inputs before sharing. Use captionsOnly with the approved clips and source-time SRT to fix words without moving cuts. Check the frame count and delivery ID. Ask before using remote media or paid models.',
   dramake: 'Use validate_plan with continuity_bible for a timed script and storyboard. Try skills/dramake/assets/examples/continuity-bible.json. Report the episode, shot and last confirmed state. Use render_roughcut with the episode_id to keep complete lines in dialogues.v1.json. Never use a local-only ID to transfer approvals.',
-  cutbridge: 'Inspect the source and work on a copy. Check the conversion loss report and ambiguous relinks. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.',
+  cutbridge: 'Inspect the source and work on a copy. Check the loss report and ambiguous relinks. Structural checks alone cannot confirm media availability. Run inspect --check-media --fail-on-red only on trusted inputs. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.',
   nodereel: 'Validate the graph before running it. Use a dry run for planning. Check the output receipt and actual files separately from cache hits. Restore snapshots without executing a workflow unless asked. Confirm any provider use and budget.',
   screenforge: 'Use an authorized capture. Preview each mask through the full zoom and trim. Inspect the rendered pixels, audio, captions and webcam separately. Keep the source recording and editable project private.',
   muxgate: 'Keep the gateway in dry-run mode. Distinguish simulated responses from provider output. Reuse the same project and order key for equivalent retries. Reconcile unknown outcomes before authorizing another request.',
@@ -98,6 +98,7 @@ for (const p of projects) {
   const server = launch(name, bin, url, 'portable');
   const requirements = name === 'dramake' ? 'Python 3.10+. FFmpeg and ffprobe are needed for media checks.'
     : name === 'hotclip' ? 'Node.js 20+ and npm. Keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Check hotclip-mcp --doctor before rendering. The first download needs a network connection.'
+    : name === 'clipforge' ? 'Node.js 20+ and npm. First download requires a network connection. Video tasks need a running ClipForge instance at http://localhost:3000 or CLIPFORGE_BASE_URL.'
     : name === 'muxgate' ? 'Install MuxGate ' + p.version + ' on PATH using the Studio tap or Scoop bucket. MCP starts in dry-run mode.'
     : 'Node.js ' + (p.node || '20+') + ' and npm. The first download requires a network connection.';
   const meta = { name, version, description: p.en.summary, author: owner, homepage, repository, license: p.license };
@@ -151,7 +152,7 @@ for (const p of projects) {
     skill.push('', 'Use the ' + name + ' server after checking that the client is connected. Inspect the available tools before calling one.');
   } else {
     assert.ok(tarball);
-    const action = name === 'mcptape' ? '--help' : p.action;
+    const action = p.action;
     skill.push('', 'Check the release hash and run in an empty working directory. Use sample data first.', '',
       '~~~sh', 'npx -y --ignore-scripts --package ' + url + ' ' + bin + ' ' + action, '~~~');
   }
@@ -162,7 +163,7 @@ for (const p of projects) {
   codex.plugins.push({ name, version, source: { source: 'local', path: prefix },
     policy: { installation: 'AVAILABLE', authentication: 'ON_INSTALL' }, category });
   index.push({ name, project: p.slug, version, source: prefix, revision: p.revision,
-    mcp: Boolean(server), ...(tarball ? { file: tarball.file, sha256: tarball.sha256 } : {}) });
+    mcp: Boolean(server), ...(tarball ? { file: tarball.file, url, sha256: tarball.sha256 } : {}) });
 }
 
 assert.deepEqual(readdirSync(join(root, 'plugins')).sort(), index.map(item => item.name).sort());

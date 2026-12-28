@@ -6,7 +6,7 @@ Run the same browser steps in both themes. Compare screenshots, keyboard focus a
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-Local browser measurements reflect the sampled flow and viewport. Redact screenshots and URLs before sharing. Use field data to evaluate real visitors.
+The init command creates only a configuration file. Captures need a local browser. The deliberately broken vitals.yaml example exits 1. Check screenshots and URLs before sharing.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 

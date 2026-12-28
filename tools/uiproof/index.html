@@ -88,19 +88,19 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="reading">
-      <a class="back" href="/#engineering">‹ Engineering Tools</a>
+      <a class="back" href="/#engineering">‹ Agent verification</a>
       <header class="intro"><span class="product">UIProof</span>
         <h1>Compare light and dark themes and catch layout shifts</h1><p>Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.</p>
-        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/uiproof/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/uiproof">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/uiproof/assets/vitals-report.html">Open the 128 KB report <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/uiproof">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Open the two-theme report. Compare the late-loading panel and the dark-theme example, then review the failing checkpoint and its screenshot.</p>
-        <a class="inline" href="https://xixihhhh.github.io/uiproof/assets/vitals-report.html">Compare light and dark themes <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>In the 128 KB report, open dark-bug in the dark theme to spot the missing total. Select jump to see why a CLS of 0.203 failed the 0.1 limit.</p>
+        <a class="inline" href="https://xixihhhh.github.io/uiproof/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
           <div><dt>Input</dt><dd>Two pages or local HTML fixtures, viewports and a sequence of browser actions.</dd></div>
           <div><dt>Output</dt><dd>A local interactive report, before and after captures, layout-shift evidence and a Markdown summary for code review.</dd></div>
-          <div><dt>Limits</dt><dd>Local browser measurements reflect the sampled flow and viewport. Redact screenshots and URLs before sharing. Use field data to evaluate real visitors.</dd></div>
+          <div><dt>Limits</dt><dd>The init command creates only a configuration file. Captures need a local browser. The deliberately broken vitals.yaml example exits 1. Check screenshots and URLs before sharing.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>

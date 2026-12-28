@@ -5,24 +5,11 @@
   },
   "plugins": [
     {
-      "name": "taskproof",
-      "version": "0.3.0",
+      "name": "hotclip",
+      "version": "0.41.2",
       "source": {
         "source": "local",
-        "path": "./plugins/taskproof"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "revcut",
-      "version": "0.3.0",
-      "source": {
-        "source": "local",
-        "path": "./plugins/revcut"
+        "path": "./plugins/hotclip"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -32,7 +19,7 @@
     },
     {
       "name": "clipforge",
-      "version": "0.15.0",
+      "version": "0.15.1",
       "source": {
         "source": "local",
         "path": "./plugins/clipforge"
@@ -44,11 +31,24 @@
       "category": "Media"
     },
     {
-      "name": "hotclip",
-      "version": "0.41.1",
+      "name": "cutbridge",
+      "version": "0.6.1",
       "source": {
         "source": "local",
-        "path": "./plugins/hotclip"
+        "path": "./plugins/cutbridge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Media"
+    },
+    {
+      "name": "revcut",
+      "version": "0.3.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/revcut"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -70,11 +70,11 @@
       "category": "Media"
     },
     {
-      "name": "cutbridge",
-      "version": "0.6.0",
+      "name": "screenforge",
+      "version": "0.4.0",
       "source": {
         "source": "local",
-        "path": "./plugins/cutbridge"
+        "path": "./plugins/screenforge"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -96,24 +96,24 @@
       "category": "Media"
     },
     {
-      "name": "screenforge",
-      "version": "0.4.0",
-      "source": {
-        "source": "local",
-        "path": "./plugins/screenforge"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Media"
-    },
-    {
       "name": "muxgate",
       "version": "0.6.0",
       "source": {
         "source": "local",
         "path": "./plugins/muxgate"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "taskproof",
+      "version": "0.3.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/taskproof"
       },
       "policy": {
         "installation": "AVAILABLE",

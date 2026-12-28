@@ -1,7 +1,7 @@
 {
   "name": "cutbridge",
-  "version": "0.6.0",
-  "description": "Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.",
+  "version": "0.6.1",
+  "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

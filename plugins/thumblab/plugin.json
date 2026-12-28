@@ -14,7 +14,7 @@
     "com.openai": {
       "interface": {
         "displayName": "ThumbLab",
-        "shortDescription": "Preview covers under Twitch and Shorts overlays",
+        "shortDescription": "Check thumbnail layout and safe zones",
         "longDescription": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
         "developerName": "xixihhhh",
         "category": "Productivity",

@@ -2,12 +2,12 @@
 
 [English](https://xixihhhh.github.io/) · [中文](https://xixihhhh.github.io/zh.html) · [Sitemap](https://xixihhhh.github.io/sitemap.xml) · [Machine-readable guide](https://xixihhhh.github.io/llms.txt)
 
-Open-source video tools and agent verification. Try [TaskProof](https://xixihhhh.github.io/tools/taskproof/) to inspect the saved permission behind an invitation. Use [RevCut](https://xixihhhh.github.io/tools/revcut/) to review a new cut against approved subtitles and voice tracks.
+Deliver a local edit, then check what changed. [Try the HotClip review challenge](https://xixihhhh.github.io/hotclip/review-challenge.html) or [compare 13 ASWF OTIO samples in CutBridge](https://xixihhhh.github.io/cutbridge/otio-benchmark.html) in your browser. [ClipForge](https://xixihhhh.github.io/tools/clipforge/) shows how to check a price change against the picture and voice.
 
 | Collection | Projects |
 | --- | --- |
-| Core ecosystem | TaskProof, RevCut, ClipForge, HotClip, Dramake, CutBridge, NodeReel, ScreenForge, MuxGate |
-| Engineering tools | MCPTape, UIProof |
+| Video production and delivery | HotClip, ClipForge, CutBridge, RevCut, Dramake, ScreenForge, NodeReel, MuxGate |
+| Agent verification | TaskProof, MCPTape, UIProof |
 | Labs | CleanScan, SubHunter, FapiaoDesk, CullDesk, LoopDeck, ThumbLab |
 
 ## Follow an example
@@ -20,21 +20,21 @@ Each guide links to the relevant project and lists the sample's limits. The benc
 
 ## Install one plugin
 
-The [Claude Code marketplace](.claude-plugin/marketplace.json) and [Codex marketplace](.agents/plugins/marketplace.json) list the same [17 plugins](catalog/plugins.json). Each includes a local skill. Eleven also offer a stdio MCP connection. Review a plugin's [files](plugins/) before installing it. For example, to install TaskProof in Claude Code, run
+The [Claude Code marketplace](.claude-plugin/marketplace.json) and [Codex marketplace](.agents/plugins/marketplace.json) list the same [17 plugins](catalog/plugins.json). Each includes a local skill. Eleven also offer a stdio MCP connection. Review a plugin's [files](plugins/) before installing it. For example, to install HotClip in Claude Code, run
 
 ```sh
 claude plugin marketplace add xixihhhh/xixihhhh.github.io
-claude plugin install taskproof@xixihhhh-studio
+claude plugin install hotclip@xixihhhh-studio
 ```
 
 For Codex, run
 
 ```sh
 codex plugin marketplace add xixihhhh/xixihhhh.github.io
-codex plugin add taskproof@xixihhhh-studio
+codex plugin add hotclip@xixihhhh-studio
 ```
 
-Replace `taskproof` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check their hashes against [the catalog](catalog/releases.json). ClipForge 0.15.0 uses MCP 0.3.5. HotClip 0.41.1 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. Dramake includes its Python server, project templates and a two-episode example. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
+Replace `hotclip` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check the exact archive URLs and SHA-256 values in [the plugin catalog](catalog/plugins.json) against [the release files](catalog/releases.json). A stdio server waits for client input when run directly. ClipForge 0.15.1 uses MCP 0.3.6. HotClip 0.41.2 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. Dramake includes its Python server, project templates and a two-episode example. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
 
 按需安装一个插件即可。首次连接前请核对命令、版本和摘要。HotClip 禁用安装脚本时可调用系统 ffprobe 和 FFmpeg，需支持 libx264 和字幕滤镜。Dramake 需要 Python 3.10 或更高版本，MuxGate 需先安装本机命令行工具。项目自建目录不代表第三方官方收录。
 

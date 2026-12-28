@@ -88,19 +88,19 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="reading">
-      <a class="back" href="/zh.html#engineering">‹ 工程工具</a>
+      <a class="back" href="/zh.html#engineering">‹ 开发者验证工具</a>
       <header class="intro"><span class="product">MCPTape</span>
         <h1>追踪 MCP 调用，定位前缀从哪里变化</h1><p>把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/mcptape/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/mcptape">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>运行审计示例并打开 report.html。有两次本地记录时，用 diff-prefix 找到首处差异，检查对应的工具声明和顺序。</p>
+        <p>先在空目录运行 audit --demo，打开 report.html。示例只用合成数据，不读取或修改客户端设置。另有两次本地录制时，可以用 diff-prefix 查找首处差异。</p>
 
 
         <dl class="facts">
           <div><dt>输入</dt><dd>内置样本，或受支持的客户端配置和已连接的服务。</dd></div>
           <div><dt>输出</dt><dd>离线审计报告、脱敏记录、OTLP 追踪数据或带 UTF-8 字节偏移的前缀差异。</dd></div>
-          <div><dt>使用边界</dt><dd>分享前请检查脱敏结果。没有计费证据时只能估算用量，在线复核可能启动配置中的程序。</dd></div>
+          <div><dt>使用边界</dt><dd>无账单时 billing.usdDelta 为 null。在线复核可能启动配置中的程序。分享前检查脱敏结果，修改设置前先核实备份。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>

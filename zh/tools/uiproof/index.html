@@ -88,19 +88,19 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="reading">
-      <a class="back" href="/zh.html#engineering">‹ 工程工具</a>
+      <a class="back" href="/zh.html#engineering">‹ 开发者验证工具</a>
       <header class="intro"><span class="product">UIProof</span>
         <h1>对照亮暗双主题，找出页面跳动</h1><p>用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。</p>
-        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/uiproof/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/uiproof">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+        <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/uiproof/assets/vitals-report.html">打开 128 KB 轻量报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/uiproof">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>打开双主题报告，对照延迟加载的面板和暗色示例，查看触发异常的检查点与当时的截图。</p>
-        <a class="inline" href="https://xixihhhh.github.io/uiproof/assets/vitals-report.html">对照亮暗主题报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>打开 128 KB 的双主题报告，在 dark-bug 下切到暗色查看消失的订单总额。再选 jump，核对布局偏移值 0.203 为什么超过 0.1 的上限。</p>
+        <a class="inline" href="https://xixihhhh.github.io/uiproof/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
           <div><dt>输入</dt><dd>两个页面或本地 HTML 样例、视口尺寸和浏览器操作序列。</dd></div>
           <div><dt>输出</dt><dd>可离线打开的交互报告、前后截图、布局偏移记录和可用于代码评审的 Markdown 摘要。</dd></div>
-          <div><dt>使用边界</dt><dd>本机测量只反映这次操作和视口。分享前请核对截图及网址，真实访客体验还需线上数据。</dd></div>
+          <div><dt>使用边界</dt><dd>init 只生成配置文件，实测需要本机浏览器。vitals.yaml 内含故障样本，预期退出码为 1。分享前检查截图及网址。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>

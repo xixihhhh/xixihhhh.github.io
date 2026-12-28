@@ -9,31 +9,31 @@
   },
   "plugins": [
     {
-      "name": "taskproof",
-      "source": "./plugins/taskproof",
-      "version": "0.3.0",
-      "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
-      "category": "Developer Tools"
+      "name": "hotclip",
+      "source": "./plugins/hotclip",
+      "version": "0.41.2",
+      "description": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
+      "category": "Media"
+    },
+    {
+      "name": "clipforge",
+      "source": "./plugins/clipforge",
+      "version": "0.15.1",
+      "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
+      "category": "Media"
+    },
+    {
+      "name": "cutbridge",
+      "source": "./plugins/cutbridge",
+      "version": "0.6.1",
+      "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
+      "category": "Media"
     },
     {
       "name": "revcut",
       "source": "./plugins/revcut",
       "version": "0.3.0",
       "description": "Review changed lines before mixing the approved voices with music and effects. Duck the bed during speech and send timing and markers back to the editor.",
-      "category": "Media"
-    },
-    {
-      "name": "clipforge",
-      "source": "./plugins/clipforge",
-      "version": "0.15.0",
-      "description": "Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.",
-      "category": "Media"
-    },
-    {
-      "name": "hotclip",
-      "source": "./plugins/hotclip",
-      "version": "0.41.1",
-      "description": "Choose a weekly recap, two-speaker podcast, gaming picture-in-picture or course chapter. Correct the captions while keeping the approved cuts and pauses.",
       "category": "Media"
     },
     {
@@ -44,10 +44,10 @@
       "category": "Media"
     },
     {
-      "name": "cutbridge",
-      "source": "./plugins/cutbridge",
-      "version": "0.6.0",
-      "description": "Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.",
+      "name": "screenforge",
+      "source": "./plugins/screenforge",
+      "version": "0.4.0",
+      "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
       "category": "Media"
     },
     {
@@ -58,17 +58,17 @@
       "category": "Media"
     },
     {
-      "name": "screenforge",
-      "source": "./plugins/screenforge",
-      "version": "0.4.0",
-      "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
-      "category": "Media"
-    },
-    {
       "name": "muxgate",
       "source": "./plugins/muxgate",
       "version": "0.6.0",
       "description": "Try the submission switch in dry-run mode. The gateway supports Luma, Runway and explicitly configured Sora-compatible endpoints with per-job key selection.",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "taskproof",
+      "source": "./plugins/taskproof",
+      "version": "0.3.0",
+      "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
       "category": "Developer Tools"
     },
     {

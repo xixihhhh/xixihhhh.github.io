@@ -6,7 +6,7 @@ Import a folder, reorder scans and apply one cleanup preset to the queue. Set bl
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-Handwriting and printed text with similar ink can be confused. Check the result and keep the original.
+The browser app can work offline once cached. Images stay on your machine. Installing the CLI resolves fflate, jpeg-js and pngjs. Check for lost print when ink colors are similar.
 
 This plugin provides a skill for the local CLI.
 

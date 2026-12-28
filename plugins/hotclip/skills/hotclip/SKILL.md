@@ -1,8 +1,8 @@
 ---
 name: hotclip
-description: "Use HotClip to cut a series with four reusable recipes. 用四套栏目配方剪长视频。"
+description: "Use HotClip to reuse a series layout and review each cut. 沿用栏目版式，逐版核对交付。"
 metadata:
-  version: 0.41.1
+  version: 0.41.2
 ---
 
 # HotClip
@@ -15,7 +15,7 @@ A video, an audio file or a stream recording, with optional SRT or WebVTT captio
 
 Subtitled clips, a review folder and an edit manifest. Inspect or redact a recipe before sharing it with the next editor.
 
-For script-disabled MCP installs, keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Transcription needs a model. A new delivery requires a fresh review.
+New exports need fresh approval. Local clips can use your own captions and selected ranges. Optional cloud tools may send audio, sampled frames or text to a provider.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the hotclip server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/hotclip/) · [Release and checksums](https://github.com/xixihhhh/hotclip/releases/tag/v0.41.1)
+[Guide](https://xixihhhh.github.io/tools/hotclip/) · [Release and checksums](https://github.com/xixihhhh/hotclip/releases/tag/v0.41.2)

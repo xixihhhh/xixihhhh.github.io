@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clipforge",
-  "version": "0.15.0",
-  "description": "Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.",
+  "version": "0.15.1",
+  "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "ClipForge",
-        "shortDescription": "Remix product, software and podcast videos",
-        "longDescription": "Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.",
+        "shortDescription": "Check a price change before delivery",
+        "longDescription": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/clipforge/"

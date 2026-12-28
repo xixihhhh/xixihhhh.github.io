@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CutBridge — Find audio drift and send markers to the editor</title>
-  <meta name="description" content="Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.">
+  <title>CutBridge — Check what survives a timeline conversion</title>
+  <meta name="description" content="Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/cutbridge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/cutbridge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/cutbridge/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="CutBridge — Find audio drift and send markers to the editor">
-  <meta property="og:description" content="Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.">
+  <meta property="og:title" content="CutBridge — Check what survives a timeline conversion">
+  <meta property="og:description" content="Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/cutbridge/">
   <meta property="og:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
-  <meta property="og:image:alt" content="CutBridge — Find audio drift and send markers to the editor">
+  <meta property="og:image:alt" content="CutBridge — Check what survives a timeline conversion">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CutBridge — Find audio drift and send markers to the editor">
-  <meta name="twitter:description" content="Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.">
+  <meta name="twitter:title" content="CutBridge — Check what survives a timeline conversion">
+  <meta name="twitter:description" content="Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/cutbridge/#app",
       "name": "CutBridge",
-      "description": "Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.",
+      "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
       "url": "https://xixihhhh.github.io/tools/cutbridge/",
       "image": "https://xixihhhh.github.io/cutbridge/assets/social-preview.png",
-      "softwareVersion": "0.6.0",
+      "softwareVersion": "0.6.1",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.0",
+      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -88,34 +88,37 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="reading">
-      <a class="back" href="/#core">‹ Core Ecosystem — Open Video & Agent Verification</a>
+      <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">CutBridge</span>
-        <h1>Find audio drift and send markers to the editor</h1><p>Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.</p>
+        <h1>Check what survives a timeline conversion</h1><p>Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/cutbridge/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/cutbridge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Open the sync report. Compare the delayed third take with the wrong microphone in take four. Inspect the low-evidence fifth take before placing review markers.</p>
-        <a class="inline" href="https://xixihhhh.github.io/cutbridge/sync-report.html">Inspect the sync evidence <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
-        <a class="inline" href="https://xixihhhh.github.io/cutbridge/demo-diff.html">Inspect a timeline diff <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>Compare 13 ASWF OTIO samples. Nine retained track count, clip count and duration, but only two had no warnings. Three changed and one was rejected.</p>
+        <a class="inline" href="https://xixihhhh.github.io/cutbridge/otio-benchmark.html">Check 13 ASWF OTIO samples <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+         · <a class="inline" href="https://xixihhhh.github.io/cutbridge/sync-report.html">Inspect the sync evidence <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · <a class="inline" href="https://xixihhhh.github.io/cutbridge/demo-diff.html">Inspect a timeline diff <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
         <dl class="facts">
           <div><dt>Input</dt><dd>A supported draft, interchange file or shot manifest. For sync checks, provide the exported file and reference tracks.</dd></div>
           <div><dt>Output</dt><dd>An editable timeline and loss report, plus a sync report with EDL, FCPXML or JSON review markers. The source edit stays intact.</dd></div>
-          <div><dt>Limits</dt><dd>File checks use FFmpeg and ffprobe. Some effects need rebuilding. A structural match alone cannot verify a render in another editor.</dd></div>
+          <div><dt>Limits</dt><dd>A structural match does not establish that media are present. Use --check-media on trusted files and replay the export in your target editor. Some effects need rebuilding.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.0/cutbridge-0.6.0.tgz cutbridge --help</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
+        <p>The example writes two clips and two titles to handoff.fcpxml. Now check its source files. The bundled example lacks the recording, so the next command should report missing media and exit 1. Only check paths from trusted projects.</p>
+        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="media-check">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/cutbridge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.0">CutBridge · v0.6.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1">CutBridge · v0.6.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.0/cutbridge-0.6.0.tgz">cutbridge-0.6.0.tgz</a><code>642ab90252e1d811ecdb8891ac555b29c2caf176c88b276d41b9278fb33163b8</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.0/cutbridge-0.6.0.tgz.sha256">cutbridge-0.6.0.tgz.sha256</a><code>eb2f5096a74a8279bcd35e9187e7bcffb7893fbc8979f613aa94aaeba4e40106</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz">cutbridge-0.6.1.tgz</a><code>3fef668ffabf28a6a5ace4d13d7b21a246582ac88ef364a7f8b3fd3110d3dfac</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz.sha256">cutbridge-0.6.1.tgz.sha256</a><code>c56dd13161d52af1b63e007fe17a87b907702abbd52cb98496f1c629598d3a5a</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/cutbridge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

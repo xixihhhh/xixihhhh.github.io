@@ -15,7 +15,7 @@ A bundled demo or a supported client configuration and connected server.
 
 An offline audit, redacted recordings, OTLP spans or a prefix diff with a UTF-8 byte offset.
 
-Review exports for sensitive data before sharing. Usage estimates do not establish billing. Live verification can start configured processes.
+Without a bill, billing.usdDelta is null. Live checks can launch configured programs. Review redactions before sharing and check backups before editing settings.
 
 ## Local setup
 
@@ -24,7 +24,7 @@ Node.js 20+ and npm. The first download requires a network connection.
 Check the release hash and run in an empty working directory. Use sample data first.
 
 ~~~sh
-npx -y --ignore-scripts --package https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz mcptape --help
+npx -y --ignore-scripts --package https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz mcptape audit --demo --html report.html
 ~~~
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.

@@ -6,7 +6,7 @@ Export local OTLP/JSON spans, redact recordings with named RE2 profiles and loca
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-Review exports for sensitive data before sharing. Usage estimates do not establish billing. Live verification can start configured processes.
+Without a bill, billing.usdDelta is null. Live checks can launch configured programs. Review redactions before sharing and check backups before editing settings.
 
 This plugin provides a skill for the local CLI.
 

@@ -1,7 +1,7 @@
 {
   "name": "hotclip",
-  "version": "0.41.1",
-  "description": "Choose a weekly recap, two-speaker podcast, gaming picture-in-picture or course chapter. Correct the captions while keeping the approved cuts and pauses.",
+  "version": "0.41.2",
+  "description": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

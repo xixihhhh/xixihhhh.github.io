@@ -7,37 +7,118 @@
   ],
   "projects": [
     {
-      "slug": "taskproof",
-      "name": "TaskProof",
+      "slug": "hotclip",
+      "name": "HotClip",
       "tier": "core",
-      "keywords": "task.yaml agent software training regression walkthrough checks SQLite evidence role success mcp 软件实训 权限 智能体 回归 只读 邮件 adapter-check external adapters GitHub Action JUnit 外部适配器 回归检查 evidence card embed iframe walkthrough payment webhook tenant 支付 重复扣款 嵌入卡片 跨租户",
-      "license": "MIT",
+      "keywords": "AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 weekly-recap podcast-dual-speaker gaming-facecam-pip course-chapter-reel recipes locked captions 周报 双人播客 游戏画中画 课程章节 配方 锁剪点 review challenge episode delivery 审片挑战 旧批准 第二期",
+      "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.3.0",
-      "action": "demo",
-      "brew": "formula",
+      "version": "v0.41.2",
+      "action": null,
+      "brew": "cask",
+      "scoop": true,
       "pages": [
-        "/taskproof/",
-        "/taskproof/zh/"
+        "/hotclip/",
+        "/hotclip/en.html",
+        "/hotclip/alternatives/opus-clip.html",
+        "/hotclip/review-challenge.html"
       ],
       "en": {
-        "title": "Check what an agent saved after a task",
-        "summary": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
-        "input": "A task definition, an initial state and the actions taken in a practice workspace.",
-        "output": "A verdict with saved evidence. Export an interactive HTML card, a script-free SVG, an iframe snippet or a ScreenForge walkthrough plan.",
-        "try": "Invite a viewer in the two practice builds. Inspect E0003 to find the build that saved an admin. Then try the payment exercise and check whether one webhook charged twice.",
-        "limits": "An external adapter runs local code. Use trusted modules in an isolated workspace. Missing observations leave the result unverified."
+        "title": "Reuse a series layout and review each cut",
+        "summary": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
+        "input": "A video, an audio file or a stream recording, with optional SRT or WebVTT captions.",
+        "output": "Subtitled clips, a review folder and an edit manifest. Inspect or redact a recipe before sharing it with the next editor.",
+        "try": "The platform number changes from 04 to 07. Try both approvals on A′ and compare the delivery IDs.",
+        "limits": "New exports need fresh approval. Local clips can use your own captions and selected ranges. Optional cloud tools may send audio, sampled frames or text to a provider."
       },
       "zh": {
-        "title": "智能体显示成功，结果真的保存了吗",
-        "summary": "把证据卡嵌入培训页，或在代码评审中贴出预览。对照成功提示和保存记录，检查角色、重复扣款与跨租户读写。",
-        "input": "任务定义、练习工作区的初始状态和操作记录。",
-        "output": "带证据的判定、可交互的 HTML 卡片、静态 SVG 预览、嵌入代码或 ScreenForge 演示运镜方案。",
-        "try": "在两个示例版本里各邀请一名只读成员。打开 E0003，找出误存为管理员的版本。再试支付卡片，核对同一个回调有没有重复扣款。",
-        "limits": "外部适配器会执行本地代码。请在隔离环境中使用已审核的模块，缺少关键观测时保留“无法验证”。"
+        "title": "沿用栏目版式，逐版核对交付",
+        "summary": "同一段视频改字幕，剪点和停顿保持不变。换素材做下一期，沿用版式，重新选段。",
+        "input": "视频、音频或直播回放，也可导入 SRT 或 WebVTT 字幕。",
+        "output": "带字幕的短片、审阅文件夹和剪辑清单。分享配方前可核对设置并移除私人信息。",
+        "try": "站台号从 04 改成 07。把 A 版的批准导入修正版 A′，查看拒收原因，再用 A′ 的新批准复验。",
+        "limits": "重新导出后需要重新审片。用自有字幕和选段可在本机剪辑。选用云端功能时，音频、抽帧画面或文字稿可能发给服务商。"
       },
-      "node": "22.15+",
-      "revision": "8bab6780d9e1c828b7a5456b4703eb05d3923449"
+      "previewPath": "/social-preview.png",
+      "revision": "10865ce2c0ded73c84285d6631070380283b1390"
+    },
+    {
+      "slug": "clipforge",
+      "name": "ClipForge",
+      "tier": "core",
+      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客",
+      "license": "AGPL-3.0-only",
+      "language": "TypeScript",
+      "version": "v0.15.1",
+      "action": null,
+      "brew": "cask",
+      "scoop": true,
+      "pages": [
+        "/clipforge/",
+        "/clipforge/en.html",
+        "/clipforge/guide.html",
+        "/clipforge/guide.en.html",
+        "/clipforge/feature-free.html",
+        "/clipforge/feature-ugc.html",
+        "/clipforge/feature-clone.html",
+        "/clipforge/feature-compliance.html",
+        "/clipforge/templates.html",
+        "/clipforge/compare.html",
+        "/clipforge/mcp.html",
+        "/clipforge/gallery.html",
+        "/clipforge/faq.html"
+      ],
+      "en": {
+        "title": "Check a price change before delivery",
+        "summary": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
+        "input": "A product image, link, topic or supported shot manifest.",
+        "output": "An editable draft, local video preview and portable review package. A revision ZIP includes SRT, WebVTT, draft files and a per-shot diff.",
+        "try": "Watch the four-shot coffee ad here. Edit your own version locally.",
+        "limits": "Caption edits leave the original sound and burnt-in text intact. Relink the media on a second machine, check it and export a new MP4. Optional model calls may cost money."
+      },
+      "zh": {
+        "title": "改完商品价格，核对字幕、口播和画面",
+        "summary": "本地改字幕和剪映草稿无需模型密钥。重导前听一遍口播，再看画面里是否还留着旧价。",
+        "input": "商品图、链接、主题或支持的镜头清单。",
+        "output": "可编辑草稿、本机预览和便携审片包。单独改字的 ZIP 内含 SRT、WebVTT、剪映草稿和逐镜差异。",
+        "try": "播放咖啡广告，看看同一件商品在四个镜头里如何呈现。网页只播放成片，改字幕和草稿在本机完成。",
+        "limits": "改字幕不会重录口播或抹掉画面里的字。在另一台电脑上需重新关联素材，人工核对后再导出 MP4。可选的模型服务可能收费。"
+      },
+      "previewPath": "/social-preview.png",
+      "revision": "56654e6128e3dbaf5141b856f94be0ad8853d40d"
+    },
+    {
+      "slug": "cutbridge",
+      "name": "CutBridge",
+      "tier": "core",
+      "keywords": "CapCut Jianying DaVinci Resolve FCPXML EDL xmeml NLE OTIO SRT timeline converter conform diff format lint Premiere Pro 剪映 达芬奇 草稿 转换 时间线 互转 保真 verify-sync microphone audio alignment fcpxmld sync drift 话筒替换 声音错位 音画同步 HTML sync evidence evidence markers verify-sync EDL chapters 音画 取证 证据链 同步报告 标记 NLE 修复 ASWF OpenTimelineIO OTIO benchmark media missing 缺片 样本 基准",
+      "license": "MIT",
+      "language": "TypeScript",
+      "version": "v0.6.1",
+      "action": "convert --example hotclip --to fcpxml -o handoff.fcpxml",
+      "brew": "formula",
+      "pages": [
+        "/cutbridge/",
+        "/cutbridge/demo-diff.html",
+        "/cutbridge/otio-benchmark.html"
+      ],
+      "en": {
+        "title": "Check what survives a timeline conversion",
+        "summary": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
+        "input": "A supported draft, interchange file or shot manifest. For sync checks, provide the exported file and reference tracks.",
+        "output": "An editable timeline and loss report, plus a sync report with EDL, FCPXML or JSON review markers. The source edit stays intact.",
+        "try": "Compare 13 ASWF OTIO samples. Nine retained track count, clip count and duration, but only two had no warnings. Three changed and one was rejected.",
+        "limits": "A structural match does not establish that media are present. Use --check-media on trusted files and replay the export in your target editor. Some effects need rebuilding."
+      },
+      "zh": {
+        "title": "核对时间线互转后保留了什么",
+        "summary": "对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。",
+        "input": "可读草稿、交换文件或镜头清单。检查同步时另备成片和参考音轨。",
+        "output": "可编辑时间线、转换损失清单和同步报告。复核标记可另存为 EDL、FCPXML 或 JSON，原剪辑不变。",
+        "try": "对照 ASWF 的 13 个 OTIO 样本。9 个样本的轨道数、片段数和时长一致，其中只有 2 个零警告。另有 3 个往返结果不同，1 个未能读入。",
+        "limits": "时间线结构一致也可能缺片。对可信文件启用 --check-media，再到目标剪辑软件里回放，部分特效需要重做。"
+      },
+      "revision": "b501692058a30fd1413fcdbb947e61826a96fd88"
     },
     {
       "slug": "revcut",
@@ -72,86 +153,6 @@
       "revision": "b46bf6614bde1e11b3cbb5f521e92d7706d41af6"
     },
     {
-      "slug": "clipforge",
-      "name": "ClipForge",
-      "tier": "core",
-      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客",
-      "license": "AGPL-3.0-only",
-      "language": "TypeScript",
-      "version": "v0.15.0",
-      "action": null,
-      "brew": "cask",
-      "scoop": true,
-      "pages": [
-        "/clipforge/",
-        "/clipforge/en.html",
-        "/clipforge/guide.html",
-        "/clipforge/guide.en.html",
-        "/clipforge/feature-free.html",
-        "/clipforge/feature-ugc.html",
-        "/clipforge/feature-clone.html",
-        "/clipforge/feature-compliance.html",
-        "/clipforge/templates.html",
-        "/clipforge/compare.html",
-        "/clipforge/mcp.html",
-        "/clipforge/gallery.html",
-        "/clipforge/faq.html"
-      ],
-      "en": {
-        "title": "Remix product, software and podcast videos",
-        "summary": "Start from a coffee ad, software launch or podcast card. Update a price or caption without regenerating shots. OpenRouter image, video and voice generation are optional.",
-        "input": "A product image, link, topic or supported shot manifest.",
-        "output": "An editable draft, local video preview and portable review package. A revision ZIP includes SRT, WebVTT, draft files and a per-shot diff.",
-        "try": "Clone the software launch. Replace its screenshot and heading, then revise one caption. Open revision-diff.json to see what changed and which shots were reused.",
-        "limits": "Changing a caption leaves spoken prices and burnt-in text intact. Check the selected model and costs before remote generation. Resume an interrupted job with its original provider ID."
-      },
-      "zh": {
-        "title": "用商品、软件发布和播客样片试剪",
-        "summary": "从咖啡广告、软件发布预告或播客金句卡开始，改价格和字幕时复用已有镜头。也可用自己的 OpenRouter 密钥生成图片、视频或配音。",
-        "input": "商品图、链接、主题或支持的镜头清单。",
-        "output": "可编辑草稿、本机预览和便携审片包。单独改字的 ZIP 内含 SRT、WebVTT、剪映草稿和逐镜差异。",
-        "try": "复制软件发布样片，替换截图和标题。导出后只改一条字幕，再打开 revision-diff.json 核对改字前后和复用的镜头。",
-        "limits": "修改字幕不会替换已经说出的价格或压进画面的文字。调用外部模型前先核对费用，任务中断时用原编号找回，避免重复提交。"
-      },
-      "previewPath": "/social-preview.png",
-      "revision": "efdf6282fb6e63e9d516bfb238bd8f1af5efc5f4"
-    },
-    {
-      "slug": "hotclip",
-      "name": "HotClip",
-      "tier": "core",
-      "keywords": "AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 weekly-recap podcast-dual-speaker gaming-facecam-pip course-chapter-reel recipes locked captions 周报 双人播客 游戏画中画 课程章节 配方 锁剪点",
-      "license": "AGPL-3.0-only",
-      "language": "TypeScript",
-      "version": "v0.41.1",
-      "action": null,
-      "brew": "cask",
-      "scoop": true,
-      "pages": [
-        "/hotclip/",
-        "/hotclip/en.html",
-        "/hotclip/alternatives/opus-clip.html"
-      ],
-      "en": {
-        "title": "Cut a series with four reusable recipes",
-        "summary": "Choose a weekly recap, two-speaker podcast, gaming picture-in-picture or course chapter. Correct the captions while keeping the approved cuts and pauses.",
-        "input": "A video, an audio file or a stream recording, with optional SRT or WebVTT captions.",
-        "output": "Subtitled clips, a review folder and an edit manifest. Inspect or redact a recipe before sharing it with the next editor.",
-        "try": "Preview the course recipe on a local recording. Check the portrait and landscape versions, then fix one word and compare the frame count, cut times and new delivery ID.",
-        "limits": "For script-disabled MCP installs, keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Transcription needs a model. A new delivery requires a fresh review."
-      },
-      "zh": {
-        "title": "用四套栏目配方剪长视频",
-        "summary": "从周报、双人播客、游戏画中画和课程章节中选一套配方。固定剪点后单独校正字幕，保留原来的停顿。",
-        "input": "视频、音频或直播回放，也可导入 SRT 或 WebVTT 字幕。",
-        "output": "带字幕的短片、审阅文件夹和剪辑清单。分享配方前可核对设置并移除私人信息。",
-        "try": "给一段本机录像套用课程章节配方，检查横竖两版。改一个错字后，核对剪点、帧数和新交付编号。",
-        "limits": "插件禁用安装脚本时，系统需能找到 ffprobe 和带 libx264、subtitles 滤镜的 FFmpeg。转写要准备模型，换版后请重新审片。"
-      },
-      "previewPath": "/social-preview.png",
-      "revision": "5a59171a2e7b6e26e44c70d41c2a853bad6a9820"
-    },
-    {
       "slug": "ai-short-drama-skill",
       "name": "Dramake",
       "tier": "core",
@@ -183,36 +184,35 @@
       "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb"
     },
     {
-      "slug": "cutbridge",
-      "name": "CutBridge",
+      "slug": "screenforge",
+      "name": "ScreenForge",
       "tier": "core",
-      "keywords": "CapCut Jianying DaVinci Resolve FCPXML EDL xmeml NLE OTIO SRT timeline converter conform diff format lint Premiere Pro 剪映 达芬奇 草稿 转换 时间线 互转 保真 verify-sync microphone audio alignment fcpxmld sync drift 话筒替换 声音错位 音画同步 HTML sync evidence evidence markers verify-sync EDL chapters 音画 取证 证据链 同步报告 标记 NLE 修复",
+      "keywords": "automatic zoom screen studio alternative recording recorder product demo spring editor MP4 4K FCPXML WebM FFmpeg MCP 录屏 自动缩放 教程 演示 剪静音 source mask spring camera before blur 局部遮罩 源画面 隐私 VideoToolbox NVENC VAAPI H.264 LUFS podcast-16lufs clean-voice telemetry clicks 遥测 点击 录屏 硬件编码 降噪 设备边框",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.6.0",
-      "action": "--help",
+      "version": "v0.4.0",
+      "action": "init-demo walkthrough.sforge.json",
       "brew": "formula",
       "pages": [
-        "/cutbridge/",
-        "/cutbridge/demo-diff.html"
+        "/screenforge/"
       ],
       "en": {
-        "title": "Find audio drift and send markers to the editor",
-        "summary": "Inspect a waveform in the interactive HTML report and listen at the suspect cut. Export review markers for Resolve, Final Cut or CapCut.",
-        "input": "A supported draft, interchange file or shot manifest. For sync checks, provide the exported file and reference tracks.",
-        "output": "An editable timeline and loss report, plus a sync report with EDL, FCPXML or JSON review markers. The source edit stays intact.",
-        "try": "Open the sync report. Compare the delayed third take with the wrong microphone in take four. Inspect the low-evidence fifth take before placing review markers.",
-        "limits": "File checks use FFmpeg and ffprobe. Some effects need rebuilding. A structural match alone cannot verify a render in another editor."
+        "title": "Frame a recording and check the actual encoder",
+        "summary": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
+        "input": "An authorized screen recording, optional webcam and audio, and optional click telemetry in .sforge-telemetry.json.",
+        "output": "A browser WebM preview, a local render or a timeline in FCPXML 1.10 and shot-manifest 1.0.",
+        "try": "Try the browser, macOS and phone frames. Drag a mask over private content, preview the zoom and check the export receipt for VideoToolbox, NVENC, VAAPI or software fallback.",
+        "limits": "Hardware availability depends on the host. Verify final loudness and visible masks. Source recordings and editable timelines can still expose covered content."
       },
       "zh": {
-        "title": "找出音画偏差，把标记交给剪辑师",
-        "summary": "打开交互式 HTML 同步报告，在可疑切点对照波形和试听，再把复核标记导出给达芬奇、Final Cut 或剪映。",
-        "input": "可读草稿、交换文件或镜头清单。检查同步时另备成片和参考音轨。",
-        "output": "可编辑时间线、转换损失清单和同步报告。复核标记可另存为 EDL、FCPXML 或 JSON，原剪辑不变。",
-        "try": "打开同步报告，比较第三段的延迟和第四段的话筒替换。第五段可用声音不足，先试听，再决定如何标注。",
-        "limits": "文件检查需要 FFmpeg 和 ffprobe。部分专有效果需要重做，数据结构一致也需在目标软件里检查实际渲染。"
+        "title": "给录屏加边框，核对编码器和人声音量",
+        "summary": "导入已获授权的页面点击记录，缩放前先调整遮罩。导出 H.264 时可自动探测硬件编码器，人声预设以 −16 LUFS 为目标。",
+        "input": "经授权的录屏、可选摄像头与人声轨，以及可选的 .sforge-telemetry.json 页面点击记录。",
+        "output": "网页 WebM 预览、本机渲染视频，或 FCPXML 1.10 与镜头清单 1.0。",
+        "try": "切换浏览器、macOS 和手机三种边框。拖动遮罩盖住敏感区域，回看缩放过程，再从导出回执核对实际使用的 VideoToolbox、NVENC、VAAPI 或软件编码。",
+        "limits": "硬件编码取决于本机支持。请复核最终响度和遮罩，妥善保管仍可能包含原始内容的录屏及工程文件。"
       },
-      "revision": "2519b3904668ad37029a433af5a56e1cf1ca69d7"
+      "revision": "bdbf036f75cb1c0afee4ff3ccc753e1591298ced"
     },
     {
       "slug": "nodereel",
@@ -244,37 +244,6 @@
         "limits": "本地渲染需要 FFmpeg 和 ffprobe。只向可信服务提交已核过的工作流，返回的图片仍需人工核验。外部模型可能收费。"
       },
       "revision": "71cad04804594613b73a30ea7db4dc28e440d5e2"
-    },
-    {
-      "slug": "screenforge",
-      "name": "ScreenForge",
-      "tier": "core",
-      "keywords": "automatic zoom screen studio alternative recording recorder product demo spring editor MP4 4K FCPXML WebM FFmpeg MCP 录屏 自动缩放 教程 演示 剪静音 source mask spring camera before blur 局部遮罩 源画面 隐私 VideoToolbox NVENC VAAPI H.264 LUFS podcast-16lufs clean-voice telemetry clicks 遥测 点击 录屏 硬件编码 降噪 设备边框",
-      "license": "MIT",
-      "language": "TypeScript",
-      "version": "v0.4.0",
-      "action": "init-demo walkthrough.sforge.json",
-      "brew": "formula",
-      "pages": [
-        "/screenforge/"
-      ],
-      "en": {
-        "title": "Frame a recording and check the actual encoder",
-        "summary": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
-        "input": "An authorized screen recording, optional webcam and audio, and optional click telemetry in .sforge-telemetry.json.",
-        "output": "A browser WebM preview, a local render or a timeline in FCPXML 1.10 and shot-manifest 1.0.",
-        "try": "Try the browser, macOS and phone frames. Drag a mask over private content, preview the zoom and check the export receipt for VideoToolbox, NVENC, VAAPI or software fallback.",
-        "limits": "Hardware availability depends on the host. Verify final loudness and visible masks. Source recordings and editable timelines can still expose covered content."
-      },
-      "zh": {
-        "title": "给录屏加边框，核对编码器和人声音量",
-        "summary": "导入已获授权的页面点击记录，缩放前先调整遮罩。导出 H.264 时可自动探测硬件编码器，人声预设以 −16 LUFS 为目标。",
-        "input": "经授权的录屏、可选摄像头与人声轨，以及可选的 .sforge-telemetry.json 页面点击记录。",
-        "output": "网页 WebM 预览、本机渲染视频，或 FCPXML 1.10 与镜头清单 1.0。",
-        "try": "切换浏览器、macOS 和手机三种边框。拖动遮罩盖住敏感区域，回看缩放过程，再从导出回执核对实际使用的 VideoToolbox、NVENC、VAAPI 或软件编码。",
-        "limits": "硬件编码取决于本机支持。请复核最终响度和遮罩，妥善保管仍可能包含原始内容的录屏及工程文件。"
-      },
-      "revision": "bdbf036f75cb1c0afee4ff3ccc753e1591298ced"
     },
     {
       "slug": "muxgate",
@@ -309,6 +278,39 @@
       "revision": "f9a0c71294d25ec1a0f2c3a3d48059c80578273d"
     },
     {
+      "slug": "taskproof",
+      "name": "TaskProof",
+      "tier": "engineering",
+      "keywords": "task.yaml agent software training regression walkthrough checks SQLite evidence role success mcp 软件实训 权限 智能体 回归 只读 邮件 adapter-check external adapters GitHub Action JUnit 外部适配器 回归检查 evidence card embed iframe walkthrough payment webhook tenant 支付 重复扣款 嵌入卡片 跨租户",
+      "license": "MIT",
+      "language": "TypeScript",
+      "version": "v0.3.0",
+      "action": "demo",
+      "brew": "formula",
+      "pages": [
+        "/taskproof/",
+        "/taskproof/zh/"
+      ],
+      "en": {
+        "title": "Check what an agent saved after a task",
+        "summary": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
+        "input": "A task definition, an initial state and the actions taken in a practice workspace.",
+        "output": "A verdict with saved evidence. Export an interactive HTML card, a script-free SVG, an iframe snippet or a ScreenForge walkthrough plan.",
+        "try": "Invite a viewer in the two practice builds. Inspect E0003 to find the build that saved an admin. Then try the payment exercise and check whether one webhook charged twice.",
+        "limits": "The browser exercise uses preset cases. Real projects need a trusted state adapter. Missing observations leave the result unverified. Use this project’s release URL or tap. The bare npm and PyPI names belong to others."
+      },
+      "zh": {
+        "title": "智能体显示成功，结果真的保存了吗",
+        "summary": "把证据卡嵌入培训页，或在代码评审中贴出预览。对照成功提示和保存记录，检查角色、重复扣款与跨租户读写。",
+        "input": "任务定义、练习工作区的初始状态和操作记录。",
+        "output": "带证据的判定、可交互的 HTML 卡片、静态 SVG 预览、嵌入代码或 ScreenForge 演示运镜方案。",
+        "try": "在两个示例版本里各邀请一名只读成员。打开 E0003，找出误存为管理员的版本。再试支付卡片，核对同一个回调有没有重复扣款。",
+        "limits": "网页只演示预置场景。真实项目需接入可信的状态适配器，缺少观测时保留“无法验证”。安装请用本项目的完整发布地址或 Tap，npm 和 PyPI 的同名包属于第三方。"
+      },
+      "node": "22.15+",
+      "revision": "8bab6780d9e1c828b7a5456b4703eb05d3923449"
+    },
+    {
       "slug": "mcptape",
       "name": "MCPTape",
       "tier": "engineering",
@@ -326,16 +328,16 @@
         "summary": "Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.",
         "input": "A bundled demo or a supported client configuration and connected server.",
         "output": "An offline audit, redacted recordings, OTLP spans or a prefix diff with a UTF-8 byte offset.",
-        "try": "Run the audit demo and open report.html. With two local recordings, use diff-prefix to find the first difference and inspect the relevant tool declaration.",
-        "limits": "Review exports for sensitive data before sharing. Usage estimates do not establish billing. Live verification can start configured processes."
+        "try": "Run audit --demo in an empty folder and open report.html. It uses synthetic data and does not read or change your client settings. With your own recordings, use diff-prefix to locate the first change.",
+        "limits": "Without a bill, billing.usdDelta is null. Live checks can launch configured programs. Review redactions before sharing and check backups before editing settings."
       },
       "zh": {
         "title": "追踪 MCP 调用，定位前缀从哪里变化",
         "summary": "把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。",
         "input": "内置样本，或受支持的客户端配置和已连接的服务。",
         "output": "离线审计报告、脱敏记录、OTLP 追踪数据或带 UTF-8 字节偏移的前缀差异。",
-        "try": "运行审计示例并打开 report.html。有两次本地记录时，用 diff-prefix 找到首处差异，检查对应的工具声明和顺序。",
-        "limits": "分享前请检查脱敏结果。没有计费证据时只能估算用量，在线复核可能启动配置中的程序。"
+        "try": "先在空目录运行 audit --demo，打开 report.html。示例只用合成数据，不读取或修改客户端设置。另有两次本地录制时，可以用 diff-prefix 查找首处差异。",
+        "limits": "无账单时 billing.usdDelta 为 null。在线复核可能启动配置中的程序。分享前检查脱敏结果，修改设置前先核实备份。"
       },
       "revision": "3a72b6e742fbac9ba57b8200eac10a8655ccb9b9"
     },
@@ -357,16 +359,16 @@
         "summary": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
         "input": "Two pages or local HTML fixtures, viewports and a sequence of browser actions.",
         "output": "A local interactive report, before and after captures, layout-shift evidence and a Markdown summary for code review.",
-        "try": "Open the two-theme report. Compare the late-loading panel and the dark-theme example, then review the failing checkpoint and its screenshot.",
-        "limits": "Local browser measurements reflect the sampled flow and viewport. Redact screenshots and URLs before sharing. Use field data to evaluate real visitors."
+        "try": "In the 128 KB report, open dark-bug in the dark theme to spot the missing total. Select jump to see why a CLS of 0.203 failed the 0.1 limit.",
+        "limits": "The init command creates only a configuration file. Captures need a local browser. The deliberately broken vitals.yaml example exits 1. Check screenshots and URLs before sharing."
       },
       "zh": {
         "title": "对照亮暗双主题，找出页面跳动",
         "summary": "用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。",
         "input": "两个页面或本地 HTML 样例、视口尺寸和浏览器操作序列。",
         "output": "可离线打开的交互报告、前后截图、布局偏移记录和可用于代码评审的 Markdown 摘要。",
-        "try": "打开双主题报告，对照延迟加载的面板和暗色示例，查看触发异常的检查点与当时的截图。",
-        "limits": "本机测量只反映这次操作和视口。分享前请核对截图及网址，真实访客体验还需线上数据。"
+        "try": "打开 128 KB 的双主题报告，在 dark-bug 下切到暗色查看消失的订单总额。再选 jump，核对布局偏移值 0.203 为什么超过 0.1 的上限。",
+        "limits": "init 只生成配置文件，实测需要本机浏览器。vitals.yaml 内含故障样本，预期退出码为 1。分享前检查截图及网址。"
       },
       "revision": "3f5dde15dedc4cba7126ab52d7644ba3aec39e2d"
     },
@@ -388,7 +390,7 @@
         "input": "A scan, phone photo or supported PDF. The built-in exam sample needs no personal document.",
         "output": "Cleaned PNGs and a printable PDF. The worksheet preview and export share the same layout, with 2–12 mm grid spacing.",
         "try": "Move page three to the front, compare a cleaned question with the original, then set a 6 mm dot grid in the worksheet composer. Check the preview before exporting.",
-        "limits": "Handwriting and printed text with similar ink can be confused. Check the result and keep the original."
+        "limits": "The browser app can work offline once cached. Images stay on your machine. Installing the CLI resolves fflate, jpeg-js and pngjs. Check for lost print when ink colors are similar."
       },
       "zh": {
         "title": "净扫台 · 批量整理试卷，生成 A4 练习册",
@@ -396,7 +398,7 @@
         "input": "扫描件、手机照片或支持的 PDF。试用内置试卷无需提供私人文件。",
         "output": "清理后的 PNG 和可打印 PDF。错题页预览与输出使用同一套排版，间距可选 2 至 12 毫米。",
         "try": "把第三页拖到最前，放大对照清理前后的题干。打开错题排版，选 6 毫米点阵，确认预览后再导出。",
-        "limits": "颜色相近的手写字与印刷字可能混淆，请保留原件并核对结果。"
+        "limits": "网页首次缓存完成后可离线处理，图片留在本机。安装 CLI 需获取 fflate、jpeg-js 和 pngjs。墨色接近时可能误删印刷字，请保留原件。"
       },
       "revision": "d7c2c163d4a64584bf2cae62de70fde62e85efc7"
     },
@@ -533,20 +535,20 @@
         "/thumblab/"
       ],
       "en": {
-        "title": "Preview covers under Twitch and Shorts overlays",
+        "title": "Check thumbnail layout and safe zones",
         "summary": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
         "input": "One to three cover images or a local video frame.",
         "output": "Platform previews, a downloadable comparison and local layout checks through the CLI or MCP.",
         "try": "Load a sample, move the title near a corner and compare the two overlays at feed size. Check whether a badge covers a key word.",
-        "limits": "Scores measure layout and legibility. They do not measure real click-through rates or replace a live audience experiment."
+        "limits": "Layout, contrast and legibility checks do not predict impressions or click-through rates. Test with real viewers separately."
       },
       "zh": {
-        "title": "封测实验室 · 预览 Twitch 和 Shorts 网格遮挡",
+        "title": "检查封面版式与安全区遮挡",
         "summary": "切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡。命令行和 MCP 可在本机读取 WebP、AVIF 封面。",
         "input": "一至三张封面图，或从本地视频选出的画面。",
         "output": "平台预览、可下载的封面对比图，以及通过命令行或 MCP 输出的布局检查结果。",
         "try": "载入样例，把标题放在角落，按信息流尺寸切换两种平台预览，查看角标是否盖住关键词。",
-        "limits": "评分依据布局和可读性，未测量真实点击率，也不能替代面向观众的分流实验。"
+        "limits": "分数只反映布局遮挡、对比度和可读性，不能预测曝光或点击率。真实效果需另做受众实验。"
       },
       "revision": "eb54a8e4489cd3ac2cc48d33223b688aba5048ed"
     }

@@ -1,6 +1,6 @@
 ---
 name: thumblab
-description: "Use ThumbLab to preview covers under Twitch and Shorts overlays. 封测实验室 · 预览 Twitch 和 Shorts 网格遮挡。"
+description: "Use ThumbLab to check thumbnail layout and safe zones. 检查封面版式与安全区遮挡。"
 metadata:
   version: 0.4.0
 ---
@@ -15,7 +15,7 @@ One to three cover images or a local video frame.
 
 Platform previews, a downloadable comparison and local layout checks through the CLI or MCP.
 
-Scores measure layout and legibility. They do not measure real click-through rates or replace a live audience experiment.
+Layout, contrast and legibility checks do not predict impressions or click-through rates. Test with real viewers separately.
 
 ## Local setup
 
