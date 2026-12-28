@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://xixihhhh.github.io/</loc></url>
   <url><loc>https://xixihhhh.github.io/ai-short-drama-skill/</loc></url>
+  <url><loc>https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html</loc></url>
   <url><loc>https://xixihhhh.github.io/ai-short-drama-skill/zh.html</loc></url>
   <url><loc>https://xixihhhh.github.io/alternatives/screen-studio/</loc></url>
   <url><loc>https://xixihhhh.github.io/benchmarks/timeline-fidelity/</loc></url>
@@ -21,6 +22,7 @@
   <url><loc>https://xixihhhh.github.io/clipforge/templates.html</loc></url>
   <url><loc>https://xixihhhh.github.io/culldesk/</loc></url>
   <url><loc>https://xixihhhh.github.io/cutbridge/</loc></url>
+  <url><loc>https://xixihhhh.github.io/cutbridge/conformance-matrix.html</loc></url>
   <url><loc>https://xixihhhh.github.io/cutbridge/demo-diff.html</loc></url>
   <url><loc>https://xixihhhh.github.io/cutbridge/otio-benchmark.html</loc></url>
   <url><loc>https://xixihhhh.github.io/fapiaodesk/</loc></url>
@@ -31,9 +33,13 @@
   <url><loc>https://xixihhhh.github.io/loopdeck/</loc></url>
   <url><loc>https://xixihhhh.github.io/mcptape/</loc></url>
   <url><loc>https://xixihhhh.github.io/muxgate/</loc></url>
+  <url><loc>https://xixihhhh.github.io/muxgate/budget-sandbox.html</loc></url>
   <url><loc>https://xixihhhh.github.io/nodereel/</loc></url>
+  <url><loc>https://xixihhhh.github.io/nodereel/preflight-demo.html</loc></url>
   <url><loc>https://xixihhhh.github.io/revcut/</loc></url>
+  <url><loc>https://xixihhhh.github.io/revcut/dub-review-demo.html</loc></url>
   <url><loc>https://xixihhhh.github.io/screenforge/</loc></url>
+  <url><loc>https://xixihhhh.github.io/screenforge/redaction-playground.html</loc></url>
   <url><loc>https://xixihhhh.github.io/subhunter/</loc></url>
   <url><loc>https://xixihhhh.github.io/taskproof/</loc></url>
   <url><loc>https://xixihhhh.github.io/taskproof/zh/</loc></url>
@@ -56,6 +62,7 @@
   <url><loc>https://xixihhhh.github.io/tools/thumblab/</loc></url>
   <url><loc>https://xixihhhh.github.io/tools/uiproof/</loc></url>
   <url><loc>https://xixihhhh.github.io/uiproof/</loc></url>
+  <url><loc>https://xixihhhh.github.io/workflows/e2e-delivery/</loc></url>
   <url><loc>https://xixihhhh.github.io/workflows/video-pipeline/</loc></url>
   <url><loc>https://xixihhhh.github.io/zh.html</loc></url>
   <url><loc>https://xixihhhh.github.io/zh/alternatives/screen-studio/</loc></url>
@@ -77,5 +84,6 @@
   <url><loc>https://xixihhhh.github.io/zh/tools/taskproof/</loc></url>
   <url><loc>https://xixihhhh.github.io/zh/tools/thumblab/</loc></url>
   <url><loc>https://xixihhhh.github.io/zh/tools/uiproof/</loc></url>
+  <url><loc>https://xixihhhh.github.io/zh/workflows/e2e-delivery/</loc></url>
   <url><loc>https://xixihhhh.github.io/zh/workflows/video-pipeline/</loc></url>
 </urlset>

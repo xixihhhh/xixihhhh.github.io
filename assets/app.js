@@ -3,6 +3,61 @@
   const root = document.documentElement;
   const isZh = (root.lang || "").toLowerCase().startsWith("zh");
 
+  const master = document.getElementById("master");
+  if (master) {
+    const chapters = Array.from(document.querySelectorAll("[data-seek]"));
+    function highlight() {
+      const current = chapters.findLast(link => Number(link.dataset.seek) <= master.currentTime);
+      for (const link of chapters) {
+        if (link === current) link.setAttribute("aria-current", "time");
+        else link.removeAttribute("aria-current");
+      }
+    }
+    master.addEventListener("timeupdate", highlight);
+    master.addEventListener("seeked", highlight);
+    const requested = Number(new URLSearchParams(location.search).get("t"));
+    if (requested > 0 && requested < 60) master.currentTime = requested;
+    highlight();
+    for (const link of chapters) {
+      link.addEventListener("click", event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        master.currentTime = Number(link.dataset.seek);
+        highlight();
+        master.scrollIntoView({ block: "nearest" });
+        master.play().catch(() => master.focus());
+      });
+    }
+    const players = [master, ...document.querySelectorAll(".takes audio")];
+    for (const player of players) {
+      player.addEventListener("play", () => {
+        for (const other of players) if (other !== player) other.pause();
+      });
+    }
+    const verify = document.getElementById("verify-master");
+    const message = document.getElementById("verify-result");
+    if (window.crypto?.subtle) {
+      verify.hidden = false;
+      verify.addEventListener("click", async () => {
+        verify.disabled = true;
+        message.textContent = isZh ? "正在核验完整视频…" : "Checking the full video…";
+        try {
+          const response = await fetch(master.src, { cache: "no-store" });
+          if (response.status !== 200) throw new Error("incomplete");
+          const digest = await crypto.subtle.digest("SHA-256", await response.arrayBuffer());
+          const hex = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("");
+          message.textContent = hex === master.dataset.sha
+            ? (isZh ? "成片与回执一致" : "The video matches the receipt.")
+            : (isZh ? "视频与回执不符，请重新下载核对。" : "The video differs from the receipt. Download and check it again.");
+        } catch {
+          message.textContent = isZh ? "未能读取完整视频，请稍后重试。" : "Could not read the entire video. Please try again.";
+        } finally {
+          verify.disabled = false;
+        }
+      });
+    }
+  }
+
   // ── Theme Toggle (auto OS follow + manual toggle) ────────────────
   const mediaDark = window.matchMedia("(prefers-color-scheme: dark)");
   const themeBtn = document.getElementById("theme-toggle");

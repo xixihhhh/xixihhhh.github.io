@@ -25,6 +25,6 @@ codex plugin add hotclip@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/hotclip/) · [中文说明](https://xixihhhh.github.io/zh/tools/hotclip/)
 
-[Release v0.41.2](https://github.com/xixihhhh/hotclip/releases/tag/v0.41.2) · [Source](https://github.com/xixihhhh/hotclip/tree/10865ce2c0ded73c84285d6631070380283b1390) · [License](LICENSE)
+[Release v0.42.0](https://github.com/xixihhhh/hotclip/releases/tag/v0.42.0) · [Source](https://github.com/xixihhhh/hotclip/tree/7342a8c890013fef980ba2b4279116fc68508263) · [License](LICENSE)
 
-[hotclip-mcp-0.41.2.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.41.2/hotclip-mcp-0.41.2.tgz) · SHA-256 e7efa0e2ded9d24dc0bec6f1eafbc6b54c6956445454162b76c8fda8d27607f6
+[hotclip-mcp-0.42.0.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz) · SHA-256 5d551f4d87939e42415e3961e75378b2312c1bf107e9d7d1fdeb054fcfd4f6ce

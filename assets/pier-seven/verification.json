@@ -1,0 +1,259 @@
+{
+  "schema": "revcut.verification.v1",
+  "projectHash": "45dcc4ec25a2625932eb66b81168ed1299118c01e08c835505e6b77a80b70ff8",
+  "confirmationDigest": "1a861b502fe5032f4b6c064ac9924618690a3d1e3a786b6f3782fb98cf9b1f78",
+  "tracks": [
+    {
+      "lang": "en",
+      "frames": 2880000,
+      "sampleRate": 48000,
+      "sha256": "895c75e503cab5c2a1ce6c54dc615f1e8a8e68b0ef4b97f116cf16c51c097deb",
+      "srtSha256": "059989d7baab30f567ce7bb1252bffbd483fbf3a7f84762e3679c21349ad2e2e",
+      "cues": [
+        {
+          "key": "pier.01",
+          "startFrame": 24000,
+          "endFrame": 259200,
+          "rms": 3068.430950562086
+        },
+        {
+          "key": "pier.02",
+          "startFrame": 312000,
+          "endFrame": 547200,
+          "rms": 3116.698780733499
+        },
+        {
+          "key": "pier.03",
+          "startFrame": 600000,
+          "endFrame": 835200,
+          "rms": 3257.531459380253
+        },
+        {
+          "key": "pier.04",
+          "startFrame": 888000,
+          "endFrame": 1123200,
+          "rms": 3219.829370628999
+        },
+        {
+          "key": "pier.05",
+          "startFrame": 1176000,
+          "endFrame": 1411200,
+          "rms": 2653.1296813392673
+        },
+        {
+          "key": "pier.06",
+          "startFrame": 1464000,
+          "endFrame": 1699200,
+          "rms": 3315.823287086025
+        },
+        {
+          "key": "pier.07",
+          "startFrame": 1752000,
+          "endFrame": 1987200,
+          "rms": 2669.2120775638555
+        },
+        {
+          "key": "pier.08",
+          "startFrame": 2040000,
+          "endFrame": 2275200,
+          "rms": 3303.7401729226262
+        },
+        {
+          "key": "pier.09",
+          "startFrame": 2328000,
+          "endFrame": 2563200,
+          "rms": 2986.6072369563653
+        },
+        {
+          "key": "pier.10",
+          "startFrame": 2616000,
+          "endFrame": 2851200,
+          "rms": 3274.0258795809505
+        }
+      ],
+      "mix": {
+        "stem": "en/stem.wav",
+        "mix": "en/mix.wav",
+        "bed": "_me/bed.wav",
+        "channels": 1,
+        "frames": 2880000,
+        "sampleRate": 48000,
+        "duckDb": -12,
+        "attackFrames": 960,
+        "releaseFrames": 5760,
+        "clippedSamples": 0,
+        "stemSha256": "895c75e503cab5c2a1ce6c54dc615f1e8a8e68b0ef4b97f116cf16c51c097deb",
+        "bedSha256": "5b1794cc13184bde6d484feb804d86e11f68cf8fe4ddd5fd696978ae0b368836",
+        "sha256": "c81ee22b8854415c2bb7c60ad14867dc06d1da0532e4bcc423e95db74b7b36b5"
+      }
+    },
+    {
+      "lang": "es",
+      "frames": 2880000,
+      "sampleRate": 48000,
+      "sha256": "5f9af2137b2786adacb5ca45ee6e2a3e5a0d732925bf2fe6efdb383aa0ddcb32",
+      "srtSha256": "0e9dbbb98b831bd522cdffc30c343f731b3987ba8ee367099c3f45cb03bef1a7",
+      "cues": [
+        {
+          "key": "pier.01",
+          "startFrame": 24000,
+          "endFrame": 259200,
+          "rms": 3143.093384449044
+        },
+        {
+          "key": "pier.02",
+          "startFrame": 312000,
+          "endFrame": 547200,
+          "rms": 3257.659639104038
+        },
+        {
+          "key": "pier.03",
+          "startFrame": 600000,
+          "endFrame": 835200,
+          "rms": 3073.5780544641293
+        },
+        {
+          "key": "pier.04",
+          "startFrame": 888000,
+          "endFrame": 1123200,
+          "rms": 2776.8866077972602
+        },
+        {
+          "key": "pier.05",
+          "startFrame": 1176000,
+          "endFrame": 1411200,
+          "rms": 2927.3510517400027
+        },
+        {
+          "key": "pier.06",
+          "startFrame": 1464000,
+          "endFrame": 1699200,
+          "rms": 3142.9305082034916
+        },
+        {
+          "key": "pier.07",
+          "startFrame": 1752000,
+          "endFrame": 1987200,
+          "rms": 3325.83475461105
+        },
+        {
+          "key": "pier.08",
+          "startFrame": 2040000,
+          "endFrame": 2275200,
+          "rms": 3299.2790197195714
+        },
+        {
+          "key": "pier.09",
+          "startFrame": 2328000,
+          "endFrame": 2563200,
+          "rms": 3000.8772706775626
+        },
+        {
+          "key": "pier.10",
+          "startFrame": 2616000,
+          "endFrame": 2851200,
+          "rms": 3324.5291534499447
+        }
+      ],
+      "mix": {
+        "stem": "es/stem.wav",
+        "mix": "es/mix.wav",
+        "bed": "_me/bed.wav",
+        "channels": 1,
+        "frames": 2880000,
+        "sampleRate": 48000,
+        "duckDb": -12,
+        "attackFrames": 960,
+        "releaseFrames": 5760,
+        "clippedSamples": 0,
+        "stemSha256": "5f9af2137b2786adacb5ca45ee6e2a3e5a0d732925bf2fe6efdb383aa0ddcb32",
+        "bedSha256": "5b1794cc13184bde6d484feb804d86e11f68cf8fe4ddd5fd696978ae0b368836",
+        "sha256": "636a9041c36d0407271f768b7b1e3dea40a6038d6218954cc23c043457f5716a"
+      }
+    },
+    {
+      "lang": "zh",
+      "frames": 2880000,
+      "sampleRate": 48000,
+      "sha256": "3fd43362da5a5e0a042543ff9e6360042a7047a8306f20eddbd612b764762cc1",
+      "srtSha256": "8cdb800740ebb1be77d21e3b57bfccf8c751b825dd7a86fbed6c022018c5fa31",
+      "cues": [
+        {
+          "key": "pier.01",
+          "startFrame": 24000,
+          "endFrame": 259200,
+          "rms": 3328.489831324732
+        },
+        {
+          "key": "pier.02",
+          "startFrame": 312000,
+          "endFrame": 547200,
+          "rms": 3323.319750761815
+        },
+        {
+          "key": "pier.03",
+          "startFrame": 600000,
+          "endFrame": 835200,
+          "rms": 3327.303950243263
+        },
+        {
+          "key": "pier.04",
+          "startFrame": 888000,
+          "endFrame": 1123200,
+          "rms": 3362.920526622039
+        },
+        {
+          "key": "pier.05",
+          "startFrame": 1176000,
+          "endFrame": 1411200,
+          "rms": 3257.9180054073618
+        },
+        {
+          "key": "pier.06",
+          "startFrame": 1464000,
+          "endFrame": 1699200,
+          "rms": 3574.4386735499306
+        },
+        {
+          "key": "pier.07",
+          "startFrame": 1752000,
+          "endFrame": 1987200,
+          "rms": 3340.645670726984
+        },
+        {
+          "key": "pier.08",
+          "startFrame": 2040000,
+          "endFrame": 2275200,
+          "rms": 3509.9104949717143
+        },
+        {
+          "key": "pier.09",
+          "startFrame": 2328000,
+          "endFrame": 2563200,
+          "rms": 3451.182289016883
+        },
+        {
+          "key": "pier.10",
+          "startFrame": 2616000,
+          "endFrame": 2851200,
+          "rms": 3445.191618629852
+        }
+      ],
+      "mix": {
+        "stem": "zh/stem.wav",
+        "mix": "zh/mix.wav",
+        "bed": "_me/bed.wav",
+        "channels": 1,
+        "frames": 2880000,
+        "sampleRate": 48000,
+        "duckDb": -12,
+        "attackFrames": 960,
+        "releaseFrames": 5760,
+        "clippedSamples": 0,
+        "stemSha256": "3fd43362da5a5e0a042543ff9e6360042a7047a8306f20eddbd612b764762cc1",
+        "bedSha256": "5b1794cc13184bde6d484feb804d86e11f68cf8fe4ddd5fd696978ae0b368836",
+        "sha256": "10f67317ecbde902ea0af6cec784e52df7ac5ce42cff261a49360d96f8500cca"
+      }
+    }
+  ]
+}

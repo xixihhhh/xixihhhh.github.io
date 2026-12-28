@@ -1,0 +1,13 @@
+{
+  "schema": "dramake.continuity-report.v1",
+  "series_id": "pier-seven",
+  "ok": true,
+  "summary": {
+    "episodes": 2,
+    "shots": 8,
+    "dialogues": 11,
+    "changes": 0,
+    "conflicts": 0
+  },
+  "issues": []
+}

@@ -25,6 +25,6 @@ codex plugin add clipforge@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/clipforge/) · [中文说明](https://xixihhhh.github.io/zh/tools/clipforge/)
 
-[Release v0.15.1](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.1) · [Source](https://github.com/xixihhhh/clipforge/tree/56654e6128e3dbaf5141b856f94be0ad8853d40d) · [License](LICENSE)
+[Release v0.16.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.16.0) · [Source](https://github.com/xixihhhh/clipforge/tree/d0b5cb0a8f287d42bbca9e27568724da601b10e8) · [License](LICENSE)
 
-[clipforge-mcp-0.3.6.tgz](https://github.com/xixihhhh/clipforge/releases/download/v0.15.1/clipforge-mcp-0.3.6.tgz) · SHA-256 fc9e6676088f7e6fdd658b393736fa14b0a30db60c7816e18f1bf0b5152fadbf
+[clipforge-mcp-0.4.0.tgz](https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-mcp-0.4.0.tgz) · SHA-256 80372af276ea002d481c3ecfb132829a33f2f46320478a4df9f7d26a2e2047d2

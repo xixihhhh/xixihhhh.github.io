@@ -3,6 +3,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { topicPages } from './topics.mjs';
+import { deliveryPage, examples as browserExamples, proofSection, slug as deliverySlug } from './delivery.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = name => JSON.parse(readFileSync(join(root, name), 'utf8'));
@@ -110,20 +111,20 @@ function code(text, zh, id) {
 }
 const icon = `<svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>`;
 
-function shell({ zh, path, title, description, graph, body, product }) {
+function shell({ zh, path, title, description, graph, body, product, photo = product ? image(product) : image() }) {
   const url = origin + local(path, zh);
   const home = local('/', zh);
   const other = local(path, !zh);
   const label = (en, cn) => t(zh, en, cn);
   const lang = zh ? 'zh-CN' : 'en';
   const nav = [
+    ...(path==='/' || path==='/'+deliverySlug+'/' ? [[home+'#proofs', label('Demos','互动实测')]] : []),
     [home + '#directory', label('Tools','工具目录')],
     [local('/workflows/video-pipeline/', zh),label('Workflow','工作流')],
     [local('/benchmarks/timeline-fidelity/', zh),label('Benchmarks','实测')],
     [home + '#agents', label('Install','安装')],
   ].map(([target, name]) => `<a href="${target}">${name}</a>`).join('');
   const main = path === '/';
-  const photo = product ? image(product) : image();
   const data = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2).replaceAll('<', '\\u003c');
   return `<!doctype html>
 <html lang="${lang}">
@@ -146,7 +147,7 @@ function shell({ zh, path, title, description, graph, body, product }) {
   <meta property="og:image" content="${photo}">
   <meta property="og:image:alt" content="${esc(title)}">
   <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="${product ? 640 : 630}">
+  <meta property="og:image:height" content="${path==='/'+deliverySlug+'/' ? 720 : product ? 640 : 630}">
   <meta property="og:locale" content="${zh ? 'zh_CN' : 'en_US'}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
@@ -241,6 +242,9 @@ function localVideo(p, zh) {
     const cli = 'npx -y --ignore-scripts --package ' + download(p,packageAsset(p)) + ' hotclip';
     return `<p>${a('With Node.js 20+ and npm, list the four built-in recipes. The first run downloads the package, prints the list and exits.', '先准备 Node.js 20 以上版本和 npm。首次运行会下载工具，列出四套内置配方后自动退出。')}</p>
       ${code(cli+' list-recipes',zh,'first-run')}
+      <p>${a('Try the bundled interview in a new folder with FFmpeg and ffprobe. The second export uses the first cut list to correct the subtitles.', '在新目录用 FFmpeg 和 ffprobe 试剪内置访谈。第二次导出读取第一次的选段，只校正字幕。')}</p>
+      ${code(cli+' demo-export --out first --json\n'+cli+' demo-export --captions-only --clips first/clips.json --out revised --json',zh,'demo-edit')}
+      <p><a class="inline" href="${local('/'+deliverySlug+'/',zh)}#step-4">${a('See the shared brand style on Pier Seven','查看《七号码头》使用的品牌样式')} ${icon}</a></p>
       <p><a class="inline" href="${repo(p)}/blob/${p.version}/docs/recipes/README.md#无需模型的本地复跑">${a('Run the two-episode example','复跑两期交付案例')} ${icon}</a></p>
       <h3>${a('Cut your own recording','剪自己的素材')}</h3>
       <p>${a('Put episode.mp4 (at least 32 seconds), its source-time episode.srt and the linked weekly-cuts.json in an empty folder. Install ffprobe and FFmpeg with libx264 and the subtitles filter. The command exports seconds 2–32 into this-week without transcription.', '在空目录放入至少 32 秒的 episode.mp4、按原片计时的 episode.srt 和下方选段文件。准备 ffprobe 和支持 libx264、subtitles 的 FFmpeg。命令会截取第 2 到 32 秒，输出到 this-week，无需转写。')}</p>
@@ -253,7 +257,10 @@ function localVideo(p, zh) {
     <p>${a('Start a local ClipForge instance on port 3000 and export a video in the workbench. In the tagged source folder with Node.js 24, list projects, then replace PROJECT_ID with the ID of your exported project to check its video and sound.', '按安装说明启动本机 3000 端口的 ClipForge 实例，在工作台导出一条视频。用 Node.js 24 在对应版本的源码根目录列出项目，再把 PROJECT_ID 换成已出片的项目编号，检查画面和声音。')}</p>
     <a class="inline" href="${repo(p)}/blob/${p.version}/install.md">${a('Local setup and requirements','本机实例与环境说明')} ${icon}</a>
     ${code('node bin/clipforge.mjs list',zh,'local-list')}
-    ${code('node bin/clipforge.mjs qc --project PROJECT_ID',zh,'local-qc')}`;
+    ${code('node bin/clipforge.mjs qc --project PROJECT_ID',zh,'local-qc')}
+    <h3>${a('Verify a portable revision','核验便携修改包')}</h3>
+    <p>${a('Listen to the flagged lines before confirming a price change. For an offline handoff, unpack a trusted portable revision and run its verifier from the extracted folder. A missing file or pending voice check blocks acceptance.', '改价后先试听标出的口播。收到可信来源的便携修改包，在解压目录运行核验命令。缺少文件或口播未确认时，不能按验收通过处理。')}</p>
+    ${code('node relink-verify.mjs',zh,'local-relink')}`;
 }
 
 function agentSetup(p, zh) {
@@ -358,7 +365,9 @@ function pipeline(zh) {
 for (const zh of [false, true]) {
   const a=(en,cn)=>t(zh,en,cn);
   const stories = topicPages({ zh, otioURL:otioURL(zh), code: (value, id) => code(value, zh, id), project, command, origin, details: p=>details(p, zh), live: p=>live(p,zh), repo, esc, release });
-  assert.deepEqual(stories.map(s=>s.path), topics);
+  assert.deepEqual([...stories.map(s=>s.path), deliverySlug], topics);
+  const film = deliveryPage({ origin, zh, releases, project, release, code, profile, local });
+  write(local(film.path,zh)+'index.html',shell({ zh, ...film }));
   const links = stories.map(item=>`<a class="story" href="${local('/'+item.path+'/',zh)}"><span>${esc(item.label)}</span><strong>${esc(item.title)} ${icon}</strong></a>`).join('');
   const title = a('Local video delivery tools · xixihhhh Studio','本地视频交付工具 · xixihhhh Studio');
   const description = a('Reuse an episode layout with HotClip, review price changes with ClipForge and compare 13 ASWF OTIO samples with CutBridge. Try the examples in your browser.','用 HotClip 复用栏目版式，用 ClipForge 核对改价后的口播和画面，用 CutBridge 对照 13 个 ASWF OTIO 样本。打开浏览器即可试用。');
@@ -373,6 +382,7 @@ for (const zh of [false, true]) {
     </div>
     ${featureDemo(zh)}
   </section>
+  ${proofSection({ origin, zh, local, icon })}
   ${directory(zh)}
   <section id="principles" class="block"><h2>${a('Examples and field tests','用例与实测')}</h2><div class="topics">${links}</div></section>
   ${pipeline(zh)}
@@ -441,6 +451,8 @@ for (const zh of [false, true]) {
         ${code(command(p, !zh && p.slug==='subhunter' ? 'demo cn --lang en' : p.action),zh,'first-run')}`}
         ${p.slug==='cutbridge' ? `<p>${a('The example writes two clips and two titles to handoff.fcpxml. Now check its source files. The bundled example lacks the recording, so the next command should report missing media and exit 1. Only check paths from trusted projects.', '转换后可在 handoff.fcpxml 里看到两段画面和两条字幕。内置样例没有附原片，下面的命令应报告缺片并返回 1。请只对可信工程检查本机路径。')}</p>
         ${code(command(p,'inspect --example hotclip --to manifest --check-media --fail-on-red --json'),zh,'media-check')}
+        <p><a class="inline" href="${origin}/cutbridge/conformance-matrix.html?lang=${a('en','zh')}">${a('Explore 88 additional cases','浏览另外 88 个兼容样本')}</a> · ${a('Read the failure counts in the report. These tests use format adapters.','请查看报告的失败计数。测试使用格式转换程序，未验证商业剪辑软件。')}</p>
+        ${code(command(p,'conformance run --json'),zh,'matrix-run')}
         `:''}${p.brew === 'formula' && p.slug !== 'muxgate' ? code('brew install xixihhhh/tap/'+p.slug,zh,'brew-run'):''}
         ${p.brew === 'cask' ? code('brew install --cask xixihhhh/tap/'+p.slug,zh,'cask-run'):''}
         ${['clipforge','muxgate'].includes(p.slug) ? code('docker pull '+(p.slug==='clipforge' ? '--platform linux/amd64 ' : '')+'ghcr.io/xixihhhh/'+p.slug+':'+p.version.slice(1),zh,'docker-pull') : ''}
@@ -471,7 +483,15 @@ for (const zh of [false, true]) {
     write(local(path,zh)+'index.html',shell({zh,path,title,description:story.desc,graph,body:page}));
   }
 }
-const llms=['# xixihhhh Studio','','> Open-source tools for local video delivery. Check each project’s release and execution limits.','','## Browser examples','','- [HotClip review challenge]('+challenge+')','- [CutBridge · 13 ASWF OTIO samples]('+benchmark+')','','## Reproducible examples',''];
+const llms=['# xixihhhh Studio','','> Open-source tools for local video delivery. Check each project’s release and execution limits.','','## Browser examples',''];
+for (const { name, links } of browserExamples(origin, false)) {
+  for (const [url, label] of links) {
+    const path = new URL(url).pathname;
+    assert.ok(project(path.split('/')[1]).pages.includes(path), 'Demo missing from sitemap: ' + path);
+    llms.push('- ['+name+' · '+label+']('+origin+path+')');
+  }
+}
+llms.push('- [Pier Seven · 60-second edit and replay kit]('+origin+'/'+deliverySlug+'/) · [中文]('+origin+'/zh/'+deliverySlug+'/)', '', '## Reproducible examples','');
 for (const [i,title] of ['ScreenForge and Screen Studio','Timeline fidelity','Offline video and task workflow'].entries()) {
   llms.push('- ['+title+']('+origin+'/'+topics[i]+'/)');
 }

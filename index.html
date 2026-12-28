@@ -243,7 +243,7 @@
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="/"><img src="/assets/favicon.svg" width="30" height="30" alt="">xixihhhh <span>Studio</span></a>
-    <nav class="desktop" aria-label="Main"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a></nav>
+    <nav class="desktop" aria-label="Main"><a href="/#proofs">Demos</a><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a></nav>
     <div class="controls">
       <a class="lang" lang="zh-CN" href="/zh.html">中文</a>
       <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme" aria-pressed="false">
@@ -255,7 +255,7 @@
       </button>
     </div>
   </div>
-  <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
+  <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#proofs">Demos</a><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><section class="hero">
     <div>
@@ -288,6 +288,18 @@
     </section>
   </div>
   </section>
+  <section id="proofs" class="proofs" aria-labelledby="proof-title">
+    <h2 id="proof-title">Eight demos. No installation.</h2>
+    <p>Try a single check in 15 seconds, or jump to any step in the one-minute film.</p>
+    <div class="proof-layout">
+      <ul class="proof-list"><li data-proof="HotClip"><strong>HotClip</strong><div><a href="https://xixihhhh.github.io/hotclip/review-challenge.html?lang=en">Try an old approval on a corrected cut <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></li><li data-proof="CutBridge"><strong>CutBridge</strong><div><a href="https://xixihhhh.github.io/cutbridge/otio-benchmark.html?lang=en">13 ASWF samples <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=en">88 NLE cases <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></li><li data-proof="ScreenForge"><strong>ScreenForge</strong><div><a href="https://xixihhhh.github.io/screenforge/redaction-playground.html?lang=en">Test a mask and inspect recorded events <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></li><li data-proof="RevCut"><strong>RevCut</strong><div><a href="https://xixihhhh.github.io/revcut/dub-review-demo.html?lang=en">Hear the background dip under three voices <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></li><li data-proof="Dramake"><strong>Dramake</strong><div><a href="https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=en">Find a continuity slip between episodes <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></li><li data-proof="NodeReel"><strong>NodeReel</strong><div><a href="https://xixihhhh.github.io/nodereel/preflight-demo.html?lang=en">Preflight ComfyUI and compare two runs <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></li><li data-proof="MuxGate"><strong>MuxGate</strong><div><a href="https://xixihhhh.github.io/muxgate/budget-sandbox.html?lang=en">Test six concurrent requests and a circuit breaker <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div></li></ul>
+      <a class="proof-film" data-proof="Pier Seven" href="/workflows/e2e-delivery/">
+        <img src="/assets/pier-seven/poster.jpg" width="1280" height="720" alt="" loading="lazy">
+        <strong>Pier Seven · Watch all 60 seconds <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></strong>
+        <span>Follow the same line through five tools and check the files.</span>
+      </a>
+    </div>
+  </section>
   <section id="directory">
     <div class="toolbar">
       <div class="pills" role="group" aria-label="Categories">
@@ -306,17 +318,17 @@
       <span id="studios" class="legacy"></span><span id="suite" class="legacy"></span>
       <h2>Video production and delivery</h2>
       <div class="entries"><article id="hotclip" class="tool" data-tool-card data-category="core" data-keywords="hotclip AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 weekly-recap podcast-dual-speaker gaming-facecam-pip course-chapter-reel recipes locked captions 周报 双人播客 游戏画中画 课程章节 配方 锁剪点 review challenge episode delivery 审片挑战 旧批准 第二期 沿用栏目版式，逐版核对交付 Reuse a series layout and review each cut AGPL-3.0-only">
-          <h3><a href="/tools/hotclip/">HotClip</a> <a class="release" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.41.2" aria-label="HotClip v0.41.2">v0.41.2</a></h3>
+          <h3><a href="/tools/hotclip/">HotClip</a> <a class="release" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.42.0" aria-label="HotClip v0.42.0">v0.42.0</a></h3>
           <p>Reuse a series layout and review each cut</p>
           <div class="links"><a href="/tools/hotclip/">Guide</a><a href="https://xixihhhh.github.io/hotclip/en.html">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/hotclip" aria-label="HotClip GitHub">GitHub</a></div>
         </article>
 <article id="clipforge" class="tool" data-tool-card data-category="core" data-keywords="clipforge ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客 改完商品价格，核对字幕、口播和画面 Check a price change before delivery AGPL-3.0-only">
-          <h3><a href="/tools/clipforge/">ClipForge</a> <a class="release" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.15.1" aria-label="ClipForge v0.15.1">v0.15.1</a></h3>
+          <h3><a href="/tools/clipforge/">ClipForge</a> <a class="release" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.16.0" aria-label="ClipForge v0.16.0">v0.16.0</a></h3>
           <p>Check a price change before delivery</p>
           <div class="links"><a href="/tools/clipforge/">Guide</a><a href="https://xixihhhh.github.io/clipforge/en.html">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/clipforge" aria-label="ClipForge GitHub">GitHub</a></div>
         </article>
 <article id="cutbridge" class="tool" data-tool-card data-category="core" data-keywords="cutbridge CapCut Jianying DaVinci Resolve FCPXML EDL xmeml NLE OTIO SRT timeline converter conform diff format lint Premiere Pro 剪映 达芬奇 草稿 转换 时间线 互转 保真 verify-sync microphone audio alignment fcpxmld sync drift 话筒替换 声音错位 音画同步 HTML sync evidence evidence markers verify-sync EDL chapters 音画 取证 证据链 同步报告 标记 NLE 修复 ASWF OpenTimelineIO OTIO benchmark media missing 缺片 样本 基准 核对时间线互转后保留了什么 Check what survives a timeline conversion MIT">
-          <h3><a href="/tools/cutbridge/">CutBridge</a> <a class="release" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1" aria-label="CutBridge v0.6.1">v0.6.1</a></h3>
+          <h3><a href="/tools/cutbridge/">CutBridge</a> <a class="release" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.0" aria-label="CutBridge v0.7.0">v0.7.0</a></h3>
           <p>Check what survives a timeline conversion</p>
           <div class="links"><a href="/tools/cutbridge/">Guide</a><a href="https://xixihhhh.github.io/cutbridge/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a href="https://github.com/xixihhhh/cutbridge" aria-label="CutBridge GitHub">GitHub</a></div>
         </article>
@@ -480,7 +492,7 @@ codex plugin add hotclip@xixihhhh-studio</code></pre>
         &quot;-y&quot;,
         &quot;--ignore-scripts&quot;,
         &quot;--package&quot;,
-        &quot;https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz&quot;,
+        &quot;https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz&quot;,
         &quot;cutbridge&quot;,
         &quot;mcp&quot;
       ]
@@ -521,8 +533,8 @@ codex plugin add hotclip@xixihhhh-studio</code></pre>
 <div role="tabpanel" id="panel-skills" aria-labelledby="tab-skills" hidden><div class="codebox"><pre><code id="cmd-skills">npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="cmd-skills">Copy</button></div></div>
       <details><summary>Connect MCP without a plugin</summary>
-        <div class="codebox"><pre><code id="direct-claude">claude mcp add hotclip -- npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.41.2/hotclip-mcp-0.41.2.tgz hotclip-mcp</code></pre>
-    <button type="button" class="copy-btn" data-copy-btn data-copy-target="direct-claude">Copy</button></div><div class="codebox"><pre><code id="direct-codex">codex mcp add hotclip -- npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.41.2/hotclip-mcp-0.41.2.tgz hotclip-mcp</code></pre>
+        <div class="codebox"><pre><code id="direct-claude">claude mcp add hotclip -- npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz hotclip-mcp</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="direct-claude">Copy</button></div><div class="codebox"><pre><code id="direct-codex">codex mcp add hotclip -- npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz hotclip-mcp</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="direct-codex">Copy</button></div>
       </details>
   </section></main>

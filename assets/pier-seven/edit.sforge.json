@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0",
+  "id": "pier-seven",
+  "name": "Pier Seven",
+  "source": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "durationMs": 60000
+  },
+  "stage": {
+    "aspectRatio": "16:9",
+    "windowFrame": "none",
+    "paddingPct": 0,
+    "cornerRadius": 0,
+    "shadowStrength": 0,
+    "motionBlurStrength": 0.35,
+    "cursorVisible": false
+  },
+  "webcam": {
+    "enabled": false
+  },
+  "keystrokes": [],
+  "audio": {
+    "silenceCutEnabled": false
+  },
+  "videoSegments": [
+    {
+      "id": "master",
+      "startMs": 0,
+      "endMs": 60000,
+      "speed": 1,
+      "sourceInMs": 0,
+      "muted": false
+    }
+  ],
+  "zoomClips": [
+    {
+      "id": "zoom",
+      "startMs": 50800,
+      "endMs": 56000,
+      "scale": 1.1,
+      "focusX": 0.5,
+      "focusY": 0.49,
+      "followCursor": false,
+      "springPreset": "smooth"
+    }
+  ],
+  "redactionMasks": [
+    {
+      "id": "access-code",
+      "x": 0.8046875,
+      "y": 0.05277777777777778,
+      "width": 0.115625,
+      "height": 0.05,
+      "paddingPx": 10,
+      "color": "#365269",
+      "startMs": 0,
+      "endMs": 60000
+    }
+  ]
+}

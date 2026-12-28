@@ -37,10 +37,10 @@
       "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
       "url": "https://xixihhhh.github.io/tools/cutbridge/",
       "image": "https://xixihhhh.github.io/cutbridge/assets/social-preview.png",
-      "softwareVersion": "0.6.1",
+      "softwareVersion": "0.7.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1",
+      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -94,7 +94,7 @@
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/cutbridge/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/cutbridge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Compare 13 ASWF OTIO samples. Nine retained track count, clip count and duration, but only two had no warnings. Three changed and one was rejected.</p>
+        <p>Compare 13 ASWF OTIO samples and explore a separate matrix of 88 inputs. The latter records 11 passes, 47 degradations, 11 rejected inputs and 19 failures.</p>
         <a class="inline" href="https://xixihhhh.github.io/cutbridge/otio-benchmark.html">Check 13 ASWF OTIO samples <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
          · <a class="inline" href="https://xixihhhh.github.io/cutbridge/sync-report.html">Inspect the sync evidence <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · <a class="inline" href="https://xixihhhh.github.io/cutbridge/demo-diff.html">Inspect a timeline diff <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
         <dl class="facts">
@@ -105,20 +105,23 @@
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
         <p>The example writes two clips and two titles to handoff.fcpxml. Now check its source files. The bundled example lacks the recording, so the next command should report missing media and exit 1. Only check paths from trusted projects.</p>
-        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
+        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="media-check">Copy</button></div>
+        <p><a class="inline" href="https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=en">Explore 88 additional cases</a> · Read the failure counts in the report. These tests use format adapters.</p>
+        <div class="codebox"><pre><code id="matrix-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz cutbridge conformance run --json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="matrix-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/cutbridge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1">CutBridge · v0.6.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.0">CutBridge · v0.7.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz">cutbridge-0.6.1.tgz</a><code>3fef668ffabf28a6a5ace4d13d7b21a246582ac88ef364a7f8b3fd3110d3dfac</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz.sha256">cutbridge-0.6.1.tgz.sha256</a><code>c56dd13161d52af1b63e007fe17a87b907702abbd52cb98496f1c629598d3a5a</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz">cutbridge-0.7.0.tgz</a><code>24422019419857e77f910c98a81119bf78bb8319ca1cd3b6d8c47da46d39afeb</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz.sha256">cutbridge-0.7.0.tgz.sha256</a><code>4d2a5d96f7ebe4cb7d4989a4f90ce1628774234a0de2fba80fcb0a0eb652b99e</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/cutbridge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

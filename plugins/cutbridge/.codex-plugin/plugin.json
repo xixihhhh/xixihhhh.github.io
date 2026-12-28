@@ -1,6 +1,6 @@
 {
   "name": "cutbridge",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
   "author": {
     "name": "xixihhhh",

@@ -1,0 +1,307 @@
+{
+  "first": {
+    "deliveryId": "c27b04ab-0fab-466f-a2b3-29687893325c",
+    "mediaSha256": "94aff5a810106c1862089bd9731aab2a74cd29a5d22470754dfb6f5da44b4404",
+    "reviewSha256": "ffcda093f4461762788af56af72a99de1430b2f9d5301f3cb28643fce423c9c3",
+    "cutLock": {
+      "startSec": 0,
+      "endSec": 60,
+      "segments": [
+        {
+          "startSec": 0,
+          "endSec": 3
+        },
+        {
+          "startSec": 3,
+          "endSec": 12
+        },
+        {
+          "startSec": 12,
+          "endSec": 21
+        },
+        {
+          "startSec": 21,
+          "endSec": 24
+        },
+        {
+          "startSec": 24,
+          "endSec": 36
+        },
+        {
+          "startSec": 36,
+          "endSec": 48
+        },
+        {
+          "startSec": 48,
+          "endSec": 60
+        }
+      ],
+      "frameCount": 1440
+    },
+    "captions": [
+      {
+        "startSec": 0.5,
+        "endSec": 3,
+        "text": "The courier reaches"
+      },
+      {
+        "startSec": 3,
+        "endSec": 5.5,
+        "text": "Pier Four in a yellow coat."
+      },
+      {
+        "startSec": 6.5,
+        "endSec": 9,
+        "text": "A red coat and a broken seal"
+      },
+      {
+        "startSec": 9,
+        "endSec": 11.5,
+        "text": "give away the next take."
+      },
+      {
+        "startSec": 12.5,
+        "endSec": 15,
+        "text": "Back in yellow, the courier"
+      },
+      {
+        "startSec": 15,
+        "endSec": 17.5,
+        "text": "carries a sealed letter."
+      },
+      {
+        "startSec": 18.5,
+        "endSec": 21,
+        "text": "The picture cuts in two."
+      },
+      {
+        "startSec": 21,
+        "endSec": 23.5,
+        "text": "The sentence stays in one piece."
+      },
+      {
+        "startSec": 24.5,
+        "endSec": 27,
+        "text": "Three voices share"
+      },
+      {
+        "startSec": 27,
+        "endSec": 29.5,
+        "text": "the sound of the waves."
+      },
+      {
+        "startSec": 30.5,
+        "endSec": 33,
+        "text": "One unchecked line stops the mix."
+      },
+      {
+        "startSec": 33,
+        "endSec": 35.5,
+        "text": "Now listen to the swell."
+      },
+      {
+        "startSec": 36.5,
+        "endSec": 39,
+        "text": "The caption said Pier Four."
+      },
+      {
+        "startSec": 39,
+        "endSec": 41.5,
+        "text": "Listen again."
+      },
+      {
+        "startSec": 42.5,
+        "endSec": 45,
+        "text": "Pier Seven. Same frames,"
+      },
+      {
+        "startSec": 45,
+        "endSec": 47.5,
+        "text": "new approval required."
+      },
+      {
+        "startSec": 48.5,
+        "endSec": 51,
+        "text": "Cover the access code"
+      },
+      {
+        "startSec": 51,
+        "endSec": 53.5,
+        "text": "before the camera moves."
+      },
+      {
+        "startSec": 54.5,
+        "endSec": 57,
+        "text": "Only the rendered picture is masked."
+      },
+      {
+        "startSec": 57,
+        "endSec": 59.5,
+        "text": "Keep the source private."
+      }
+    ],
+    "timing": {
+      "width": 1280,
+      "height": 720,
+      "frames": 1440,
+      "fps": 24,
+      "decodedPcmSha256": "08392b51bb05c9a8f36bb5e190994547a9f82a2f8ae9a7db1c3a1f1f7561411b"
+    },
+    "qa": [
+      "响度 -16.2 LUFS 偏离 -14 目标 2.2 LU"
+    ]
+  },
+  "corrected": {
+    "deliveryId": "6bc0d7f1-8c39-4a5b-a3e8-e7f0bd19c43c",
+    "mediaSha256": "6dfe2ab4d20616fd7c8c501241626310e8be1fd6cf49a34692701bb78e8d709d",
+    "reviewSha256": "0da2a973e1bb614cde94734f63a8a5fe766d82f855142d7dcab013f87665e43e",
+    "cutLock": {
+      "startSec": 0,
+      "endSec": 60,
+      "segments": [
+        {
+          "startSec": 0,
+          "endSec": 3
+        },
+        {
+          "startSec": 3,
+          "endSec": 12
+        },
+        {
+          "startSec": 12,
+          "endSec": 21
+        },
+        {
+          "startSec": 21,
+          "endSec": 24
+        },
+        {
+          "startSec": 24,
+          "endSec": 36
+        },
+        {
+          "startSec": 36,
+          "endSec": 48
+        },
+        {
+          "startSec": 48,
+          "endSec": 60
+        }
+      ],
+      "frameCount": 1440
+    },
+    "captions": [
+      {
+        "startSec": 0.5,
+        "endSec": 3,
+        "text": "The courier reaches"
+      },
+      {
+        "startSec": 3,
+        "endSec": 5.5,
+        "text": "Pier Seven in a yellow coat."
+      },
+      {
+        "startSec": 6.5,
+        "endSec": 9,
+        "text": "A red coat and a broken seal"
+      },
+      {
+        "startSec": 9,
+        "endSec": 11.5,
+        "text": "give away the next take."
+      },
+      {
+        "startSec": 12.5,
+        "endSec": 15,
+        "text": "Back in yellow, the courier"
+      },
+      {
+        "startSec": 15,
+        "endSec": 17.5,
+        "text": "carries a sealed letter."
+      },
+      {
+        "startSec": 18.5,
+        "endSec": 21,
+        "text": "The picture cuts in two."
+      },
+      {
+        "startSec": 21,
+        "endSec": 23.5,
+        "text": "The sentence stays in one piece."
+      },
+      {
+        "startSec": 24.5,
+        "endSec": 27,
+        "text": "Three voices share"
+      },
+      {
+        "startSec": 27,
+        "endSec": 29.5,
+        "text": "the sound of the waves."
+      },
+      {
+        "startSec": 30.5,
+        "endSec": 33,
+        "text": "One unchecked line stops the mix."
+      },
+      {
+        "startSec": 33,
+        "endSec": 35.5,
+        "text": "Now listen to the swell."
+      },
+      {
+        "startSec": 36.5,
+        "endSec": 39,
+        "text": "The caption said Pier Four."
+      },
+      {
+        "startSec": 39,
+        "endSec": 41.5,
+        "text": "Listen again."
+      },
+      {
+        "startSec": 42.5,
+        "endSec": 45,
+        "text": "Pier Seven. Same frames,"
+      },
+      {
+        "startSec": 45,
+        "endSec": 47.5,
+        "text": "new approval required."
+      },
+      {
+        "startSec": 48.5,
+        "endSec": 51,
+        "text": "Cover the access code"
+      },
+      {
+        "startSec": 51,
+        "endSec": 53.5,
+        "text": "before the camera moves."
+      },
+      {
+        "startSec": 54.5,
+        "endSec": 57,
+        "text": "Only the rendered picture is masked."
+      },
+      {
+        "startSec": 57,
+        "endSec": 59.5,
+        "text": "Keep the source private."
+      }
+    ],
+    "timing": {
+      "width": 1280,
+      "height": 720,
+      "frames": 1440,
+      "fps": 24,
+      "decodedPcmSha256": "08392b51bb05c9a8f36bb5e190994547a9f82a2f8ae9a7db1c3a1f1f7561411b"
+    },
+    "qa": [
+      "响度 -16.2 LUFS 偏离 -14 目标 2.2 LU"
+    ]
+  },
+  "rejection": "Wrong delivery or invalid review feedback"
+}

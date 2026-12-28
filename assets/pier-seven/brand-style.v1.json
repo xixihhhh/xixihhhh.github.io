@@ -1,0 +1,18 @@
+{
+  "schema": "brand-style.v1",
+  "name": "Pier Seven",
+  "preset": "editorial-lower-third",
+  "safeMargin": 18,
+  "title": {
+    "text": "PIER SEVEN   /   DELIVERY CUT", "align": "left", "x": 0.071, "y": 0.078,
+    "fontSize": 22, "color": "#0A2132", "strokeWidth": 0, "strokeColor": "#0A2132",
+    "shadow": 0, "shadowColor": "#0A2132", "backgroundColor": "#74E1CF",
+    "backgroundOpacity": 1, "radius": 4, "paddingX": 12, "paddingY": 5
+  },
+  "subtitle": {
+    "text": "", "align": "left", "x": 0.071, "y": 0.15, "fontSize": 18,
+    "color": "#FFF4D7", "strokeWidth": 0, "strokeColor": "#0A2132",
+    "shadow": 0, "shadowColor": "#0A2132", "backgroundColor": "#0A2132",
+    "backgroundOpacity": 0, "radius": 0, "paddingX": 0, "paddingY": 0
+  }
+}

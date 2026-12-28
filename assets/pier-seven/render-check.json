@@ -1,0 +1,21 @@
+{
+  "width": 1280,
+  "height": 720,
+  "frames": 1440,
+  "fps": 24,
+  "decodedPcmSha256": "e0e128be0f968667970f082bd02fef3a3ed3f5937e271ed60d39562e4e1bf6fc",
+  "bytes": 3595879,
+  "sha256": "09963fa4e79b64735e149eaf4c98dfa27ff73e8662c90f2b54e680ac3de502fc",
+  "source": {
+    "frames": 1440,
+    "markedFrames": 1440,
+    "minMarkedSamples": 1223,
+    "maxMarkedSamples": 1225
+  },
+  "export": {
+    "frames": 1440,
+    "markedFrames": 0,
+    "minMarkedSamples": 0,
+    "maxMarkedSamples": 0
+  }
+}

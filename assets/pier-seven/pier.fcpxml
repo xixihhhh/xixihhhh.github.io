@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+    <effect id="r2" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+    <asset id="r3" name="V1 · V1" start="0s" duration="60s" hasVideo="1" hasAudio="1" format="r1" audioSources="1" audioChannels="2" audioRate="48000">
+      <media-rep kind="original-media" src="file:///picture.mp4"/>
+      <metadata>
+        <md key="com.apple.proapps.studio.reel" value="PICTURE"/>
+      </metadata>
+    </asset>
+  </resources>
+  <library>
+    <event name="Pier Seven">
+      <project name="Pier Seven">
+        <sequence format="r1" duration="60s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="V1 · V1" ref="r3" offset="0s" start="0s" duration="3s" format="r1" tcFormat="NDF">
+              <title name="The courier reaches Pier Seven in a yell" ref="r2" lane="3" offset="1/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts1">The courier reaches Pier Seven in a yellow coat.</text-style>
+                </text>
+                <text-style-def id="ts1">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.01"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="A red coat and a broken seal give away t" ref="r2" lane="3" offset="13/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts2">A red coat and a broken seal give away the next take.</text-style>
+                </text>
+                <text-style-def id="ts2">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.02"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="Back in yellow, the courier carries a se" ref="r2" lane="3" offset="25/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts3">Back in yellow, the courier carries a sealed letter.</text-style>
+                </text>
+                <text-style-def id="ts3">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.03"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="The picture cuts in two. The sentence st" ref="r2" lane="3" offset="37/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts4">The picture cuts in two. The sentence stays in one piece.</text-style>
+                </text>
+                <text-style-def id="ts4">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.04"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="Three voices share the sound of the wave" ref="r2" lane="3" offset="49/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts5">Three voices share the sound of the waves.</text-style>
+                </text>
+                <text-style-def id="ts5">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.05"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="One unchecked line stops the mix. Now li" ref="r2" lane="3" offset="61/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts6">One unchecked line stops the mix. Now listen to the swell.</text-style>
+                </text>
+                <text-style-def id="ts6">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.06"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="The caption said Pier Four. Listen again" ref="r2" lane="3" offset="73/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts7">The caption said Pier Four. Listen again.</text-style>
+                </text>
+                <text-style-def id="ts7">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.07"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="Pier Seven. Same frames, new approval re" ref="r2" lane="3" offset="85/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts8">Pier Seven. Same frames, new approval required.</text-style>
+                </text>
+                <text-style-def id="ts8">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.08"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="Cover the access code before the camera " ref="r2" lane="3" offset="97/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts9">Cover the access code before the camera moves.</text-style>
+                </text>
+                <text-style-def id="ts9">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.09"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+              <title name="Only the rendered picture is masked. Kee" ref="r2" lane="3" offset="109/2s" start="0s" duration="5s">
+                <text>
+                  <text-style ref="ts10">Only the rendered picture is masked. Keep the source private.</text-style>
+                </text>
+                <text-style-def id="ts10">
+                  <text-style font="Helvetica" fontSize="48" fontFace="Bold" fontColor="1 1 1 1" alignment="center"/>
+                </text-style-def>
+                <metadata>
+                  <md key="io.github.xixihhhh.dialogueId" value="pier.10"/>
+                  <md key="io.github.xixihhhh.speaker" value="narrator"/>
+                  <md key="io.github.xixihhhh.semanticRevision" value="1"/>
+                </metadata>
+              </title>
+            </asset-clip>
+            <asset-clip name="V2 · V2" ref="r3" offset="3s" start="3s" duration="9s" format="r1" tcFormat="NDF"/>
+            <asset-clip name="V3 · V3" ref="r3" offset="12s" start="12s" duration="9s" format="r1" tcFormat="NDF"/>
+            <asset-clip name="V4 · V4" ref="r3" offset="21s" start="21s" duration="3s" format="r1" tcFormat="NDF"/>
+            <asset-clip name="V5 · V5" ref="r3" offset="24s" start="24s" duration="12s" format="r1" tcFormat="NDF"/>
+            <asset-clip name="V6 · V6" ref="r3" offset="36s" start="36s" duration="12s" format="r1" tcFormat="NDF"/>
+            <asset-clip name="V7 · V7" ref="r3" offset="48s" start="48s" duration="12s" format="r1" tcFormat="NDF"/>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

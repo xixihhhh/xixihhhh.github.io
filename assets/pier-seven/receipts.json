@@ -1,0 +1,73 @@
+{
+  "tools": {
+    "dramake": {
+      "tag": "v1.3.0",
+      "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb",
+      "url": "https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/dramake.skill",
+      "sha256": "d4f4c570b7e55847dc8bf4220f50a67b11094fa657b2dac4a07a0bb5fa30a615"
+    },
+    "cutbridge": {
+      "tag": "v0.7.0",
+      "revision": "c8c9f9adf0a1de3b039c1f9aa062e962ec26618f",
+      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz",
+      "sha256": "24422019419857e77f910c98a81119bf78bb8319ca1cd3b6d8c47da46d39afeb"
+    },
+    "revcut": {
+      "tag": "v0.3.0",
+      "revision": "b46bf6614bde1e11b3cbb5f521e92d7706d41af6",
+      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz",
+      "sha256": "282077140b528b044fd20e890a50cb29837c8d74770a0b3b5f7df22e0bcf10c5"
+    },
+    "hotclip": {
+      "tag": "v0.42.0",
+      "revision": "7342a8c890013fef980ba2b4279116fc68508263",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz",
+      "sha256": "5d551f4d87939e42415e3961e75378b2312c1bf107e9d7d1fdeb054fcfd4f6ce"
+    },
+    "screenforge": {
+      "tag": "v0.4.0",
+      "revision": "bdbf036f75cb1c0afee4ff3ccc753e1591298ced",
+      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/screenforge-0.4.0.tgz",
+      "sha256": "05507cce31f2de4414cae76d1aa58b3f3f702629c710748fce9fa6f155f5a286"
+    }
+  },
+  "outputs": {
+    "dramake": {
+      "dialogues.v1.json": "c6319b8a86ae120f9a06bde50e7b4bebdcb4e76dc2160dbbcff3ab049d1feabd",
+      "rejected.json": "9a5e617fb121a33dd689509ad75d38bf0ad878e7fa34d2bf59aa5f27ca1413bf",
+      "accepted.json": "b2605e52b6286640d2d8f9c40f34a175d988e057abb73027b81cc1dffef1af5f",
+      "continuity.json": "aa64c1c4689b40a2b2f0a3cb0615daf53df58502b07674eb398ff9d38e6ea169",
+      "timeline.csv": "4f74cea1cdf91f88598cad893d3b13b311620ac9ad16305fa6d7e73d93cf6fe0"
+    },
+    "cutbridge": {
+      "handoff.json": "1de2adb608bbc4737124b7b6d36d86f3e7b52082a77116ad0f01e81ed9b80063",
+      "matrix.json": "8d9c366bf9fdcfd3bc09bc126903b6a1c7a4f6a18b7c41bf006d6f9cba612f8a",
+      "cut.json": "515cc5995e88e033f108d13cfc400b3e9acff76595f329c8479f7b97992cee87",
+      "pier.fcpxml": "83501fd4500980750dde3553ca21b1dd5ff18f341e4283358bdf15e31ec226e1"
+    },
+    "revcut": {
+      "delivery/verification.json": "815c0cafc94272d7557d03f2d559a7db34acd12127d548a222785bdb2c91a2e4",
+      "duck.json": "75cc9180cb01d72138b52b5c02e80dbed7f63571ce7cdbf531851885af4cd3bf",
+      "blocked.json": "9b2271ceec3ca2818586a083d344defb5c67925a5ef5dcc783974e29a0ee8019",
+      "delivery/en/mix.wav": "c81ee22b8854415c2bb7c60ad14867dc06d1da0532e4bcc423e95db74b7b36b5",
+      "delivery/es/mix.wav": "636a9041c36d0407271f768b7b1e3dea40a6038d6218954cc23c043457f5716a",
+      "delivery/zh/mix.wav": "10f67317ecbde902ea0af6cec784e52df7ac5ce42cff261a49360d96f8500cca"
+    },
+    "hotclip": {
+      "revision.json": "4a566c750e195e5fec080aded7f754c0896a132c1139ab63b665a21884ac3c2c",
+      "first-approval.json": "98a3003bd86b3c5070b85c49d3b46beae540832782887a9bfabea3a9a37a99c7",
+      "corrected-approval.json": "32bb7ff29d901199e253dbfd0ab9d0041a55862d91cbbf250b5003ae45c06fc4"
+    },
+    "screenforge": {
+      "pier-seven.mp4": "09963fa4e79b64735e149eaf4c98dfa27ff73e8662c90f2b54e680ac3de502fc",
+      "render-check.json": "a4a8869383f7172117266fe881200c8425140193ac4e80f3c58475c51dac3423",
+      "edit.sforge.json": "f7b8c3d87f78a44a95e77982e527a85e0b35a59fcfa68e10db787387812158e5",
+      "masked.mp4": "22449e8e25b535762e736acd53394a42d73cb8cd1f69d1d5d4d7430d8021a444"
+    }
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "node": "v24.22.3",
+    "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers"
+  }
+}

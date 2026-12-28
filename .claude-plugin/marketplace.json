@@ -11,21 +11,21 @@
     {
       "name": "hotclip",
       "source": "./plugins/hotclip",
-      "version": "0.41.2",
+      "version": "0.42.0",
       "description": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
       "category": "Media"
     },
     {
       "name": "clipforge",
       "source": "./plugins/clipforge",
-      "version": "0.15.1",
+      "version": "0.16.0",
       "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
       "category": "Media"
     },
     {
       "name": "cutbridge",
       "source": "./plugins/cutbridge",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
       "category": "Media"
     },

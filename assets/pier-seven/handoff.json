@@ -1,0 +1,387 @@
+{
+  "matrix": {
+    "total": 88,
+    "pass": 11,
+    "degraded": 47,
+    "rejected": 11,
+    "fail": 19
+  },
+  "editorCheck": {
+    "Premiere Pro": "Unverified in Commercial NLE",
+    "DaVinci Resolve": "Unverified in Commercial NLE",
+    "Final Cut Pro": "Unverified in Commercial NLE"
+  },
+  "conversion": {
+    "sourceFormat": "manifest",
+    "targetFormat": "fcpxml",
+    "score": 92,
+    "grade": "yellow",
+    "summary": {
+      "green": 2,
+      "yellow": 7,
+      "red": 0,
+      "downgradedMarkersCount": 0
+    },
+    "items": [
+      {
+        "category": "media",
+        "feature": "Source reference changed",
+        "message": "\"V1 · V1\" (V1) picture.mp4 → /picture.mp4.",
+        "level": "yellow",
+        "count": 1,
+        "clipIds": [
+          "V1"
+        ],
+        "timecode": "00:00:00:00"
+      },
+      {
+        "category": "media",
+        "feature": "Source reference changed",
+        "message": "\"V2 · V2\" (V2) picture.mp4 → /picture.mp4.",
+        "level": "yellow",
+        "count": 1,
+        "clipIds": [
+          "V2"
+        ],
+        "timecode": "00:00:03:00"
+      },
+      {
+        "category": "media",
+        "feature": "Source reference changed",
+        "message": "\"V3 · V3\" (V3) picture.mp4 → /picture.mp4.",
+        "level": "yellow",
+        "count": 1,
+        "clipIds": [
+          "V3"
+        ],
+        "timecode": "00:00:12:00"
+      },
+      {
+        "category": "media",
+        "feature": "Source reference changed",
+        "message": "\"V4 · V4\" (V4) picture.mp4 → /picture.mp4.",
+        "level": "yellow",
+        "count": 1,
+        "clipIds": [
+          "V4"
+        ],
+        "timecode": "00:00:21:00"
+      },
+      {
+        "category": "media",
+        "feature": "Source reference changed",
+        "message": "\"V5 · V5\" (V5) picture.mp4 → /picture.mp4.",
+        "level": "yellow",
+        "count": 1,
+        "clipIds": [
+          "V5"
+        ],
+        "timecode": "00:00:24:00"
+      },
+      {
+        "category": "media",
+        "feature": "Source reference changed",
+        "message": "\"V6 · V6\" (V6) picture.mp4 → /picture.mp4.",
+        "level": "yellow",
+        "count": 1,
+        "clipIds": [
+          "V6"
+        ],
+        "timecode": "00:00:36:00"
+      },
+      {
+        "category": "media",
+        "feature": "Source reference changed",
+        "message": "\"V7 · V7\" (V7) picture.mp4 → /picture.mp4.",
+        "level": "yellow",
+        "count": 1,
+        "clipIds": [
+          "V7"
+        ],
+        "timecode": "00:00:48:00"
+      },
+      {
+        "level": "green",
+        "category": "cuts",
+        "feature": "Clip intervals",
+        "count": 7,
+        "message": "7 matched on CutBridge read-back."
+      },
+      {
+        "level": "green",
+        "category": "subtitles",
+        "feature": "Clip intervals",
+        "count": 10,
+        "message": "10 matched on CutBridge read-back."
+      }
+    ],
+    "generatedMarkers": []
+  },
+  "cuts": [
+    0,
+    3,
+    12,
+    21,
+    24,
+    36,
+    48,
+    60
+  ],
+  "dialogues": {
+    "schema": "cutbridge.dialogues.v1",
+    "projectId": "pier-seven",
+    "revision": "r1",
+    "fps": {
+      "num": 24,
+      "den": 1,
+      "dropFrame": false
+    },
+    "durationUs": 60000000,
+    "cues": [
+      {
+        "dialogueId": "pier.01",
+        "text": "The courier reaches Pier Seven in a yellow coat.",
+        "speaker": "narrator",
+        "startUs": 500000,
+        "endUs": 5500000,
+        "segments": [
+          {
+            "clipId": "V1",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              500000,
+              3000000
+            ],
+            "sourceUs": [
+              500000,
+              3000000
+            ]
+          },
+          {
+            "clipId": "V2",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              3000000,
+              5500000
+            ],
+            "sourceUs": [
+              3000000,
+              5500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.02",
+        "text": "A red coat and a broken seal give away the next take.",
+        "speaker": "narrator",
+        "startUs": 6500000,
+        "endUs": 11500000,
+        "segments": [
+          {
+            "clipId": "V2",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              6500000,
+              11500000
+            ],
+            "sourceUs": [
+              6500000,
+              11500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.03",
+        "text": "Back in yellow, the courier carries a sealed letter.",
+        "speaker": "narrator",
+        "startUs": 12500000,
+        "endUs": 17500000,
+        "segments": [
+          {
+            "clipId": "V3",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              12500000,
+              17500000
+            ],
+            "sourceUs": [
+              12500000,
+              17500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.04",
+        "text": "The picture cuts in two. The sentence stays in one piece.",
+        "speaker": "narrator",
+        "startUs": 18500000,
+        "endUs": 23500000,
+        "segments": [
+          {
+            "clipId": "V3",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              18500000,
+              21000000
+            ],
+            "sourceUs": [
+              18500000,
+              21000000
+            ]
+          },
+          {
+            "clipId": "V4",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              21000000,
+              23500000
+            ],
+            "sourceUs": [
+              21000000,
+              23500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.05",
+        "text": "Three voices share the sound of the waves.",
+        "speaker": "narrator",
+        "startUs": 24500000,
+        "endUs": 29500000,
+        "segments": [
+          {
+            "clipId": "V5",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              24500000,
+              29500000
+            ],
+            "sourceUs": [
+              24500000,
+              29500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.06",
+        "text": "One unchecked line stops the mix. Now listen to the swell.",
+        "speaker": "narrator",
+        "startUs": 30500000,
+        "endUs": 35500000,
+        "segments": [
+          {
+            "clipId": "V5",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              30500000,
+              35500000
+            ],
+            "sourceUs": [
+              30500000,
+              35500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.07",
+        "text": "The caption said Pier Four. Listen again.",
+        "speaker": "narrator",
+        "startUs": 36500000,
+        "endUs": 41500000,
+        "segments": [
+          {
+            "clipId": "V6",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              36500000,
+              41500000
+            ],
+            "sourceUs": [
+              36500000,
+              41500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.08",
+        "text": "Pier Seven. Same frames, new approval required.",
+        "speaker": "narrator",
+        "startUs": 42500000,
+        "endUs": 47500000,
+        "segments": [
+          {
+            "clipId": "V6",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              42500000,
+              47500000
+            ],
+            "sourceUs": [
+              42500000,
+              47500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.09",
+        "text": "Cover the access code before the camera moves.",
+        "speaker": "narrator",
+        "startUs": 48500000,
+        "endUs": 53500000,
+        "segments": [
+          {
+            "clipId": "V7",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              48500000,
+              53500000
+            ],
+            "sourceUs": [
+              48500000,
+              53500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      },
+      {
+        "dialogueId": "pier.10",
+        "text": "Only the rendered picture is masked. Keep the source private.",
+        "speaker": "narrator",
+        "startUs": 54500000,
+        "endUs": 59500000,
+        "segments": [
+          {
+            "clipId": "V7",
+            "assetId": "source-b820fafb50088dd933fa7a39",
+            "timelineUs": [
+              54500000,
+              59500000
+            ],
+            "sourceUs": [
+              54500000,
+              59500000
+            ]
+          }
+        ],
+        "semanticRevision": 1
+      }
+    ]
+  }
+}

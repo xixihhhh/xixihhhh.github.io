@@ -1,0 +1,257 @@
+{
+  "schema": "cutbridge.dialogues.v1",
+  "projectId": "pier-seven",
+  "revision": "r1",
+  "fps": {
+    "num": 24,
+    "den": 1,
+    "dropFrame": false
+  },
+  "durationUs": 60000000,
+  "cues": [
+    {
+      "dialogueId": "pier.01",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "The courier reaches Pier Seven in a yellow coat.",
+      "startUs": 500000,
+      "endUs": 5500000,
+      "segments": [
+        {
+          "clipId": "V1",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            500000,
+            3000000
+          ],
+          "sourceUs": [
+            500000,
+            3000000
+          ]
+        },
+        {
+          "clipId": "V2",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            3000000,
+            5500000
+          ],
+          "sourceUs": [
+            3000000,
+            5500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.02",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "A red coat and a broken seal give away the next take.",
+      "startUs": 6500000,
+      "endUs": 11500000,
+      "segments": [
+        {
+          "clipId": "V2",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            6500000,
+            11500000
+          ],
+          "sourceUs": [
+            6500000,
+            11500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.03",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "Back in yellow, the courier carries a sealed letter.",
+      "startUs": 12500000,
+      "endUs": 17500000,
+      "segments": [
+        {
+          "clipId": "V3",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            12500000,
+            17500000
+          ],
+          "sourceUs": [
+            12500000,
+            17500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.04",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "The picture cuts in two. The sentence stays in one piece.",
+      "startUs": 18500000,
+      "endUs": 23500000,
+      "segments": [
+        {
+          "clipId": "V3",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            18500000,
+            21000000
+          ],
+          "sourceUs": [
+            18500000,
+            21000000
+          ]
+        },
+        {
+          "clipId": "V4",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            21000000,
+            23500000
+          ],
+          "sourceUs": [
+            21000000,
+            23500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.05",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "Three voices share the sound of the waves.",
+      "startUs": 24500000,
+      "endUs": 29500000,
+      "segments": [
+        {
+          "clipId": "V5",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            24500000,
+            29500000
+          ],
+          "sourceUs": [
+            24500000,
+            29500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.06",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "One unchecked line stops the mix. Now listen to the swell.",
+      "startUs": 30500000,
+      "endUs": 35500000,
+      "segments": [
+        {
+          "clipId": "V5",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            30500000,
+            35500000
+          ],
+          "sourceUs": [
+            30500000,
+            35500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.07",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "The caption said Pier Four. Listen again.",
+      "startUs": 36500000,
+      "endUs": 41500000,
+      "segments": [
+        {
+          "clipId": "V6",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            36500000,
+            41500000
+          ],
+          "sourceUs": [
+            36500000,
+            41500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.08",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "Pier Seven. Same frames, new approval required.",
+      "startUs": 42500000,
+      "endUs": 47500000,
+      "segments": [
+        {
+          "clipId": "V6",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            42500000,
+            47500000
+          ],
+          "sourceUs": [
+            42500000,
+            47500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.09",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "Cover the access code before the camera moves.",
+      "startUs": 48500000,
+      "endUs": 53500000,
+      "segments": [
+        {
+          "clipId": "V7",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            48500000,
+            53500000
+          ],
+          "sourceUs": [
+            48500000,
+            53500000
+          ]
+        }
+      ]
+    },
+    {
+      "dialogueId": "pier.10",
+      "speaker": "narrator",
+      "semanticRevision": 1,
+      "text": "Only the rendered picture is masked. Keep the source private.",
+      "startUs": 54500000,
+      "endUs": 59500000,
+      "segments": [
+        {
+          "clipId": "V7",
+          "assetId": "source-b820fafb50088dd933fa7a39",
+          "timelineUs": [
+            54500000,
+            59500000
+          ],
+          "sourceUs": [
+            54500000,
+            59500000
+          ]
+        }
+      ]
+    }
+  ]
+}

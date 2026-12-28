@@ -10,6 +10,14 @@ Deliver a local edit, then check what changed. [Try the HotClip review challenge
 | Agent verification | TaskProof, MCPTape, UIProof |
 | Labs | CleanScan, SubHunter, FapiaoDesk, CullDesk, LoopDeck, ThumbLab |
 
+## Replay Pier Seven · 《七号码头》
+
+[Watch the one-minute delivery](https://xixihhhh.github.io/workflows/e2e-delivery/) · [中文实证页](https://xixihhhh.github.io/zh/workflows/e2e-delivery/) · [Eight browser demos](https://xixihhhh.github.io/#proofs)
+
+Dramake checks the script across two episodes. CutBridge preserves a line that crosses the 21-second cut. RevCut mixes three languages over the same surf. HotClip corrects the pier number with the cuts locked. ScreenForge covers a synthetic access code before zooming. The [replay kit](https://xixihhhh.github.io/assets/pier-seven/replay.zip) contains the original art program, three voice tracks, checksums and the runner. Review the [runner](scripts/pier-seven/replay.py) and [artwork program](scripts/pier-seven/picture.mjs) here. Extract the kit for the complete inputs, [prepare the tools once](assets/pier-seven/README.md), then run offline. Every export has its own review identity.
+
+用同一份台词表复核 7 段剪点、三语配音、字幕改版和源图层遮罩。首次联网准备发行包后可断网复跑。页面提供[逐步回执](assets/pier-seven/receipts.json)和[完整兼容矩阵](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=zh)，商业剪辑器中的效果仍需另验。
+
 ## Follow an example
 
 - [ScreenForge and Screen Studio](https://xixihhhh.github.io/alternatives/screen-studio/) · [录屏工具对比](https://xixihhhh.github.io/zh/alternatives/screen-studio/)
@@ -34,7 +42,7 @@ codex plugin marketplace add xixihhhh/xixihhhh.github.io
 codex plugin add hotclip@xixihhhh-studio
 ```
 
-Replace `hotclip` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check the exact archive URLs and SHA-256 values in [the plugin catalog](catalog/plugins.json) against [the release files](catalog/releases.json). A stdio server waits for client input when run directly. ClipForge 0.15.1 uses MCP 0.3.6. HotClip 0.41.2 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. Dramake includes its Python server, project templates and a two-episode example. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
+Replace `hotclip` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check the exact archive URLs and SHA-256 values in [the plugin catalog](catalog/plugins.json) against [the release files](catalog/releases.json). A stdio server waits for client input when run directly. ClipForge 0.16.0 uses MCP 0.4.0. HotClip 0.42.0 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. Dramake includes its Python server, project templates and a two-episode example. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
 
 按需安装一个插件即可。首次连接前请核对命令、版本和摘要。HotClip 禁用安装脚本时可调用系统 ffprobe 和 FFmpeg，需支持 libx264 和字幕滤镜。Dramake 需要 Python 3.10 或更高版本，MuxGate 需先安装本机命令行工具。项目自建目录不代表第三方官方收录。
 
@@ -55,6 +63,7 @@ node scripts/build-sitemap.mjs
 node scripts/build-plugin-index.mjs --check
 node scripts/build-pages.mjs --check
 node scripts/build-sitemap.mjs --check
+python3 scripts/check-delivery.py
 ```
 
 - The plugin generator reads both catalogs. Preserve each upstream `LICENSE`. When updating Dramake, copy the files listed in [its source receipt](plugins/dramake/sources.json) from the new tag, verify the release commit, and refresh their SHA-256 values. Run `claude plugin validate --strict .` and test both clients in clean profiles.

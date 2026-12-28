@@ -4,35 +4,35 @@
     {
       "name": "hotclip",
       "project": "hotclip",
-      "version": "0.41.2",
+      "version": "0.42.0",
       "source": "./plugins/hotclip",
-      "revision": "10865ce2c0ded73c84285d6631070380283b1390",
+      "revision": "7342a8c890013fef980ba2b4279116fc68508263",
       "mcp": true,
-      "file": "hotclip-mcp-0.41.2.tgz",
-      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.41.2/hotclip-mcp-0.41.2.tgz",
-      "sha256": "e7efa0e2ded9d24dc0bec6f1eafbc6b54c6956445454162b76c8fda8d27607f6"
+      "file": "hotclip-mcp-0.42.0.tgz",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz",
+      "sha256": "5d551f4d87939e42415e3961e75378b2312c1bf107e9d7d1fdeb054fcfd4f6ce"
     },
     {
       "name": "clipforge",
       "project": "clipforge",
-      "version": "0.15.1",
+      "version": "0.16.0",
       "source": "./plugins/clipforge",
-      "revision": "56654e6128e3dbaf5141b856f94be0ad8853d40d",
+      "revision": "d0b5cb0a8f287d42bbca9e27568724da601b10e8",
       "mcp": true,
-      "file": "clipforge-mcp-0.3.6.tgz",
-      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.15.1/clipforge-mcp-0.3.6.tgz",
-      "sha256": "fc9e6676088f7e6fdd658b393736fa14b0a30db60c7816e18f1bf0b5152fadbf"
+      "file": "clipforge-mcp-0.4.0.tgz",
+      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-mcp-0.4.0.tgz",
+      "sha256": "80372af276ea002d481c3ecfb132829a33f2f46320478a4df9f7d26a2e2047d2"
     },
     {
       "name": "cutbridge",
       "project": "cutbridge",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "source": "./plugins/cutbridge",
-      "revision": "b501692058a30fd1413fcdbb947e61826a96fd88",
+      "revision": "c8c9f9adf0a1de3b039c1f9aa062e962ec26618f",
       "mcp": true,
-      "file": "cutbridge-0.6.1.tgz",
-      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz",
-      "sha256": "3fef668ffabf28a6a5ace4d13d7b21a246582ac88ef364a7f8b3fd3110d3dfac"
+      "file": "cutbridge-0.7.0.tgz",
+      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz",
+      "sha256": "24422019419857e77f910c98a81119bf78bb8319ca1cd3b6d8c47da46d39afeb"
     },
     {
       "name": "revcut",

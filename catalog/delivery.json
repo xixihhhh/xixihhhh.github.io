@@ -1,0 +1,140 @@
+{
+  "uploadDate": "2026-12-28T04:54:30Z",
+  "assets": [
+    {
+      "name": "README.md",
+      "sha256": "db8b09c244ebccbe410b5c076141e6552624a1cfa1b33e1a2113e5599801af34",
+      "bytes": 5072
+    },
+    {
+      "name": "accepted.json",
+      "sha256": "b2605e52b6286640d2d8f9c40f34a175d988e057abb73027b81cc1dffef1af5f",
+      "bytes": 219
+    },
+    {
+      "name": "blocked.json",
+      "sha256": "9b2271ceec3ca2818586a083d344defb5c67925a5ef5dcc783974e29a0ee8019",
+      "bytes": 116
+    },
+    {
+      "name": "brand-style.v1.json",
+      "sha256": "c0f7b3cef19b44646325dc2dd6e74dd442884ec8e6ed71f72bc07fcc0968eeed",
+      "bytes": 750
+    },
+    {
+      "name": "corrected.png",
+      "sha256": "0ffc6d0c315e11fda673014cd79bdb2b5b4af35122d7ef408f82ee645464ec10",
+      "bytes": 29085
+    },
+    {
+      "name": "corrected.srt",
+      "sha256": "4dc7763e665458673bda086d9707b710d54645b7eacd594700cf3f1fa1f0b7de",
+      "bytes": 1185
+    },
+    {
+      "name": "dialogues.v1.json",
+      "sha256": "c6319b8a86ae120f9a06bde50e7b4bebdcb4e76dc2160dbbcff3ab049d1feabd",
+      "bytes": 5847
+    },
+    {
+      "name": "duck.json",
+      "sha256": "75cc9180cb01d72138b52b5c02e80dbed7f63571ce7cdbf531851885af4cd3bf",
+      "bytes": 207
+    },
+    {
+      "name": "edit.sforge.json",
+      "sha256": "f7b8c3d87f78a44a95e77982e527a85e0b35a59fcfa68e10db787387812158e5",
+      "bytes": 1124
+    },
+    {
+      "name": "en.m4a",
+      "sha256": "46f50f09215d8d3b208e24a4ac03f57d7e4cfbc3fd2da9e1edc3308099caddbb",
+      "bytes": 147554
+    },
+    {
+      "name": "en.vtt",
+      "sha256": "79e91f57bb04520a54f533905d12816d7947d4980b3cbfcfc5b4de834cd95c3a",
+      "bytes": 943
+    },
+    {
+      "name": "es.m4a",
+      "sha256": "fcf2031bbbeb20af6ca6fc2e70370f75278dc839fef0dddaea98714562a5587d",
+      "bytes": 147461
+    },
+    {
+      "name": "es.vtt",
+      "sha256": "5c19e192772addee345e69422a90e13dee34f985731e6aab39aedc2f17eb836d",
+      "bytes": 899
+    },
+    {
+      "name": "first.png",
+      "sha256": "2fde1853be1a7893c143f53f588bd82de3bebb85d6f9f822a4ffece610145512",
+      "bytes": 25718
+    },
+    {
+      "name": "handoff.json",
+      "sha256": "1de2adb608bbc4737124b7b6d36d86f3e7b52082a77116ad0f01e81ed9b80063",
+      "bytes": 9440
+    },
+    {
+      "name": "matrix.json",
+      "sha256": "8d9c366bf9fdcfd3bc09bc126903b6a1c7a4f6a18b7c41bf006d6f9cba612f8a",
+      "bytes": 258959
+    },
+    {
+      "name": "pier-seven.mp4",
+      "sha256": "09963fa4e79b64735e149eaf4c98dfa27ff73e8662c90f2b54e680ac3de502fc",
+      "bytes": 3595879
+    },
+    {
+      "name": "pier.fcpxml",
+      "sha256": "83501fd4500980750dde3553ca21b1dd5ff18f341e4283358bdf15e31ec226e1",
+      "bytes": 9621
+    },
+    {
+      "name": "poster.jpg",
+      "sha256": "16dbc8f88483d94696c78df340bed8a0db6a04da248285157c86da72dddafb74",
+      "bytes": 79517
+    },
+    {
+      "name": "receipts.json",
+      "sha256": "37f7a7211a9a54489d17c2657ecfb70fb99130df5f611c84de34d5e380c73066",
+      "bytes": 3819
+    },
+    {
+      "name": "rejected.json",
+      "sha256": "9a5e617fb121a33dd689509ad75d38bf0ad878e7fa34d2bf59aa5f27ca1413bf",
+      "bytes": 768
+    },
+    {
+      "name": "render-check.json",
+      "sha256": "a4a8869383f7172117266fe881200c8425140193ac4e80f3c58475c51dac3423",
+      "bytes": 497
+    },
+    {
+      "name": "replay.zip",
+      "sha256": "f2a6d7b5f8889792ce414cea579b72c48b2f7c0eb967f2092f07b1d0553d4ffd",
+      "bytes": 2987838
+    },
+    {
+      "name": "revision.json",
+      "sha256": "4a566c750e195e5fec080aded7f754c0896a132c1139ab63b665a21884ac3c2c",
+      "bytes": 6694
+    },
+    {
+      "name": "verification.json",
+      "sha256": "815c0cafc94272d7557d03f2d559a7db34acd12127d548a222785bdb2c91a2e4",
+      "bytes": 7210
+    },
+    {
+      "name": "zh.m4a",
+      "sha256": "dc8d1dc244b36cb5935905bd442ad65880cde145075587bfc455bca71eabefe9",
+      "bytes": 147552
+    },
+    {
+      "name": "zh.vtt",
+      "sha256": "2c58611ee71a702d416f92ea1239f37fe7b5a49695ae03c83d74df990faddfc2",
+      "bytes": 972
+    }
+  ]
+}

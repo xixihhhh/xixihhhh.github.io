@@ -27,6 +27,8 @@ jobs:
           node --check assets/app.js
           node scripts/build-plugin-index.mjs --check
           node scripts/build-pages.mjs --check
+          node --check scripts/pier-seven/picture.mjs
+          python3 scripts/check-delivery.py
           node scripts/build-sitemap.mjs --check
       - name: Replay the benchmark using only the published release tags
         if: github.event_name != 'pull_request'

@@ -25,6 +25,6 @@ codex plugin add cutbridge@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/cutbridge/) · [中文说明](https://xixihhhh.github.io/zh/tools/cutbridge/)
 
-[Release v0.6.1](https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1) · [Source](https://github.com/xixihhhh/cutbridge/tree/b501692058a30fd1413fcdbb947e61826a96fd88) · [License](LICENSE)
+[Release v0.7.0](https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.0) · [Source](https://github.com/xixihhhh/cutbridge/tree/c8c9f9adf0a1de3b039c1f9aa062e962ec26618f) · [License](LICENSE)
 
-[cutbridge-0.6.1.tgz](https://github.com/xixihhhh/cutbridge/releases/download/v0.6.1/cutbridge-0.6.1.tgz) · SHA-256 3fef668ffabf28a6a5ace4d13d7b21a246582ac88ef364a7f8b3fd3110d3dfac
+[cutbridge-0.7.0.tgz](https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz) · SHA-256 24422019419857e77f910c98a81119bf78bb8319ca1cd3b6d8c47da46d39afeb

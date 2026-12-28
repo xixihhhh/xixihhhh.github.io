@@ -1,0 +1,14 @@
+{
+  "en": {
+    "underVoiceDb": -12.0,
+    "betweenLinesDb": 0.0
+  },
+  "es": {
+    "underVoiceDb": -12.0,
+    "betweenLinesDb": 0.0
+  },
+  "zh": {
+    "underVoiceDb": -12.0,
+    "betweenLinesDb": 0.0
+  }
+}
