@@ -174,7 +174,7 @@
         "summary": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
         "input": "A continuity bible with timed dialogue and shot notes, a model shot list, or an edit timeline with subtitles.",
         "output": "A field-by-field patch, instructions for each affected shot, timed prompts and a rough cut with shot-manifest.json and dialogues.v1.json.",
-        "try": "In episode two, change who holds the letter. Trace the earlier handoff, inspect the proposed correction and recheck the scene. Follow one line across the cut at 2.5 seconds.",
+        "try": "Mei hands the silver key to Jin in episode one. In episode two, select “Mark Mei as the key holder”. Generate a repair patch, review the change and apply it to check the scene again.",
         "limits": "The CLI saves a new copy after validation. MCP applies reviewed patches in memory. Check footage, lip sync and model requirements before generation or delivery."
       },
       "zh": {
@@ -182,7 +182,7 @@
         "summary": "找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。",
         "input": "带台词时间和分镜记录的连续性档案、模型分镜表，或剪辑时间线和字幕。",
         "output": "逐字段补丁、单镜修复指令、带时间的分镜提示词，以及粗剪、镜头清单和完整台词表。",
-        "try": "在第二集更换信件持有人，回看上一集的交接，核对修复建议并复验。再看第 2.5 秒的剪点，一句台词跨过两个镜头，台词表中仍保留完整原句。",
+        "try": "第一集里，梅把银钥匙交给了锦。到第二集，点「让银钥匙回到梅手里」，再点「生成修复 Patch」。核对持有人的改动后，点「应用 Patch 复验」。",
         "limits": "命令行复验通过才新建副本，MCP 在内存中应用补丁。生成前请核对模型要求，交片前还要检查实际画面和口型。"
       },
       "revision": "012240fcdea45953354471c6078e93c6ac7f93ac"

@@ -242,7 +242,7 @@ function dramakeChecks(p, zh) {
   const validate = 'python3 scripts/validate_plan.py ';
   const input = validate+'--continuity-bible skills/dramake/assets/examples/continuity-conflicts.json';
   return `<h3>${a('Review five changes across two episodes','复核两集里的五处改动')}</h3>
-    <p>${a('The sample has five conflicts. Expect exit code 1 and a proposed patch. Check each shot and field in repair.json.', '样例故意留下五处冲突。命令会返回 1 并生成修复建议，请在 repair.json 中逐镜核对修改字段。')}</p>
+    <p>${a('The CLI uses a different story about a letter. The first check finds five conflicts, including who holds the letter. Expect exit code 1. Review each field in output/repair.json.', '命令行用的是另一份信件样例。首次检查会发现五处冲突，包括信件归属，预期返回 1。请在 output/repair.json 中逐镜核对修改字段。')}</p>
     ${code(input+' --continuity-patch output/repair.json --report-json output/before.json',zh,'patch-preview')}
     <p><a class="inline" href="${refs}episode-continuity.md">${a('Review the patch','查看补丁说明')} ${icon}</a> · ${a('Apply the patch after review. The CLI creates fixed.json only if validation passes. If the file already exists, choose a new name.', '确认后再应用。复验通过后会新建 fixed.json。若文件已存在，请另选文件名。')}</p>
     ${code(input+' --apply-patch output/repair.json --patched-bible output/fixed.json --report-json -',zh,'patch-apply')}

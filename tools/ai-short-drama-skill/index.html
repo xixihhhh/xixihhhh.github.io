@@ -94,7 +94,7 @@
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/ai-short-drama-skill/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/ai-short-drama-skill">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>In episode two, change who holds the letter. Trace the earlier handoff, inspect the proposed correction and recheck the scene. Follow one line across the cut at 2.5 seconds.</p>
+        <p>Mei hands the silver key to Jin in episode one. In episode two, select “Mark Mei as the key holder”. Generate a repair patch, review the change and apply it to check the scene again.</p>
         <a class="inline" href="https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=en">Try the two-episode continuity lab <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
@@ -105,7 +105,7 @@
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Run from the tagged repository root with Python 3.10 or later. Rendering also requires FFmpeg and ffprobe.</p><h3>Review five changes across two episodes</h3>
-    <p>The sample has five conflicts. Expect exit code 1 and a proposed patch. Check each shot and field in repair.json.</p>
+    <p>The CLI uses a different story about a letter. The first check finds five conflicts, including who holds the letter. Expect exit code 1. Review each field in output/repair.json.</p>
     <div class="codebox"><pre><code id="patch-preview">python3 scripts/validate_plan.py --continuity-bible skills/dramake/assets/examples/continuity-conflicts.json --continuity-patch output/repair.json --report-json output/before.json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="patch-preview">Copy</button></div>
     <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.4.0/skills/dramake/references/en/episode-continuity.md">Review the patch <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · Apply the patch after review. The CLI creates fixed.json only if validation passes. If the file already exists, choose a new name.</p>
