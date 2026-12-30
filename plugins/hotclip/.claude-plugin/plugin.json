@@ -1,7 +1,7 @@
 {
   "name": "hotclip",
-  "version": "0.42.0",
-  "description": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
+  "version": "0.42.1",
+  "description": "Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

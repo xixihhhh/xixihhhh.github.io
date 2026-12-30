@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clipforge",
-  "version": "0.16.0",
-  "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
+  "version": "0.17.0",
+  "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -15,7 +15,7 @@
       "interface": {
         "displayName": "ClipForge",
         "shortDescription": "Check a price change before delivery",
-        "longDescription": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
+        "longDescription": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/clipforge/"

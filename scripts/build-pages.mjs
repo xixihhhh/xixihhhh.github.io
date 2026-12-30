@@ -236,20 +236,37 @@ function featureDemo(zh) {
     </section>`).join('')}
   </div>`;
 }
+function dramakeChecks(p, zh) {
+  const a = (en,cn) => t(zh,en,cn);
+  const refs = repo(p)+'/blob/'+p.version+'/skills/dramake/references/'+(zh?'':'en/');
+  const validate = 'python3 scripts/validate_plan.py ';
+  const input = validate+'--continuity-bible skills/dramake/assets/examples/continuity-conflicts.json';
+  return `<h3>${a('Review five changes across two episodes','复核两集里的五处改动')}</h3>
+    <p>${a('The sample has five conflicts. Expect exit code 1 and a proposed patch. Check each shot and field in repair.json.', '样例故意留下五处冲突。命令会返回 1 并生成修复建议，请在 repair.json 中逐镜核对修改字段。')}</p>
+    ${code(input+' --continuity-patch output/repair.json --report-json output/before.json',zh,'patch-preview')}
+    <p><a class="inline" href="${refs}episode-continuity.md">${a('Review the patch','查看补丁说明')} ${icon}</a> · ${a('Apply the patch after review. The CLI creates fixed.json only if validation passes. If the file already exists, choose a new name.', '确认后再应用。复验通过后会新建 fixed.json。若文件已存在，请另选文件名。')}</p>
+    ${code(input+' --apply-patch output/repair.json --patched-bible output/fixed.json --report-json -',zh,'patch-apply')}
+    <h3>${a('Plan shots before generation','生成前检查分镜')}</h3>
+    <p><a class="inline" href="${refs}model-storyboards.md">${a('Five offline presets','五套离线预设')} ${icon}</a> · ${a('Check timing, reference inputs and audio cues for Seedance 2.6, Seedance 2.6 Flash, Wan 3.0, Kling 4.5 and MiniMax H3. The command produces prompts locally without calling a model.', '按 Seedance 2.6、Seedance 2.6 Flash、Wan 3.0、Kling 4.5 和 MiniMax H3 的预设检查时长、参考素材和音画节奏。在本机生成提示词，不调用模型。')}</p>
+    ${code(validate+'--model-shots skills/dramake/assets/examples/model-shots.json --report-json -',zh,'model-shots')}
+    <h3>${a('Render a local rough cut','在本机生成粗剪')}</h3>`;
+}
 function localVideo(p, zh) {
   const a = (en,cn) => t(zh,en,cn);
   if (p.slug === 'hotclip') {
     const cli = 'npx -y --ignore-scripts --package ' + download(p,packageAsset(p)) + ' hotclip';
     return `<p>${a('With Node.js 20+ and npm, list the four built-in recipes. The first run downloads the package, prints the list and exits.', '先准备 Node.js 20 以上版本和 npm。首次运行会下载工具，列出四套内置配方后自动退出。')}</p>
       ${code(cli+' list-recipes',zh,'first-run')}
-      <p>${a('Try the bundled interview in a new folder with FFmpeg and ffprobe. The second export uses the first cut list to correct the subtitles.', '在新目录用 FFmpeg 和 ffprobe 试剪内置访谈。第二次导出读取第一次的选段，只校正字幕。')}</p>
+      <p>${a('Try the bundled interview in a new folder with FFmpeg and ffprobe. The second export reuses the first cut list. For word-level edits, keep timed JSON so the original timings and speaker IDs survive reimport.', '在新目录用 FFmpeg 和 ffprobe 试剪内置访谈。第二次导出读取第一次的选段，只校正字幕。逐词校对请保留带时间的 JSON，重新导入时能沿用原词时间和说话人编号。')}</p>
       ${code(cli+' demo-export --out first --json\n'+cli+' demo-export --captions-only --clips first/clips.json --out revised --json',zh,'demo-edit')}
       <p><a class="inline" href="${local('/'+deliverySlug+'/',zh)}#step-4">${a('See the shared brand style on Pier Seven','查看《七号码头》使用的品牌样式')} ${icon}</a></p>
       <p><a class="inline" href="${repo(p)}/blob/${p.version}/docs/recipes/README.md#无需模型的本地复跑">${a('Run the two-episode example','复跑两期交付案例')} ${icon}</a></p>
       <h3>${a('Cut your own recording','剪自己的素材')}</h3>
       <p>${a('Put episode.mp4 (at least 32 seconds), its source-time episode.srt and the linked weekly-cuts.json in an empty folder. Install ffprobe and FFmpeg with libx264 and the subtitles filter. The command exports seconds 2–32 into this-week without transcription.', '在空目录放入至少 32 秒的 episode.mp4、按原片计时的 episode.srt 和下方选段文件。准备 ffprobe 和支持 libx264、subtitles 的 FFmpeg。命令会截取第 2 到 32 秒，输出到 this-week，无需转写。')}</p>
       <a class="inline" href="https://raw.githubusercontent.com/xixihhhh/hotclip/${p.version}/docs/recipes/weekly-cuts.json">${a('Save as weekly-cuts.json','另存为 weekly-cuts.json')} ${icon}</a>
-      ${code(cli+' clip episode.mp4 --recipe weekly-recap --clips weekly-cuts.json --subtitles episode.srt --no-jump-cut --out this-week',zh,'local-cut')}`;
+      ${code(cli+' clip episode.mp4 --recipe weekly-recap --clips weekly-cuts.json --subtitles episode.srt --no-jump-cut --out this-week',zh,'local-cut')}
+      <p>${a('To share this cut for review, create a separate folder with its video and review page.', '要送审这条周报，可将视频与审片页一起导出到新目录。')}</p>
+      ${code(cli+' review this-week --portable --out this-week-review --json',zh,'local-review')}`;
   }
   return `<p>${a('With curl and FFmpeg, run these commands in an empty folder. They download the same coffee ad and save four frames in coffee-grid.jpg. To check your own 15-second video, skip the download and replace coffee.mp4 with its path.', '准备 curl 和 FFmpeg，在空目录运行。下载同一支咖啡广告后，命令会抽取四帧，拼成 coffee-grid.jpg。自有的 15 秒短片可跳过下载，把第二行的 coffee.mp4 换成文件路径。')}</p>
     ${code('curl -fL '+coffee+' -o coffee.mp4\nffmpeg -n -i coffee.mp4 -vf "fps=1/4,scale=240:-2,tile=4x1" -frames:v 1 -update 1 coffee-grid.jpg',zh,'first-run')}
@@ -404,16 +421,16 @@ for (const zh of [false, true]) {
     const intro = desktop ? a('1. Try it in 15 seconds, no install','1. 免安装，在浏览器试 15 秒') : a('Try the sample','先用示例试一次');
     const dest = live(p,zh);
     const how = p.slug === 'ai-short-drama-skill'
-      ? a('Run in the checked-out repository with Python 3 and FFmpeg available.','请在已下载的仓库根目录执行，并准备 Python 3 与 FFmpeg。')
+      ? a('Run from the tagged repository root with Python 3.10 or later. Rendering also requires FFmpeg and ffprobe.','在对应版本的仓库根目录运行，需 Python 3.10 或更高版本。渲染粗剪还需 FFmpeg 和 ffprobe。')
       : p.slug === 'muxgate'
         ? a('Install with the project tap and start a local dry run.','通过项目的 Homebrew 仓库安装，再启动本地演示。')
         : a('Use the pinned release with Node.js '+(p.node||'20+')+'. Review the source and digest before running.','使用 Node.js '+(p.node||'20+')+' 运行指定版本，请先核对来源和摘要。');
     const sampleLink = {
       taskproof: [origin+'/taskproof/embed.html#'+a('en','zh'),a('Try the payment exercise','打开支付实训卡片')],
       hotclip: [reviewURL(zh),a('Try the HotClip review challenge','试试 HotClip 审片挑战')],
-      'ai-short-drama-skill': [repo(p)+'/blob/'+p.version+'/skills/dramake/references/'+(zh?'':'en/')+'episode-continuity.md',a('Run the two-episode example','试跑两集连续性样例')],
+      'ai-short-drama-skill': [origin+'/ai-short-drama-skill/continuity-lab.html?lang='+a('en','zh'),a('Try the two-episode continuity lab','在两集样例里找穿帮')],
       clipforge: [coffee,a('Play the four-shot coffee example','播放咖啡四镜样片')],
-      cutbridge: [otioURL(zh),a('Check 13 ASWF OTIO samples','对照 13 个 ASWF OTIO 样本')],
+      cutbridge: [otioURL(zh),a('13 ASWF OTIO samples','13 个 ASWF OTIO 样本')],
       uiproof: [origin+'/uiproof/assets/vitals-report.html',a('Open the 128 KB report','打开 128 KB 轻量报告')],
       cleanscan: [origin+'/cleanscan/?mode=composer',a('Open the worksheet composer','打开错题排版')],
       fapiaodesk: [repo(p)+'/tree/'+p.version+'/tests/fixtures/travel',a('Get the four travel fixtures','下载四份出行样例')],
@@ -432,9 +449,14 @@ for (const zh of [false, true]) {
       </header>
       <section class="read-section"><h2>${esc(intro)}</h2>
         <p>${esc(copy.try)}</p>
-        ${p.slug === 'uiproof' ? `<a class="inline" href="${dest}">${heading(p,zh)} ${icon}</a>` :
+        ${p.slug === 'cutbridge' ? `<div class="receipt-links">
+          <a class="inline" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>
+          <a class="inline" href="${origin}/cutbridge/conformance-matrix.html?lang=${a('en','zh')}">${a('88-case matrix','88 例兼容矩阵')} ${icon}</a>
+          <a class="inline" href="${origin}/cutbridge/sync-report.html">${a('Audio sync report','音画同步报告')} ${icon}</a>
+          <a class="inline" href="${origin}/cutbridge/demo-diff.html?lang=${a('en','zh')}">${a('Timeline diff','时间线差异')} ${icon}</a>
+        </div>` : p.slug === 'uiproof' ? `<a class="inline" href="${dest}">${heading(p,zh)} ${icon}</a>` :
           sampleLink ? `<a class="${desktop ? 'button try-link' : 'inline'}" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>`:''}
-        ${p.slug === 'cutbridge' ? ` · <a class="inline" href="${origin}/cutbridge/sync-report.html">${a('Inspect the sync evidence','打开音画同步报告')} ${icon}</a> · <a class="inline" href="${origin}/cutbridge/demo-diff.html">${a('Inspect a timeline diff','查看时间线差异')} ${icon}</a>`:''}
+
         ${desktop?'':facts}
       </section>
       ${desktop ? `<section class="read-section" id="local">
@@ -447,11 +469,11 @@ for (const zh of [false, true]) {
         <p><a class="inline" href="${dest}">${heading(p,zh)} ${icon}</a> · <a class="inline" href="${repo(p)}">GitHub ${icon}</a></p>
         <p>${a('Verify the source, SHA-256 and publisher before installing. Stop if your system blocks the app.', '安装前核对来源、SHA-256 和发行者。遇到系统拦截请停止安装。')}</p>
         <details><summary>${a('Installation options','安装选项')}</summary>` : `<section class="read-section"><h2>${a('Run locally','本机运行')}</h2>
-        <p>${esc(how)}</p>
+        <p>${esc(how)}</p>${p.slug==='ai-short-drama-skill' ? dramakeChecks(p,zh) : ''}
         ${code(command(p, !zh && p.slug==='subhunter' ? 'demo cn --lang en' : p.action),zh,'first-run')}`}
         ${p.slug==='cutbridge' ? `<p>${a('The example writes two clips and two titles to handoff.fcpxml. Now check its source files. The bundled example lacks the recording, so the next command should report missing media and exit 1. Only check paths from trusted projects.', '转换后可在 handoff.fcpxml 里看到两段画面和两条字幕。内置样例没有附原片，下面的命令应报告缺片并返回 1。请只对可信工程检查本机路径。')}</p>
         ${code(command(p,'inspect --example hotclip --to manifest --check-media --fail-on-red --json'),zh,'media-check')}
-        <p><a class="inline" href="${origin}/cutbridge/conformance-matrix.html?lang=${a('en','zh')}">${a('Explore 88 additional cases','浏览另外 88 个兼容样本')}</a> · ${a('Read the failure counts in the report. These tests use format adapters.','请查看报告的失败计数。测试使用格式转换程序，未验证商业剪辑软件。')}</p>
+        <p>${a('Exit code 0 means the matrix finished. Check summary.fail for failed cases. These tests run the converters only. Verify the results in your editor.', '退出码 0 表示矩阵执行完毕。请查看 summary.fail 中的失败数，再到目标剪辑软件里验证实际效果。')}</p>
         ${code(command(p,'conformance run --json'),zh,'matrix-run')}
         `:''}${p.brew === 'formula' && p.slug !== 'muxgate' ? code('brew install xixihhhh/tap/'+p.slug,zh,'brew-run'):''}
         ${p.brew === 'cask' ? code('brew install --cask xixihhhh/tap/'+p.slug,zh,'cask-run'):''}

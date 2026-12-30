@@ -2,12 +2,12 @@
 name: cutbridge
 description: "Use CutBridge to check what survives a timeline conversion. 核对时间线互转后保留了什么。"
 metadata:
-  version: 0.7.0
+  version: 0.7.1
 ---
 
 # CutBridge
 
-Inspect the source and work on a copy. Check the loss report and ambiguous relinks. Use the offline conformance matrix to identify format risks and test the receiving editor separately. Structural checks alone cannot confirm media availability. Run inspect --check-media --fail-on-red only on trusted inputs. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.
+Inspect the source and work on a copy. Check the loss report and ambiguous relinks. Use conformance run --json and check summary.fail. Compare tail-dissolve and tail-gap when checking the end of a sequence. Even when duration matches, review the transition in the receiving editor. Run inspect --check-media --fail-on-red only on trusted inputs. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.
 
 ## Inputs and results
 
@@ -25,4 +25,4 @@ Use the cutbridge server after checking that the client is connected. Inspect th
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/cutbridge/) · [Release and checksums](https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.0)
+[Guide](https://xixihhhh.github.io/tools/cutbridge/) · [Release and checksums](https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.1)

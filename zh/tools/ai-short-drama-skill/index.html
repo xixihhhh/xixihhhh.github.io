@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dramake — 跨集核对服装、伤痕、道具和台词</title>
-  <meta name="description" content="逐集核对人物状态、道具归属、说话人和时间线。一句台词跨镜时保留同一 ID，可直接交给 RevCut 和 CutBridge。">
+  <title>Dramake — 复核跨集穿帮，按模型规划分镜</title>
+  <meta name="description" content="找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/ai-short-drama-skill/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="Dramake — 跨集核对服装、伤痕、道具和台词">
-  <meta property="og:description" content="逐集核对人物状态、道具归属、说话人和时间线。一句台词跨镜时保留同一 ID，可直接交给 RevCut 和 CutBridge。">
+  <meta property="og:title" content="Dramake — 复核跨集穿帮，按模型规划分镜">
+  <meta property="og:description" content="找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/">
   <meta property="og:image" content="https://xixihhhh.github.io/ai-short-drama-skill/assets/social-preview.png">
-  <meta property="og:image:alt" content="Dramake — 跨集核对服装、伤痕、道具和台词">
+  <meta property="og:image:alt" content="Dramake — 复核跨集穿帮，按模型规划分镜">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Dramake — 跨集核对服装、伤痕、道具和台词">
-  <meta name="twitter:description" content="逐集核对人物状态、道具归属、说话人和时间线。一句台词跨镜时保留同一 ID，可直接交给 RevCut 和 CutBridge。">
+  <meta name="twitter:title" content="Dramake — 复核跨集穿帮，按模型规划分镜">
+  <meta name="twitter:description" content="找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/ai-short-drama-skill/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/ai-short-drama-skill/#app",
       "name": "Dramake",
-      "description": "逐集核对人物状态、道具归属、说话人和时间线。一句台词跨镜时保留同一 ID，可直接交给 RevCut 和 CutBridge。",
+      "description": "找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。",
       "url": "https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/",
       "image": "https://xixihhhh.github.io/ai-short-drama-skill/assets/social-preview.png",
-      "softwareVersion": "1.3.0",
+      "softwareVersion": "1.4.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,42 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 视频制作与交付</a>
       <header class="intro"><span class="product">Dramake</span>
-        <h1>跨集核对服装、伤痕、道具和台词</h1><p>逐集核对人物状态、道具归属、说话人和时间线。一句台词跨镜时保留同一 ID，可直接交给 RevCut 和 CutBridge。</p>
+        <h1>复核跨集穿帮，按模型规划分镜</h1><p>找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/ai-short-drama-skill/zh.html">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/ai-short-drama-skill">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>把第二集里信件的持有人改成梅，报告会指向第一集 E02 的交接。还原后查看从 1.6 秒说到 3.4 秒的台词，它在 2.5 秒处切镜，台词表里仍是一句。</p>
-        <a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.3.0/skills/dramake/references/episode-continuity.md">试跑两集连续性样例 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>在第二集更换信件持有人，回看上一集的交接，核对修复建议并复验。再看第 2.5 秒的剪点，一句台词跨过两个镜头，台词表中仍保留完整原句。</p>
+        <a class="inline" href="https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=zh">在两集样例里找穿帮 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>带台词时间和分镜记录的连续性档案，或本地剪辑时间线、SRT 字幕与台词映射表。</dd></div>
-          <div><dt>输出</dt><dd>JSON 和 Markdown 冲突报告、粗剪预览、分镜审阅页、shot-manifest.json 与 dialogues.v1.json。</dd></div>
-          <div><dt>使用边界</dt><dd>Python 3.10 以上可核对已记录的事实，处理媒体需要 FFmpeg 和 ffprobe。实际画面仍需审片，复用审批前要核实台词映射。</dd></div>
+          <div><dt>输入</dt><dd>带台词时间和分镜记录的连续性档案、模型分镜表，或剪辑时间线和字幕。</dd></div>
+          <div><dt>输出</dt><dd>逐字段补丁、单镜修复指令、带时间的分镜提示词，以及粗剪、镜头清单和完整台词表。</dd></div>
+          <div><dt>使用边界</dt><dd>命令行复验通过才新建副本，MCP 在内存中应用补丁。生成前请核对模型要求，交片前还要检查实际画面和口型。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
-        <p>请在已下载的仓库根目录执行，并准备 Python 3 与 FFmpeg。</p>
+        <p>在对应版本的仓库根目录运行，需 Python 3.10 或更高版本。渲染粗剪还需 FFmpeg 和 ffprobe。</p><h3>复核两集里的五处改动</h3>
+    <p>样例故意留下五处冲突。命令会返回 1 并生成修复建议，请在 repair.json 中逐镜核对修改字段。</p>
+    <div class="codebox"><pre><code id="patch-preview">python3 scripts/validate_plan.py --continuity-bible skills/dramake/assets/examples/continuity-conflicts.json --continuity-patch output/repair.json --report-json output/before.json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="patch-preview">复制</button></div>
+    <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.4.0/skills/dramake/references/episode-continuity.md">查看补丁说明 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · 确认后再应用。复验通过后会新建 fixed.json。若文件已存在，请另选文件名。</p>
+    <div class="codebox"><pre><code id="patch-apply">python3 scripts/validate_plan.py --continuity-bible skills/dramake/assets/examples/continuity-conflicts.json --apply-patch output/repair.json --patched-bible output/fixed.json --report-json -</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="patch-apply">复制</button></div>
+    <h3>生成前检查分镜</h3>
+    <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.4.0/skills/dramake/references/model-storyboards.md">五套离线预设 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · 按 Seedance 2.6、Seedance 2.6 Flash、Wan 3.0、Kling 4.5 和 MiniMax H3 的预设检查时长、参考素材和音画节奏。在本机生成提示词，不调用模型。</p>
+    <div class="codebox"><pre><code id="model-shots">python3 scripts/validate_plan.py --model-shots skills/dramake/assets/examples/model-shots.json --report-json -</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="model-shots">复制</button></div>
+    <h3>在本机生成粗剪</h3>
         <div class="codebox"><pre><code id="first-run">python3 scripts/render_roughcut.py --timeline examples/quick-try/edit-timeline.csv --out-dir ./dramake-preview</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0">Dramake · v1.3.0 · MIT · Python <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.4.0">Dramake · v1.4.0 · MIT · Python <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/dialogues.v1.json">dialogues.v1.json</a><code>7312bfb5bf93f23f16a0b5300f5a58c668a29ff19c785fe9b92344502c639e6d</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/dramake.skill">dramake.skill</a><code>d4f4c570b7e55847dc8bf4220f50a67b11094fa657b2dac4a07a0bb5fa30a615</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/last-letter.mp4">last-letter.mp4</a><code>928a874b008ddf5654e55f11eab88153de9d2932fa37effa45f8a216b2b4c15c</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/SHA256SUMS">SHA256SUMS</a><code>ca0a7082296cf83c4c50ec55702942345210d1a46c081497a7fafb3d762dec37</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/shot-manifest.json">shot-manifest.json</a><code>b5ce284d6ebe0bdfd80852db95685487712d07d28a2cf8723b51d18e2b2c0cd1</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/dialogues.v1.json">dialogues.v1.json</a><code>7312bfb5bf93f23f16a0b5300f5a58c668a29ff19c785fe9b92344502c639e6d</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/dramake.skill">dramake.skill</a><code>f77d4a58b517824fa3921dbf7bf0de6ffa3ce9ca00eab3782d0caecc084cfdfe</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/last-letter.mp4">last-letter.mp4</a><code>928a874b008ddf5654e55f11eab88153de9d2932fa37effa45f8a216b2b4c15c</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/SHA256SUMS">SHA256SUMS</a><code>a7c6720d3791cdcafff765a6cc3576541059f6286f1a95f017d6f2e8d365dc13</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/shot-manifest.json">shot-manifest.json</a><code>b5ce284d6ebe0bdfd80852db95685487712d07d28a2cf8723b51d18e2b2c0cd1</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/ai-short-drama-skill/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

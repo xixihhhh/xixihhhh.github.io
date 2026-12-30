@@ -1,7 +1,7 @@
 {
   "name": "cutbridge",
-  "version": "0.7.0",
-  "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
+  "version": "0.7.1",
+  "description": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,7 +14,7 @@
   "interface": {
     "displayName": "CutBridge",
     "shortDescription": "Check what survives a timeline conversion",
-    "longDescription": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
+    "longDescription": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/cutbridge/"

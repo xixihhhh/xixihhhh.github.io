@@ -86,7 +86,10 @@ function evidence(releases) {
   assert.equal(json('rejected.json').summary.conflicts, 2);
   const handoff = json('handoff.json');
   assert.equal(handoff.dialogues.cues.length, 10);
-  assert.ok(handoff.matrix.total >= 50);
+  const matrix = json('matrix.json');
+  assert.equal('v' + matrix.version, proof.tools.cutbridge.tag);
+  assert.equal(matrix.summary.total, 88);
+  assert.deepEqual(handoff.matrix, matrix.summary);
   const tracks = json('verification.json').tracks;
   assert.deepEqual(tracks.map(t => t.lang).sort(), ['en','es','zh']);
   assert.ok(tracks.every(t => t.mix.duckDb === -12 && !t.mix.clippedSamples));
@@ -115,9 +118,9 @@ export function deliveryPage({ origin, zh, releases, local, project, release, co
     '信使登上七号码头，字幕却写成了四号。从查剧本到遮住取件码，看看这处错误如何被纠正。');
   const stages = [
     [a('Find two continuity errors', '找出两处穿帮'),
-     a('Episode two opens with a red coat and a broken seal. Restoring the yellow coat and sealed letter clears both conflicts. Dramake exports ten lines for the 60-second episode.',
-       '第二集开场，雨衣变红，信封被拆。恢复黄色雨衣和密封信封后，两处冲突归零。Dramake 导出第二集的 10 句完整台词。'),
-     [['rejected.json',a('Before','修正前')],['accepted.json',a('After','修正后')]]],
+     a('Episode two opens with a red coat and a broken seal. Dramake proposes two field changes. Applying the reviewed patch to a copy restores the yellow coat and sealed letter. Both conflicts clear and all ten lines survive.',
+       '第二集开场，雨衣变红，信封被拆。Dramake 给出两处修改建议。在副本上应用已核对的补丁，雨衣恢复黄色，信封恢复密封。复验后冲突归零，10 句台词完整保留。'),
+     [['rejected.json',a('Conflicts and patch','冲突与补丁')],['accepted.json',a('Recheck','复验结果')]]],
     [a('Keep a line across the cut', '保留跨镜原句'),
      a(`The line from 18.5 to 23.5 seconds spans the 21-second cut. The manifest keeps both fragments and one whole cue. FCPXML read-back flags ${handoff.conversion.summary.yellow} warnings. Check the media paths before opening the edit. Adapter results for ${handoff.matrix.total} cases include ${handoff.matrix.pass} passes, ${handoff.matrix.degraded} degradations, ${handoff.matrix.rejected} rejected inputs and ${handoff.matrix.fail} failures. Commercial editors were not tested.`,
        `18.5 至 23.5 秒的台词跨过第 21 秒的剪点。镜头清单保留两段显示区间与一条原句。FCPXML 回读有 ${handoff.conversion.summary.yellow} 项黄色提示，交片前请核对媒体路径。格式转换矩阵共 ${handoff.matrix.total} 例，${handoff.matrix.pass} 例通过、${handoff.matrix.degraded} 例降级、${handoff.matrix.rejected} 例拒读、${handoff.matrix.fail} 例失败。未在商业剪辑软件中实机导入。`),

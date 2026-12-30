@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dramake — Catch continuity errors between episodes</title>
-  <meta name="description" content="Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.">
+  <title>Dramake — Review continuity fixes and plan shots</title>
+  <meta name="description" content="Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/ai-short-drama-skill/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/ai-short-drama-skill/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="Dramake — Catch continuity errors between episodes">
-  <meta property="og:description" content="Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.">
+  <meta property="og:title" content="Dramake — Review continuity fixes and plan shots">
+  <meta property="og:description" content="Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/ai-short-drama-skill/">
   <meta property="og:image" content="https://xixihhhh.github.io/ai-short-drama-skill/assets/social-preview.png">
-  <meta property="og:image:alt" content="Dramake — Catch continuity errors between episodes">
+  <meta property="og:image:alt" content="Dramake — Review continuity fixes and plan shots">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Dramake — Catch continuity errors between episodes">
-  <meta name="twitter:description" content="Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.">
+  <meta name="twitter:title" content="Dramake — Review continuity fixes and plan shots">
+  <meta name="twitter:description" content="Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/ai-short-drama-skill/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/ai-short-drama-skill/#app",
       "name": "Dramake",
-      "description": "Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.",
+      "description": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
       "url": "https://xixihhhh.github.io/tools/ai-short-drama-skill/",
       "image": "https://xixihhhh.github.io/ai-short-drama-skill/assets/social-preview.png",
-      "softwareVersion": "1.3.0",
+      "softwareVersion": "1.4.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,31 +90,42 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">Dramake</span>
-        <h1>Catch continuity errors between episodes</h1><p>Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.</p>
+        <h1>Review continuity fixes and plan shots</h1><p>Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/ai-short-drama-skill/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/ai-short-drama-skill">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>In the two-episode example, change the owner of the letter in episode two. The report points to the handoff in ep01/E02. Restore it, then follow one line from 1.6 to 3.4 seconds across the 2.5-second cut.</p>
-        <a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.3.0/skills/dramake/references/en/episode-continuity.md">Run the two-episode example <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>In episode two, change who holds the letter. Trace the earlier handoff, inspect the proposed correction and recheck the scene. Follow one line across the cut at 2.5 seconds.</p>
+        <a class="inline" href="https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=en">Try the two-episode continuity lab <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
-          <div><dt>Input</dt><dd>A continuity bible with timed script lines and storyboard observations, or a local edit timeline with SRT and a cue map.</dd></div>
-          <div><dt>Output</dt><dd>JSON and Markdown conflict reports, a rough cut, a review board, shot-manifest.json and dialogues.v1.json.</dd></div>
-          <div><dt>Limits</dt><dd>Python 3.10+ checks recorded facts. FFmpeg and ffprobe are needed for media. Inspect actual footage and confirm mapped dialogue IDs before reusing approvals.</dd></div>
+          <div><dt>Input</dt><dd>A continuity bible with timed dialogue and shot notes, a model shot list, or an edit timeline with subtitles.</dd></div>
+          <div><dt>Output</dt><dd>A field-by-field patch, instructions for each affected shot, timed prompts and a rough cut with shot-manifest.json and dialogues.v1.json.</dd></div>
+          <div><dt>Limits</dt><dd>The CLI saves a new copy after validation. MCP applies reviewed patches in memory. Check footage, lip sync and model requirements before generation or delivery.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
-        <p>Run in the checked-out repository with Python 3 and FFmpeg available.</p>
+        <p>Run from the tagged repository root with Python 3.10 or later. Rendering also requires FFmpeg and ffprobe.</p><h3>Review five changes across two episodes</h3>
+    <p>The sample has five conflicts. Expect exit code 1 and a proposed patch. Check each shot and field in repair.json.</p>
+    <div class="codebox"><pre><code id="patch-preview">python3 scripts/validate_plan.py --continuity-bible skills/dramake/assets/examples/continuity-conflicts.json --continuity-patch output/repair.json --report-json output/before.json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="patch-preview">Copy</button></div>
+    <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.4.0/skills/dramake/references/en/episode-continuity.md">Review the patch <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · Apply the patch after review. The CLI creates fixed.json only if validation passes. If the file already exists, choose a new name.</p>
+    <div class="codebox"><pre><code id="patch-apply">python3 scripts/validate_plan.py --continuity-bible skills/dramake/assets/examples/continuity-conflicts.json --apply-patch output/repair.json --patched-bible output/fixed.json --report-json -</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="patch-apply">Copy</button></div>
+    <h3>Plan shots before generation</h3>
+    <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.4.0/skills/dramake/references/en/model-storyboards.md">Five offline presets <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a> · Check timing, reference inputs and audio cues for Seedance 2.6, Seedance 2.6 Flash, Wan 3.0, Kling 4.5 and MiniMax H3. The command produces prompts locally without calling a model.</p>
+    <div class="codebox"><pre><code id="model-shots">python3 scripts/validate_plan.py --model-shots skills/dramake/assets/examples/model-shots.json --report-json -</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="model-shots">Copy</button></div>
+    <h3>Render a local rough cut</h3>
         <div class="codebox"><pre><code id="first-run">python3 scripts/render_roughcut.py --timeline examples/quick-try/edit-timeline.csv --out-dir ./dramake-preview</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0">Dramake · v1.3.0 · MIT · Python <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.4.0">Dramake · v1.4.0 · MIT · Python <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/dialogues.v1.json">dialogues.v1.json</a><code>7312bfb5bf93f23f16a0b5300f5a58c668a29ff19c785fe9b92344502c639e6d</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/dramake.skill">dramake.skill</a><code>d4f4c570b7e55847dc8bf4220f50a67b11094fa657b2dac4a07a0bb5fa30a615</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/last-letter.mp4">last-letter.mp4</a><code>928a874b008ddf5654e55f11eab88153de9d2932fa37effa45f8a216b2b4c15c</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/SHA256SUMS">SHA256SUMS</a><code>ca0a7082296cf83c4c50ec55702942345210d1a46c081497a7fafb3d762dec37</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/shot-manifest.json">shot-manifest.json</a><code>b5ce284d6ebe0bdfd80852db95685487712d07d28a2cf8723b51d18e2b2c0cd1</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/dialogues.v1.json">dialogues.v1.json</a><code>7312bfb5bf93f23f16a0b5300f5a58c668a29ff19c785fe9b92344502c639e6d</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/dramake.skill">dramake.skill</a><code>f77d4a58b517824fa3921dbf7bf0de6ffa3ce9ca00eab3782d0caecc084cfdfe</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/last-letter.mp4">last-letter.mp4</a><code>928a874b008ddf5654e55f11eab88153de9d2932fa37effa45f8a216b2b4c15c</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/SHA256SUMS">SHA256SUMS</a><code>a7c6720d3791cdcafff765a6cc3576541059f6286f1a95f017d6f2e8d365dc13</code></li><li><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/shot-manifest.json">shot-manifest.json</a><code>b5ce284d6ebe0bdfd80852db95685487712d07d28a2cf8723b51d18e2b2c0cd1</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/ai-short-drama-skill/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

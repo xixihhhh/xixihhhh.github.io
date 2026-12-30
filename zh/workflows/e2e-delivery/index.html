@@ -143,26 +143,26 @@
         <a class="inline" href="/assets/pier-seven/receipts.json">全部摘要与工具版本</a>
       </div>
       <section class="receipt" id="step-1">
-      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0">Dramake v1.3.0</a><h3>找出两处穿帮</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.4.0">Dramake v1.4.0</a><h3>找出两处穿帮</h3></div>
       <div>
-        <p>第二集开场，雨衣变红，信封被拆。恢复黄色雨衣和密封信封后，两处冲突归零。Dramake 导出第二集的 10 句完整台词。</p>
+        <p>第二集开场，雨衣变红，信封被拆。Dramake 给出两处修改建议。在副本上应用已核对的补丁，雨衣恢复黄色，信封恢复密封。复验后冲突归零，10 句台词完整保留。</p>
 
         <div class="receipt-links">
           <a class="inline" href="/assets/pier-seven/dialogues.v1.json" download>dialogues.v1.json</a>
-          <a class="inline" href="/assets/pier-seven/rejected.json">修正前</a><a class="inline" href="/assets/pier-seven/accepted.json">修正后</a>
+          <a class="inline" href="/assets/pier-seven/rejected.json">冲突与补丁</a><a class="inline" href="/assets/pier-seven/accepted.json">复验结果</a>
         </div>
         <code class="checksum">SHA-256 c6319b8a86ae120f9a06bde50e7b4bebdcb4e76dc2160dbbcff3ab049d1feabd</code>
       </div>
     </section><section class="receipt" id="step-2">
-      <div><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.0">CutBridge v0.7.0</a><h3>保留跨镜原句</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.1">CutBridge v0.7.1</a><h3>保留跨镜原句</h3></div>
       <div>
-        <p>18.5 至 23.5 秒的台词跨过第 21 秒的剪点。镜头清单保留两段显示区间与一条原句。FCPXML 回读有 7 项黄色提示，交片前请核对媒体路径。格式转换矩阵共 88 例，11 例通过、47 例降级、11 例拒读、19 例失败。未在商业剪辑软件中实机导入。</p>
+        <p>18.5 至 23.5 秒的台词跨过第 21 秒的剪点。镜头清单保留两段显示区间与一条原句。FCPXML 回读有 7 项黄色提示，交片前请核对媒体路径。格式转换矩阵共 88 例，12 例通过、51 例降级、11 例拒读、14 例失败。未在商业剪辑软件中实机导入。</p>
 
         <div class="receipt-links">
           <a class="inline" href="/assets/pier-seven/handoff.json" download>handoff.json</a>
           <a class="inline" href="/assets/pier-seven/matrix.json">完整矩阵</a><a class="inline" href="/assets/pier-seven/pier.fcpxml">FCPXML</a>
         </div>
-        <code class="checksum">SHA-256 1de2adb608bbc4737124b7b6d36d86f3e7b52082a77116ad0f01e81ed9b80063</code>
+        <code class="checksum">SHA-256 98192b11e8df8cceb6bdbf844ec38516dc328d0a684d6817293c0862efbf2f75</code>
       </div>
     </section><section class="receipt" id="step-3">
       <div><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.3.0">RevCut v0.3.0</a><h3>听海浪如何退到人声后面</h3></div>
@@ -179,7 +179,7 @@
         <code class="checksum">SHA-256 815c0cafc94272d7557d03f2d559a7db34acd12127d548a222785bdb2c91a2e4</code>
       </div>
     </section><section class="receipt" id="step-4">
-      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.42.0">HotClip v0.42.0</a><h3>把四号改成七号</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.42.1">HotClip v0.42.1</a><h3>把四号改成七号</h3></div>
       <div>
         <p>两版都套用 brand-style.v1。HotClip 用 --captions-only 读取初版剪点，只改错字。7 段剪点、1440 帧的时间戳和解码后的音频完全一致。修正版拒绝了旧批准。</p>
         <div class="caption-pair">
@@ -190,7 +190,7 @@
           <a class="inline" href="/assets/pier-seven/revision.json" download>revision.json</a>
           <a class="inline" href="/assets/pier-seven/brand-style.v1.json">品牌样式</a><a class="inline" href="/assets/pier-seven/corrected.srt">修正版字幕</a>
         </div>
-        <code class="checksum">SHA-256 4a566c750e195e5fec080aded7f754c0896a132c1139ab63b665a21884ac3c2c</code>
+        <code class="checksum">SHA-256 a01bde89e9af0875dfe8c8247e23fe5069d19d32a3260b881cfadef30b02f24e</code>
       </div>
     </section><section class="receipt" id="step-5">
       <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0">ScreenForge v0.4.0</a><h3>先遮挡，再推镜</h3></div>
@@ -212,7 +212,7 @@
   set -eu
   cd &quot;$(mktemp -d ./pier-seven.XXXXXX)&quot;
   curl -fLsS --retry 3 -o replay.zip https://xixihhhh.github.io/assets/pier-seven/replay.zip
-  echo 'f2a6d7b5f8889792ce414cea579b72c48b2f7c0eb967f2092f07b1d0553d4ffd  replay.zip' | shasum -a 256 -c -
+  echo 'd90ec50d197728a73ce253c5afeea9a7972828037206679daad440a83c6ee917  replay.zip' | shasum -a 256 -c -
   unzip -q replay.zip
   python3.12 replay.py --prepare
   python3.12 replay.py

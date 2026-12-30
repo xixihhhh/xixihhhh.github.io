@@ -11,22 +11,22 @@
     {
       "name": "hotclip",
       "source": "./plugins/hotclip",
-      "version": "0.42.0",
-      "description": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
+      "version": "0.42.1",
+      "description": "Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.",
       "category": "Media"
     },
     {
       "name": "clipforge",
       "source": "./plugins/clipforge",
-      "version": "0.16.0",
-      "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
+      "version": "0.17.0",
+      "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.",
       "category": "Media"
     },
     {
       "name": "cutbridge",
       "source": "./plugins/cutbridge",
-      "version": "0.7.0",
-      "description": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
+      "version": "0.7.1",
+      "description": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
       "category": "Media"
     },
     {
@@ -39,8 +39,8 @@
     {
       "name": "dramake",
       "source": "./plugins/dramake",
-      "version": "1.3.0",
-      "description": "Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.",
+      "version": "1.4.0",
+      "description": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
       "category": "Media"
     },
     {

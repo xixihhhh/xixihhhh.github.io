@@ -1,16 +1,16 @@
 {
   "tools": {
     "dramake": {
-      "tag": "v1.3.0",
-      "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb",
-      "url": "https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.3.0/dramake.skill",
-      "sha256": "d4f4c570b7e55847dc8bf4220f50a67b11094fa657b2dac4a07a0bb5fa30a615"
+      "tag": "v1.4.0",
+      "revision": "012240fcdea45953354471c6078e93c6ac7f93ac",
+      "url": "https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.4.0/dramake.skill",
+      "sha256": "f77d4a58b517824fa3921dbf7bf0de6ffa3ce9ca00eab3782d0caecc084cfdfe"
     },
     "cutbridge": {
-      "tag": "v0.7.0",
-      "revision": "c8c9f9adf0a1de3b039c1f9aa062e962ec26618f",
-      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz",
-      "sha256": "24422019419857e77f910c98a81119bf78bb8319ca1cd3b6d8c47da46d39afeb"
+      "tag": "v0.7.1",
+      "revision": "709d874edd32bf4cd9a08342cf91a14ea81c9de8",
+      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz",
+      "sha256": "a42c2e96cab721c4ba375e88c1c5d9fdb33a90fb3c8f96d931a8a38f508691a6"
     },
     "revcut": {
       "tag": "v0.3.0",
@@ -19,10 +19,10 @@
       "sha256": "282077140b528b044fd20e890a50cb29837c8d74770a0b3b5f7df22e0bcf10c5"
     },
     "hotclip": {
-      "tag": "v0.42.0",
-      "revision": "7342a8c890013fef980ba2b4279116fc68508263",
-      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz",
-      "sha256": "5d551f4d87939e42415e3961e75378b2312c1bf107e9d7d1fdeb054fcfd4f6ce"
+      "tag": "v0.42.1",
+      "revision": "9d765c872d1132871598f7d40af100434f464956",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz",
+      "sha256": "c633b3ebdaae42c6fbaa03852db543ad4d2822ccaf269f1398c40ec4183869b2"
     },
     "screenforge": {
       "tag": "v0.4.0",
@@ -34,15 +34,16 @@
   "outputs": {
     "dramake": {
       "dialogues.v1.json": "c6319b8a86ae120f9a06bde50e7b4bebdcb4e76dc2160dbbcff3ab049d1feabd",
-      "rejected.json": "9a5e617fb121a33dd689509ad75d38bf0ad878e7fa34d2bf59aa5f27ca1413bf",
-      "accepted.json": "b2605e52b6286640d2d8f9c40f34a175d988e057abb73027b81cc1dffef1af5f",
-      "continuity.json": "aa64c1c4689b40a2b2f0a3cb0615daf53df58502b07674eb398ff9d38e6ea169",
+      "rejected.json": "cf362b4e115ff19cfe4365a579e3a8e2788e1bb6f8ad660e55347f517399459b",
+      "repair.json": "d68ee75edd2bcb8234f1ddc146839a840e37a87b53f46446535f70ca9f051890",
+      "accepted.json": "5902f23309c46b941c031938731951a03efd3bd2db3d9047753752d1eb240581",
+      "continuity.json": "437354cdb4c65d83df761e44709cff066d6ce33155ad4af6f5fede31c0baf9c6",
       "timeline.csv": "4f74cea1cdf91f88598cad893d3b13b311620ac9ad16305fa6d7e73d93cf6fe0"
     },
     "cutbridge": {
-      "handoff.json": "1de2adb608bbc4737124b7b6d36d86f3e7b52082a77116ad0f01e81ed9b80063",
-      "matrix.json": "8d9c366bf9fdcfd3bc09bc126903b6a1c7a4f6a18b7c41bf006d6f9cba612f8a",
-      "cut.json": "515cc5995e88e033f108d13cfc400b3e9acff76595f329c8479f7b97992cee87",
+      "handoff.json": "98192b11e8df8cceb6bdbf844ec38516dc328d0a684d6817293c0862efbf2f75",
+      "matrix.json": "2fcfe9ed47f37a7da1b0c67d105e3b78f01e4e35132d6da7fd5272d2e3915063",
+      "cut.json": "889389a6d31608e361d9f406f361261fb72f21eb9aa9824e9a2030305eb358b8",
       "pier.fcpxml": "83501fd4500980750dde3553ca21b1dd5ff18f341e4283358bdf15e31ec226e1"
     },
     "revcut": {
@@ -54,9 +55,9 @@
       "delivery/zh/mix.wav": "10f67317ecbde902ea0af6cec784e52df7ac5ce42cff261a49360d96f8500cca"
     },
     "hotclip": {
-      "revision.json": "4a566c750e195e5fec080aded7f754c0896a132c1139ab63b665a21884ac3c2c",
-      "first-approval.json": "98a3003bd86b3c5070b85c49d3b46beae540832782887a9bfabea3a9a37a99c7",
-      "corrected-approval.json": "32bb7ff29d901199e253dbfd0ab9d0041a55862d91cbbf250b5003ae45c06fc4"
+      "revision.json": "a01bde89e9af0875dfe8c8247e23fe5069d19d32a3260b881cfadef30b02f24e",
+      "first-approval.json": "4c9d65a3f6efc861fe84dedeb5103da8753a9795c5a7b04f0022119d7511fbaf",
+      "corrected-approval.json": "60aeeb98608c300d770d33795baa3d7e0ab5106495d96c3ffd5b81743a8faba4"
     },
     "screenforge": {
       "pier-seven.mp4": "09963fa4e79b64735e149eaf4c98dfa27ff73e8662c90f2b54e680ac3de502fc",

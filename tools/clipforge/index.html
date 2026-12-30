@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ClipForge — Check a price change before delivery</title>
-  <meta name="description" content="Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.">
+  <meta name="description" content="Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/clipforge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/clipforge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/clipforge/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
   <meta property="og:title" content="ClipForge — Check a price change before delivery">
-  <meta property="og:description" content="Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.">
+  <meta property="og:description" content="Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/clipforge/">
   <meta property="og:image" content="https://xixihhhh.github.io/clipforge/social-preview.png">
   <meta property="og:image:alt" content="ClipForge — Check a price change before delivery">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ClipForge — Check a price change before delivery">
-  <meta name="twitter:description" content="Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.">
+  <meta name="twitter:description" content="Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/clipforge/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/clipforge/#app",
       "name": "ClipForge",
-      "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
+      "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.",
       "url": "https://xixihhhh.github.io/tools/clipforge/",
       "image": "https://xixihhhh.github.io/clipforge/social-preview.png",
-      "softwareVersion": "0.16.0",
+      "softwareVersion": "0.17.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/clipforge/releases/tag/v0.16.0",
+      "downloadUrl": "https://github.com/xixihhhh/clipforge/releases/tag/v0.17.0",
       "license": "https://www.gnu.org/licenses/agpl-3.0.html",
       "author": {
         "@type": "Person",
@@ -90,7 +90,7 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">ClipForge</span>
-        <h1>Check a price change before delivery</h1><p>Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.</p>
+        <h1>Check a price change before delivery</h1><p>Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.</p>
       </header>
       <section class="read-section"><h2>1. Try it in 15 seconds, no install</h2>
         <p>Watch the four-shot coffee ad here. Edit your own version locally.</p>
@@ -106,7 +106,7 @@ ffmpeg -n -i coffee.mp4 -vf &quot;fps=1/4,scale=240:-2,tile=4x1&quot; -frames:v 
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
     <h3>Check a local ClipForge project</h3>
     <p>Start a local ClipForge instance on port 3000 and export a video in the workbench. In the tagged source folder with Node.js 24, list projects, then replace PROJECT_ID with the ID of your exported project to check its video and sound.</p>
-    <a class="inline" href="https://github.com/xixihhhh/clipforge/blob/v0.16.0/install.md">Local setup and requirements <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+    <a class="inline" href="https://github.com/xixihhhh/clipforge/blob/v0.17.0/install.md">Local setup and requirements <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
     <div class="codebox"><pre><code id="local-list">node bin/clipforge.mjs list</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="local-list">Copy</button></div>
     <div class="codebox"><pre><code id="local-qc">node bin/clipforge.mjs qc --project PROJECT_ID</code></pre>
@@ -118,14 +118,14 @@ ffmpeg -n -i coffee.mp4 -vf &quot;fps=1/4,scale=240:-2,tile=4x1&quot; -frames:v 
         <dl class="facts">
           <div><dt>Input</dt><dd>A product image, link, topic or supported shot manifest.</dd></div>
           <div><dt>Output</dt><dd>An editable draft, local preview and portable revision ZIP with captions, a per-shot diff and an offline media verifier.</dd></div>
-          <div><dt>Limits</dt><dd>Caption edits leave the original sound and burnt-in text intact. Relink the media on a second machine, check it and export a new MP4. Optional model calls may cost money.</dd></div>
+          <div><dt>Limits</dt><dd>Caption edits leave speech and burnt-in text intact. Optional generation sends your prompt and selected media to a provider and may cost money. Resume an interrupted job by ID to avoid a second submission.</dd></div>
         </dl>
       </section>
       <section class="read-section" id="agent">
     <h2>3. Connect an agent</h2>
     <p>Add this command to your MCP client with Node.js 20+ and npm. Running the stdio server directly leaves it waiting for client input. This is expected. Press Ctrl+C to quit.</p>
     <p>Video tasks also need a running ClipForge instance. The default address is http://localhost:3000.</p>
-    <div class="codebox"><pre><code id="mcp-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-mcp-0.4.0.tgz clipforge-mcp</code></pre>
+    <div class="codebox"><pre><code id="mcp-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/clipforge-mcp-0.4.1.tgz clipforge-mcp</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="mcp-run">Copy</button></div>
     <a class="inline" href="/#agents">Install a Claude Code or Codex plugin <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
   </section>
@@ -136,16 +136,16 @@ ffmpeg -n -i coffee.mp4 -vf &quot;fps=1/4,scale=240:-2,tile=4x1&quot; -frames:v 
 
         <div class="codebox"><pre><code id="cask-run">brew install --cask xixihhhh/tap/clipforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="cask-run">Copy</button></div>
-        <div class="codebox"><pre><code id="docker-pull">docker pull --platform linux/amd64 ghcr.io/xixihhhh/clipforge:0.16.0</code></pre>
+        <div class="codebox"><pre><code id="docker-pull">docker pull --platform linux/amd64 ghcr.io/xixihhhh/clipforge:0.17.0</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="docker-pull">Copy</button></div>
         <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
 scoop install xixihhhh/clipforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">Copy</button></div>
         </details>
-        <p><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.16.0">ClipForge · v0.16.0 · AGPL-3.0-only · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/tag/v0.17.0">ClipForge · v0.17.0 · AGPL-3.0-only · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/ClipForge-0.16.0-arm64.dmg">ClipForge-0.16.0-arm64.dmg</a><code>02943dc57fdfafec95c7eb09cddbf102a9c513f0faf46e2a8356291142db031d</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/ClipForge-0.16.0.AppImage">ClipForge-0.16.0.AppImage</a><code>2c2e668b6a7878f46a14d629e6fcd81d62b095ac5708baf3eed5073d2c5635a5</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-kitten-tts.zip">clipforge-kitten-tts.zip</a><code>dfcab51814ca1edf5bc7a7e79fcd38ae59114792bc2a578d1343eb18d410b5c1</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-mcp-0.4.0.tgz">clipforge-mcp-0.4.0.tgz</a><code>80372af276ea002d481c3ecfb132829a33f2f46320478a4df9f7d26a2e2047d2</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-script-judges.zip">clipforge-script-judges.zip</a><code>d86474f64924c533ec2f28d885c0dc30d7f5cb2a5ff36fc6e78a534d7e69913e</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-skill.zip">clipforge-skill.zip</a><code>77c40edd8ad371f96441caad1fa0297adfb274e773d89dff00137477075a3267</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/ClipForge.Setup.0.16.0.exe">ClipForge.Setup.0.16.0.exe</a><code>93d895b510fd994e51696b33389b2919482928a05d5fd1913c32bad4be896fdc</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/ClipForge-0.17.0-arm64.dmg">ClipForge-0.17.0-arm64.dmg</a><code>01b927991ef5d217fc0b50fa016f4dcda5dc01c82201bafee61870eaacf62617</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/ClipForge-0.17.0.AppImage">ClipForge-0.17.0.AppImage</a><code>ca66f1af3d23d6512b06bc5888de19e313b146a1045c7371c836ac39ff5a2bb3</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/clipforge-kitten-tts.zip">clipforge-kitten-tts.zip</a><code>0ee57dc8ce6db2af59ca3af9f98e130e6091429dcd36b7e0c366d5a671824f86</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/clipforge-mcp-0.4.1.tgz">clipforge-mcp-0.4.1.tgz</a><code>3211c49a1c7ef647bcc781f815a2f9d32e73baec1936c2c425cc76a17cad0c51</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/clipforge-script-judges.zip">clipforge-script-judges.zip</a><code>1802948103ee39965d99be8432c0e10d6cabdc6f07777589cd4ae71f2f0220ab</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/clipforge-skill.zip">clipforge-skill.zip</a><code>0a26c6ca4f9d064c7f287a28e1629f768aa33df0fd4022fefbce1ea2e0e59596</code></li><li><a class="inline" href="https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/ClipForge.Setup.0.17.0.exe">ClipForge.Setup.0.17.0.exe</a><code>16deb906162ad7ec45ba33ad715f644a1315aacae7252614b7ee3a7247786cb3</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/clipforge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

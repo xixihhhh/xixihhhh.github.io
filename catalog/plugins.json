@@ -4,35 +4,35 @@
     {
       "name": "hotclip",
       "project": "hotclip",
-      "version": "0.42.0",
+      "version": "0.42.1",
       "source": "./plugins/hotclip",
-      "revision": "7342a8c890013fef980ba2b4279116fc68508263",
+      "revision": "9d765c872d1132871598f7d40af100434f464956",
       "mcp": true,
-      "file": "hotclip-mcp-0.42.0.tgz",
-      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz",
-      "sha256": "5d551f4d87939e42415e3961e75378b2312c1bf107e9d7d1fdeb054fcfd4f6ce"
+      "file": "hotclip-mcp-0.42.1.tgz",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz",
+      "sha256": "c633b3ebdaae42c6fbaa03852db543ad4d2822ccaf269f1398c40ec4183869b2"
     },
     {
       "name": "clipforge",
       "project": "clipforge",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "source": "./plugins/clipforge",
-      "revision": "d0b5cb0a8f287d42bbca9e27568724da601b10e8",
+      "revision": "54059dd545f6d51f6bc628f081c0787b59c3f469",
       "mcp": true,
-      "file": "clipforge-mcp-0.4.0.tgz",
-      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.16.0/clipforge-mcp-0.4.0.tgz",
-      "sha256": "80372af276ea002d481c3ecfb132829a33f2f46320478a4df9f7d26a2e2047d2"
+      "file": "clipforge-mcp-0.4.1.tgz",
+      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/clipforge-mcp-0.4.1.tgz",
+      "sha256": "3211c49a1c7ef647bcc781f815a2f9d32e73baec1936c2c425cc76a17cad0c51"
     },
     {
       "name": "cutbridge",
       "project": "cutbridge",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "source": "./plugins/cutbridge",
-      "revision": "c8c9f9adf0a1de3b039c1f9aa062e962ec26618f",
+      "revision": "709d874edd32bf4cd9a08342cf91a14ea81c9de8",
       "mcp": true,
-      "file": "cutbridge-0.7.0.tgz",
-      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.7.0/cutbridge-0.7.0.tgz",
-      "sha256": "24422019419857e77f910c98a81119bf78bb8319ca1cd3b6d8c47da46d39afeb"
+      "file": "cutbridge-0.7.1.tgz",
+      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz",
+      "sha256": "a42c2e96cab721c4ba375e88c1c5d9fdb33a90fb3c8f96d931a8a38f508691a6"
     },
     {
       "name": "revcut",
@@ -48,9 +48,9 @@
     {
       "name": "dramake",
       "project": "ai-short-drama-skill",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "source": "./plugins/dramake",
-      "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb",
+      "revision": "012240fcdea45953354471c6078e93c6ac7f93ac",
       "mcp": true
     },
     {

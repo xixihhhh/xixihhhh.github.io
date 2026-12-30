@@ -1,4 +1,5 @@
 """Check the committed film, cue table, archive and receipts without running downloads."""
+from collections import Counter
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -32,6 +33,34 @@ def check_kit(receipts):
         return json.loads(archive.read("script.json"))
 
 
+def check_matrix(summary):
+    matrix = read("matrix.json")
+    assert matrix["schema"] == "cutbridge.conformance.v1" and matrix["errors"] == 0
+    assert "v" + matrix["version"] == read("receipts.json")["tools"]["cutbridge"]["tag"]
+    cases = matrix["cases"]
+    ids = {case["id"] for case in cases}
+    assert len(cases) == len(ids) == 88 and {"tail-dissolve", "tail-gap"} <= ids
+    targets = {"otio", "fcpxml", "xmeml", "capcut", "manifest"}
+    assert matrix["byTarget"].keys() == targets
+    severity = ("pass", "degraded", "fail", "rejected")
+    for case in cases:
+        assert len(case["results"]) == len(targets)
+        assert {row["target"] for row in case["results"]} == targets
+        statuses = {row["status"] for row in case["results"]}
+        assert "rejected" not in statuses or statuses == {"rejected"}
+        assert case["status"] == max(statuses, key=severity.index), case["id"]
+
+    def tally(rows):
+        counts = Counter(row["status"] for row in rows)
+        assert counts.keys() <= matrix["statuses"].keys()
+        return {"total": len(rows), **{status: counts[status] for status in matrix["statuses"]}}
+
+    # A rejected input counts once in the summary, even though each target reports it.
+    assert summary == matrix["summary"] == tally(cases)
+    for target, totals in matrix["byTarget"].items():
+        assert totals == tally([row for case in cases for row in case["results"] if row["target"] == target])
+
+
 def check_timeline(script):
     table = read("dialogues.v1.json")
     handoff = read("handoff.json")
@@ -48,10 +77,14 @@ def check_timeline(script):
     for i, t in [(0, 3_000_000), (3, 21_000_000)]:
         a, b = table["cues"][i]["segments"]
         assert a["timelineUs"][1] == b["timelineUs"][0] == t
-    assert read("matrix.json")["summary"] == handoff["matrix"]
-    assert handoff["matrix"] == {"total": 88, "pass": 11, "degraded": 47, "rejected": 11, "fail": 19}
+    check_matrix(handoff["matrix"])
+    assert handoff["matrix"] == {"total": 88, "pass": 12, "degraded": 51, "rejected": 11, "fail": 14}
     assert {e["code"] for e in read("rejected.json")["issues"]} == {
         "prop_state_mismatch", "wardrobe_mismatch"}
+    patch = read("rejected.json")["continuity_patch"]
+    assert not patch["unresolved"] and len(patch["edits"]) == 2
+    assert {(e["shot_id"], e["before"], e["after"]) for e in patch["edits"]} == {
+        ("V1", "red coat", "yellow coat"), ("V1", "open", "sealed")}
     assert read("accepted.json")["ok"] and "es/pier.06" in read("blocked.json")["openTake"]
     first, corrected = (read("revision.json")[k] for k in ("first", "corrected"))
     assert first["mediaSha256"] != corrected["mediaSha256"]

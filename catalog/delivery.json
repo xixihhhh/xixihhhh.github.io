@@ -3,13 +3,13 @@
   "assets": [
     {
       "name": "README.md",
-      "sha256": "db8b09c244ebccbe410b5c076141e6552624a1cfa1b33e1a2113e5599801af34",
-      "bytes": 5072
+      "sha256": "2b10d6fa7496ce3799f93a2c81320ec12e3cfba7b6b02ef6945df9490ea89a9d",
+      "bytes": 5230
     },
     {
       "name": "accepted.json",
-      "sha256": "b2605e52b6286640d2d8f9c40f34a175d988e057abb73027b81cc1dffef1af5f",
-      "bytes": 219
+      "sha256": "5902f23309c46b941c031938731951a03efd3bd2db3d9047753752d1eb240581",
+      "bytes": 362
     },
     {
       "name": "blocked.json",
@@ -73,13 +73,13 @@
     },
     {
       "name": "handoff.json",
-      "sha256": "1de2adb608bbc4737124b7b6d36d86f3e7b52082a77116ad0f01e81ed9b80063",
+      "sha256": "98192b11e8df8cceb6bdbf844ec38516dc328d0a684d6817293c0862efbf2f75",
       "bytes": 9440
     },
     {
       "name": "matrix.json",
-      "sha256": "8d9c366bf9fdcfd3bc09bc126903b6a1c7a4f6a18b7c41bf006d6f9cba612f8a",
-      "bytes": 258959
+      "sha256": "2fcfe9ed47f37a7da1b0c67d105e3b78f01e4e35132d6da7fd5272d2e3915063",
+      "bytes": 254972
     },
     {
       "name": "pier-seven.mp4",
@@ -98,13 +98,13 @@
     },
     {
       "name": "receipts.json",
-      "sha256": "37f7a7211a9a54489d17c2657ecfb70fb99130df5f611c84de34d5e380c73066",
-      "bytes": 3819
+      "sha256": "e11b2b18ee3a311774225fddbb0b68e74c485bc21f84eaa30729f23b990f2bf2",
+      "bytes": 3908
     },
     {
       "name": "rejected.json",
-      "sha256": "9a5e617fb121a33dd689509ad75d38bf0ad878e7fa34d2bf59aa5f27ca1413bf",
-      "bytes": 768
+      "sha256": "cf362b4e115ff19cfe4365a579e3a8e2788e1bb6f8ad660e55347f517399459b",
+      "bytes": 2197
     },
     {
       "name": "render-check.json",
@@ -113,12 +113,12 @@
     },
     {
       "name": "replay.zip",
-      "sha256": "f2a6d7b5f8889792ce414cea579b72c48b2f7c0eb967f2092f07b1d0553d4ffd",
-      "bytes": 2987838
+      "sha256": "d90ec50d197728a73ce253c5afeea9a7972828037206679daad440a83c6ee917",
+      "bytes": 2988155
     },
     {
       "name": "revision.json",
-      "sha256": "4a566c750e195e5fec080aded7f754c0896a132c1139ab63b665a21884ac3c2c",
+      "sha256": "a01bde89e9af0875dfe8c8247e23fe5069d19d32a3260b881cfadef30b02f24e",
       "bytes": 6694
     },
     {

@@ -14,9 +14,11 @@ Deliver a local edit, then check what changed. [Try the HotClip review challenge
 
 [Watch the one-minute delivery](https://xixihhhh.github.io/workflows/e2e-delivery/) · [中文实证页](https://xixihhhh.github.io/zh/workflows/e2e-delivery/) · [Eight browser demos](https://xixihhhh.github.io/#proofs)
 
-Dramake checks the script across two episodes. CutBridge preserves a line that crosses the 21-second cut. RevCut mixes three languages over the same surf. HotClip corrects the pier number with the cuts locked. ScreenForge covers a synthetic access code before zooming. The [replay kit](https://xixihhhh.github.io/assets/pier-seven/replay.zip) contains the original art program, three voice tracks, checksums and the runner. Review the [runner](scripts/pier-seven/replay.py) and [artwork program](scripts/pier-seven/picture.mjs) here. Extract the kit for the complete inputs, [prepare the tools once](assets/pier-seven/README.md), then run offline. Every export has its own review identity.
+Dramake proposes [two continuity fixes](assets/pier-seven/rejected.json) and validates a new copy. CutBridge preserves a line that crosses the 21-second cut. RevCut mixes three languages over the same surf. HotClip corrects the pier number with the cuts locked. ScreenForge covers a synthetic access code before zooming. The [replay kit](https://xixihhhh.github.io/assets/pier-seven/replay.zip) contains the original art program, three voice tracks, checksums and the runner. Review the [runner](scripts/pier-seven/replay.py) and [artwork program](scripts/pier-seven/picture.mjs) here. Extract the kit for the complete inputs, [prepare the tools once](assets/pier-seven/README.md), then run offline. Every export has its own review identity.
 
 用同一份台词表复核 7 段剪点、三语配音、字幕改版和源图层遮罩。首次联网准备发行包后可断网复跑。页面提供[逐步回执](assets/pier-seven/receipts.json)和[完整兼容矩阵](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=zh)，商业剪辑器中的效果仍需另验。
+
+[CutBridge v0.7.1](https://xixihhhh.github.io/tools/cutbridge/) grades each input by its worst conversion result. Of 88 cases, 12 passed, 51 showed degradation, 11 were rejected on input and 14 failed. The [two tail examples](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?q=tail-&case=tail-dissolve&focus=otio) each use a 50-frame clip. The sequences run for 59 and 67 frames. Check transition rendering in your editor.
 
 ## Follow an example
 
@@ -42,7 +44,9 @@ codex plugin marketplace add xixihhhh/xixihhhh.github.io
 codex plugin add hotclip@xixihhhh-studio
 ```
 
-Replace `hotclip` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check the exact archive URLs and SHA-256 values in [the plugin catalog](catalog/plugins.json) against [the release files](catalog/releases.json). A stdio server waits for client input when run directly. ClipForge 0.16.0 uses MCP 0.4.0. HotClip 0.42.0 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. Dramake includes its Python server, project templates and a two-episode example. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
+Replace `hotclip` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check the exact archive URLs and SHA-256 values in [the plugin catalog](catalog/plugins.json) against [the release files](catalog/releases.json). A stdio server waits for client input when run directly. ClipForge 0.17.0 uses MCP 0.4.1. HotClip 0.42.1 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
+
+[Dramake 1.4.0](https://xixihhhh.github.io/tools/ai-short-drama-skill/) includes its Python server, [five storyboard presets](plugins/dramake/skills/dramake/assets/templates/storyboard-profiles.json) and [two episodes with five conflicts](plugins/dramake/skills/dramake/assets/examples/continuity-conflicts.json). Review the proposed edits before applying them. The MCP tool returns an in-memory copy. The CLI writes a new file after validation. The presets generate prompts locally without submitting any media.
 
 按需安装一个插件即可。首次连接前请核对命令、版本和摘要。HotClip 禁用安装脚本时可调用系统 ffprobe 和 FFmpeg，需支持 libx264 和字幕滤镜。Dramake 需要 Python 3.10 或更高版本，MuxGate 需先安装本机命令行工具。项目自建目录不代表第三方官方收录。
 

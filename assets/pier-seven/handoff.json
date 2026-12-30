@@ -1,10 +1,10 @@
 {
   "matrix": {
     "total": 88,
-    "pass": 11,
-    "degraded": 47,
+    "pass": 12,
+    "degraded": 51,
     "rejected": 11,
-    "fail": 19
+    "fail": 14
   },
   "editorCheck": {
     "Premiere Pro": "Unverified in Commercial NLE",

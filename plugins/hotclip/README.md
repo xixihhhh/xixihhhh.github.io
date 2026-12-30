@@ -1,8 +1,8 @@
 # HotClip
 
-Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.
+Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.
 
-同一段视频改字幕，剪点和停顿保持不变。换素材做下一期，沿用版式，重新选段。
+同源校字保留剪点和停顿。重新导入带时间的 JSON，原词时间和说话人编号不变。换素材做下一期，沿用版式，重新选段。
 
 Node.js 20+ and npm. Keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Check hotclip-mcp --doctor before rendering. The first download needs a network connection.
 
@@ -25,6 +25,6 @@ codex plugin add hotclip@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/hotclip/) · [中文说明](https://xixihhhh.github.io/zh/tools/hotclip/)
 
-[Release v0.42.0](https://github.com/xixihhhh/hotclip/releases/tag/v0.42.0) · [Source](https://github.com/xixihhhh/hotclip/tree/7342a8c890013fef980ba2b4279116fc68508263) · [License](LICENSE)
+[Release v0.42.1](https://github.com/xixihhhh/hotclip/releases/tag/v0.42.1) · [Source](https://github.com/xixihhhh/hotclip/tree/9d765c872d1132871598f7d40af100434f464956) · [License](LICENSE)
 
-[hotclip-mcp-0.42.0.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz) · SHA-256 5d551f4d87939e42415e3961e75378b2312c1bf107e9d7d1fdeb054fcfd4f6ce
+[hotclip-mcp-0.42.1.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz) · SHA-256 c633b3ebdaae42c6fbaa03852db543ad4d2822ccaf269f1398c40ec4183869b2

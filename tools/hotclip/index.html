@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HotClip — Reuse a series layout and review each cut</title>
-  <meta name="description" content="Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.">
+  <meta name="description" content="Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/hotclip/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/hotclip/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/hotclip/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
   <meta property="og:title" content="HotClip — Reuse a series layout and review each cut">
-  <meta property="og:description" content="Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.">
+  <meta property="og:description" content="Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/hotclip/">
   <meta property="og:image" content="https://xixihhhh.github.io/hotclip/social-preview.png">
   <meta property="og:image:alt" content="HotClip — Reuse a series layout and review each cut">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="HotClip — Reuse a series layout and review each cut">
-  <meta name="twitter:description" content="Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.">
+  <meta name="twitter:description" content="Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/hotclip/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/hotclip/#app",
       "name": "HotClip",
-      "description": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
+      "description": "Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.",
       "url": "https://xixihhhh.github.io/tools/hotclip/",
       "image": "https://xixihhhh.github.io/hotclip/social-preview.png",
-      "softwareVersion": "0.42.0",
+      "softwareVersion": "0.42.1",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/hotclip/releases/tag/v0.42.0",
+      "downloadUrl": "https://github.com/xixihhhh/hotclip/releases/tag/v0.42.1",
       "license": "https://www.gnu.org/licenses/agpl-3.0.html",
       "author": {
         "@type": "Person",
@@ -90,7 +90,7 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">HotClip</span>
-        <h1>Reuse a series layout and review each cut</h1><p>Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.</p>
+        <h1>Reuse a series layout and review each cut</h1><p>Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.</p>
       </header>
       <section class="read-section"><h2>1. Try it in 15 seconds, no install</h2>
         <p>The platform number changes from 04 to 07. Try both approvals on A′ and compare the delivery IDs.</p>
@@ -101,19 +101,22 @@
       <section class="read-section" id="local">
         <h2>2. Work locally with the CLI</h2>
         <p>With Node.js 20+ and npm, list the four built-in recipes. The first run downloads the package, prints the list and exits.</p>
-      <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz hotclip list-recipes</code></pre>
+      <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz hotclip list-recipes</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
-      <p>Try the bundled interview in a new folder with FFmpeg and ffprobe. The second export uses the first cut list to correct the subtitles.</p>
-      <div class="codebox"><pre><code id="demo-edit">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz hotclip demo-export --out first --json
-npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz hotclip demo-export --captions-only --clips first/clips.json --out revised --json</code></pre>
+      <p>Try the bundled interview in a new folder with FFmpeg and ffprobe. The second export reuses the first cut list. For word-level edits, keep timed JSON so the original timings and speaker IDs survive reimport.</p>
+      <div class="codebox"><pre><code id="demo-edit">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz hotclip demo-export --out first --json
+npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz hotclip demo-export --captions-only --clips first/clips.json --out revised --json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="demo-edit">Copy</button></div>
       <p><a class="inline" href="/workflows/e2e-delivery/#step-4">See the shared brand style on Pier Seven <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
-      <p><a class="inline" href="https://github.com/xixihhhh/hotclip/blob/v0.42.0/docs/recipes/README.md#无需模型的本地复跑">Run the two-episode example <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+      <p><a class="inline" href="https://github.com/xixihhhh/hotclip/blob/v0.42.1/docs/recipes/README.md#无需模型的本地复跑">Run the two-episode example <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
       <h3>Cut your own recording</h3>
       <p>Put episode.mp4 (at least 32 seconds), its source-time episode.srt and the linked weekly-cuts.json in an empty folder. Install ffprobe and FFmpeg with libx264 and the subtitles filter. The command exports seconds 2–32 into this-week without transcription.</p>
-      <a class="inline" href="https://raw.githubusercontent.com/xixihhhh/hotclip/v0.42.0/docs/recipes/weekly-cuts.json">Save as weekly-cuts.json <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
-      <div class="codebox"><pre><code id="local-cut">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz hotclip clip episode.mp4 --recipe weekly-recap --clips weekly-cuts.json --subtitles episode.srt --no-jump-cut --out this-week</code></pre>
+      <a class="inline" href="https://raw.githubusercontent.com/xixihhhh/hotclip/v0.42.1/docs/recipes/weekly-cuts.json">Save as weekly-cuts.json <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <div class="codebox"><pre><code id="local-cut">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz hotclip clip episode.mp4 --recipe weekly-recap --clips weekly-cuts.json --subtitles episode.srt --no-jump-cut --out this-week</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="local-cut">Copy</button></div>
+      <p>To share this cut for review, create a separate folder with its video and review page.</p>
+      <div class="codebox"><pre><code id="local-review">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz hotclip review this-week --portable --out this-week-review --json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="local-review">Copy</button></div>
         <dl class="facts">
           <div><dt>Input</dt><dd>A video, an audio file or a stream recording, with optional SRT or WebVTT captions.</dd></div>
           <div><dt>Output</dt><dd>A captioned cut, review folder and edit list. Try the bundled interview and carry a brand-style.v1 title into the next episode.</dd></div>
@@ -124,7 +127,7 @@ npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/d
     <h2>3. Connect an agent</h2>
     <p>Add this command to your MCP client with Node.js 20+ and npm. Running the stdio server directly leaves it waiting for client input. This is expected. Press Ctrl+C to quit.</p>
 
-    <div class="codebox"><pre><code id="mcp-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz hotclip-mcp</code></pre>
+    <div class="codebox"><pre><code id="mcp-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz hotclip-mcp</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="mcp-run">Copy</button></div>
     <a class="inline" href="/#agents">Install a Claude Code or Codex plugin <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
   </section>
@@ -140,10 +143,10 @@ npx -y --ignore-scripts --package https://github.com/xixihhhh/hotclip/releases/d
 scoop install xixihhhh/hotclip</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">Copy</button></div>
         </details>
-        <p><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.42.0">HotClip · v0.42.0 · AGPL-3.0-only · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.42.1">HotClip · v0.42.1 · AGPL-3.0-only · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/HotClip-0.42.0-linux-x86_64.AppImage">HotClip-0.42.0-linux-x86_64.AppImage</a><code>8a5c7273c794e3b2edb585c966cb1749f7ac90c15005c22b492b3401add125d0</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/HotClip-0.42.0-mac-arm64.dmg">HotClip-0.42.0-mac-arm64.dmg</a><code>8f6aff56ba7b691de2edded38730ec6afba9d174269cff90a3ae08ee9df5dcbc</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/HotClip-0.42.0-mac-arm64.dmg.blockmap">HotClip-0.42.0-mac-arm64.dmg.blockmap</a><code>6ae01333ae8aee3e3dc53d599e32f5438d504a4d3931aabfb6a2a009dca34da5</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/HotClip-0.42.0-win-x64.exe">HotClip-0.42.0-win-x64.exe</a><code>30ef2419cdaffadd52d27620dce4db74ce17423fada1b93d3772bca3a600a6a0</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/HotClip-0.42.0-win-x64.exe.blockmap">HotClip-0.42.0-win-x64.exe.blockmap</a><code>53799513e9a637f2294b484e83ca92837cc010820154efa05125e00ac0a5a0b6</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/HotClip-0.42.0-win-x64.zip">HotClip-0.42.0-win-x64.zip</a><code>78012a5fd30a3cb1826ae8b2ae9e547ef2e20529a8f2ca4e3e7d8636db5fef06</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/hotclip-mcp-0.42.0.tgz">hotclip-mcp-0.42.0.tgz</a><code>5d551f4d87939e42415e3961e75378b2312c1bf107e9d7d1fdeb054fcfd4f6ce</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/latest-linux.yml">latest-linux.yml</a><code>52ca298a5588bc0ce12ac34bec30a5645063d6c4161f273d6343d696721a0a5a</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/latest-mac.yml">latest-mac.yml</a><code>38ed61f6e4477207ab23f56c07f8f9c4f39c3714a8e88f1ae8125504db4f9a90</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.0/latest.yml">latest.yml</a><code>a992687f87d3652b87207a8e12fc641e601adb78f7bc823aefc7254816d2d30a</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/HotClip-0.42.1-linux-x86_64.AppImage">HotClip-0.42.1-linux-x86_64.AppImage</a><code>8801f7a850fe6df017f091a5c7a9196ba535f2e4948ed0fdf08736bb2d8361cb</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/HotClip-0.42.1-mac-arm64.dmg">HotClip-0.42.1-mac-arm64.dmg</a><code>33406c3220b08b7967c99a9dfda5405d60cc27aa0983f513faa6fa48d945a5bd</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/HotClip-0.42.1-mac-arm64.dmg.blockmap">HotClip-0.42.1-mac-arm64.dmg.blockmap</a><code>250a0c93ad8190df75124998eaf37c757e1f358df009b3d07641436c2908b053</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/HotClip-0.42.1-win-x64.exe">HotClip-0.42.1-win-x64.exe</a><code>6193149ff2a8a4605c4d8c510f3242c791e81f0163d873848c65aff4f06b3c41</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/HotClip-0.42.1-win-x64.exe.blockmap">HotClip-0.42.1-win-x64.exe.blockmap</a><code>316f6e87d153ed343d833dae3ed063734146de44cf0ee14d0b597ace7d64589a</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/HotClip-0.42.1-win-x64.zip">HotClip-0.42.1-win-x64.zip</a><code>14aff9a34333eba870f4a6d0a3b81b0c9cfd4e87e3ccd0fa33628001192c15c6</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz">hotclip-mcp-0.42.1.tgz</a><code>c633b3ebdaae42c6fbaa03852db543ad4d2822ccaf269f1398c40ec4183869b2</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/latest-linux.yml">latest-linux.yml</a><code>318f9fa8e2571ef40138ae62c63a2c2f1c4c4432f9169649c37d557511486291</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/latest-mac.yml">latest-mac.yml</a><code>bb9c7f3609b4be3c03c421c1dc08228526ce1d535e447c2adf71f269f6ba51e8</code></li><li><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/latest.yml">latest.yml</a><code>bc1c3ef3c0cd4648c2622d20124c85c16e4edb2f61bb11509ae1b5afe7b67270</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/hotclip/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

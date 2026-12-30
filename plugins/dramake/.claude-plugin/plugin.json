@@ -1,7 +1,7 @@
 {
   "name": "dramake",
-  "version": "1.3.0",
-  "description": "Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.",
+  "version": "1.4.0",
+  "description": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

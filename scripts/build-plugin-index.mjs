@@ -36,10 +36,10 @@ const npmServers = new Set(['taskproof', 'revcut', 'clipforge', 'hotclip', 'cutb
 const instructions = {
   taskproof: 'Start with a built-in role, payment or tenant task. Compare the stored result and expected state. Use build --embed for a practice card or --walkthrough for a camera plan. Only run reviewed adapters. Keep unverified cases separate from passes.',
   revcut: 'Compare two edits using cue IDs and source ranges. Preserve original takes, list ambiguous matches and ask a reviewer to confirm changed lines. Never sign a decision for the reviewer. Use aligned SRTs for a text-only pass.',
-  clipforge: 'Check the local storyboard first. Caption edits leave the original voice and burnt-in text intact. Flag mismatched speech for redubbing. Never confirm a voice check for the reviewer. Use clipforge_relink_verify on the trusted portable revision before relinking and reviewing the new export. Keep review.html, final.mp4 and review-meta.json together. Ask before sending media to a provider.',
-  hotclip: 'Preview the episode recipe and brand-style.v1 title. Remove private inputs before sharing. Use captionsOnly with the approved clips and source-time SRT to fix words without moving cuts. Check the frame count and delivery ID. Ask before using remote media or paid models.',
-  dramake: 'Use validate_plan with continuity_bible for a timed script and storyboard. Try skills/dramake/assets/examples/continuity-bible.json. Report the episode, shot and last confirmed state. Use render_roughcut with the episode_id to keep complete lines in dialogues.v1.json. Never use a local-only ID to transfer approvals.',
-  cutbridge: 'Inspect the source and work on a copy. Check the loss report and ambiguous relinks. Use the offline conformance matrix to identify format risks and test the receiving editor separately. Structural checks alone cannot confirm media availability. Run inspect --check-media --fail-on-red only on trusted inputs. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.',
+  clipforge: 'Check the local storyboard first. Caption edits leave the original voice and burnt-in text intact. Flag mismatched speech for redubbing. Never confirm a voice check for the reviewer. Use clipforge_relink_verify on the trusted portable revision before relinking and reviewing the new export. Keep review.html, final.mp4 and review-meta.json together. Preview costs and ask before submitting to a provider. If polling stops, recover the existing job ID before considering a new submission.',
+  hotclip: 'Preview the episode recipe and brand-style.v1 title. Remove private inputs before sharing. Use captionsOnly with approved cuts and source-time captions. Keep timed JSON for word edits and speaker IDs. Only nested words marked edited can share a start and end time. Check the frame count and delivery ID. Ask before using remote media or paid models.',
+  dramake: 'Try continuity_patch with continuity_bible set to the path of skills/dramake/assets/examples/continuity-conflicts.json. Show the episode, shot, field, old value and proposed value. Resolve ambiguous edits with the reviewer. Only after review, pass the unchanged patch object with the same input to continuity_patch. The MCP result is an in-memory copy. Never overwrite the original. Use validate_plan with model_shots pointing to skills/dramake/assets/examples/model-shots.json to plan timed prompts offline. Use render_roughcut with episode_id to keep complete lines in dialogues.v1.json. Never use a local-only ID to transfer approvals.',
+  cutbridge: 'Inspect the source and work on a copy. Check the loss report and ambiguous relinks. Use conformance run --json and check summary.fail. Compare tail-dissolve and tail-gap when checking the end of a sequence. Even when duration matches, review the transition in the receiving editor. Run inspect --check-media --fail-on-red only on trusted inputs. For an audio handoff, run verify-sync with the export and reference tracks. A review result requires human inspection.',
   nodereel: 'Validate the graph before running it. Use a dry run for planning. Check the output receipt and actual files separately from cache hits. Restore snapshots without executing a workflow unless asked. Confirm any provider use and budget.',
   screenforge: 'Use an authorized capture. Preview each mask through the full zoom and trim. Inspect the rendered pixels, audio, captions and webcam separately. Keep the source recording and editable project private.',
   muxgate: 'Keep the gateway in dry-run mode. Distinguish simulated responses from provider output. Reuse the same project and order key for equivalent retries. Reconcile unknown outcomes before authorizing another request.',
@@ -110,12 +110,15 @@ for (const p of projects) {
   if (name === 'dramake') {
     const sources = read(directory + '/sources.json');
     assert.equal(sources.revision, p.revision, 'Refresh the Dramake runtime snapshot');
-    const example = 'skills/dramake/assets/examples/continuity-bible.json';
-    for (const file of [example, 'skills/dramake/scripts/continuity_bible.py', 'mcp/dramake_mcp.py']) {
+    const examples = ['continuity-bible', 'continuity-conflicts', 'model-shots']
+      .map(name => 'skills/dramake/assets/examples/' + name + '.json');
+    for (const file of [...examples, 'skills/dramake/scripts/continuity_bible.py', 'mcp/dramake_mcp.py',
+      'skills/dramake/scripts/validate_plan.py', 'skills/dramake/scripts/model_shots.py',
+      'skills/dramake/assets/templates/storyboard-profiles.json']) {
       assert.ok(Object.hasOwn(sources.sha256, file), 'Missing source receipt for ' + file);
     }
     for (const [file, digest] of Object.entries(sources.sha256)) {
-      assert.ok(file === example || (/^(mcp|skills\/dramake\/(assets\/templates|scripts))\//.test(file) && !file.includes('..')));
+      assert.ok(examples.includes(file) || (/^(mcp|skills\/dramake\/(assets\/templates|scripts))\//.test(file) && !file.includes('..')));
       assert.equal(sha256(join(root, directory, file)), digest, file);
     }
   }

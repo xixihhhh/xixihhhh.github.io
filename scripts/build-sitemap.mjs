@@ -38,9 +38,7 @@ function inspect(source, path, local) {
   const canonical = [...head.matchAll(/<link\b[^>]*>/gi)]
     .filter(([tag])=>/\brel\s*=\s*["']canonical["']/i.test(tag))
     .map(([tag])=>tag.match(/\bhref\s*=\s*["']([^"']+)/i)?.[1]);
-  if (canonical.length || local || languages.has(absolute(path))) {
-    assert.deepEqual(canonical, [absolute(path)], 'Wrong canonical ' + path);
-  }
+  assert.deepEqual(canonical, [absolute(path)], 'Missing, duplicate or wrong canonical ' + path);
   if (local) {
     assert.equal((source.match(/<h1\b/gi) || []).length, 1, path);
     assert.match(source, /<h2\b/i);

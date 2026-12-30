@@ -123,12 +123,20 @@ def dramake():
                     props={"letter": {"state": "open"}})
     save("mistakes.json", bible)
     validate = [sys.executable, "-B", scripts / "validate_plan.py", "--continuity-bible"]
-    run(*validate, "mistakes.json", "--report-json", "rejected.json", reject="mismatch")
+    run(*validate, "mistakes.json", "--report-json", "rejected.json",
+        "--continuity-patch", "repair.json", reject="mismatch")
     issues = load("rejected.json")["issues"]
     check(sorted(i["code"] for i in issues) == ["prop_state_mismatch", "wardrobe_mismatch"], issues)
-    shots[0].update(reference)
-    save("continuity.json", bible)
-    run(*validate, "continuity.json", "--report-json", "accepted.json")
+    # Only these two changes are approved for this fictional script.
+    patch = load("repair.json")
+    expected = {"/episodes/1/shots/0/characters/courier/wardrobe": ("red coat", "yellow coat"),
+                "/episodes/1/shots/0/props/letter/state": ("open", "sealed")}
+    edits = {e["path"]: (e["before"], e["after"]) for e in patch["edits"] if e["op"] == "replace"}
+    check(not patch["unresolved"] and len(patch["edits"]) == 2 and edits == expected,
+          "Review unexpected continuity changes")
+    run(*validate, "mistakes.json", "--apply-patch", "repair.json", "--patched-bible",
+        "continuity.json", "--report-json", "accepted.json")
+    check(load("mistakes.json") == bible, "The original script changed")
     check(load("accepted.json")["ok"], "Continuity still failed")
     with open("timeline.csv", "w", newline="", encoding="utf-8") as out:
         writer = csv.writer(out)
@@ -166,8 +174,10 @@ def transfer(cues):
         check(len(parts) == 2 and parts[0]["end_s"] == at == parts[1]["start_s"], parts)
     cli("cutbridge", "conformance", "run", "--json", output="matrix.json")
     matrix = load("matrix.json")
-    check(matrix["schema"] == "cutbridge.conformance.v1" and matrix["summary"]["total"] >= 50
-          and matrix["errors"] == 0, "Incomplete offline matrix")
+    check(matrix["schema"] == "cutbridge.conformance.v1" and matrix["errors"] == 0
+          and "v" + matrix["version"] == load(KIT / "tools.json")["cutbridge"]["tag"]
+          and matrix["summary"]["total"] == len(matrix["cases"]) == 88,
+          "Unexpected CutBridge version or incomplete offline matrix")
     inspection = load("inspection.json")
     check(inspection["mediaChecked"] and inspection["lintReport"]["passed"], "Missing picture")
     save("handoff.json", {"matrix": matrix["summary"], "editorCheck": matrix["commercialNle"],
@@ -447,7 +457,7 @@ def picture():
 
 
 STEPS = [
-    ("dramake", ["dialogues.v1.json", "rejected.json", "accepted.json", "continuity.json", "timeline.csv"]),
+    ("dramake", ["dialogues.v1.json", "rejected.json", "repair.json", "accepted.json", "continuity.json", "timeline.csv"]),
     ("cutbridge", ["handoff.json", "matrix.json", "cut.json", "pier.fcpxml"]),
     ("revcut", ["delivery/verification.json", "duck.json", "blocked.json"] +
      [f"delivery/{lang}/mix.wav" for lang in LANGS]),

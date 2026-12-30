@@ -1,6 +1,6 @@
 {
   "schema": "cutbridge.conformance.v1",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "reader": "CutBridge",
   "commercialNle": {
     "Premiere Pro": "Unverified in Commercial NLE",
@@ -15,10 +15,10 @@
   },
   "summary": {
     "total": 88,
-    "pass": 11,
-    "degraded": 47,
+    "pass": 12,
+    "degraded": 51,
     "rejected": 11,
-    "fail": 19
+    "fail": 14
   },
   "byCategory": {
     "timebase": {
@@ -31,9 +31,9 @@
     "nested": {
       "total": 7,
       "pass": 0,
-      "degraded": 4,
+      "degraded": 6,
       "rejected": 0,
-      "fail": 3
+      "fail": 1
     },
     "retime": {
       "total": 9,
@@ -44,10 +44,10 @@
     },
     "edit": {
       "total": 10,
-      "pass": 1,
-      "degraded": 5,
+      "pass": 2,
+      "degraded": 7,
       "rejected": 0,
-      "fail": 4
+      "fail": 1
     },
     "audio": {
       "total": 6,
@@ -89,37 +89,37 @@
     "otio": {
       "total": 88,
       "pass": 29,
-      "degraded": 33,
+      "degraded": 37,
       "rejected": 11,
-      "fail": 15
+      "fail": 11
     },
     "fcpxml": {
       "total": 88,
-      "pass": 11,
-      "degraded": 50,
+      "pass": 13,
+      "degraded": 53,
       "rejected": 11,
-      "fail": 16
+      "fail": 11
     },
     "xmeml": {
       "total": 88,
-      "pass": 20,
-      "degraded": 41,
+      "pass": 22,
+      "degraded": 44,
       "rejected": 11,
-      "fail": 16
+      "fail": 11
     },
     "capcut": {
       "total": 88,
-      "pass": 16,
-      "degraded": 42,
+      "pass": 17,
+      "degraded": 46,
       "rejected": 11,
-      "fail": 19
+      "fail": 14
     },
     "manifest": {
       "total": 88,
       "pass": 27,
-      "degraded": 35,
+      "degraded": 39,
       "rejected": 11,
-      "fail": 15
+      "fail": 11
     }
   },
   "errors": 0,
@@ -1584,117 +1584,87 @@
       "clips": 3,
       "sha256": "2bebd652e4f49df2c321f0c9ed85e742f89e0edb3656e0a7f775fe5c9cdffb03",
       "command": "cutbridge conformance run --case nested-trim --json",
-      "status": "fail",
-      "inputFrames": 125,
+      "status": "degraded",
+      "inputFrames": 65,
       "inputClips": 3,
       "results": [
         {
           "target": "otio",
-          "status": "fail",
-          "readbackFrames": 125,
-          "frameDelta": 60,
+          "status": "degraded",
+          "readbackFrames": 65,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 3,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "container-trim",
-            "duration-drift",
-            "input-duration-drift",
             "nested-otio-stack-track-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "fcpxml",
-          "status": "fail",
-          "readbackFrames": 125,
-          "frameDelta": 60,
+          "status": "degraded",
+          "readbackFrames": 65,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 3,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "container-trim",
-            "duration-drift",
-            "input-duration-drift",
             "nested-otio-stack-track-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "xmeml",
-          "status": "fail",
-          "readbackFrames": 125,
-          "frameDelta": 60,
+          "status": "degraded",
+          "readbackFrames": 65,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 3,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "container-trim",
-            "duration-drift",
-            "input-duration-drift",
             "nested-otio-stack-track-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "capcut",
-          "status": "fail",
-          "readbackFrames": 125,
-          "frameDelta": 60,
+          "status": "degraded",
+          "readbackFrames": 65,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 3,
           "startTimecode": null,
           "warningCodes": [
-            "container-trim",
-            "duration-drift",
-            "input-duration-drift",
             "nested-otio-stack-track-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "manifest",
-          "status": "fail",
-          "readbackFrames": 125,
-          "frameDelta": 60,
+          "status": "degraded",
+          "readbackFrames": 65,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 3,
           "startTimecode": null,
           "warningCodes": [
-            "container-trim",
-            "duration-drift",
-            "input-duration-drift",
             "nested-otio-stack-track-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         }
@@ -2319,116 +2289,91 @@
       "clips": 1,
       "sha256": "de3c478055192bd805a1badf953beff8d81f18f6f28566b0b5ab7290decbe5d1",
       "command": "cutbridge conformance run --case head-dissolve --json",
-      "status": "fail",
-      "inputFrames": 50,
+      "status": "degraded",
+      "inputFrames": 58,
       "inputClips": 1,
       "results": [
         {
           "target": "otio",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -8,
+          "status": "degraded",
+          "readbackFrames": 58,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "input-duration-drift",
-            "transition-missing-or-changed",
+            "readback-unanchored-transition",
             "unanchored-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 2,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "fcpxml",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -8,
+          "status": "degraded",
+          "readbackFrames": 58,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "input-duration-drift",
             "transition-missing-or-changed",
             "unanchored-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 2,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "xmeml",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -8,
+          "status": "degraded",
+          "readbackFrames": 58,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "input-duration-drift",
             "transition-missing-or-changed",
             "unanchored-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 2,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "capcut",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -8,
+          "status": "degraded",
+          "readbackFrames": 58,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": null,
           "warningCodes": [
-            "duration-drift",
-            "input-duration-drift",
             "transition-missing-or-changed",
             "unanchored-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 2,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "manifest",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -8,
+          "status": "degraded",
+          "readbackFrames": 58,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": null,
           "warningCodes": [
-            "duration-drift",
-            "input-duration-drift",
             "unanchored-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 3,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         }
@@ -2448,116 +2393,89 @@
       "clips": 1,
       "sha256": "d0200a0343a2d230eeda0e6f88943c35b1a4696175b84c7fa354066f67413002",
       "command": "cutbridge conformance run --case tail-dissolve --json",
-      "status": "fail",
-      "inputFrames": 50,
+      "status": "degraded",
+      "inputFrames": 59,
       "inputClips": 1,
       "results": [
         {
           "target": "otio",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -9,
+          "status": "degraded",
+          "readbackFrames": 59,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
             "end-transition",
-            "input-duration-drift",
             "readback-end-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 2,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "fcpxml",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -9,
+          "status": "degraded",
+          "readbackFrames": 59,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "end-transition",
-            "input-duration-drift",
-            "transition-missing-or-changed"
+            "end-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "xmeml",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -9,
+          "status": "degraded",
+          "readbackFrames": 59,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "end-transition",
-            "input-duration-drift",
-            "transition-missing-or-changed"
+            "end-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "capcut",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -9,
+          "status": "degraded",
+          "readbackFrames": 59,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": null,
           "warningCodes": [
-            "duration-drift",
             "end-transition",
-            "input-duration-drift",
             "transition-missing-or-changed"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 2,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "manifest",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -9,
+          "status": "degraded",
+          "readbackFrames": 59,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": null,
           "warningCodes": [
-            "duration-drift",
-            "end-transition",
-            "input-duration-drift"
+            "end-transition"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-duration-drift"
-          ],
-          "fixMarkers": 3,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         }
@@ -2597,33 +2515,29 @@
         },
         {
           "target": "fcpxml",
-          "status": "degraded",
+          "status": "pass",
           "readbackFrames": 100,
           "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 2,
           "startTimecode": "00:00:00:00",
-          "warningCodes": [
-            "transition-missing-or-changed"
-          ],
+          "warningCodes": [],
           "redCodes": [],
-          "fixMarkers": 2,
+          "fixMarkers": 0,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "xmeml",
-          "status": "degraded",
+          "status": "pass",
           "readbackFrames": 100,
           "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 2,
           "startTimecode": "00:00:00:00",
-          "warningCodes": [
-            "transition-missing-or-changed"
-          ],
+          "warningCodes": [],
           "redCodes": [],
-          "fixMarkers": 2,
+          "fixMarkers": 0,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
@@ -2686,7 +2600,7 @@
           "clips": 2,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "transition-missing-or-changed",
+            "readback-unanchored-transition",
             "unanchored-transition"
           ],
           "redCodes": [],
@@ -3009,7 +2923,7 @@
       "clips": 1,
       "sha256": "e76b223f14bf96f3638156055c942e975b6e88a463b8b9985b709c9e5705b4c6",
       "command": "cutbridge conformance run --case tail-gap --json",
-      "status": "fail",
+      "status": "pass",
       "inputFrames": 67,
       "inputClips": 1,
       "results": [
@@ -3029,55 +2943,43 @@
         },
         {
           "target": "fcpxml",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -17,
+          "status": "pass",
+          "readbackFrames": 67,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
-          "warningCodes": [
-            "duration-drift"
-          ],
-          "redCodes": [
-            "duration-drift"
-          ],
-          "fixMarkers": 1,
+          "warningCodes": [],
+          "redCodes": [],
+          "fixMarkers": 0,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "xmeml",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -17,
+          "status": "pass",
+          "readbackFrames": 67,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": "00:00:00:00",
-          "warningCodes": [
-            "duration-drift"
-          ],
-          "redCodes": [
-            "duration-drift"
-          ],
-          "fixMarkers": 1,
+          "warningCodes": [],
+          "redCodes": [],
+          "fixMarkers": 0,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "capcut",
-          "status": "fail",
-          "readbackFrames": 50,
-          "frameDelta": -17,
+          "status": "pass",
+          "readbackFrames": 67,
+          "frameDelta": 0,
           "maxCutDelta": 0,
           "clips": 1,
           "startTimecode": null,
-          "warningCodes": [
-            "duration-drift"
-          ],
-          "redCodes": [
-            "duration-drift"
-          ],
-          "fixMarkers": 1,
+          "warningCodes": [],
+          "redCodes": [],
+          "fixMarkers": 0,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
@@ -4754,20 +4656,18 @@
           "status": "fail",
           "readbackFrames": 100,
           "frameDelta": 0,
-          "maxCutDelta": 24,
+          "maxCutDelta": 0,
           "clips": 4,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
             "caption-style-loss",
             "clip-overlap",
-            "clip-timing-changed",
-            "cut-drift"
+            "overlapping-edits-split-across-tracks"
           ],
           "redCodes": [
-            "clip-overlap",
-            "cut-drift"
+            "clip-overlap"
           ],
-          "fixMarkers": 5,
+          "fixMarkers": 4,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
@@ -4871,20 +4771,18 @@
           "status": "fail",
           "readbackFrames": 100,
           "frameDelta": 0,
-          "maxCutDelta": 11,
+          "maxCutDelta": 0,
           "clips": 5,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
             "caption-style-loss",
             "clip-overlap",
-            "clip-timing-changed",
-            "cut-drift"
+            "overlapping-edits-split-across-tracks"
           ],
           "redCodes": [
-            "clip-overlap",
-            "cut-drift"
+            "clip-overlap"
           ],
-          "fixMarkers": 8,
+          "fixMarkers": 6,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
@@ -7355,127 +7253,87 @@
       "clips": 1,
       "sha256": "81c38c5e4e183cd12bfb568380c8d0182ad0a862eeb3736b04b48e2a3c0097ae",
       "command": "cutbridge conformance run --case fcp-compound --json",
-      "status": "fail",
-      "inputFrames": 0,
-      "inputClips": 0,
+      "status": "degraded",
+      "inputFrames": 50,
+      "inputClips": 1,
       "results": [
         {
           "target": "otio",
-          "status": "fail",
-          "readbackFrames": 0,
-          "frameDelta": -50,
-          "maxCutDelta": null,
-          "clips": 0,
+          "status": "degraded",
+          "readbackFrames": 50,
+          "frameDelta": 0,
+          "maxCutDelta": 0,
+          "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
+            "compound-clip-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "fcpxml",
-          "status": "fail",
-          "readbackFrames": 0,
-          "frameDelta": -50,
-          "maxCutDelta": null,
-          "clips": 0,
+          "status": "degraded",
+          "readbackFrames": 50,
+          "frameDelta": 0,
+          "maxCutDelta": 0,
+          "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
+            "compound-clip-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "xmeml",
-          "status": "fail",
-          "readbackFrames": 0,
-          "frameDelta": -50,
-          "maxCutDelta": null,
-          "clips": 0,
+          "status": "degraded",
+          "readbackFrames": 50,
+          "frameDelta": 0,
+          "maxCutDelta": 0,
+          "clips": 1,
           "startTimecode": "00:00:00:00",
           "warningCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
+            "compound-clip-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "capcut",
-          "status": "fail",
-          "readbackFrames": 0,
-          "frameDelta": -50,
-          "maxCutDelta": null,
-          "clips": 0,
+          "status": "degraded",
+          "readbackFrames": 50,
+          "frameDelta": 0,
+          "maxCutDelta": 0,
+          "clips": 1,
           "startTimecode": null,
           "warningCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
+            "compound-clip-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         },
         {
           "target": "manifest",
-          "status": "fail",
-          "readbackFrames": 0,
-          "frameDelta": -50,
-          "maxCutDelta": null,
-          "clips": 0,
+          "status": "degraded",
+          "readbackFrames": 50,
+          "frameDelta": 0,
+          "maxCutDelta": 0,
+          "clips": 1,
           "startTimecode": null,
           "warningCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
+            "compound-clip-flattened"
           ],
-          "redCodes": [
-            "duration-drift",
-            "input-clip-count",
-            "input-duration-drift",
-            "unsupported-compound-clip"
-          ],
-          "fixMarkers": 4,
+          "redCodes": [],
+          "fixMarkers": 1,
           "embeddedMarkers": 0,
           "commercialNle": "Unverified in Commercial NLE"
         }

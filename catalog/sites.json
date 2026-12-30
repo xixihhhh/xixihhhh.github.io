@@ -11,10 +11,10 @@
       "slug": "hotclip",
       "name": "HotClip",
       "tier": "core",
-      "keywords": "AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 weekly-recap podcast-dual-speaker gaming-facecam-pip course-chapter-reel recipes locked captions 周报 双人播客 游戏画中画 课程章节 配方 锁剪点 review challenge episode delivery 审片挑战 旧批准 第二期",
+      "keywords": "AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 weekly-recap podcast-dual-speaker gaming-facecam-pip course-chapter-reel recipes locked captions 周报 双人播客 游戏画中画 课程章节 配方 锁剪点 review challenge episode delivery 审片挑战 旧批准 第二期 timed JSON edited words speaker IDs 逐词校对 字幕重导 说话人",
       "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.42.0",
+      "version": "v0.42.1",
       "action": null,
       "brew": "cask",
       "scoop": true,
@@ -26,7 +26,7 @@
       ],
       "en": {
         "title": "Reuse a series layout and review each cut",
-        "summary": "Fix a caption without moving a cut. For the next episode, keep the layout and select new passages from your recording.",
+        "summary": "Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.",
         "input": "A video, an audio file or a stream recording, with optional SRT or WebVTT captions.",
         "output": "A captioned cut, review folder and edit list. Try the bundled interview and carry a brand-style.v1 title into the next episode.",
         "try": "The platform number changes from 04 to 07. Try both approvals on A′ and compare the delivery IDs.",
@@ -34,23 +34,23 @@
       },
       "zh": {
         "title": "沿用栏目版式，逐版核对交付",
-        "summary": "同一段视频改字幕，剪点和停顿保持不变。换素材做下一期，沿用版式，重新选段。",
+        "summary": "同源校字保留剪点和停顿。重新导入带时间的 JSON，原词时间和说话人编号不变。换素材做下一期，沿用版式，重新选段。",
         "input": "视频、音频或直播回放，也可导入 SRT 或 WebVTT 字幕。",
         "output": "带字幕的成片、审片文件夹和剪辑清单。可试剪内置有声访谈，把品牌标题样式带到下一期。",
         "try": "站台号从 04 改成 07。把 A 版的批准导入修正版 A′，查看拒收原因，再用 A′ 的新批准复验。",
         "limits": "重新导出后需要重新审片。用自有字幕和选段可在本机剪辑。选用云端功能时，音频、抽帧画面或文字稿可能发给服务商。"
       },
       "previewPath": "/social-preview.png",
-      "revision": "7342a8c890013fef980ba2b4279116fc68508263"
+      "revision": "9d765c872d1132871598f7d40af100434f464956"
     },
     {
       "slug": "clipforge",
       "name": "ClipForge",
       "tier": "core",
-      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客",
+      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客 预检 逐镜预览 恢复任务 job ID resume provider preview",
       "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.16.0",
+      "version": "v0.17.0",
       "action": null,
       "brew": "cask",
       "scoop": true,
@@ -71,31 +71,31 @@
       ],
       "en": {
         "title": "Check a price change before delivery",
-        "summary": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting.",
+        "summary": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.",
         "input": "A product image, link, topic or supported shot manifest.",
         "output": "An editable draft, local preview and portable revision ZIP with captions, a per-shot diff and an offline media verifier.",
         "try": "Watch the four-shot coffee ad here. Edit your own version locally.",
-        "limits": "Caption edits leave the original sound and burnt-in text intact. Relink the media on a second machine, check it and export a new MP4. Optional model calls may cost money."
+        "limits": "Caption edits leave speech and burnt-in text intact. Optional generation sends your prompt and selected media to a provider and may cost money. Resume an interrupted job by ID to avoid a second submission."
       },
       "zh": {
         "title": "改完商品价格，核对字幕、口播和画面",
-        "summary": "本地改字幕和剪映草稿无需模型密钥。重导前听一遍口播，再看画面里是否还留着旧价。",
+        "summary": "本地改字幕和剪映草稿无需模型密钥。重导前检查口播和画面里的旧价。使用可选生成服务前，先逐镜预览模型和参数。",
         "input": "商品图、链接、主题或支持的镜头清单。",
         "output": "可编辑草稿、本机预览和便携修改包。ZIP 包含字幕、逐镜差异和离线素材核验工具。",
         "try": "播放咖啡广告，看看同一件商品在四个镜头里如何呈现。网页只播放成片，改字幕和草稿在本机完成。",
-        "limits": "改字幕不会重录口播或抹掉画面里的字。在另一台电脑上需重新关联素材，人工核对后再导出 MP4。可选的模型服务可能收费。"
+        "limits": "改字幕不会重录口播或抹掉画面里的字。提交生成会向第三方发送提示词和所选素材，可能收费。查询中断时请按原任务编号恢复，避免重复提交。"
       },
       "previewPath": "/social-preview.png",
-      "revision": "d0b5cb0a8f287d42bbca9e27568724da601b10e8"
+      "revision": "54059dd545f6d51f6bc628f081c0787b59c3f469"
     },
     {
       "slug": "cutbridge",
       "name": "CutBridge",
       "tier": "core",
-      "keywords": "CapCut Jianying DaVinci Resolve FCPXML EDL xmeml NLE OTIO SRT timeline converter conform diff format lint Premiere Pro 剪映 达芬奇 草稿 转换 时间线 互转 保真 verify-sync microphone audio alignment fcpxmld sync drift 话筒替换 声音错位 音画同步 HTML sync evidence evidence markers verify-sync EDL chapters 音画 取证 证据链 同步报告 标记 NLE 修复 ASWF OpenTimelineIO OTIO benchmark media missing 缺片 样本 基准",
+      "keywords": "CapCut Jianying DaVinci Resolve FCPXML EDL xmeml NLE OTIO SRT timeline converter conform diff format lint Premiere Pro 剪映 达芬奇 草稿 转换 时间线 互转 保真 verify-sync microphone audio alignment fcpxmld sync drift 话筒替换 声音错位 音画同步 HTML sync evidence evidence markers verify-sync EDL chapters 音画 取证 证据链 同步报告 标记 NLE 修复 ASWF OpenTimelineIO OTIO benchmark media missing 缺片 样本 基准 tail-dissolve tail-gap 片尾叠化 片尾留空 兼容矩阵 OTIO FCPXML XMEML",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "action": "convert --example hotclip --to fcpxml -o handoff.fcpxml",
       "brew": "formula",
       "pages": [
@@ -106,21 +106,21 @@
       ],
       "en": {
         "title": "Check what survives a timeline conversion",
-        "summary": "Compare the original edit with the converted timeline. Inspect effects, missing media and audio sync before handing off the project.",
+        "summary": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
         "input": "A supported draft, interchange file or shot manifest. For sync checks, provide the exported file and reference tracks.",
         "output": "An editable timeline and loss report, plus a sync report with EDL, FCPXML or JSON review markers. The source edit stays intact.",
-        "try": "Compare 13 ASWF OTIO samples and explore a separate matrix of 88 inputs. The latter records 11 passes, 47 degradations, 11 rejected inputs and 19 failures.",
+        "try": "Compare 13 ASWF OTIO samples. A separate matrix grades 88 inputs by the worst result for each. 12 passed, 51 showed degradation, 11 were rejected on input and 14 failed.",
         "limits": "A structural match does not establish that media are present. Use --check-media on trusted files and replay the export in your target editor. Some effects need rebuilding."
       },
       "zh": {
         "title": "核对时间线互转后保留了什么",
-        "summary": "对照原始工程和转换后的时间线，交付前逐项核查特效、缺失素材和音画同步。",
+        "summary": "核对剪点、叠化和片尾留空，交付前检查缺片和音画同步。",
         "input": "可读草稿、交换文件或镜头清单。检查同步时另备成片和参考音轨。",
         "output": "可编辑时间线、转换损失清单和同步报告。复核标记可另存为 EDL、FCPXML 或 JSON，原剪辑不变。",
-        "try": "对照 13 个 ASWF OTIO 样本，再查看单独的 88 例兼容矩阵。按每例最差结果统计，11 例通过、47 例降级、11 例拒读、19 例失败。",
+        "try": "先看 13 个 ASWF OTIO 样本。另一组 88 例兼容矩阵按每例最差结果统计，12 例通过、51 例降级、11 例拒读、14 例失败。",
         "limits": "时间线结构一致也可能缺片。对可信文件启用 --check-media，再到目标剪辑软件里回放，部分特效需要重做。"
       },
-      "revision": "c8c9f9adf0a1de3b039c1f9aa062e962ec26618f"
+      "revision": "709d874edd32bf4cd9a08342cf91a14ea81c9de8"
     },
     {
       "slug": "revcut",
@@ -159,10 +159,10 @@
       "slug": "ai-short-drama-skill",
       "name": "Dramake",
       "tier": "core",
-      "keywords": "dramake drama agent skills scripts edit-timeline.csv Python FFmpeg storyboard roughcut edl manifest jianying ai short drama 短剧 编剧 导演 角色 剪映 预剪 分镜 dialogues.v1 dialogue_id continuity bible episodic RevCut CutBridge 跨集 连续性 伤痕 服装 道具 说话人 台词",
+      "keywords": "dramake drama agent skills scripts edit-timeline.csv Python FFmpeg storyboard roughcut edl manifest jianying ai short drama 短剧 编剧 导演 角色 剪映 预剪 分镜 dialogues.v1 dialogue_id continuity bible episodic RevCut CutBridge 跨集 连续性 伤痕 服装 道具 说话人 台词 continuity_patch Patch 补丁 修复 分镜 提示词 Seedance 2.6 Flash Wan 3.0 Kling 4.5 MiniMax H3 model_shots",
       "license": "MIT",
       "language": "Python",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "action": null,
       "pages": [
         "/ai-short-drama-skill/",
@@ -170,22 +170,22 @@
         "/ai-short-drama-skill/continuity-lab.html"
       ],
       "en": {
-        "title": "Catch continuity errors between episodes",
-        "summary": "Track who has the letter, what changed on screen and who is speaking. Keep one dialogue ID when a line continues across a cut into RevCut or CutBridge.",
-        "input": "A continuity bible with timed script lines and storyboard observations, or a local edit timeline with SRT and a cue map.",
-        "output": "JSON and Markdown conflict reports, a rough cut, a review board, shot-manifest.json and dialogues.v1.json.",
-        "try": "In the two-episode example, change the owner of the letter in episode two. The report points to the handoff in ep01/E02. Restore it, then follow one line from 1.6 to 3.4 seconds across the 2.5-second cut.",
-        "limits": "Python 3.10+ checks recorded facts. FFmpeg and ffprobe are needed for media. Inspect actual footage and confirm mapped dialogue IDs before reusing approvals."
+        "title": "Review continuity fixes and plan shots",
+        "summary": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
+        "input": "A continuity bible with timed dialogue and shot notes, a model shot list, or an edit timeline with subtitles.",
+        "output": "A field-by-field patch, instructions for each affected shot, timed prompts and a rough cut with shot-manifest.json and dialogues.v1.json.",
+        "try": "In episode two, change who holds the letter. Trace the earlier handoff, inspect the proposed correction and recheck the scene. Follow one line across the cut at 2.5 seconds.",
+        "limits": "The CLI saves a new copy after validation. MCP applies reviewed patches in memory. Check footage, lip sync and model requirements before generation or delivery."
       },
       "zh": {
-        "title": "跨集核对服装、伤痕、道具和台词",
-        "summary": "逐集核对人物状态、道具归属、说话人和时间线。一句台词跨镜时保留同一 ID，可直接交给 RevCut 和 CutBridge。",
-        "input": "带台词时间和分镜记录的连续性档案，或本地剪辑时间线、SRT 字幕与台词映射表。",
-        "output": "JSON 和 Markdown 冲突报告、粗剪预览、分镜审阅页、shot-manifest.json 与 dialogues.v1.json。",
-        "try": "把第二集里信件的持有人改成梅，报告会指向第一集 E02 的交接。还原后查看从 1.6 秒说到 3.4 秒的台词，它在 2.5 秒处切镜，台词表里仍是一句。",
-        "limits": "Python 3.10 以上可核对已记录的事实，处理媒体需要 FFmpeg 和 ffprobe。实际画面仍需审片，复用审批前要核实台词映射。"
+        "title": "复核跨集穿帮，按模型规划分镜",
+        "summary": "找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。",
+        "input": "带台词时间和分镜记录的连续性档案、模型分镜表，或剪辑时间线和字幕。",
+        "output": "逐字段补丁、单镜修复指令、带时间的分镜提示词，以及粗剪、镜头清单和完整台词表。",
+        "try": "在第二集更换信件持有人，回看上一集的交接，核对修复建议并复验。再看第 2.5 秒的剪点，一句台词跨过两个镜头，台词表中仍保留完整原句。",
+        "limits": "命令行复验通过才新建副本，MCP 在内存中应用补丁。生成前请核对模型要求，交片前还要检查实际画面和口型。"
       },
-      "revision": "cda8d354b7c968d28597a1cbe3298e1666d1d7eb"
+      "revision": "012240fcdea45953354471c6078e93c6ac7f93ac"
     },
     {
       "slug": "screenforge",
