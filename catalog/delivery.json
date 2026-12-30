@@ -78,13 +78,13 @@
     },
     {
       "name": "matrix.json",
-      "sha256": "2fcfe9ed47f37a7da1b0c67d105e3b78f01e4e35132d6da7fd5272d2e3915063",
+      "sha256": "24692f6193677cd4ed747b18553c13d02d09dfb578362410a33afffd365fd42c",
       "bytes": 254972
     },
     {
       "name": "pier-seven.mp4",
-      "sha256": "09963fa4e79b64735e149eaf4c98dfa27ff73e8662c90f2b54e680ac3de502fc",
-      "bytes": 3595879
+      "sha256": "a46490580f119fbc60f1d79e16a8769aef0efaf51faf91e7920b4485b2499ddc",
+      "bytes": 3596106
     },
     {
       "name": "pier.fcpxml",
@@ -98,7 +98,7 @@
     },
     {
       "name": "receipts.json",
-      "sha256": "e11b2b18ee3a311774225fddbb0b68e74c485bc21f84eaa30729f23b990f2bf2",
+      "sha256": "61ebcb023d89fc1319ea75e7096c8c32ab3dd0b12eaf060373861e35cf6a39ed",
       "bytes": 3908
     },
     {
@@ -108,17 +108,17 @@
     },
     {
       "name": "render-check.json",
-      "sha256": "a4a8869383f7172117266fe881200c8425140193ac4e80f3c58475c51dac3423",
+      "sha256": "0384e9275741c64b0a6f641dc6f836361d4186156a5d4ecdda9d5ec1cfec30b9",
       "bytes": 497
     },
     {
       "name": "replay.zip",
-      "sha256": "d90ec50d197728a73ce253c5afeea9a7972828037206679daad440a83c6ee917",
-      "bytes": 2988155
+      "sha256": "6e41d3e0706105aaba4fa1d73155b52cd5300a23a45e94243a91dca41bcaa53b",
+      "bytes": 2988224
     },
     {
       "name": "revision.json",
-      "sha256": "a01bde89e9af0875dfe8c8247e23fe5069d19d32a3260b881cfadef30b02f24e",
+      "sha256": "df6d69742be247b978c6df435293a32d18b05d3d5f224cb148ac1f7f1b5a5438",
       "bytes": 6694
     },
     {

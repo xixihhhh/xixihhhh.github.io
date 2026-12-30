@@ -1,7 +1,7 @@
 {
-  "revision": "012240fcdea45953354471c6078e93c6ac7f93ac",
+  "revision": "045db3b1fd0b9a6b1ca254a7e9ba3fe81b99249a",
   "sha256": {
-    "mcp/dramake_mcp.py": "d8f4d5287f72ce67fe901338d86d5ef6cb3fba365ff904dc184c101c37079638",
+    "mcp/dramake_mcp.py": "5aa6bdd30eb71e829514842993cd7e0b3085b1a41e780a25fc52fa9585030cfd",
     "skills/dramake/assets/examples/continuity-bible.json": "f496c4a14ebc3f8b335b4405d035af37e642d4ac1db90f23f19bfb926c3dbb6d",
     "skills/dramake/assets/examples/continuity-conflicts.json": "1718b3f1c225cbf163bc420167e7e5904538f1ffdbbc5365aec2e1a253203326",
     "skills/dramake/assets/examples/model-shots.json": "526a17c89e2a933d5873033d24d9910ee9fc29267dfe200950560d1134b532f8",
@@ -30,6 +30,8 @@
     "skills/dramake/assets/templates/story-memory.csv": "a55d58dea38cca9dea11d41df6896e3c96f3e606e8db20dcbffb8e7ea8632249",
     "skills/dramake/assets/templates/storyboard-profiles.json": "58d655efab6533ea289c7bf853adb6e934b720fd6fb26ccc5f64b90e6b8dfa1c",
     "skills/dramake/assets/templates/voice-bible.csv": "e20e93e7534f245f36d061747353f3128c7e7d866d293722f281404efe8487a7",
+    "skills/dramake/scripts/animatic_builder.py": "2cf285e973e7774abf58d19b3c584a32246d9c0caaf34ad5549a701730679d5a",
+    "skills/dramake/scripts/budget_router.py": "21cf24efbfff4025713f5956298e4d4b5531f50323c359ed4683c0a1b33a5269",
     "skills/dramake/scripts/check_export.py": "27d13c3b9adc0c47a782ac2c9e945580b324a9bcaa57bf57ea6cc7fe210f62a1",
     "skills/dramake/scripts/continuity_bible.py": "bd4f95b23e4131e4d21ea643f21a56e943204f46eb2ba9b5f42292b461244f8f",
     "skills/dramake/scripts/estimate_cost.py": "94393c0c2e28ac60af967a4c9b882fe9263326b531ac3113b6f06150cde905a4",

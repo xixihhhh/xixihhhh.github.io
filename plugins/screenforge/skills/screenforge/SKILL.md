@@ -1,21 +1,21 @@
 ---
 name: screenforge
-description: "Use ScreenForge to frame a recording and check the actual encoder. 给录屏加边框，核对编码器和人声音量。"
+description: "Use ScreenForge to studio device bezels, velocity 3D tilt and keystroke HUD. 工作室设备边框、速度联动 3D 倾斜与快捷键 HUD。"
 metadata:
-  version: 0.4.0
+  version: 0.5.0
 ---
 
 # ScreenForge
 
-Use an authorized capture. Preview each mask through the full zoom and trim. Inspect the rendered pixels, audio, captions and webcam separately. Keep the source recording and editable project private.
+Use an authorized capture. Configure macOS/browser/phone device bezels, velocity-driven 3D tilt and allowlisted keystroke HUD overlays via set_studio_presentation or screenforge present. Preview each mask through the full zoom and trim. Inspect rendered pixels, audio, captions and webcam separately. Keep the source recording and editable project private.
 
 ## Inputs and results
 
-An authorized screen recording, optional webcam and audio, and optional click telemetry in .sforge-telemetry.json.
+An authorized screen recording, optional webcam and audio, and optional click/shortcut telemetry in .sforge-telemetry.json.
 
-A browser WebM preview, a local render or a timeline in FCPXML 1.10 and shot-manifest 1.0.
+A browser WebM preview, a local FFmpeg MP4 render with bezels, 3D tilt and keystroke HUD, or FCPXML 1.10 and shot-manifest 1.0.
 
-Hardware availability depends on the host. Verify final loudness and visible masks. Source recordings and editable timelines can still expose covered content.
+Keystroke HUD imports only allowlisted shortcuts and filters free-text typing. Hardware encoding depends on host support. Keep source recordings and editable projects private.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the screenforge server after checking that the client is connected. Inspect 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/screenforge/) · [Release and checksums](https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0)
+[Guide](https://xixihhhh.github.io/tools/screenforge/) · [Release and checksums](https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0)

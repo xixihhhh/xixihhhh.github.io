@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ScreenForge — Frame a recording and check the actual encoder</title>
-  <meta name="description" content="Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.">
+  <title>ScreenForge — Studio device bezels, velocity 3D tilt and keystroke HUD</title>
+  <meta name="description" content="Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/screenforge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/screenforge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/screenforge/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="ScreenForge — Frame a recording and check the actual encoder">
-  <meta property="og:description" content="Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.">
+  <meta property="og:title" content="ScreenForge — Studio device bezels, velocity 3D tilt and keystroke HUD">
+  <meta property="og:description" content="Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/screenforge/">
   <meta property="og:image" content="https://xixihhhh.github.io/screenforge/assets/social-preview.png">
-  <meta property="og:image:alt" content="ScreenForge — Frame a recording and check the actual encoder">
+  <meta property="og:image:alt" content="ScreenForge — Studio device bezels, velocity 3D tilt and keystroke HUD">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="ScreenForge — Frame a recording and check the actual encoder">
-  <meta name="twitter:description" content="Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.">
+  <meta name="twitter:title" content="ScreenForge — Studio device bezels, velocity 3D tilt and keystroke HUD">
+  <meta name="twitter:description" content="Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/screenforge/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/screenforge/#app",
       "name": "ScreenForge",
-      "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
+      "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
       "url": "https://xixihhhh.github.io/tools/screenforge/",
       "image": "https://xixihhhh.github.io/screenforge/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.5.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,35 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">ScreenForge</span>
-        <h1>Frame a recording and check the actual encoder</h1><p>Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.</p>
+        <h1>Studio device bezels, velocity 3D tilt and keystroke HUD</h1><p>Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/screenforge/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/screenforge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Try the browser, macOS and phone frames. Drag a mask over private content, preview the zoom and check the export receipt for VideoToolbox, NVENC, VAAPI or software fallback.</p>
+        <p>Switch all four device bezels, adjust 3D tilt strength, insert ⌘K / ⇧⌘P / Enter keystroke HUD badges on bottom-left/center/right, and test source masks in the redaction playground.</p>
 
 
         <dl class="facts">
-          <div><dt>Input</dt><dd>An authorized screen recording, optional webcam and audio, and optional click telemetry in .sforge-telemetry.json.</dd></div>
-          <div><dt>Output</dt><dd>A browser WebM preview, a local render or a timeline in FCPXML 1.10 and shot-manifest 1.0.</dd></div>
-          <div><dt>Limits</dt><dd>Hardware availability depends on the host. Verify final loudness and visible masks. Source recordings and editable timelines can still expose covered content.</dd></div>
+          <div><dt>Input</dt><dd>An authorized screen recording, optional webcam and audio, and optional click/shortcut telemetry in .sforge-telemetry.json.</dd></div>
+          <div><dt>Output</dt><dd>A browser WebM preview, a local FFmpeg MP4 render with bezels, 3D tilt and keystroke HUD, or FCPXML 1.10 and shot-manifest 1.0.</dd></div>
+          <div><dt>Limits</dt><dd>Keystroke HUD imports only allowlisted shortcuts and filters free-text typing. Hardware encoding depends on host support. Keep source recordings and editable projects private.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/screenforge-0.4.0.tgz screenforge init-demo walkthrough.sforge.json</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.5.0/screenforge-0.5.0.tgz screenforge init-demo walkthrough.sforge.json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
+        <p>Apply macOS window, browser chrome or 9:16 phone bezels, velocity-driven 3D tilt and allowlisted keystroke HUD badges via CLI or MCP before rendering.</p>
+        <div class="codebox"><pre><code id="present-run">npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.5.0/screenforge-0.5.0.tgz screenforge present walkthrough.sforge.json --bezel macos-window --wallpaper alpine-slate --tilt-3d on --tilt-strength 0.75 --keystroke-hud on --keystroke-position bottom-right</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="present-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/screenforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0">ScreenForge · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0">ScreenForge · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/screenforge-0.4.0.tgz">screenforge-0.4.0.tgz</a><code>05507cce31f2de4414cae76d1aa58b3f3f702629c710748fce9fa6f155f5a286</code></li><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>c6d85e613dacd9afc4d90b4cd22858df555165be04bc12b6143e8704c596cd40</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.5.0/screenforge-0.5.0.tgz">screenforge-0.5.0.tgz</a><code>b561bf9edb723e247b0cbf160654753fb416848d69893a1dddb9e25cd2f56141</code></li><li><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/download/v0.5.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>658689cf6460eeb59bbb2b2165ca80573b9cb48dd3dfa893e675b13a4fbb55b5</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/screenforge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

@@ -1,12 +1,12 @@
 # Dramake
 
-Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.
+Build zero-CDN playable HTML5 animatics with Hook-3s and pacing diagnostics, route shots across five video models with exact-sum splitting using configurable reference rates, and verify two-episode continuity patches.
 
-找出角色、道具和台词的跨集冲突。逐项审阅修复补丁，在副本上复验，再用五套离线预设规划分镜。
+零外链生成可播放 HTML5 动态分镜故事板（带 Hook-3s、集尾悬念与时长热力图），按可配置参考费率在五套模型间分层路由并精确等和拆镜，同步核对跨集连续性补丁。
 
 Python 3.10+. FFmpeg and ffprobe are needed for media checks.
 
-The CLI saves a new copy after validation. MCP applies reviewed patches in memory. Check footage, lip sync and model requirements before generation or delivery.
+Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). Check footage, lip sync and provider terms before generation or delivery.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
@@ -25,4 +25,4 @@ codex plugin add dramake@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [中文说明](https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/)
 
-[Release v1.4.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.4.0) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/012240fcdea45953354471c6078e93c6ac7f93ac) · [License](LICENSE)
+[Release v1.5.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.5.0) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/045db3b1fd0b9a6b1ca254a7e9ba3fe81b99249a) · [License](LICENSE)

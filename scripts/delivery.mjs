@@ -13,18 +13,31 @@ const hash = data => createHash('sha256').update(data).digest('hex');
 
 export function examples(origin, zh) {
   const a = (en, cn) => zh ? cn : en;
-  const url = route => origin + '/' + route + '?lang=' + (zh ? 'zh' : 'en');
+  const url = route => {
+    const [path, hash] = route.split('#');
+    return origin + '/' + path + '?lang=' + (zh ? 'zh' : 'en') + (hash ? '#' + hash : '');
+  };
   return [
-    ['HotClip', 'hotclip/review-challenge.html', a('Try an old approval on a corrected cut', '把旧批准用在修正版上')],
-    ['CutBridge', 'cutbridge/otio-benchmark.html', a('13 ASWF samples', '13 个 ASWF 样本'),
-      'cutbridge/conformance-matrix.html', a('88 NLE cases', '88 项兼容测试')],
-    ['ScreenForge', 'screenforge/redaction-playground.html', a('Test a mask and inspect recorded events', '推近遮罩，查看记录中有没有输入的文字')],
-    ['RevCut', 'revcut/dub-review-demo.html', a('Hear the background dip under three voices', '试听三语配音和底轨闪避')],
-    ['Dramake', 'ai-short-drama-skill/continuity-lab.html', a('Find a continuity slip between episodes', '找出两集之间的穿帮镜头')],
-    ['NodeReel', 'nodereel/preflight-demo.html', a('Preflight ComfyUI and compare two runs', '预检 ComfyUI，对比两次运行')],
-    ['MuxGate', 'muxgate/budget-sandbox.html', a('Test six concurrent requests and a circuit breaker', '试六路并发、重复请求和熔断')],
-  ].map(([name, path, label, other, second]) => ({
-    name, links: [[url(path), label], ...(other ? [[url(other), second]] : [])],
+    ['HotClip', [['hotclip/review-challenge.html', a('Try an old approval on a corrected cut', '把旧批准用在修正版上')]]],
+    ['CutBridge', [
+      ['cutbridge/inspector.html', a('Zero-upload browser inspector & repair', '零上传拖拽诊断与修补台')],
+      ['cutbridge/otio-benchmark.html', a('13 ASWF samples', '13 个 ASWF 样本')],
+      ['cutbridge/conformance-matrix.html', a('88 NLE cases', '88 项兼容测试')],
+    ]],
+    ['ScreenForge', [['screenforge/redaction-playground.html', a('Test a mask and inspect recorded events', '推近遮罩，查看记录中有没有输入的文字')]]],
+    ['RevCut', [
+      ['revcut/dub-review-demo.html#dub-fit', a('Isochronous dub-fit alignment & audition', '多语配音时长拟合试听')],
+      ['revcut/dub-review-demo.html', a('Hear the background dip under three voices', '试听三语配音和底轨闪避')],
+    ]],
+    ['Dramake', [
+      ['ai-short-drama-skill/animatic-lab.html', a('Interactive animatic beatboard lab', '动态分镜故事板实验室')],
+      ['ai-short-drama-skill/continuity-lab.html', a('Find a continuity slip between episodes', '找出两集之间的穿帮镜头')],
+    ]],
+    ['NodeReel', [['nodereel/preflight-demo.html', a('Preflight ComfyUI and compare two runs', '预检 ComfyUI，对比两次运行')]]],
+    ['MuxGate', [['muxgate/budget-sandbox.html', a('Test six concurrent requests and a circuit breaker', '试六路并发、重复请求和熔断')]]],
+  ].map(([name, items]) => ({
+    name,
+    links: items.map(([path, label]) => [url(path), label]),
   }));
 }
 

@@ -1,7 +1,7 @@
 {
   "name": "revcut",
-  "version": "0.3.0",
-  "description": "Review changed lines before mixing the approved voices with music and effects. Duck the bed during speech and send timing and markers back to the editor.",
+  "version": "0.4.0",
+  "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "RevCut",
-    "shortDescription": "Keep the right voice takes after a recut",
-    "longDescription": "Review changed lines before mixing the approved voices with music and effects. Duck the bed during speech and send timing and markers back to the editor.",
+    "shortDescription": "Keep approved takes and fit multilingual dub durations",
+    "longDescription": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/revcut/"

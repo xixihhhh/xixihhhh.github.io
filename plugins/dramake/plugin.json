@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dramake",
-  "version": "1.4.0",
-  "description": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
+  "version": "1.5.0",
+  "description": "Build zero-CDN playable HTML5 animatics with Hook-3s and pacing diagnostics, route shots across five video models with exact-sum splitting using configurable reference rates, and verify two-episode continuity patches.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Dramake",
-        "shortDescription": "Review continuity fixes and plan shots",
-        "longDescription": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
+        "shortDescription": "Playable animatic beatboards, continuity checks and tiered budget routing",
+        "longDescription": "Build zero-CDN playable HTML5 animatics with Hook-3s and pacing diagnostics, route shots across five video models with exact-sum splitting using configurable reference rates, and verify two-episode continuity patches.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/ai-short-drama-skill/"

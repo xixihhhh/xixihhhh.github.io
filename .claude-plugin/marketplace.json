@@ -11,50 +11,50 @@
     {
       "name": "hotclip",
       "source": "./plugins/hotclip",
-      "version": "0.42.1",
-      "description": "Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.",
+      "version": "0.43.0",
+      "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, and run two-pass EBU R128 loudness mastering with voice-envelope BGM auto-ducking.",
       "category": "Media"
     },
     {
       "name": "clipforge",
       "source": "./plugins/clipforge",
-      "version": "0.17.0",
-      "description": "Edit captions and drafts locally without a model key. Check the voice-over and picture for the old price before exporting. Preview model settings for each shot before submitting.",
+      "version": "0.18.0",
+      "description": "Run zero-API FFmpeg export QC for black frames, tail freezes, loudness and safe zones, export OTIO 0.18, FCPXML 1.10 and Premiere xmeml v4 packages, and preflight provider payloads offline with zero network calls.",
       "category": "Media"
     },
     {
       "name": "cutbridge",
       "source": "./plugins/cutbridge",
-      "version": "0.7.1",
-      "description": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
+      "version": "0.8.0",
+      "description": "Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.",
       "category": "Media"
     },
     {
       "name": "revcut",
       "source": "./plugins/revcut",
-      "version": "0.3.0",
-      "description": "Review changed lines before mixing the approved voices with music and effects. Duck the bed during speech and send timing and markers back to the editor.",
+      "version": "0.4.0",
+      "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
       "category": "Media"
     },
     {
       "name": "dramake",
       "source": "./plugins/dramake",
-      "version": "1.4.0",
-      "description": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
+      "version": "1.5.0",
+      "description": "Build zero-CDN playable HTML5 animatics with Hook-3s and pacing diagnostics, route shots across five video models with exact-sum splitting using configurable reference rates, and verify two-episode continuity patches.",
       "category": "Media"
     },
     {
       "name": "screenforge",
       "source": "./plugins/screenforge",
-      "version": "0.4.0",
-      "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
+      "version": "0.5.0",
+      "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
       "category": "Media"
     },
     {
       "name": "nodereel",
       "source": "./plugins/nodereel",
-      "version": "0.4.0",
-      "description": "Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.",
+      "version": "0.5.0",
+      "description": "Sweep parameter grids while executing shared upstream nodes once via SQLite SHA-256 CAS, inspect critical-path flamegraph SVGs and share verified deterministic .nodereel.zip workflow packs.",
       "category": "Media"
     },
     {

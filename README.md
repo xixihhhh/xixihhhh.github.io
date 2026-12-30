@@ -2,7 +2,7 @@
 
 [English](https://xixihhhh.github.io/) · [中文](https://xixihhhh.github.io/zh.html) · [Sitemap](https://xixihhhh.github.io/sitemap.xml) · [Machine-readable guide](https://xixihhhh.github.io/llms.txt)
 
-Deliver a local edit, then check what changed. [Try the HotClip review challenge](https://xixihhhh.github.io/hotclip/review-challenge.html) or [compare 13 ASWF OTIO samples in CutBridge](https://xixihhhh.github.io/cutbridge/otio-benchmark.html) in your browser. [ClipForge](https://xixihhhh.github.io/tools/clipforge/) shows how to check a price change against the picture and voice.
+Deliver a local edit, then check what changed. [Try the HotClip review challenge](https://xixihhhh.github.io/hotclip/review-challenge.html), [drop a timeline into the CutBridge zero-upload inspector](https://xixihhhh.github.io/cutbridge/inspector.html), [play a Dramake interactive animatic](https://xixihhhh.github.io/ai-short-drama-skill/animatic-lab.html) or [audition RevCut isochronous dub-fit](https://xixihhhh.github.io/revcut/dub-review-demo.html#dub-fit) in your browser. [ClipForge](https://xixihhhh.github.io/tools/clipforge/) adds local FFmpeg export QC, zero-drift NLE packages and an offline provider sandbox.
 
 | Collection | Projects |
 | --- | --- |
@@ -18,7 +18,7 @@ Dramake proposes [two continuity fixes](assets/pier-seven/rejected.json) and val
 
 用同一份台词表复核 7 段剪点、三语配音、字幕改版和源图层遮罩。首次联网准备发行包后可断网复跑。页面提供[逐步回执](assets/pier-seven/receipts.json)和[完整兼容矩阵](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=zh)，商业剪辑器中的效果仍需另验。
 
-[CutBridge v0.7.1](https://xixihhhh.github.io/tools/cutbridge/) grades each input by its worst conversion result. Of 88 cases, 12 passed, 51 showed degradation, 11 were rejected on input and 14 failed. The [two tail examples](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?q=tail-&case=tail-dissolve&focus=otio) each use a 50-frame clip. The sequences run for 59 and 67 frames. Check transition rendering in your editor.
+[CutBridge v0.8.0](https://xixihhhh.github.io/tools/cutbridge/) adds a [zero-upload browser inspector](https://xixihhhh.github.io/cutbridge/inspector.html) and explicit opt-in `cutbridge repair` flags while keeping default conversion semantics unchanged. Of 88 cases, 12 passed, 51 showed degradation, 11 were rejected on input and 14 failed. The [two tail examples](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?q=tail-&case=tail-dissolve&focus=otio) each use a 50-frame clip. The sequences run for 59 and 67 frames. Check transition rendering in your editor.
 
 ## Follow an example
 
@@ -44,9 +44,9 @@ codex plugin marketplace add xixihhhh/xixihhhh.github.io
 codex plugin add hotclip@xixihhhh-studio
 ```
 
-Replace `hotclip` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check the exact archive URLs and SHA-256 values in [the plugin catalog](catalog/plugins.json) against [the release files](catalog/releases.json). A stdio server waits for client input when run directly. ClipForge 0.17.0 uses MCP 0.4.1. HotClip 0.42.1 can use system FFmpeg and ffprobe with npm installation scripts disabled. Check for libx264 and the subtitles filter. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
+Replace `hotclip` with your chosen plugin. Node-based servers use versioned GitHub release archives on first connection. Check the exact archive URLs and SHA-256 values in [the plugin catalog](catalog/plugins.json) against [the release files](catalog/releases.json). A stdio server waits for client input when run directly. ClipForge 0.18.0 uses MCP 0.5.0 (44 tools). HotClip 0.43.0 (16 tools) adds optical bilingual wrapping and two-pass EBU R128 mastering with system FFmpeg and ffprobe when npm installation scripts are disabled. MuxGate needs a local `muxgate` executable and starts in dry-run mode.
 
-[Dramake 1.4.0](https://xixihhhh.github.io/tools/ai-short-drama-skill/) includes its Python server and [five storyboard presets](plugins/dramake/skills/dramake/assets/templates/storyboard-profiles.json). Track the silver key in the [browser lab](https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=en). The [CLI example](plugins/dramake/skills/dramake/assets/examples/continuity-conflicts.json) follows a letter across two episodes and contains five conflicts. Review the proposed edits before applying them. The MCP tool returns an in-memory copy. The CLI writes a new file after validation. The presets generate prompts locally without submitting any media.
+[Dramake 1.5.0](https://xixihhhh.github.io/tools/ai-short-drama-skill/) includes its Python server (9 tools), [zero-CDN animatic lab](https://xixihhhh.github.io/ai-short-drama-skill/animatic-lab.html), tiered budget router (`budget_router.py`, configurable reference rates) and [five storyboard presets](plugins/dramake/skills/dramake/assets/templates/storyboard-profiles.json). Track the silver key in the [continuity lab](https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=en). The [CLI example](plugins/dramake/skills/dramake/assets/examples/continuity-conflicts.json) follows a letter across two episodes and contains five conflicts. Review the proposed edits before applying them. The MCP tool returns an in-memory copy. The CLI writes a new file after validation. The presets generate prompts locally without submitting any media.
 
 按需安装一个插件即可。首次连接前请核对命令、版本和摘要。HotClip 禁用安装脚本时可调用系统 ffprobe 和 FFmpeg，需支持 libx264 和字幕滤镜。Dramake 需要 Python 3.10 或更高版本，MuxGate 需先安装本机命令行工具。项目自建目录不代表第三方官方收录。
 

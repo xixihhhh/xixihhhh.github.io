@@ -49,8 +49,8 @@ export function topicPages({ zh, otioURL, code, project, details, live, repo, es
             [a('Price','费用'),a('MIT software. Bring your own machine and dependencies.','MIT 许可，自备设备和运行环境。'),a('Personal plan from US$9/month billed yearly, or US$29 billed monthly.','个人方案年付折合每月 9 美元起，按月订阅为每月 29 美元。')],
           ])+
           `<p>${a('Checked 27 December 2026. Screen Studio information comes from the vendor’s','2026 年 12 月 27 日核对。Screen Studio 信息来自官方')} ${link('https://screen.studio/',a('product page','产品页'))} ${a('and','与')} ${link('https://screen.studio/pricing',a('pricing page','定价页'))}. ${a('No head-to-head speed or quality test was conducted.','未进行两款软件的速度或画质对测。')}</p>`)+
-        block(a('Check the encoder and voice track','核对实际编码与人声响度'),
-          `<p>${a('In ScreenForge, choose a browser, macOS or phone frame. Import click events only from an authorized page. Move the source mask before previewing a zoom.','在 ScreenForge 里选择浏览器、macOS 或手机边框。只导入已获授权的页面点击记录，在预览缩放前先调整源画面的遮罩。')}</p>
+        block(a('Check bezels, 3D tilt, keystroke HUD and encoder','核对工作室边框、3D 倾斜、快捷键 HUD 与编码'),
+          `<p>${a('In ScreenForge, choose a macOS window, browser chrome or 9:16 phone bezel with 12 wallpapers, tune velocity-driven 3D tilt and place allowlisted keystroke HUD badges. Import click and shortcut events only from an authorized page, and move source masks before previewing a zoom.', '在 ScreenForge 里选择 macOS 窗口、浏览器 Chrome 或 9:16 手机设备边框与 12 套壁纸，调节随弹簧运镜速度联动的轻 3D 透视倾斜与白名单快捷键 HUD 胶囊。只导入已获授权的页面遥测，并在预览缩放前先调整源画面遮罩。')}</p>
            <p>${a('For local H.264 export, --encoder auto tries compatible hardware and can fall back to software. Check the actual encoder in the JSON receipt. The podcast-16lufs preset targets −16 LUFS. Measure the export before delivery.','本机导出 H.264 时，--encoder auto 会探测硬件支持，必要时回退到软件编码。请在 JSON 回执中核对实际编码器。podcast-16lufs 预设以 −16 LUFS 为目标，交付前再测一遍成片。')}</p>`)+
         block(a('Repeat the sample export','复跑示例工程'),
           `<p>${a('Install the CLI, open an empty directory and create the sample first. These commands write project files to the current folder.','安装命令行工具后，进入空目录创建样例。以下命令将工程文件写入当前目录。')} ${docs('screenforge')}</p>`+
@@ -134,7 +134,7 @@ assert (timeline.duration().to_seconds(), len(clips), len(markers)) == (24, 14, 
           code('taskproof demo\n'+frame,'workflow-task')+
           `<p>${docs('screenforge')} · ${a('These examples use separate fixtures. The exports are local files, not proof of a rendered delivery.','每一步使用各自的样例。导出的工程文件仍需复核后才能交片。')}</p>`)+
         block(a('When you need a larger run','需要扩大批量时'),
-          `<p>${docs('nodereel')} · ${a('Inspect node dependencies and batch inputs before starting local media work.','先检查节点依赖和批量输入，再开始本机媒体任务。')}</p>
+          `<p>${docs('nodereel')} · ${a('Sweep parameter grids with single-execution SQLite SHA-256 CAS reuse, inspect critical-path flamegraphs and package verified .nodereel.zip workflows before scaling local media runs.', '批量出片前可用参数矩阵扫参（公共上游节点仅执行一次并命中 SQLite CAS）、查看关键路径火焰图，并导出带 SHA-256 校验的 .nodereel.zip 便携工作流包。')}</p>
           <p>${docs('muxgate')} · ${a('Use dry-run mode for gateway tests. Enabling a provider can send data off the machine and incur charges.','测试网关时使用 dry-run。接入外部服务可能发送数据并产生费用。')}</p>`),
     },
   ];

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CutBridge — Check what survives a timeline conversion</title>
-  <meta name="description" content="Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.">
+  <title>CutBridge — Zero-upload timeline inspector, conversion checks and explicit repair</title>
+  <meta name="description" content="Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/cutbridge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/cutbridge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/cutbridge/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="CutBridge — Check what survives a timeline conversion">
-  <meta property="og:description" content="Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.">
+  <meta property="og:title" content="CutBridge — Zero-upload timeline inspector, conversion checks and explicit repair">
+  <meta property="og:description" content="Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/cutbridge/">
   <meta property="og:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
-  <meta property="og:image:alt" content="CutBridge — Check what survives a timeline conversion">
+  <meta property="og:image:alt" content="CutBridge — Zero-upload timeline inspector, conversion checks and explicit repair">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CutBridge — Check what survives a timeline conversion">
-  <meta name="twitter:description" content="Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.">
+  <meta name="twitter:title" content="CutBridge — Zero-upload timeline inspector, conversion checks and explicit repair">
+  <meta name="twitter:description" content="Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/cutbridge/#app",
       "name": "CutBridge",
-      "description": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
+      "description": "Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.",
       "url": "https://xixihhhh.github.io/tools/cutbridge/",
       "image": "https://xixihhhh.github.io/cutbridge/assets/social-preview.png",
-      "softwareVersion": "0.7.1",
+      "softwareVersion": "0.8.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.1",
+      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.8.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,12 +90,13 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">CutBridge</span>
-        <h1>Check what survives a timeline conversion</h1><p>Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.</p>
+        <h1>Zero-upload timeline inspector, conversion checks and explicit repair</h1><p>Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/cutbridge/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/cutbridge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Compare 13 ASWF OTIO samples. A separate matrix grades 88 inputs by the worst result for each. 12 passed, 51 showed degradation, 11 were rejected on input and 14 failed.</p>
+        <p>Open the zero-upload browser inspector with nine built-in fixtures or your own file, toggle explicit repair flags to preview before/after diffs, and compare the 13 ASWF OTIO samples and 88-case matrix (12 pass, 51 degraded, 11 rejected, 14 fail).</p>
         <div class="receipt-links">
+          <a class="inline" href="https://xixihhhh.github.io/cutbridge/inspector.html">Zero-upload browser inspector <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
           <a class="inline" href="https://xixihhhh.github.io/cutbridge/otio-benchmark.html">13 ASWF OTIO samples <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
           <a class="inline" href="https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=en">88-case matrix <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
           <a class="inline" href="https://xixihhhh.github.io/cutbridge/sync-report.html">Audio sync report <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
@@ -104,29 +105,32 @@
 
         <dl class="facts">
           <div><dt>Input</dt><dd>A supported draft, interchange file or shot manifest. For sync checks, provide the exported file and reference tracks.</dd></div>
-          <div><dt>Output</dt><dd>An editable timeline and loss report, plus a sync report with EDL, FCPXML or JSON review markers. The source edit stays intact.</dd></div>
-          <div><dt>Limits</dt><dd>A structural match does not establish that media are present. Use --check-media on trusted files and replay the export in your target editor. Some effects need rebuilding.</dd></div>
+          <div><dt>Output</dt><dd>An editable timeline, loss/repair report, fix markers CSV and converted OTIO, FCPXML, xmeml, CapCut or shot-manifest exports. Default convert leaves corpus semantics unchanged.</dd></div>
+          <div><dt>Limits</dt><dd>Repairs are opt-in and leave default conversion untouched. A structural match does not establish that media are present; use --check-media on trusted files and verify in your target editor.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
         <p>The example writes two clips and two titles to handoff.fcpxml. Now check its source files. The bundled example lacks the recording, so the next command should report missing media and exit 1. Only check paths from trusted projects.</p>
-        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
+        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="media-check">Copy</button></div>
+        <p>Use explicit opt-in repair flags (flatten nests, split overlapping caption lanes, fix A/V sync, disambiguate relinks) while leaving default conversions unchanged.</p>
+        <div class="codebox"><pre><code id="repair-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge repair input.xml --to otio --all-safe --out repaired.otio --report-json repair-report.json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="repair-run">Copy</button></div>
         <p>Exit code 0 means the matrix finished. Check summary.fail for failed cases. These tests run the converters only. Verify the results in your editor.</p>
-        <div class="codebox"><pre><code id="matrix-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz cutbridge conformance run --json</code></pre>
+        <div class="codebox"><pre><code id="matrix-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge conformance run --json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="matrix-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/cutbridge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.1">CutBridge · v0.7.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.8.0">CutBridge · v0.8.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz">cutbridge-0.7.1.tgz</a><code>a42c2e96cab721c4ba375e88c1c5d9fdb33a90fb3c8f96d931a8a38f508691a6</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz.sha256">cutbridge-0.7.1.tgz.sha256</a><code>0dbc7c47256afc797073a74a2796c896ee7116bf4d7600448b67950303249c2c</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz">cutbridge-0.8.0.tgz</a><code>f6776134922810a81a46fdaf0ceb702b1d5e99ea061505244e36ddddc26b0bd0</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz.sha256">cutbridge-0.8.0.tgz.sha256</a><code>eafd76fafe0ae1d6d1ca51ca85c093f280c1f543b75e6777e8a966bdf535f23d</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/cutbridge/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

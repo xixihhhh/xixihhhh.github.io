@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "hotclip",
-      "version": "0.42.1",
+      "version": "0.43.0",
       "source": {
         "source": "local",
         "path": "./plugins/hotclip"
@@ -19,7 +19,7 @@
     },
     {
       "name": "clipforge",
-      "version": "0.17.0",
+      "version": "0.18.0",
       "source": {
         "source": "local",
         "path": "./plugins/clipforge"
@@ -32,7 +32,7 @@
     },
     {
       "name": "cutbridge",
-      "version": "0.7.1",
+      "version": "0.8.0",
       "source": {
         "source": "local",
         "path": "./plugins/cutbridge"
@@ -45,7 +45,7 @@
     },
     {
       "name": "revcut",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": {
         "source": "local",
         "path": "./plugins/revcut"
@@ -58,7 +58,7 @@
     },
     {
       "name": "dramake",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/dramake"
@@ -71,7 +71,7 @@
     },
     {
       "name": "screenforge",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/screenforge"
@@ -84,7 +84,7 @@
     },
     {
       "name": "nodereel",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/nodereel"

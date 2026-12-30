@@ -1,12 +1,12 @@
 # ScreenForge
 
-Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.
+Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.
 
-导入已获授权的页面点击记录，缩放前先调整遮罩。导出 H.264 时可自动探测硬件编码器，人声预设以 −16 LUFS 为目标。
+支持 macOS 窗口、浏览器 Chrome 与 9:16 手机设备边框及 12 套壁纸，提供随弹簧运镜速度联动的轻 3D 透视倾斜、白名单快捷键 HUD 叠加、源图层遮罩与硬件探测 H.264 导出。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-Hardware availability depends on the host. Verify final loudness and visible masks. Source recordings and editable timelines can still expose covered content.
+Keystroke HUD imports only allowlisted shortcuts and filters free-text typing. Hardware encoding depends on host support. Keep source recordings and editable projects private.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
@@ -25,6 +25,6 @@ codex plugin add screenforge@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/screenforge/) · [中文说明](https://xixihhhh.github.io/zh/tools/screenforge/)
 
-[Release v0.4.0](https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0) · [Source](https://github.com/xixihhhh/screenforge/tree/bdbf036f75cb1c0afee4ff3ccc753e1591298ced) · [License](LICENSE)
+[Release v0.5.0](https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0) · [Source](https://github.com/xixihhhh/screenforge/tree/22e83856a460b33bb512fdd8a60ca9a3669240e5) · [License](LICENSE)
 
-[screenforge-0.4.0.tgz](https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/screenforge-0.4.0.tgz) · SHA-256 05507cce31f2de4414cae76d1aa58b3f3f702629c710748fce9fa6f155f5a286
+[screenforge-0.5.0.tgz](https://github.com/xixihhhh/screenforge/releases/download/v0.5.0/screenforge-0.5.0.tgz) · SHA-256 b561bf9edb723e247b0cbf160654753fb416848d69893a1dddb9e25cd2f56141

@@ -1,7 +1,7 @@
 {
   "name": "hotclip",
-  "version": "0.42.1",
-  "description": "Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.",
+  "version": "0.43.0",
+  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, and run two-pass EBU R128 loudness mastering with voice-envelope BGM auto-ducking.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "HotClip",
-    "shortDescription": "Reuse a series layout and review each cut",
-    "longDescription": "Correct captions without moving the cuts. Reimport timed JSON to keep word timings and speaker IDs. Reuse the layout for the next recording.",
+    "shortDescription": "Reuse a series layout, optical bilingual captions and EBU R128 mastering",
+    "longDescription": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, and run two-pass EBU R128 loudness mastering with voice-envelope BGM auto-ducking.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/hotclip/"

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cutbridge",
-  "version": "0.7.1",
-  "description": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
+  "version": "0.8.0",
+  "description": "Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "CutBridge",
-        "shortDescription": "Check what survives a timeline conversion",
-        "longDescription": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
+        "shortDescription": "Zero-upload timeline inspector, conversion checks and explicit repair",
+        "longDescription": "Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/cutbridge/"

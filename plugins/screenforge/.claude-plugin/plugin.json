@@ -1,7 +1,7 @@
 {
   "name": "screenforge",
-  "version": "0.4.0",
-  "description": "Import clicks from a consented page, adjust masks before zooming, then export H.264. Try hardware encoding and a voice preset targeting −16 LUFS.",
+  "version": "0.5.0",
+  "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

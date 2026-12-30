@@ -198,12 +198,16 @@ function heading(p, zh) {
   return isApp ? t(zh,'Open app','打开应用') : t(zh,'Project site','项目官网');
 }
 const challenge = origin + '/hotclip/review-challenge.html';
+const inspector = origin + '/cutbridge/inspector.html';
 const benchmark = origin + '/cutbridge/otio-benchmark.html';
+const animaticLab = origin + '/ai-short-drama-skill/animatic-lab.html';
 const coffee = origin + '/clipforge/videos/demo-coffee-film.mp4';
 const reviewURL = zh => zh ? challenge : challenge + '?lang=en';
+const inspectorURL = zh => zh ? inspector + '?lang=zh' : inspector;
 const otioURL = zh => zh ? benchmark + '?lang=zh' : benchmark;
+const animaticURL = zh => zh ? animaticLab + '?lang=zh' : animaticLab;
 assert.deepEqual(projects.slice(0,3).map(p=>p.slug), ['hotclip','clipforge','cutbridge']);
-for (const url of [challenge,benchmark]) {
+for (const url of [challenge,inspector,benchmark,animaticLab]) {
   const { pathname } = new URL(url);
   assert.ok(project(pathname.split('/')[1]).pages.includes(pathname), 'Missing demo in sitemap: '+pathname);
 }
@@ -249,6 +253,9 @@ function dramakeChecks(p, zh) {
     <h3>${a('Plan shots before generation','生成前检查分镜')}</h3>
     <p><a class="inline" href="${refs}model-storyboards.md">${a('Five offline presets','五套离线预设')} ${icon}</a> · ${a('Check timing, reference inputs and audio cues for Seedance 2.6, Seedance 2.6 Flash, Wan 3.0, Kling 4.5 and MiniMax H3. The command produces prompts locally without calling a model.', '按 Seedance 2.6、Seedance 2.6 Flash、Wan 3.0、Kling 4.5 和 MiniMax H3 的预设检查时长、参考素材和音画节奏。在本机生成提示词，不调用模型。')}</p>
     ${code(validate+'--model-shots skills/dramake/assets/examples/model-shots.json --report-json -',zh,'model-shots')}
+    <h3>${a('Build a zero-CDN animatic and optimize tiered budget','生成零外链动态分镜与分层预算拆镜')}</h3>
+    <p>${a('Turn a shot manifest and dialogue table into a single-file offline HTML5 beatboard with Hook-3s and pacing diagnostics, or route shots across models using configurable reference rates (not live API quotes).', '把 shot-manifest.json 与 dialogues.v1.json 确定性生成零外链离线 HTML5 动态故事板（含 Hook-3s 与时长热力图），或按可配置参考费率分层路由并精确等和拆镜（非实时 API 报价）。')}</p>
+    ${code('python3 scripts/animatic_builder.py --manifest shot-manifest.json --dialogues dialogues.v1.json --out animatic.html\npython3 scripts/budget_router.py --input skills/dramake/assets/examples/model-shots.json --strategy balanced --out-dir ./budget-pack',zh,'animatic-budget')}
     <h3>${a('Render a local rough cut','在本机生成粗剪')}</h3>`;
 }
 function localVideo(p, zh) {
@@ -266,17 +273,19 @@ function localVideo(p, zh) {
       <a class="inline" href="https://raw.githubusercontent.com/xixihhhh/hotclip/${p.version}/docs/recipes/weekly-cuts.json">${a('Save as weekly-cuts.json','另存为 weekly-cuts.json')} ${icon}</a>
       ${code(cli+' clip episode.mp4 --recipe weekly-recap --clips weekly-cuts.json --subtitles episode.srt --no-jump-cut --out this-week',zh,'local-cut')}
       <p>${a('To share this cut for review, create a separate folder with its video and review page.', '要送审这条周报，可将视频与审片页一起导出到新目录。')}</p>
-      ${code(cli+' review this-week --portable --out this-week-review --json',zh,'local-review')}`;
+      ${code(cli+' review this-week --portable --out this-week-review --json',zh,'local-review')}
+      <h3>${a('Optical bilingual captions & EBU R128 mastering','双语光学排版与 EBU R128 响度母带')}</h3>
+      <p>${a('Wrap primary and translated subtitles with CJK/Latin kinsoku rules and CPS checks into ASS, SRT or WebVTT, or run two-pass linear EBU R128 mastering (−14/−16/−23 LUFS) with voice-envelope BGM auto-ducking.', '使用中英禁则光学断行与 CPS 热力校对导出双样式 ASS/SRT/WebVTT，或执行真两遍 EBU R128 响度母带（−14/−16/−23 LUFS）与人声包络 BGM 自动避让。')}</p>
+      ${code(cli+' bilingual episode.srt --secondary episode.en.srt --format all --out ./bilingual --json\n'+cli+' master this-week/clip-1.mp4 --preset bilibili --bgm bgm.mp3 --duck-db 12 --out mastered.mp4 --json',zh,'local-master')}`;
   }
   return `<p>${a('With curl and FFmpeg, run these commands in an empty folder. They download the same coffee ad and save four frames in coffee-grid.jpg. To check your own 15-second video, skip the download and replace coffee.mp4 with its path.', '准备 curl 和 FFmpeg，在空目录运行。下载同一支咖啡广告后，命令会抽取四帧，拼成 coffee-grid.jpg。自有的 15 秒短片可跳过下载，把第二行的 coffee.mp4 换成文件路径。')}</p>
     ${code('curl -fL '+coffee+' -o coffee.mp4\nffmpeg -n -i coffee.mp4 -vf "fps=1/4,scale=240:-2,tile=4x1" -frames:v 1 -update 1 coffee-grid.jpg',zh,'first-run')}
-    <h3>${a('Check a local ClipForge project','用 ClipForge CLI 检查本机项目')}</h3>
-    <p>${a('Start a local ClipForge instance on port 3000 and export a video in the workbench. In the tagged source folder with Node.js 24, list projects, then replace PROJECT_ID with the ID of your exported project to check its video and sound.', '按安装说明启动本机 3000 端口的 ClipForge 实例，在工作台导出一条视频。用 Node.js 24 在对应版本的源码根目录列出项目，再把 PROJECT_ID 换成已出片的项目编号，检查画面和声音。')}</p>
+    <h3>${a('Run deterministic export QC and NLE export','运行本地出片硬质检与 NLE 工程直出')}</h3>
+    <p>${a('Start a local ClipForge instance on port 3000 and export a video in the workbench. In the tagged source folder with Node.js 24, run FFmpeg video-qc (black frames, tail freezes, silence, clipping and platform safe zones) or export zero-drift OTIO 0.18, FCPXML 1.10 and Premiere xmeml v4 portable packages. Open Settings → Offline sandbox to preflight provider payloads with zero network calls.', '按安装说明启动本机 3000 端口的 ClipForge 实例并在工作台出片。在对应版本源码目录运行基于 FFmpeg 的出片硬质检（黑帧/尾段冻结/静音/削波/四大平台安全区）或直出零帧漂移 OTIO 0.18、FCPXML 1.10 与 Premiere xmeml v4 便携包；设置页「离线预检」可零外网预检模型载荷。')}</p>
     <a class="inline" href="${repo(p)}/blob/${p.version}/install.md">${a('Local setup and requirements','本机实例与环境说明')} ${icon}</a>
-    ${code('node bin/clipforge.mjs list',zh,'local-list')}
-    ${code('node bin/clipforge.mjs qc --project PROJECT_ID',zh,'local-qc')}
-    <h3>${a('Verify a portable revision','核验便携修改包')}</h3>
-    <p>${a('Listen to the flagged lines before confirming a price change. For an offline handoff, unpack a trusted portable revision and run its verifier from the extracted folder. A missing file or pending voice check blocks acceptance.', '改价后先试听标出的口播。收到可信来源的便携修改包，在解压目录运行核验命令。缺少文件或口播未确认时，不能按验收通过处理。')}</p>
+    ${code('node bin/clipforge.mjs list\nnode bin/clipforge.mjs video-qc --project PROJECT_ID\nnode bin/clipforge.mjs export-nle --project PROJECT_ID --portable',zh,'local-qc')}
+    <h3>${a('Verify a portable revision or NLE relink pack','核验便携修改包或 NLE 回链包')}</h3>
+    <p>${a('Listen to the flagged lines before confirming a price change. For an offline handoff, unpack a trusted portable revision or NLE export pack and run its verifier from the extracted folder. A missing file or pending voice check blocks acceptance.', '改价后先试听标出的口播。收到可信来源的便携修改包或 NLE 回链包，在解压目录运行核验命令。缺少文件或口播未确认时，不能按验收通过处理。')}</p>
     ${code('node relink-verify.mjs',zh,'local-relink')}`;
 }
 
@@ -394,7 +403,7 @@ for (const zh of [false, true]) {
       <p>${a('The sign says 07. The caption says 04. Try the old approval on the corrected cut, or check a timeline after conversion. Each takes about 15 seconds in your browser. No install.','站牌写着 07，字幕却是 04。试试把旧版批准导入修正版，或看看时间线互转后丢了什么。两项都能在浏览器里试，每项约 15&nbsp;秒，免安装。')}</p>
       <div class="hero-actions">
         <a class="button" href="${reviewURL(zh)}">${a('Try HotClip review','试试 HotClip 审片挑战')} ${icon}</a>
-        <a class="button outline" href="${otioURL(zh)}">${a('Check 13 ASWF OTIO samples','对照 13 个 ASWF OTIO 样本')} ${icon}</a>
+        <a class="button outline" href="${inspectorURL(zh)}">${a('Drop a timeline in CutBridge','零上传拖拽诊断时间线')} ${icon}</a>
       </div>
     </div>
     ${featureDemo(zh)}
@@ -428,9 +437,10 @@ for (const zh of [false, true]) {
     const sampleLink = {
       taskproof: [origin+'/taskproof/embed.html#'+a('en','zh'),a('Try the payment exercise','打开支付实训卡片')],
       hotclip: [reviewURL(zh),a('Try the HotClip review challenge','试试 HotClip 审片挑战')],
-      'ai-short-drama-skill': [origin+'/ai-short-drama-skill/continuity-lab.html?lang='+a('en','zh'),a('Try the two-episode continuity lab','在两集样例里找穿帮')],
+      'ai-short-drama-skill': [animaticURL(zh),a('Open the interactive animatic lab','打开动态分镜故事板实验室')],
       clipforge: [coffee,a('Play the four-shot coffee example','播放咖啡四镜样片')],
-      cutbridge: [otioURL(zh),a('13 ASWF OTIO samples','13 个 ASWF OTIO 样本')],
+      cutbridge: [inspectorURL(zh),a('Zero-upload browser inspector','零上传浏览器拖拽诊断台')],
+      revcut: [origin+'/revcut/dub-review-demo.html?lang='+a('en','zh')+'#dub-fit',a('Try isochronous dub-fit audition','试听多语配音时长拟合')],
       uiproof: [origin+'/uiproof/assets/vitals-report.html',a('Open the 128 KB report','打开 128 KB 轻量报告')],
       cleanscan: [origin+'/cleanscan/?mode=composer',a('Open the worksheet composer','打开错题排版')],
       fapiaodesk: [repo(p)+'/tree/'+p.version+'/tests/fixtures/travel',a('Get the four travel fixtures','下载四份出行样例')],
@@ -451,9 +461,16 @@ for (const zh of [false, true]) {
         <p>${esc(copy.try)}</p>
         ${p.slug === 'cutbridge' ? `<div class="receipt-links">
           <a class="inline" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>
+          <a class="inline" href="${otioURL(zh)}">${a('13 ASWF OTIO samples','13 个 ASWF OTIO 样本')} ${icon}</a>
           <a class="inline" href="${origin}/cutbridge/conformance-matrix.html?lang=${a('en','zh')}">${a('88-case matrix','88 例兼容矩阵')} ${icon}</a>
           <a class="inline" href="${origin}/cutbridge/sync-report.html">${a('Audio sync report','音画同步报告')} ${icon}</a>
           <a class="inline" href="${origin}/cutbridge/demo-diff.html?lang=${a('en','zh')}">${a('Timeline diff','时间线差异')} ${icon}</a>
+        </div>` : p.slug === 'ai-short-drama-skill' ? `<div class="receipt-links">
+          <a class="inline" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>
+          <a class="inline" href="${origin}/ai-short-drama-skill/continuity-lab.html?lang=${a('en','zh')}">${a('Two-episode continuity lab','两集连续性穿帮靶场')} ${icon}</a>
+        </div>` : p.slug === 'revcut' ? `<div class="receipt-links">
+          <a class="inline" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>
+          <a class="inline" href="${origin}/revcut/dub-review-demo.html?lang=${a('en','zh')}">${a('Three-language M&E review demo','三语配音与闪避混音演示')} ${icon}</a>
         </div>` : p.slug === 'uiproof' ? `<a class="inline" href="${dest}">${heading(p,zh)} ${icon}</a>` :
           sampleLink ? `<a class="${desktop ? 'button try-link' : 'inline'}" href="${sampleLink[0]}">${sampleLink[1]} ${icon}</a>`:''}
 
@@ -473,8 +490,16 @@ for (const zh of [false, true]) {
         ${code(command(p, !zh && p.slug==='subhunter' ? 'demo cn --lang en' : p.action),zh,'first-run')}`}
         ${p.slug==='cutbridge' ? `<p>${a('The example writes two clips and two titles to handoff.fcpxml. Now check its source files. The bundled example lacks the recording, so the next command should report missing media and exit 1. Only check paths from trusted projects.', '转换后可在 handoff.fcpxml 里看到两段画面和两条字幕。内置样例没有附原片，下面的命令应报告缺片并返回 1。请只对可信工程检查本机路径。')}</p>
         ${code(command(p,'inspect --example hotclip --to manifest --check-media --fail-on-red --json'),zh,'media-check')}
+        <p>${a('Use explicit opt-in repair flags (flatten nests, split overlapping caption lanes, fix A/V sync, disambiguate relinks) while leaving default conversions unchanged.', '需要修补嵌套、重叠字幕轨、音画偏移或回链冲突时，可显式启用 cutbridge repair 开关；默认转换语义保持不变。')}</p>
+        ${code(command(p,'repair input.xml --to otio --all-safe --out repaired.otio --report-json repair-report.json'),zh,'repair-run')}
         <p>${a('Exit code 0 means the matrix finished. Check summary.fail for failed cases. These tests run the converters only. Verify the results in your editor.', '退出码 0 表示矩阵执行完毕。请查看 summary.fail 中的失败数，再到目标剪辑软件里验证实际效果。')}</p>
         ${code(command(p,'conformance run --json'),zh,'matrix-run')}
+        `:''}${p.slug==='revcut' ? `<p>${a('Evaluate multilingual dub slot ratios (green/amber/red) and optionally render pitch-preserving atempo (−16 LUFS) aligned stems without speeding red overruns (>1.25x).', '用 revcut fit 按绿/黄/红分级评估多语配音槽位，并可选通过 --apply 执行无变调 atempo 与两遍 −16 LUFS 对齐渲染（超 1.25x 红牌句拒绝加速）。')}</p>
+        ${code(command(p,'fit --plan revcut-quickstart/plan.json --lang en --report fit-report.json'),zh,'fit-run')}
+        `:''}${p.slug==='screenforge' ? `<p>${a('Apply macOS window, browser chrome or 9:16 phone bezels, velocity-driven 3D tilt and allowlisted keystroke HUD badges via CLI or MCP before rendering.', '渲染前可用 CLI 或 MCP 配置 macOS 窗口/浏览器/手机边框、速度联动轻 3D 透视倾斜与白名单快捷键 HUD。')}</p>
+        ${code(command(p,'present walkthrough.sforge.json --bezel macos-window --wallpaper alpine-slate --tilt-3d on --tilt-strength 0.75 --keystroke-hud on --keystroke-position bottom-right'),zh,'present-run')}
+        `:''}${p.slug==='nodereel' ? `<p>${a('Sweep parameter grids with single-execution SQLite SHA-256 CAS reuse, render critical-path flamegraph SVGs and export/verify deterministic .nodereel.zip workflow packs.', '运行多维参数矩阵扫参（公共上游节点严格单次执行并命中 SQLite CAS）、导出关键路径火焰图 SVG，以及打包校验确定性 .nodereel.zip 工作流包。')}</p>
+        ${code(command(p,'sweep local-delivery --axis captions.style=minimal,bold --svg flamegraph.svg --json')+'\n'+command(p,'pack export local-delivery --out local-delivery.nodereel.zip'),zh,'sweep-pack-run')}
         `:''}${p.brew === 'formula' && p.slug !== 'muxgate' ? code('brew install xixihhhh/tap/'+p.slug,zh,'brew-run'):''}
         ${p.brew === 'cask' ? code('brew install --cask xixihhhh/tap/'+p.slug,zh,'cask-run'):''}
         ${['clipforge','muxgate'].includes(p.slug) ? code('docker pull '+(p.slug==='clipforge' ? '--platform linux/amd64 ' : '')+'ghcr.io/xixihhhh/'+p.slug+':'+p.version.slice(1),zh,'docker-pull') : ''}
@@ -508,9 +533,9 @@ for (const zh of [false, true]) {
 const llms=['# xixihhhh Studio','','> Open-source tools for local video delivery. Check each project’s release and execution limits.','','## Browser examples',''];
 for (const { name, links } of browserExamples(origin, false)) {
   for (const [url, label] of links) {
-    const path = new URL(url).pathname;
-    assert.ok(project(path.split('/')[1]).pages.includes(path), 'Demo missing from sitemap: ' + path);
-    llms.push('- ['+name+' · '+label+']('+origin+path+')');
+    const parsed = new URL(url);
+    assert.ok(project(parsed.pathname.split('/')[1]).pages.includes(parsed.pathname), 'Demo missing from sitemap: ' + parsed.pathname);
+    llms.push('- ['+name+' · '+label+']('+origin+parsed.pathname+parsed.hash+')');
   }
 }
 llms.push('- [Pier Seven · 60-second edit and replay kit]('+origin+'/'+deliverySlug+'/) · [中文]('+origin+'/zh/'+deliverySlug+'/)', '', '## Reproducible examples','');

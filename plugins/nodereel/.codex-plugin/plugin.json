@@ -1,7 +1,7 @@
 {
   "name": "nodereel",
-  "version": "0.4.0",
-  "description": "Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.",
+  "version": "0.5.0",
+  "description": "Sweep parameter grids while executing shared upstream nodes once via SQLite SHA-256 CAS, inspect critical-path flamegraph SVGs and share verified deterministic .nodereel.zip workflow packs.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "NodeReel",
-    "shortDescription": "Run four local templates without model keys",
-    "longDescription": "Try a local delivery, podcast chapter cut, multi-aspect pack or ComfyUI workflow bridge. Compare two runs to see which steps used the cache.",
+    "shortDescription": "Batch parameter sweeps, flamegraph profiler and portable .nodereel.zip packs",
+    "longDescription": "Sweep parameter grids while executing shared upstream nodes once via SQLite SHA-256 CAS, inspect critical-path flamegraph SVGs and share verified deterministic .nodereel.zip workflow packs.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/nodereel/"

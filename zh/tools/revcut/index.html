@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RevCut — 剪辑改版后，哪些配音可以沿用</title>
-  <meta name="description" content="对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。">
+  <title>RevCut — 复核改版配音，多语言配音时长自适应拟合</title>
+  <meta name="description" content="逐句核对改版配音沿用资格，新增 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并支持 M&amp;E 闪避混音与 NLE 回写。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/revcut/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/revcut/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/revcut/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="RevCut — 剪辑改版后，哪些配音可以沿用">
-  <meta property="og:description" content="对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。">
+  <meta property="og:title" content="RevCut — 复核改版配音，多语言配音时长自适应拟合">
+  <meta property="og:description" content="逐句核对改版配音沿用资格，新增 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并支持 M&amp;E 闪避混音与 NLE 回写。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/revcut/">
   <meta property="og:image" content="https://xixihhhh.github.io/revcut/assets/social-preview.png">
-  <meta property="og:image:alt" content="RevCut — 剪辑改版后，哪些配音可以沿用">
+  <meta property="og:image:alt" content="RevCut — 复核改版配音，多语言配音时长自适应拟合">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="RevCut — 剪辑改版后，哪些配音可以沿用">
-  <meta name="twitter:description" content="对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。">
+  <meta name="twitter:title" content="RevCut — 复核改版配音，多语言配音时长自适应拟合">
+  <meta name="twitter:description" content="逐句核对改版配音沿用资格，新增 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并支持 M&amp;E 闪避混音与 NLE 回写。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/revcut/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/revcut/#app",
       "name": "RevCut",
-      "description": "对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。",
+      "description": "逐句核对改版配音沿用资格，新增 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并支持 M&E 闪避混音与 NLE 回写。",
       "url": "https://xixihhhh.github.io/zh/tools/revcut/",
       "image": "https://xixihhhh.github.io/revcut/assets/social-preview.png",
-      "softwareVersion": "0.3.0",
+      "softwareVersion": "0.4.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/revcut/releases/tag/v0.3.0",
+      "downloadUrl": "https://github.com/xixihhhh/revcut/releases/tag/v0.4.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,32 +90,38 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 视频制作与交付</a>
       <header class="intro"><span class="product">RevCut</span>
-        <h1>剪辑改版后，哪些配音可以沿用</h1><p>对照两版剪辑，逐句确认能否沿用原配音。对白出现时自动压低音乐和音效，再把时间线与标记回写给剪辑师。</p>
+        <h1>复核改版配音，多语言配音时长自适应拟合</h1><p>逐句核对改版配音沿用资格，新增 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并支持 M&amp;E 闪避混音与 NLE 回写。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/revcut/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/revcut">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>在样例里听第七句，折扣从九折变为八折。对照三条语言轨，逐项查看哪些译文和录音要重新确认，再决定是否混音。</p>
-
+        <p>打开演示页 #dub-fit 面板切换中→英/日/西语配音，点击一键应用无变调拟合让撞轨归零并真实试听 −16 LUFS 对齐音频，核对超 1.25x 红牌句保持拒加速提示。</p>
+        <div class="receipt-links">
+          <a class="inline" href="https://xixihhhh.github.io/revcut/dub-review-demo.html?lang=zh#dub-fit">试听多语配音时长拟合 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+          <a class="inline" href="https://xixihhhh.github.io/revcut/dub-review-demo.html?lang=zh">三语配音与闪避混音演示 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        </div>
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>两版母片时间线、对应译文、可选的逐句配音与 M&amp;E 音乐音效轨。可直接导入镜头清单或 dialogues.v1.json。</dd></div>
-          <div><dt>输出</dt><dd>逐句复核计划、字幕、48 kHz 干声和混音。确认后可输出 FCPXML、OTIO 或镜头清单。</dd></div>
-          <div><dt>使用边界</dt><dd>音轨交付需要逐句 WAV、FFmpeg 和 ffprobe。沿用审批前需人工确认，导出后请核对削波数量并在目标软件试听。</dd></div>
+          <div><dt>输入</dt><dd>两版母片时间线、对应译文、可选逐句配音与 M&amp;E 底轨，或传给 revcut fit 的多语槽位清单。</dd></div>
+          <div><dt>输出</dt><dd>逐句复核计划、绿/黄/红分级拟合报告 fit-report.json、对齐后的 48 kHz 干声与闪避混音、字幕及 FCPXML/OTIO/镜头清单。</dd></div>
+          <div><dt>使用边界</dt><dd>音轨渲染与 revcut fit --apply 需逐句 WAV、FFmpeg 与 ffprobe。超 1.25x 红牌句拒绝加速、需人工精简译文，导出后请在目标软件复核回放。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 22.14+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz revcut demo --out revcut-quickstart</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz revcut demo --out revcut-quickstart</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
+        <p>用 revcut fit 按绿/黄/红分级评估多语配音槽位，并可选通过 --apply 执行无变调 atempo 与两遍 −16 LUFS 对齐渲染（超 1.25x 红牌句拒绝加速）。</p>
+        <div class="codebox"><pre><code id="fit-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz revcut fit --plan revcut-quickstart/plan.json --lang en --report fit-report.json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="fit-run">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/revcut</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.3.0">RevCut · v0.3.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.4.0">RevCut · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/course.zip">course.zip</a><code>c4612766694b1890c888fadb52898d060a1648b7d16a9fa019077d58d62ecf82</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/project.schema.json">project.schema.json</a><code>0c0b6492b38e822f30eeaabab227369ca94b23bd1cef1a987a2c914f42001e35</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz">revcut-0.3.0.tgz</a><code>282077140b528b044fd20e890a50cb29837c8d74770a0b3b5f7df22e0bcf10c5</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz.sha256">revcut-0.3.0.tgz.sha256</a><code>e142e184f6ee0b2ca6ba5f7e8520fa4738af9bee84773dcea5ed67bac7a12b47</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/course.zip">course.zip</a><code>c4612766694b1890c888fadb52898d060a1648b7d16a9fa019077d58d62ecf82</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/project.schema.json">project.schema.json</a><code>0c0b6492b38e822f30eeaabab227369ca94b23bd1cef1a987a2c914f42001e35</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz">revcut-0.4.0.tgz</a><code>246547d3fe585a9653fadd4d1490f6360301690f585849f8ddf9f43f999dd1fa</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz.sha256">revcut-0.4.0.tgz.sha256</a><code>918065b4d851d4ee1d1aac6430e63fd4bdc7cc0ec0fded7883e4d2133418197c</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/revcut/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

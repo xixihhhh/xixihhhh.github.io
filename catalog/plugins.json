@@ -4,76 +4,76 @@
     {
       "name": "hotclip",
       "project": "hotclip",
-      "version": "0.42.1",
+      "version": "0.43.0",
       "source": "./plugins/hotclip",
-      "revision": "9d765c872d1132871598f7d40af100434f464956",
+      "revision": "a5071947a8e5ca86d9fb84d1addf77011fede5d7",
       "mcp": true,
-      "file": "hotclip-mcp-0.42.1.tgz",
-      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.42.1/hotclip-mcp-0.42.1.tgz",
-      "sha256": "c633b3ebdaae42c6fbaa03852db543ad4d2822ccaf269f1398c40ec4183869b2"
+      "file": "hotclip-mcp-0.43.0.tgz",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.43.0/hotclip-mcp-0.43.0.tgz",
+      "sha256": "efa8a691e6f20d6949ed40527905a4c75f8d050010c435e8fd62c19dd9492485"
     },
     {
       "name": "clipforge",
       "project": "clipforge",
-      "version": "0.17.0",
+      "version": "0.18.0",
       "source": "./plugins/clipforge",
-      "revision": "54059dd545f6d51f6bc628f081c0787b59c3f469",
+      "revision": "69854e82af245b91d3230b620ba9ab030c538ff8",
       "mcp": true,
-      "file": "clipforge-mcp-0.4.1.tgz",
-      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.17.0/clipforge-mcp-0.4.1.tgz",
-      "sha256": "3211c49a1c7ef647bcc781f815a2f9d32e73baec1936c2c425cc76a17cad0c51"
+      "file": "clipforge-mcp-0.5.0.tgz",
+      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.18.0/clipforge-mcp-0.5.0.tgz",
+      "sha256": "84692d43461368121eabc4e184297196c979247b8614f688f1ff1c1143566af1"
     },
     {
       "name": "cutbridge",
       "project": "cutbridge",
-      "version": "0.7.1",
+      "version": "0.8.0",
       "source": "./plugins/cutbridge",
-      "revision": "709d874edd32bf4cd9a08342cf91a14ea81c9de8",
+      "revision": "579672b2dd44dee8ec63ec5719b46ea1c33259e1",
       "mcp": true,
-      "file": "cutbridge-0.7.1.tgz",
-      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.7.1/cutbridge-0.7.1.tgz",
-      "sha256": "a42c2e96cab721c4ba375e88c1c5d9fdb33a90fb3c8f96d931a8a38f508691a6"
+      "file": "cutbridge-0.8.0.tgz",
+      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz",
+      "sha256": "f6776134922810a81a46fdaf0ceb702b1d5e99ea061505244e36ddddc26b0bd0"
     },
     {
       "name": "revcut",
       "project": "revcut",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "source": "./plugins/revcut",
-      "revision": "b46bf6614bde1e11b3cbb5f521e92d7706d41af6",
+      "revision": "c685f5b01ce7ba30b4254a62a80f326021d3bccb",
       "mcp": true,
-      "file": "revcut-0.3.0.tgz",
-      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.3.0/revcut-0.3.0.tgz",
-      "sha256": "282077140b528b044fd20e890a50cb29837c8d74770a0b3b5f7df22e0bcf10c5"
+      "file": "revcut-0.4.0.tgz",
+      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz",
+      "sha256": "246547d3fe585a9653fadd4d1490f6360301690f585849f8ddf9f43f999dd1fa"
     },
     {
       "name": "dramake",
       "project": "ai-short-drama-skill",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "source": "./plugins/dramake",
-      "revision": "012240fcdea45953354471c6078e93c6ac7f93ac",
+      "revision": "045db3b1fd0b9a6b1ca254a7e9ba3fe81b99249a",
       "mcp": true
     },
     {
       "name": "screenforge",
       "project": "screenforge",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": "./plugins/screenforge",
-      "revision": "bdbf036f75cb1c0afee4ff3ccc753e1591298ced",
+      "revision": "22e83856a460b33bb512fdd8a60ca9a3669240e5",
       "mcp": true,
-      "file": "screenforge-0.4.0.tgz",
-      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.4.0/screenforge-0.4.0.tgz",
-      "sha256": "05507cce31f2de4414cae76d1aa58b3f3f702629c710748fce9fa6f155f5a286"
+      "file": "screenforge-0.5.0.tgz",
+      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.5.0/screenforge-0.5.0.tgz",
+      "sha256": "b561bf9edb723e247b0cbf160654753fb416848d69893a1dddb9e25cd2f56141"
     },
     {
       "name": "nodereel",
       "project": "nodereel",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": "./plugins/nodereel",
-      "revision": "71cad04804594613b73a30ea7db4dc28e440d5e2",
+      "revision": "888db80f29f0c71e8779080a50e5b223a8dcfcb2",
       "mcp": true,
-      "file": "nodereel-0.4.0.tgz",
-      "url": "https://github.com/xixihhhh/nodereel/releases/download/v0.4.0/nodereel-0.4.0.tgz",
-      "sha256": "4c15034734a4d660ac41e42668b58bf8c03147033866d58b0960dda6437d6a07"
+      "file": "nodereel-0.5.0.tgz",
+      "url": "https://github.com/xixihhhh/nodereel/releases/download/v0.5.0/nodereel-0.5.0.tgz",
+      "sha256": "77f2778298935809a681978041b3e8594788b8fffff6243bafd89aa991c9f7e3"
     },
     {
       "name": "muxgate",

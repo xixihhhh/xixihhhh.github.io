@@ -1,7 +1,7 @@
 {
   "name": "dramake",
-  "version": "1.4.0",
-  "description": "Find continuity errors across episodes. Review the proposed field changes and check a copy. Plan timed shots with five offline presets.",
+  "version": "1.5.0",
+  "description": "Build zero-CDN playable HTML5 animatics with Hook-3s and pacing diagnostics, route shots across five video models with exact-sum splitting using configurable reference rates, and verify two-episode continuity patches.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

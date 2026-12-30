@@ -1,21 +1,21 @@
 ---
 name: revcut
-description: "Use RevCut to keep the right voice takes after a recut. 剪辑改版后，哪些配音可以沿用。"
+description: "Use RevCut to keep approved takes and fit multilingual dub durations. 复核改版配音，多语言配音时长自适应拟合。"
 metadata:
-  version: 0.3.0
+  version: 0.4.0
 ---
 
 # RevCut
 
-Compare two edits using cue IDs and source ranges. Preserve original takes, list ambiguous matches and ask a reviewer to confirm changed lines. Never sign a decision for the reviewer. Use aligned SRTs for a text-only pass.
+Compare two edits using cue IDs and source ranges. Preserve original takes, list ambiguous matches and ask a reviewer to confirm changed lines. Never sign a decision for the reviewer. Use plan_isochronous_dub or revcut fit to evaluate dub slot ratios (green/amber/red) with pitch-preserving atempo and two-pass -16 LUFS without speeding red overruns (>1.25x). Use aligned SRTs for a text-only pass.
 
 ## Inputs and results
 
-Two versions of the master, aligned translations and optional voice takes and M&E audio. Import a shot manifest or dialogues.v1.json.
+Two versions of the master, aligned translations, optional voice takes, M&E audio or dub slots for revcut fit.
 
-A review plan, subtitles and separate 48 kHz dry and mixed audio. Export a checked edit to FCPXML, OTIO or a shot manifest.
+A review plan, fit-report.json with green/amber/red grades, aligned 48 kHz dry stems and ducked mixes, subtitles and FCPXML/OTIO/shot-manifest exports.
 
-Audio delivery needs individual WAV takes, FFmpeg and ffprobe. A reviewer must confirm reuse. Check clipping and playback in the destination editor.
+Audio rendering and revcut fit --apply need WAV takes, FFmpeg and ffprobe. Red slots (>1.25x) are refused for speedup and require script trimming. Check playback in the destination editor.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the revcut server after checking that the client is connected. Inspect the a
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/revcut/) · [Release and checksums](https://github.com/xixihhhh/revcut/releases/tag/v0.3.0)
+[Guide](https://xixihhhh.github.io/tools/revcut/) · [Release and checksums](https://github.com/xixihhhh/revcut/releases/tag/v0.4.0)

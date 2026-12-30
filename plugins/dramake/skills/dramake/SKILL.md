@@ -1,21 +1,21 @@
 ---
 name: dramake
-description: "Use Dramake to review continuity fixes and plan shots. 复核跨集穿帮，按模型规划分镜。"
+description: "Use Dramake to playable animatic beatboards, continuity checks and tiered budget routing. 动态分镜故事板、跨集穿帮复核与多模型预算拆镜。"
 metadata:
-  version: 1.4.0
+  version: 1.5.0
 ---
 
 # Dramake
 
-Try continuity_patch with continuity_bible set to the path of skills/dramake/assets/examples/continuity-conflicts.json. Show the episode, shot, field, old value and proposed value. Resolve ambiguous edits with the reviewer. Only after review, pass the unchanged patch object with the same input to continuity_patch. The MCP result is an in-memory copy. Never overwrite the original. Use validate_plan with model_shots pointing to skills/dramake/assets/examples/model-shots.json to plan timed prompts offline. Use render_roughcut with episode_id to keep complete lines in dialogues.v1.json. Never use a local-only ID to transfer approvals.
+Use build_animatic_preview to generate zero-CDN playable HTML5 animatic beatboards with Hook-3s and pacing diagnostics, and optimize_episode_budget for tiered multi-model routing and exact-sum shot splitting (explicitly noting built-in prices are configurable reference rates, not live API quotes). Try continuity_patch with continuity_bible set to skills/dramake/assets/examples/continuity-conflicts.json; review edits before passing the unchanged patch back (MCP returns an in-memory copy). Use validate_plan with model_shots for offline timed prompts and render_roughcut with episode_id for dialogues.v1.json.
 
 ## Inputs and results
 
-A continuity bible with timed dialogue and shot notes, a model shot list, or an edit timeline with subtitles.
+A continuity bible, shot-manifest.json with dialogues.v1.json, a model shot list or shot-plan.csv, or an edit timeline with subtitles.
 
-A field-by-field patch, instructions for each affected shot, timed prompts and a rough cut with shot-manifest.json and dialogues.v1.json.
+A zero-CDN playable HTML5 animatic beatboard, tiered budget plan with ClipForge/MuxGate/NodeReel production packs, field-by-field continuity patches and rough-cut exports.
 
-The CLI saves a new copy after validation. MCP applies reviewed patches in memory. Check footage, lip sync and model requirements before generation or delivery.
+Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). Check footage, lip sync and provider terms before generation or delivery.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the dramake server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.4.0)
+[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.5.0)

@@ -1,7 +1,7 @@
 {
   "name": "cutbridge",
-  "version": "0.7.1",
-  "description": "Check whether a conversion preserves cuts, transitions and the end of the sequence. Verify missing media and audio sync before handoff.",
+  "version": "0.8.0",
+  "description": "Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
