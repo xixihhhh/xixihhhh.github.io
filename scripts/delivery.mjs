@@ -30,11 +30,11 @@ export function examples(origin, zh) {
       ['revcut/dub-review-demo.html', a('Hear the background dip under three voices', '试听三语配音和底轨闪避')],
     ]],
     ['Dramake', [
-      ['ai-short-drama-skill/animatic-lab.html', a('Interactive animatic beatboard lab', '动态分镜故事板实验室')],
+      ['ai-short-drama-skill/animatic-lab.html', a('Interactive animatic lab (11 2026-12 models)', '动态分镜实验室（2026-12 11 模型预设）')],
       ['ai-short-drama-skill/continuity-lab.html', a('Find a continuity slip between episodes', '找出两集之间的穿帮镜头')],
     ]],
-    ['NodeReel', [['nodereel/preflight-demo.html', a('Preflight ComfyUI and compare two runs', '预检 ComfyUI，对比两次运行')]]],
-    ['MuxGate', [['muxgate/budget-sandbox.html', a('Test six concurrent requests and a circuit breaker', '试六路并发、重复请求和熔断')]]],
+    ['NodeReel', [['nodereel/preflight-demo.html', a('Preflight ComfyUI LTX-2 / Wan 2.6+ and compare runs', '预检 ComfyUI LTX-2 / Wan 2.6+，对比两次运行')]]],
+    ['MuxGate', [['muxgate/budget-sandbox.html', a('Compare 2026-12 models, Sora deprecation guard & retries', '2026-12 模型比价、Sora 退役提示与六路并发熔断')]]],
   ].map(([name, items]) => ({
     name,
     links: items.map(([path, label]) => [url(path), label]),

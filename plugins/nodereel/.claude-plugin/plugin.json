@@ -1,7 +1,7 @@
 {
   "name": "nodereel",
-  "version": "0.5.0",
-  "description": "Sweep parameter grids while executing shared upstream nodes once via SQLite SHA-256 CAS, inspect critical-path flamegraph SVGs and share verified deterministic .nodereel.zip workflow packs.",
+  "version": "0.6.0",
+  "description": "Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

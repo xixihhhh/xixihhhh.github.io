@@ -98,7 +98,7 @@
     },
     {
       "name": "receipts.json",
-      "sha256": "61ebcb023d89fc1319ea75e7096c8c32ab3dd0b12eaf060373861e35cf6a39ed",
+      "sha256": "8ce9f5e05cbac7af77da7b98b34b40b28969de304fe9797102a5493f8a39f089",
       "bytes": 3908
     },
     {
@@ -113,12 +113,12 @@
     },
     {
       "name": "replay.zip",
-      "sha256": "6e41d3e0706105aaba4fa1d73155b52cd5300a23a45e94243a91dca41bcaa53b",
-      "bytes": 2988224
+      "sha256": "daa1acce8658ce79d8f38a75366b80aad3c978c2d44aedc4ebd907c21ae6e9a3",
+      "bytes": 2988222
     },
     {
       "name": "revision.json",
-      "sha256": "df6d69742be247b978c6df435293a32d18b05d3d5f224cb148ac1f7f1b5a5438",
+      "sha256": "7d56f86a132bf52127d9c7b3fac9d3b491e348f71617faea4e15c492372255ac",
       "bytes": 6694
     },
     {

@@ -1,8 +1,8 @@
 {
   "revisions": {
     "hotclip": {
-      "version": "0.43.0",
-      "commit": "a5071947a8e5ca86d9fb84d1addf77011fede5d7",
+      "version": "0.43.1",
+      "commit": "a0270b975d40f17be8b11dcfeba1d9d0aaa3d670",
       "tagVerified": true
     },
     "cutbridge": {
@@ -11,8 +11,8 @@
       "tagVerified": true
     },
     "clipforge": {
-      "version": "0.18.0",
-      "commit": "69854e82af245b91d3230b620ba9ab030c538ff8",
+      "version": "0.19.0",
+      "commit": "35ef6ae5220b1820009e8b950672db15eeb78ec1",
       "tagVerified": true
     }
   },

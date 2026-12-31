@@ -1,7 +1,7 @@
 {
   "name": "clipforge",
-  "version": "0.18.0",
-  "description": "Run zero-API FFmpeg export QC for black frames, tail freezes, loudness and safe zones, export OTIO 0.18, FCPXML 1.10 and Premiere xmeml v4 packages, and preflight provider payloads offline with zero network calls.",
+  "version": "0.19.0",
+  "description": "Preflight Seedance 2.6 / 2.6 Flash, Sand.ai MAGI-2.5 (70 refs) & MAGI-2, Meta Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 with local Sora API deprecation guards, run deterministic FFmpeg export QC and export OTIO/FCPXML/xmeml packages.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "ClipForge",
-    "shortDescription": "Deterministic export QC, NLE packages and offline provider sandbox",
-    "longDescription": "Run zero-API FFmpeg export QC for black frames, tail freezes, loudness and safe zones, export OTIO 0.18, FCPXML 1.10 and Premiere xmeml v4 packages, and preflight provider payloads offline with zero network calls.",
+    "shortDescription": "2026-12 video model catalog, export QC, NLE packages and offline sandbox",
+    "longDescription": "Preflight Seedance 2.6 / 2.6 Flash, Sand.ai MAGI-2.5 (70 refs) & MAGI-2, Meta Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 with local Sora API deprecation guards, run deterministic FFmpeg export QC and export OTIO/FCPXML/xmeml packages.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/clipforge/"

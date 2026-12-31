@@ -1,21 +1,21 @@
 ---
 name: dramake
-description: "Use Dramake to playable animatic beatboards, continuity checks and tiered budget routing. 动态分镜故事板、跨集穿帮复核与多模型预算拆镜。"
+description: "Use Dramake to 11-model 2026-12 storyboards, animatic lab, continuity checks and budget routing. 11 套 2026-12 模型分镜预设、动态故事板、穿帮复核与分层预算拆镜。"
 metadata:
-  version: 1.5.0
+  version: 1.6.0
 ---
 
 # Dramake
 
-Use build_animatic_preview to generate zero-CDN playable HTML5 animatic beatboards with Hook-3s and pacing diagnostics, and optimize_episode_budget for tiered multi-model routing and exact-sum shot splitting (explicitly noting built-in prices are configurable reference rates, not live API quotes). Try continuity_patch with continuity_bible set to skills/dramake/assets/examples/continuity-conflicts.json; review edits before passing the unchanged patch back (MCP returns an in-memory copy). Use validate_plan with model_shots for offline timed prompts and render_roughcut with episode_id for dialogues.v1.json.
+Use validate_plan with model_shots across 11 active 2026-12 video presets (Seedance 2.6/Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2 native 720p, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1 discrete 4/6/8s, Vidu Q3, LTX-2) with deprecated Sora API blocking, plus standalone sub-skills dramake-magi2 and dramake-muse2. Use build_animatic_preview for zero-CDN playable HTML5 animatic beatboards, optimize_episode_budget for tiered multi-model routing with official Model ID packs (built-in prices are configurable reference rates, not live API quotes), continuity_patch for two-episode conflicts, and render_roughcut with episode_id for dialogues.v1.json.
 
 ## Inputs and results
 
 A continuity bible, shot-manifest.json with dialogues.v1.json, a model shot list or shot-plan.csv, or an edit timeline with subtitles.
 
-A zero-CDN playable HTML5 animatic beatboard, tiered budget plan with ClipForge/MuxGate/NodeReel production packs, field-by-field continuity patches and rough-cut exports.
+Validated 11-model storyboard prompts, zero-CDN playable HTML5 animatics, tiered budget plans with official Model ID packs for ClipForge/MuxGate/NodeReel, field-by-field continuity patches and rough-cut exports.
 
-Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). Check footage, lip sync and provider terms before generation or delivery.
+Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). OpenAI Sora API shut down on 2026-09-24 and is blocked locally with replacement routes. Check footage, lip sync and provider terms before delivery.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the dramake server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.5.0)
+[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.6.0)

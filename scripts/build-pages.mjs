@@ -40,6 +40,7 @@ const live = (p, zh) => {
   if (!zh && ['clipforge', 'hotclip'].includes(p.slug)) return origin + '/' + p.slug + '/en.html';
   if (zh && p.pages.includes('/' + p.slug + '/zh/')) return origin + '/' + p.slug + '/zh/';
   if (zh && p.slug === 'ai-short-drama-skill') return origin + '/' + p.slug + '/zh.html';
+  if (p.slug === 'cutbridge') return origin + '/cutbridge/?lang=' + (zh ? 'zh' : 'en');
   if (zh && (p.tier === 'labs' || ['revcut','screenforge'].includes(p.slug))) return origin + '/' + p.slug + '/?lang=zh';
   return origin + '/' + p.slug + '/';
 };
@@ -203,9 +204,9 @@ const benchmark = origin + '/cutbridge/otio-benchmark.html';
 const animaticLab = origin + '/ai-short-drama-skill/animatic-lab.html';
 const coffee = origin + '/clipforge/videos/demo-coffee-film.mp4';
 const reviewURL = zh => zh ? challenge : challenge + '?lang=en';
-const inspectorURL = zh => zh ? inspector + '?lang=zh' : inspector;
-const otioURL = zh => zh ? benchmark + '?lang=zh' : benchmark;
-const animaticURL = zh => zh ? animaticLab + '?lang=zh' : animaticLab;
+const inspectorURL = zh => zh ? inspector + '?lang=zh' : inspector + '?lang=en';
+const otioURL = zh => zh ? benchmark + '?lang=zh' : benchmark + '?lang=en';
+const animaticURL = zh => zh ? animaticLab + '?lang=zh' : animaticLab + '?lang=en';
 assert.deepEqual(projects.slice(0,3).map(p=>p.slug), ['hotclip','clipforge','cutbridge']);
 for (const url of [challenge,inspector,benchmark,animaticLab]) {
   const { pathname } = new URL(url);
@@ -250,11 +251,11 @@ function dramakeChecks(p, zh) {
     ${code(input+' --continuity-patch output/repair.json --report-json output/before.json',zh,'patch-preview')}
     <p><a class="inline" href="${refs}episode-continuity.md">${a('Review the patch','查看补丁说明')} ${icon}</a> · ${a('Apply the patch after review. The CLI creates fixed.json only if validation passes. If the file already exists, choose a new name.', '确认后再应用。复验通过后会新建 fixed.json。若文件已存在，请另选文件名。')}</p>
     ${code(input+' --apply-patch output/repair.json --patched-bible output/fixed.json --report-json -',zh,'patch-apply')}
-    <h3>${a('Plan shots before generation','生成前检查分镜')}</h3>
-    <p><a class="inline" href="${refs}model-storyboards.md">${a('Five offline presets','五套离线预设')} ${icon}</a> · ${a('Check timing, reference inputs and audio cues for Seedance 2.6, Seedance 2.6 Flash, Wan 3.0, Kling 4.5 and MiniMax H3. The command produces prompts locally without calling a model.', '按 Seedance 2.6、Seedance 2.6 Flash、Wan 3.0、Kling 4.5 和 MiniMax H3 的预设检查时长、参考素材和音画节奏。在本机生成提示词，不调用模型。')}</p>
+    <h3>${a('Plan shots across 11 2026-12 models before generation','生成前按 11 套 2026-12 一线模型检查分镜')}</h3>
+    <p><a class="inline" href="${refs}model-storyboards.md">${a('Eleven offline presets (2026-12)','十一套 2026-12 离线预设')} ${icon}</a> · ${a('Check timing, reference quotas, native resolution and audio cues for Seedance 2.6 / 2.6 Flash, Sand.ai MAGI-2.5 (up to 70 multimodal refs) & MAGI-2 (20 refs), Meta Muse Video 2 (native 720p 24fps upscale alerts), Wan 3.0, Kling 4.5, MiniMax H3, Google Veo 3.1 (4/6/8s discrete durations), Vidu Q3 and LTX-2 (4K 50fps open-source). Retired OpenAI Sora API targets (shut down 2026-09-24) are blocked locally with migration suggestions.', '覆盖 Seedance 2.6 / 2.6 Flash、Sand.ai MAGI-2.5（最高 70 多模态参考）与 MAGI-2（20 参考）、Meta Muse Video 2（原生 720p 24fps 超分提示）、Wan 3.0、Kling 4.5、MiniMax H3、Google Veo 3.1（4/6/8s 离散时长）、Vidu Q3 与开源 4K 50fps LTX-2，并在本地直接拦截已于 2026-09-24 停服的 OpenAI Sora API 给出迁移建议，全程离线不调用外部模型。')}</p>
     ${code(validate+'--model-shots skills/dramake/assets/examples/model-shots.json --report-json -',zh,'model-shots')}
     <h3>${a('Build a zero-CDN animatic and optimize tiered budget','生成零外链动态分镜与分层预算拆镜')}</h3>
-    <p>${a('Turn a shot manifest and dialogue table into a single-file offline HTML5 beatboard with Hook-3s and pacing diagnostics, or route shots across models using configurable reference rates (not live API quotes).', '把 shot-manifest.json 与 dialogues.v1.json 确定性生成零外链离线 HTML5 动态故事板（含 Hook-3s 与时长热力图），或按可配置参考费率分层路由并精确等和拆镜（非实时 API 报价）。')}</p>
+    <p>${a('Turn a shot manifest and dialogue table into a single-file offline HTML5 beatboard with Hook-3s and pacing diagnostics, or route shots across all 11 active models into official Model ID packs for ClipForge, MuxGate and NodeReel using configurable reference rates (not live API quotes).', '把 shot-manifest.json 与 dialogues.v1.json 确定性生成零外链离线 HTML5 动态故事板（含 Hook-3s、2026-12 目标模型切换与时长热力图），或按可配置参考费率在 11 套模型间分层路由、精确等和拆镜并导出对齐官方 Model ID 的 ClipForge/MuxGate/NodeReel 生产包（内置单价非实时 API 报价）。')}</p>
     ${code('python3 scripts/animatic_builder.py --manifest shot-manifest.json --dialogues dialogues.v1.json --out animatic.html\npython3 scripts/budget_router.py --input skills/dramake/assets/examples/model-shots.json --strategy balanced --out-dir ./budget-pack',zh,'animatic-budget')}
     <h3>${a('Render a local rough cut','在本机生成粗剪')}</h3>`;
 }
@@ -280,8 +281,8 @@ function localVideo(p, zh) {
   }
   return `<p>${a('With curl and FFmpeg, run these commands in an empty folder. They download the same coffee ad and save four frames in coffee-grid.jpg. To check your own 15-second video, skip the download and replace coffee.mp4 with its path.', '准备 curl 和 FFmpeg，在空目录运行。下载同一支咖啡广告后，命令会抽取四帧，拼成 coffee-grid.jpg。自有的 15 秒短片可跳过下载，把第二行的 coffee.mp4 换成文件路径。')}</p>
     ${code('curl -fL '+coffee+' -o coffee.mp4\nffmpeg -n -i coffee.mp4 -vf "fps=1/4,scale=240:-2,tile=4x1" -frames:v 1 -update 1 coffee-grid.jpg',zh,'first-run')}
-    <h3>${a('Run deterministic export QC and NLE export','运行本地出片硬质检与 NLE 工程直出')}</h3>
-    <p>${a('Start a local ClipForge instance on port 3000 and export a video in the workbench. In the tagged source folder with Node.js 24, run FFmpeg video-qc (black frames, tail freezes, silence, clipping and platform safe zones) or export zero-drift OTIO 0.18, FCPXML 1.10 and Premiere xmeml v4 portable packages. Open Settings → Offline sandbox to preflight provider payloads with zero network calls.', '按安装说明启动本机 3000 端口的 ClipForge 实例并在工作台出片。在对应版本源码目录运行基于 FFmpeg 的出片硬质检（黑帧/尾段冻结/静音/削波/四大平台安全区）或直出零帧漂移 OTIO 0.18、FCPXML 1.10 与 Premiere xmeml v4 便携包；设置页「离线预检」可零外网预检模型载荷。')}</p>
+    <h3>${a('Run deterministic export QC, NLE export and 2026-12 provider preflight','运行本地出片硬质检、NLE 直出与 2026-12 模型离线预检')}</h3>
+    <p>${a('Start a local ClipForge instance on port 3000 and export a video in the workbench. In the tagged source folder with Node.js 24, run FFmpeg video-qc (black frames, tail freezes, silence, clipping and platform safe zones) or export zero-drift OTIO 0.18, FCPXML 1.10 and Premiere xmeml v4 portable packages. Open Settings → Offline sandbox to preflight 2026-12 providers (Seedance 2.6 / Flash, Sand.ai MAGI-2.5 with up to 70 multimodal refs & MAGI-2, Meta Muse Video 2 720p, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2) with lifecycle badges and local blocking of the retired OpenAI Sora API (shut down 2026-09-24) at zero network calls.', '按安装说明启动本机 3000 端口的 ClipForge 实例并在工作台出片。在对应版本源码目录运行基于 FFmpeg 的出片硬质检（黑帧/尾段冻结/静音/削波/四大平台安全区）或直出零帧漂移 OTIO 0.18、FCPXML 1.10 与 Premiere xmeml v4 便携包；设置页「离线预检」可零外网预检 Seedance 2.6 / Flash、Sand.ai MAGI-2.5（最高 70 参考）与 MAGI-2、Meta Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3 与 LTX-2，并在本地直接拦截已于 2026-09-24 停服的 OpenAI Sora API。')}</p>
     <a class="inline" href="${repo(p)}/blob/${p.version}/install.md">${a('Local setup and requirements','本机实例与环境说明')} ${icon}</a>
     ${code('node bin/clipforge.mjs list\nnode bin/clipforge.mjs video-qc --project PROJECT_ID\nnode bin/clipforge.mjs export-nle --project PROJECT_ID --portable',zh,'local-qc')}
     <h3>${a('Verify a portable revision or NLE relink pack','核验便携修改包或 NLE 回链包')}</h3>
@@ -396,11 +397,11 @@ for (const zh of [false, true]) {
   write(local(film.path,zh)+'index.html',shell({ zh, ...film }));
   const links = stories.map(item=>`<a class="story" href="${local('/'+item.path+'/',zh)}"><span>${esc(item.label)}</span><strong>${esc(item.title)} ${icon}</strong></a>`).join('');
   const title = a('Local video delivery tools · xixihhhh Studio','本地视频交付工具 · xixihhhh Studio');
-  const description = a('Reuse an episode layout with HotClip, review price changes with ClipForge and compare 13 ASWF OTIO samples with CutBridge. Try the examples in your browser.','用 HotClip 复用栏目版式，用 ClipForge 核对改价后的口播和画面，用 CutBridge 对照 13 个 ASWF OTIO 样本。打开浏览器即可试用。');
+  const description = a('Reuse an episode layout with HotClip, preflight 2026-12 video models (Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2) with Sora deprecation guards across ClipForge, Dramake, NodeReel and MuxGate, and compare 13 ASWF OTIO samples with CutBridge.','用 HotClip 复用栏目版式，在 ClipForge、Dramake、NodeReel 与 MuxGate 中预检 2026-12 一线视频模型（Seedance 2.6 / MAGI-2.5 与 MAGI-2 / Muse Video 2 / Wan 3.0 / Veo 3.1 / Vidu Q3 / LTX-2）与 Sora 退役迁移提示，并用 CutBridge 对照 13 个 ASWF OTIO 样本。');
   const body = `<section class="hero">
     <div>
       <h1>${a('Which cut did you approve?','只改一处字幕，<br>还要再审片吗？')}</h1>
-      <p>${a('The sign says 07. The caption says 04. Try the old approval on the corrected cut, or check a timeline after conversion. Each takes about 15 seconds in your browser. No install.','站牌写着 07，字幕却是 04。试试把旧版批准导入修正版，或看看时间线互转后丢了什么。两项都能在浏览器里试，每项约 15&nbsp;秒，免安装。')}</p>
+      <p>${a('The sign says 07. The caption says 04. Try the old approval on the corrected cut, check a timeline after conversion, or preflight the 2026-12 video model lineup (Seedance 2.6 / Flash, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2 — with local Sora shutdown migration guards) in your browser. No install.','站牌写着 07，字幕却是 04。试试把旧版批准导入修正版、看看时间线互转后丢了什么，或在浏览器里直接预检 2026-12 一线视频模型阵容（Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Meta Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3、LTX-2，并内置 OpenAI Sora 2026-09-24 停服迁移提示），免安装。')}</p>
       <div class="hero-actions">
         <a class="button" href="${reviewURL(zh)}">${a('Try HotClip review','试试 HotClip 审片挑战')} ${icon}</a>
         <a class="button outline" href="${inspectorURL(zh)}">${a('Drop a timeline in CutBridge','零上传拖拽诊断时间线')} ${icon}</a>
@@ -498,8 +499,10 @@ for (const zh of [false, true]) {
         ${code(command(p,'fit --plan revcut-quickstart/plan.json --lang en --report fit-report.json'),zh,'fit-run')}
         `:''}${p.slug==='screenforge' ? `<p>${a('Apply macOS window, browser chrome or 9:16 phone bezels, velocity-driven 3D tilt and allowlisted keystroke HUD badges via CLI or MCP before rendering.', '渲染前可用 CLI 或 MCP 配置 macOS 窗口/浏览器/手机边框、速度联动轻 3D 透视倾斜与白名单快捷键 HUD。')}</p>
         ${code(command(p,'present walkthrough.sforge.json --bezel macos-window --wallpaper alpine-slate --tilt-3d on --tilt-strength 0.75 --keystroke-hud on --keystroke-position bottom-right'),zh,'present-run')}
-        `:''}${p.slug==='nodereel' ? `<p>${a('Sweep parameter grids with single-execution SQLite SHA-256 CAS reuse, render critical-path flamegraph SVGs and export/verify deterministic .nodereel.zip workflow packs.', '运行多维参数矩阵扫参（公共上游节点严格单次执行并命中 SQLite CAS）、导出关键路径火焰图 SVG，以及打包校验确定性 .nodereel.zip 工作流包。')}</p>
+        `:''}${p.slug==='nodereel' ? `<p>${a('Video nodes default to seedance-2.6 (with MAGI-2.5, Muse Video 2, MAGI-2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 presets), block retired OpenAI Sora API calls locally and include ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ preflight presets. Sweep parameter grids with single-execution SQLite SHA-256 CAS reuse, render flamegraph SVGs and package verified .nodereel.zip workflows.', '视频节点默认升级至 seedance-2.6（内置 MAGI-2.5、Muse Video 2、MAGI-2、Wan 3.0、Veo 3.1、Vidu Q3 与 LTX-2 预设），本地拦截已停服的 OpenAI Sora API，并新增 ComfyUI LTX-2（4K 50fps）与 Wan 2.6+ 零配置预检模板；支持 SQLite CAS 多维扫参、火焰图 SVG 与 .nodereel.zip 工作流包。')}</p>
         ${code(command(p,'sweep local-delivery --axis captions.style=minimal,bold --svg flamegraph.svg --json')+'\n'+command(p,'pack export local-delivery --out local-delivery.nodereel.zip'),zh,'sweep-pack-run')}
+        `:''}${p.slug==='muxgate' ? `<p>${a('Inspect all 42 models in the 2026-12 catalog with active/legacy/deprecated lifecycle status (including Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) and see deprecation migration warnings for retired sora-2.', '用 muxgate catalog 查询 2026-12 42 模型目录及其 active/legacy/deprecated 生命周期状态（含 Seedance 2.6、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），并查看 sora-2 停服迁移提示。')}</p>
+        ${code('muxgate catalog --modality video\nmuxgate estimate --model muse-video-2 --duration 5 --resolution 720p --audio --compare\nmuxgate estimate --model sora-2',zh,'catalog-run')}
         `:''}${p.brew === 'formula' && p.slug !== 'muxgate' ? code('brew install xixihhhh/tap/'+p.slug,zh,'brew-run'):''}
         ${p.brew === 'cask' ? code('brew install --cask xixihhhh/tap/'+p.slug,zh,'cask-run'):''}
         ${['clipforge','muxgate'].includes(p.slug) ? code('docker pull '+(p.slug==='clipforge' ? '--platform linux/amd64 ' : '')+'ghcr.io/xixihhhh/'+p.slug+':'+p.version.slice(1),zh,'docker-pull') : ''}

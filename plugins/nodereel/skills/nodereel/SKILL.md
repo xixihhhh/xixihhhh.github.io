@@ -1,21 +1,21 @@
 ---
 name: nodereel
-description: "Use NodeReel to batch parameter sweeps, flamegraph profiler and portable .nodereel.zip packs. 批产参数扫参、执行火焰图与便携 .nodereel.zip 包。"
+description: "Use NodeReel to 2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs. 2026-12 模型目录、ComfyUI LTX-2/Wan 2.6+ 预检、批产扫参与便携包。"
 metadata:
-  version: 0.5.0
+  version: 0.6.0
 ---
 
 # NodeReel
 
-Validate the graph before running it. Use run_parameter_sweep or nodereel sweep to evaluate parameter grids with single-execution SQLite SHA-256 CAS reuse, profile critical-path flamegraphs with nodereel profile, and export/verify portable .nodereel.zip packages with export_workflow_pack. Check actual files separately from cache hits and confirm any provider use and budget.
+Validate the graph before running it. Use the 2026-12 declarative model catalog (video default seedance-2.6 with MAGI-2.5, Muse Video 2, MAGI-2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2; image default gpt-image-2; text default deepseek-v4-flash) and preflight deprecated Sora nodes before live calls. Preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ presets locally, run run_parameter_sweep with single-execution SQLite SHA-256 CAS reuse, profile flamegraphs with nodereel profile, and export/verify portable .nodereel.zip packages with export_workflow_pack.
 
 ## Inputs and results
 
-A typed node graph, local media references, optional parameter sweep axes and optional batch rows.
+A typed node graph, local media references, ComfyUI API workflow JSON, optional parameter sweep axes and optional batch rows.
 
-Rendered MP4/ZIP deliveries, sweep matrices with per-node CAS reuse stats, self-contained flamegraph SVGs and SHA-256 verified .nodereel.zip packs.
+Rendered MP4/ZIP deliveries, sweep matrices with per-node CAS reuse stats, self-contained flamegraph SVGs, ComfyUI preflight diagnostics and SHA-256 verified .nodereel.zip packs.
 
-Local rendering needs FFmpeg and ffprobe. Pack verification rejects path traversal, symlinks and hash tampering. Only queue trusted graphs; external providers can charge for use.
+Local rendering needs FFmpeg and ffprobe. OpenAI Sora API shut down on 2026-09-24; live calls are blocked locally while legacy workflows remain readable in dry-run with migration alerts. External providers can charge for use.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the nodereel server after checking that the client is connected. Inspect the
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/nodereel/) · [Release and checksums](https://github.com/xixihhhh/nodereel/releases/tag/v0.5.0)
+[Guide](https://xixihhhh.github.io/tools/nodereel/) · [Release and checksums](https://github.com/xixihhhh/nodereel/releases/tag/v0.6.0)

@@ -1,12 +1,12 @@
 # Dramake
 
-Build zero-CDN playable HTML5 animatics with Hook-3s and pacing diagnostics, route shots across five video models with exact-sum splitting using configurable reference rates, and verify two-episode continuity patches.
+Plan and validate shots across 11 active 2026-12 video models (Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.
 
-零外链生成可播放 HTML5 动态分镜故事板（带 Hook-3s、集尾悬念与时长热力图），按可配置参考费率在五套模型间分层路由并精确等和拆镜，同步核对跨集连续性补丁。
+内置 11 套 2026-12 一线视频模型分镜模板与预算路由（Seedance 2.6 / Flash、Sand.ai MAGI-2.5 与 MAGI-2、Meta Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），拦截已停服 Sora API，生成零外链 HTML5 动态故事板、官方 Model ID 生产包与跨集连续性补丁。
 
 Python 3.10+. FFmpeg and ffprobe are needed for media checks.
 
-Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). Check footage, lip sync and provider terms before generation or delivery.
+Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). OpenAI Sora API shut down on 2026-09-24 and is blocked locally with replacement routes. Check footage, lip sync and provider terms before delivery.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
@@ -25,4 +25,4 @@ codex plugin add dramake@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [中文说明](https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/)
 
-[Release v1.5.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.5.0) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/045db3b1fd0b9a6b1ca254a7e9ba3fe81b99249a) · [License](LICENSE)
+[Release v1.6.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.6.0) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/b135de267b7796433533f813881e559000f078ce) · [License](LICENSE)

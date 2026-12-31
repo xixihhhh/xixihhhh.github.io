@@ -1,8 +1,8 @@
 # HotClip
 
-Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, and run two-pass EBU R128 loudness mastering with voice-envelope BGM auto-ducking.
+Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and upgrade outdated SiliconFlow presets to DeepSeek-V4-Flash without touching custom models.
 
-同源校字保留剪点和原词时间，支持双语字幕光学断行与 CPS 校对（ASS/SRT/WebVTT），以及真两遍 EBU R128 响度母带与人声包络 BGM 自动避让。
+同源校字保留剪点和原词时间，支持双语字幕光学断行与 CPS 校对（ASS/SRT/WebVTT）、真两遍 EBU R128 响度母带与人声包络 BGM 自动避让，并将硅基流动默认预设平滑升级至 DeepSeek-V4-Flash（保留自定义模型）。
 
 Node.js 20+ and npm. Keep ffprobe and FFmpeg with libx264 and the subtitles filter on PATH. Check hotclip-mcp --doctor before rendering. The first download needs a network connection.
 
@@ -25,6 +25,6 @@ codex plugin add hotclip@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/hotclip/) · [中文说明](https://xixihhhh.github.io/zh/tools/hotclip/)
 
-[Release v0.43.0](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.0) · [Source](https://github.com/xixihhhh/hotclip/tree/a5071947a8e5ca86d9fb84d1addf77011fede5d7) · [License](LICENSE)
+[Release v0.43.1](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.1) · [Source](https://github.com/xixihhhh/hotclip/tree/a0270b975d40f17be8b11dcfeba1d9d0aaa3d670) · [License](LICENSE)
 
-[hotclip-mcp-0.43.0.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.43.0/hotclip-mcp-0.43.0.tgz) · SHA-256 efa8a691e6f20d6949ed40527905a4c75f8d050010c435e8fd62c19dd9492485
+[hotclip-mcp-0.43.1.tgz](https://github.com/xixihhhh/hotclip/releases/download/v0.43.1/hotclip-mcp-0.43.1.tgz) · SHA-256 e346181bb1a0186be53fceeed8abef6f5fcc3687ee3d718b99c2ce5bee1791b0

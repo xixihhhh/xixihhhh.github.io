@@ -1,12 +1,12 @@
 # NodeReel
 
-Sweep parameter grids while executing shared upstream nodes once via SQLite SHA-256 CAS, inspect critical-path flamegraph SVGs and share verified deterministic .nodereel.zip workflow packs.
+Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.
 
-多维参数矩阵扫参时公共上游节点严格单次执行并由 SQLite SHA-256 CAS 复用，内置 DAG 关键路径执行火焰图（支持缩放与导出 SVG），并可导出与核验确定性 .nodereel.zip 便携工作流包。
+视频/生图/文本节点默认升级至 2026-12 一线目录（Seedance 2.6、MAGI-2.5 与 MAGI-2、Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3、LTX-2、GPT Image 2、DeepSeek-V4-Flash），预检拦截已停服 Sora API，新增 ComfyUI LTX-2（4K 50fps）与 Wan 2.6+ 本地预设，并支持 SQLite CAS 扫参、火焰图与 .nodereel.zip 便携包。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-Local rendering needs FFmpeg and ffprobe. Pack verification rejects path traversal, symlinks and hash tampering. Only queue trusted graphs; external providers can charge for use.
+Local rendering needs FFmpeg and ffprobe. OpenAI Sora API shut down on 2026-09-24; live calls are blocked locally while legacy workflows remain readable in dry-run with migration alerts. External providers can charge for use.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
@@ -25,6 +25,6 @@ codex plugin add nodereel@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/nodereel/) · [中文说明](https://xixihhhh.github.io/zh/tools/nodereel/)
 
-[Release v0.5.0](https://github.com/xixihhhh/nodereel/releases/tag/v0.5.0) · [Source](https://github.com/xixihhhh/nodereel/tree/888db80f29f0c71e8779080a50e5b223a8dcfcb2) · [License](LICENSE)
+[Release v0.6.0](https://github.com/xixihhhh/nodereel/releases/tag/v0.6.0) · [Source](https://github.com/xixihhhh/nodereel/tree/794ff40bcf7aebb7c61647fa559763255ed79629) · [License](LICENSE)
 
-[nodereel-0.5.0.tgz](https://github.com/xixihhhh/nodereel/releases/download/v0.5.0/nodereel-0.5.0.tgz) · SHA-256 77f2778298935809a681978041b3e8594788b8fffff6243bafd89aa991c9f7e3
+[nodereel-0.6.0.tgz](https://github.com/xixihhhh/nodereel/releases/download/v0.6.0/nodereel-0.6.0.tgz) · SHA-256 8e00eb4f46e1d94afd3a5a143fe03906ab02606bdafd24bf44f863d2872fb7a2
