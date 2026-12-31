@@ -108,7 +108,7 @@
       <header class="intro"><span class="product">离线工作流</span><h1>断网复核剪辑与智能体任务</h1><p>先在本机预剪，再核对时间轴和智能体实际修改的状态。可以从样例开始，无需提供私人素材或接入付费服务。</p></header>
       <section class="read-section"><h2>联网时先准备环境</h2><p>安装 Git、Python 3、FFmpeg 与 Node.js 24。以下安装命令适用于支持 Homebrew 的 macOS 或 Linux。先按实测页准备四个仓库，再把 Dramake 下载到同一父目录。</p>
           <p><a class="inline" href="/zh/benchmarks/timeline-fidelity/">准备时间线样本</a></p><div class="codebox"><pre><code id="workflow-prepare">brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/cutbridge xixihhhh/tap/screenforge
-git clone --depth 1 --branch v1.6.0 https://github.com/xixihhhh/ai-short-drama-skill.git</code></pre>
+git clone --depth 1 --branch v1.6.1 https://github.com/xixihhhh/ai-short-drama-skill.git</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-prepare">复制</button></div></section><section class="read-section"><h2>先在本地生成粗剪</h2><p><a class="inline" href="/zh/tools/ai-short-drama-skill/">Dramake</a> · 断网后执行以下命令。打开 storyboard.html，对照剪辑表检查粗剪结果。</p><div class="codebox"><pre><code id="workflow-rough">cd ai-short-drama-skill
 bible=skills/dramake/assets/examples/continuity-bible.json
 python3 scripts/validate_plan.py --continuity-bible &quot;$bible&quot; --report-json ../continuity.json --report-markdown ../continuity.md

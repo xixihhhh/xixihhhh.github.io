@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nodereel",
-  "version": "0.6.0",
-  "description": "Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
+  "version": "0.6.1",
+  "description": "Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "NodeReel",
-        "shortDescription": "2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs",
-        "longDescription": "Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
+        "shortDescription": "2026-12 model catalog (HappyWan 45s/70 refs), ComfyUI LTX-2 presets and batch sweeps",
+        "longDescription": "Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/nodereel/"

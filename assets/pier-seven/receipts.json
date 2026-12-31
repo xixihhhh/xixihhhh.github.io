@@ -1,10 +1,10 @@
 {
   "tools": {
     "dramake": {
-      "tag": "v1.6.0",
-      "revision": "b135de267b7796433533f813881e559000f078ce",
-      "url": "https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.6.0/dramake.skill",
-      "sha256": "b219c3e5a07fee662471762cec8a5ac12b3ba270525cc347e5cdb0150c2178d2"
+      "tag": "v1.6.1",
+      "revision": "55c4e856ea6657dcc62d96cbfaddbf802886ff91",
+      "url": "https://github.com/xixihhhh/ai-short-drama-skill/releases/download/v1.6.1/dramake.skill",
+      "sha256": "180a86998391140fbbcc7c4b1afc9045a393f286e041608a5f44cbd7e14417b4"
     },
     "cutbridge": {
       "tag": "v0.8.0",
@@ -43,7 +43,7 @@
     "cutbridge": {
       "handoff.json": "98192b11e8df8cceb6bdbf844ec38516dc328d0a684d6817293c0862efbf2f75",
       "matrix.json": "24692f6193677cd4ed747b18553c13d02d09dfb578362410a33afffd365fd42c",
-      "cut.json": "18034cf9682f20ad8cca46007bf67ea8c6cdb0225043c7ce55ff957c9d7ed28f",
+      "cut.json": "7d5972c89dae48cbe0a0f2af231bbf906933c7fd5c42d67f93dea83f88c78a78",
       "pier.fcpxml": "83501fd4500980750dde3553ca21b1dd5ff18f341e4283358bdf15e31ec226e1"
     },
     "revcut": {
@@ -55,9 +55,9 @@
       "delivery/zh/mix.wav": "10f67317ecbde902ea0af6cec784e52df7ac5ce42cff261a49360d96f8500cca"
     },
     "hotclip": {
-      "revision.json": "7d56f86a132bf52127d9c7b3fac9d3b491e348f71617faea4e15c492372255ac",
-      "first-approval.json": "b086bd0c7d6dc176e5bc5dd00aff4e35948dea0b84dc72536fa031f3e3271c08",
-      "corrected-approval.json": "cb2c67be1fbb611dbb1aa0e5bf73e53a20d684b5b7a1c0d9b42548be5ae551d0"
+      "revision.json": "7970d1ed9b6eaf42203d39f346faa7178484a36ab615624837e418858bc28992",
+      "first-approval.json": "8a8eeab66e81b0f33231423b29974d58907ca1152d8de89199825f2ea540ff0f",
+      "corrected-approval.json": "2ddcf359add5c7e8b3f307f942937d3fcb7b9642a63f4a636f0b8808d9a08743"
     },
     "screenforge": {
       "pier-seven.mp4": "a46490580f119fbc60f1d79e16a8769aef0efaf51faf91e7920b4485b2499ddc",

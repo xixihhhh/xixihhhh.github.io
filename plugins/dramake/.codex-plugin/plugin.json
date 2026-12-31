@@ -1,7 +1,7 @@
 {
   "name": "dramake",
-  "version": "1.6.0",
-  "description": "Plan and validate shots across 11 active 2026-12 video models (Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.",
+  "version": "1.6.1",
+  "description": "Plan and validate shots across 12 active 2026-12 video models (Alibaba HappyWan / Wan 4.0 45s continuous shots & 70 refs, Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "Dramake",
-    "shortDescription": "11-model 2026-12 storyboards, animatic lab, continuity checks and budget routing",
-    "longDescription": "Plan and validate shots across 11 active 2026-12 video models (Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.",
+    "shortDescription": "12-model 2026-12 storyboards (HappyWan 45s/70 refs), animatic lab and budget routing",
+    "longDescription": "Plan and validate shots across 12 active 2026-12 video models (Alibaba HappyWan / Wan 4.0 45s continuous shots & 70 refs, Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/ai-short-drama-skill/"

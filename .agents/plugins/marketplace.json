@@ -19,7 +19,7 @@
     },
     {
       "name": "clipforge",
-      "version": "0.19.0",
+      "version": "0.19.1",
       "source": {
         "source": "local",
         "path": "./plugins/clipforge"
@@ -58,7 +58,7 @@
     },
     {
       "name": "dramake",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "source": {
         "source": "local",
         "path": "./plugins/dramake"
@@ -84,7 +84,7 @@
     },
     {
       "name": "nodereel",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "source": {
         "source": "local",
         "path": "./plugins/nodereel"
@@ -97,7 +97,7 @@
     },
     {
       "name": "muxgate",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "source": {
         "source": "local",
         "path": "./plugins/muxgate"

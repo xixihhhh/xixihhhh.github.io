@@ -47,10 +47,10 @@
       "slug": "clipforge",
       "name": "ClipForge",
       "tier": "core",
-      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客 预检 逐镜预览 恢复任务 job ID resume provider preview video-qc blackdetect freezedetect OTIO FCPXML xmeml NLE export offline sandbox 出片质检 硬质检 NLE直出 离线沙箱 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2 Sora deprecated",
+      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客 预检 逐镜预览 恢复任务 job ID resume provider preview video-qc blackdetect freezedetect OTIO FCPXML xmeml NLE export offline sandbox 出片质检 硬质检 NLE直出 离线沙箱 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2 Sora deprecated",
       "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.19.0",
+      "version": "v0.19.1",
       "action": null,
       "brew": "cask",
       "scoop": true,
@@ -70,23 +70,23 @@
         "/clipforge/faq.html"
       ],
       "en": {
-        "title": "2026-12 video model catalog, export QC, NLE packages and offline sandbox",
-        "summary": "Preflight Seedance 2.6 / 2.6 Flash, Sand.ai MAGI-2.5 (70 refs) & MAGI-2, Meta Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 with local Sora API deprecation guards, run deterministic FFmpeg export QC and export OTIO/FCPXML/xmeml packages.",
+        "title": "2026-12 video model catalog (HappyWan 45s/70 refs), export QC and offline sandbox",
+        "summary": "Preflight Alibaba HappyWan (Wan 4.0, 45s continuous shots / 70 multimodal refs), Seedance 2.6 / 2.6 Flash, Sand.ai MAGI-2.5 (70 refs) & MAGI-2, Meta Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 with local Sora API deprecation guards, run deterministic FFmpeg export QC and export OTIO/FCPXML/xmeml packages.",
         "input": "A product image, link, topic, exported video or supported shot manifest.",
         "output": "An editable draft, PASS/WARN/FAIL QC scorecard with local fixes, portable NLE/revision ZIPs with offline relink verification and zero-spend sandbox payloads with lifecycle badges.",
-        "try": "Watch the four-shot coffee ad here. Edit captions, run FFmpeg export QC, export NLE packages and preflight 2026-12 providers (including local Sora deprecation blocking) with zero network calls.",
+        "try": "Watch the four-shot coffee ad here. Edit captions, run FFmpeg export QC, export NLE packages and preflight 2026-12 providers (including HappyWan 45s / 70 refs and local Sora deprecation blocking) with zero network calls.",
         "limits": "Caption edits leave speech and burnt-in text intact. OpenAI Sora API shut down on 2026-09-24 and is blocked locally (MODEL_DEPRECATED) with migration targets. Enabling live generation sends your prompt and selected media to a provider and may cost money."
       },
       "zh": {
-        "title": "2026-12 一线视频模型目录、出片硬质检、NLE 直出与离线沙箱",
-        "summary": "六大供应商全面升级至 Seedance 2.6 / 2.6 Flash、Sand.ai MAGI-2.5（70 参考）与 MAGI-2、Meta Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3 与 LTX-2，本地零请求拦截已停服 Sora API，兼具 FFmpeg 出片硬质检与 NLE 工程直出。",
+        "title": "2026-12 一线视频模型目录（含 HappyWan 45s/70 参考）、出片硬质检与离线沙箱",
+        "summary": "六大供应商全面升级至阿里 HappyWan（Wan 4.0，45s 长镜 / 70 多模态参考）、Seedance 2.6 / 2.6 Flash、Sand.ai MAGI-2.5（70 参考）与 MAGI-2、Meta Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3 与 LTX-2，本地零请求拦截已停服 Sora API，兼具 FFmpeg 出片硬质检与 NLE 工程直出。",
         "input": "商品图、链接、主题、已导出成片或支持的镜头清单。",
         "output": "可编辑草稿、PASS/WARN/FAIL 质检评分卡与本地修复产物、带离线回链核验的 NLE/便携修改包，以及带生命周期徽章的离线预检载荷。",
-        "try": "播放咖啡四镜样片，在本地完成字幕修改、FFmpeg 出片硬质检、NLE 工程直出，并在零外网沙箱中预检 2026-12 模型与 Sora 停服拦截。",
+        "try": "播放咖啡四镜样片，在本地完成字幕修改、FFmpeg 出片硬质检、NLE 工程直出，并在零外网沙箱中预检 2026-12 模型（含 HappyWan 45s/70 参考）与 Sora 停服拦截。",
         "limits": "改字幕不会重录口播或抹掉画面里的字。OpenAI Sora API 已于 2026-09-24 停服并在本地拦截（MODEL_DEPRECATED）提示迁移。启用外部生成会向第三方发送提示词与素材并可能产生费用。"
       },
       "previewPath": "/social-preview.png",
-      "revision": "35ef6ae5220b1820009e8b950672db15eeb78ec1"
+      "revision": "eec3d9322a9e48a3da3fc36b952ab77cdbdff453"
     },
     {
       "slug": "cutbridge",
@@ -160,10 +160,10 @@
       "slug": "ai-short-drama-skill",
       "name": "Dramake",
       "tier": "core",
-      "keywords": "dramake drama agent skills scripts edit-timeline.csv Python FFmpeg storyboard roughcut edl manifest jianying ai short drama 短剧 编剧 导演 角色 剪映 预剪 分镜 dialogues.v1 dialogue_id continuity bible episodic RevCut CutBridge 跨集 连续性 伤痕 服装 道具 说话人 台词 continuity_patch Patch 补丁 修复 分镜 提示词 Seedance 2.6 Flash MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Kling 4.5 MiniMax H3 Veo 3.1 Vidu Q3 LTX-2 Sora deprecated model_shots animatic beatboard pacing hook-3s budget router split shots 动态分镜 故事板 节奏热力图 分层预算 拆镜",
+      "keywords": "dramake drama agent skills scripts edit-timeline.csv Python FFmpeg storyboard roughcut edl manifest jianying ai short drama 短剧 编剧 导演 角色 剪映 预剪 分镜 dialogues.v1 dialogue_id continuity bible episodic RevCut CutBridge 跨集 连续性 伤痕 服装 道具 说话人 台词 continuity_patch Patch 补丁 修复 分镜 提示词 HappyWan Wan 4.0 Seedance 2.6 Flash MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Kling 4.5 MiniMax H3 Veo 3.1 Vidu Q3 LTX-2 Sora deprecated model_shots animatic beatboard pacing hook-3s budget router split shots 动态分镜 故事板 节奏热力图 分层预算 拆镜",
       "license": "MIT",
       "language": "Python",
-      "version": "v1.6.0",
+      "version": "v1.6.1",
       "action": null,
       "pages": [
         "/ai-short-drama-skill/",
@@ -172,22 +172,22 @@
         "/ai-short-drama-skill/animatic-lab.html"
       ],
       "en": {
-        "title": "11-model 2026-12 storyboards, animatic lab, continuity checks and budget routing",
-        "summary": "Plan and validate shots across 11 active 2026-12 video models (Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.",
+        "title": "12-model 2026-12 storyboards (HappyWan 45s/70 refs), animatic lab and budget routing",
+        "summary": "Plan and validate shots across 12 active 2026-12 video models (Alibaba HappyWan / Wan 4.0 45s continuous shots & 70 refs, Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.",
         "input": "A continuity bible, shot-manifest.json with dialogues.v1.json, a model shot list or shot-plan.csv, or an edit timeline with subtitles.",
-        "output": "Validated 11-model storyboard prompts, zero-CDN playable HTML5 animatics, tiered budget plans with official Model ID packs for ClipForge/MuxGate/NodeReel, field-by-field continuity patches and rough-cut exports.",
-        "try": "Open the interactive animatic lab to switch 2026-12 target models (checking Muse Video 2 native 720p upscale alerts, MAGI-2.5 70-ref specs and Veo 3.1 discrete 4/6/8s durations), recalculate Hook-3s and export offline HTML — or test the silver key patch in the continuity lab.",
+        "output": "Validated 12-model storyboard prompts, zero-CDN playable HTML5 animatics, tiered budget plans with official Model ID packs for ClipForge/MuxGate/NodeReel, field-by-field continuity patches and rough-cut exports.",
+        "try": "Open the interactive animatic lab to switch 2026-12 target models (testing HappyWan 45s single-shot dialogue, Muse Video 2 native 720p upscale alerts, MAGI-2.5 70-ref specs and Veo 3.1 discrete 4/6/8s durations), recalculate Hook-3s and export offline HTML — or test the silver key patch in the continuity lab.",
         "limits": "Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). OpenAI Sora API shut down on 2026-09-24 and is blocked locally with replacement routes. Check footage, lip sync and provider terms before delivery."
       },
       "zh": {
-        "title": "11 套 2026-12 模型分镜预设、动态故事板、穿帮复核与分层预算拆镜",
-        "summary": "内置 11 套 2026-12 一线视频模型分镜模板与预算路由（Seedance 2.6 / Flash、Sand.ai MAGI-2.5 与 MAGI-2、Meta Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），拦截已停服 Sora API，生成零外链 HTML5 动态故事板、官方 Model ID 生产包与跨集连续性补丁。",
+        "title": "12 套 2026-12 模型分镜预设（含 HappyWan 45s/70 参考）、动态故事板与预算拆镜",
+        "summary": "内置 12 套 2026-12 一线视频模型分镜模板与预算路由（阿里 HappyWan / Wan 4.0 45s 一镜到底与 70 参考、Seedance 2.6 / Flash、Sand.ai MAGI-2.5 与 MAGI-2、Meta Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），拦截已停服 Sora API，生成零外链 HTML5 动态故事板、官方 Model ID 生产包与跨集连续性补丁。",
         "input": "带台词时间的连续性档案、shot-manifest.json 与 dialogues.v1.json、分镜表 shot-plan.csv，或剪辑时间线和字幕。",
-        "output": "11 模型分镜校验与提示词、零外链单文件 HTML5 动态故事板、对齐官方 Model ID 的 ClipForge/MuxGate/NodeReel 生产包、逐字段连续性补丁以及粗剪与台词表。",
-        "try": "打开动态分镜实验室切换 2026-12 目标模型（实时核对 Muse Video 2 720p 超分提示、MAGI-2.5 70 参考与 Veo 3.1 4/6/8s 离散时长）、改首镜重算 Hook-3s 并导出离线 HTML；也可在两集连续性靶场复验银钥匙补丁。",
+        "output": "12 模型分镜校验与提示词、零外链单文件 HTML5 动态故事板、对齐官方 Model ID 的 ClipForge/MuxGate/NodeReel 生产包、逐字段连续性补丁以及粗剪与台词表。",
+        "try": "打开动态分镜实验室切换 2026-12 目标模型（支持 HappyWan 45s 长镜免拆镜、Muse Video 2 720p 超分提示、MAGI-2.5 70 参考与 Veo 3.1 4/6/8s 离散时长）、改首镜重算 Hook-3s 并导出离线 HTML；也可在两集连续性靶场复验银钥匙补丁。",
         "limits": "budget_router.py 内置单价为用户可配置参考费率而非平台实时 API 报价（支持 --rates 覆写）。OpenAI Sora API 已于 2026-09-24 停服并在本地拦截。交片前请检查画面、口型与服务商条款。"
       },
-      "revision": "b135de267b7796433533f813881e559000f078ce"
+      "revision": "55c4e856ea6657dcc62d96cbfaddbf802886ff91"
     },
     {
       "slug": "screenforge",
@@ -225,10 +225,10 @@
       "slug": "nodereel",
       "name": "NodeReel",
       "tier": "core",
-      "keywords": "node graph automation video audio workflow AI DAG cache CSV batch sha256 CAS SQLite FFmpeg BYOK templates mcp 画布 节点 批量 任务 缓存 多模态 local-delivery run snapshots restore MP4 ZIP 运行快照 恢复订单 ComfyUI workflow bridge no key local-delivery podcast-chapter-cut social-multi-aspect-pack comfyui-workflow-bridge 免密钥 本机模板 多画幅 播客 接触表 batch sweep parameter matrix flamegraph profiler critical path nodereel.zip pack export verify 批产扫参 火焰图 关键路径 工作流包 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2 Sora deprecated",
+      "keywords": "node graph automation video audio workflow AI DAG cache CSV batch sha256 CAS SQLite FFmpeg BYOK templates mcp 画布 节点 批量 任务 缓存 多模态 local-delivery run snapshots restore MP4 ZIP 运行快照 恢复订单 ComfyUI workflow bridge no key local-delivery podcast-chapter-cut social-multi-aspect-pack comfyui-workflow-bridge 免密钥 本机模板 多画幅 播客 接触表 batch sweep parameter matrix flamegraph profiler critical path nodereel.zip pack export verify 批产扫参 火焰图 关键路径 工作流包 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2 Sora deprecated",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "action": "validate ai-short-drama",
       "brew": "formula",
       "pages": [
@@ -236,31 +236,31 @@
         "/nodereel/preflight-demo.html"
       ],
       "en": {
-        "title": "2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs",
-        "summary": "Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
+        "title": "2026-12 model catalog (HappyWan 45s/70 refs), ComfyUI LTX-2 presets and batch sweeps",
+        "summary": "Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
         "input": "A typed node graph, local media references, ComfyUI API workflow JSON, optional parameter sweep axes and optional batch rows.",
         "output": "Rendered MP4/ZIP deliveries, sweep matrices with per-node CAS reuse stats, self-contained flamegraph SVGs, ComfyUI preflight diagnostics and SHA-256 verified .nodereel.zip packs.",
-        "try": "Switch video nodes across Seedance 2.6, MAGI-2.5 and Muse Video 2 (or test the Sora deprecation banner and one-click migration), preflight ComfyUI LTX-2 / Wan 2.6+ presets, run a parameter sweep and export a verified .nodereel.zip pack.",
+        "try": "Switch video nodes across Seedance 2.6, Alibaba HappyWan (up to 45s / 70 refs), MAGI-2.5 and Muse Video 2 (or test the Sora deprecation banner and one-click migration), preflight ComfyUI LTX-2 / Wan 2.6+ presets, run a parameter sweep and export a verified .nodereel.zip pack.",
         "limits": "Local rendering needs FFmpeg and ffprobe. OpenAI Sora API shut down on 2026-09-24; live calls are blocked locally while legacy workflows remain readable in dry-run with migration alerts. External providers can charge for use."
       },
       "zh": {
-        "title": "2026-12 模型目录、ComfyUI LTX-2/Wan 2.6+ 预检、批产扫参与便携包",
-        "summary": "视频/生图/文本节点默认升级至 2026-12 一线目录（Seedance 2.6、MAGI-2.5 与 MAGI-2、Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3、LTX-2、GPT Image 2、DeepSeek-V4-Flash），预检拦截已停服 Sora API，新增 ComfyUI LTX-2（4K 50fps）与 Wan 2.6+ 本地预设，并支持 SQLite CAS 扫参、火焰图与 .nodereel.zip 便携包。",
+        "title": "2026-12 模型目录（含 HappyWan 45s/70 参考）、ComfyUI LTX-2 预检与批产扫参",
+        "summary": "视频/生图/文本节点默认升级至 2026-12 一线目录（阿里 HappyWan 45s 长镜与 70 参考、Seedance 2.6、MAGI-2.5 与 MAGI-2、Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3、LTX-2、GPT Image 2、DeepSeek-V4-Flash），预检拦截已停服 Sora API，新增 ComfyUI LTX-2（4K 50fps）与 Wan 2.6+ 本地预设，并支持 SQLite CAS 扫参、火焰图与 .nodereel.zip 便携包。",
         "input": "带类型的节点图、本地素材路径、ComfyUI API 工作流 JSON、可选参数扫描维度和批量数据。",
         "output": "MP4 与 ZIP 成片、含逐节点 CAS 复用统计的扫参矩阵、火焰图 SVG、ComfyUI 预检诊断报告与带 SHA256SUMS 校验的 .nodereel.zip 工作流包。",
-        "try": "在画布切换 Seedance 2.6 / MAGI-2.5 / Muse Video 2 预设并测试 Sora 停服一键迁移，切换 ComfyUI LTX-2 / Wan 2.6+ 预检模板，实跑参数扫参并导出校验 .nodereel.zip 包。",
+        "try": "在画布切换 Seedance 2.6 / 阿里 HappyWan（最高 45s）/ MAGI-2.5 / Muse Video 2 预设并测试 Sora 停服一键迁移，切换 ComfyUI LTX-2 / Wan 2.6+ 预检模板，实跑参数扫参并导出校验 .nodereel.zip 包。",
         "limits": "本地渲染需要 FFmpeg 和 ffprobe。OpenAI Sora API 已于 2026-09-24 停服，实时请求在本地拦截，老工作流保持 dry-run 兼容并输出迁移提示。外部模型可能收费。"
       },
-      "revision": "794ff40bcf7aebb7c61647fa559763255ed79629"
+      "revision": "75609f486c6c8ae3e782a8f8d910daa05a27451b"
     },
     {
       "slug": "muxgate",
       "name": "MuxGate",
       "tier": "core",
-      "keywords": "Go multimodal gateway OpenAI API media proxy OpenAPI image video audio webhook router budget Vault queue ComfyUI cache 网关 兼容代理 图像 队列 缓存 预算 Idempotency-Key recovery HTTP 409 X-MuxGate-Mode 订单号 恢复 对账 Sora deprecated Luma Runway circuit breaker freeze key rotation 熔断 暂停 接单 账本 密钥轮换 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Kling 4.5 Vidu Q3 LTX-2 catalog",
+      "keywords": "Go multimodal gateway OpenAI API media proxy OpenAPI image video audio webhook router budget Vault queue ComfyUI cache 网关 兼容代理 图像 队列 缓存 预算 Idempotency-Key recovery HTTP 409 X-MuxGate-Mode 订单号 恢复 对账 Sora deprecated Luma Runway circuit breaker freeze key rotation 熔断 暂停 接单 账本 密钥轮换 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Kling 4.5 Vidu Q3 LTX-2 catalog",
       "license": "MIT",
       "language": "Go",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "action": "serve --mode dry-run",
       "brew": "formula",
       "scoop": true,
@@ -269,22 +269,22 @@
         "/muxgate/budget-sandbox.html"
       ],
       "en": {
-        "title": "42-model 2026-12 pricing catalog, lifecycle guards and local media ledger",
-        "summary": "Estimate and cap media spend across 42 models (Seedance 2.6 / Flash, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.",
+        "title": "44-model 2026-12 pricing catalog (HappyWan 45s), lifecycle guards and local ledger",
+        "summary": "Estimate and cap media spend across 44 models (Alibaba HappyWan & HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.",
         "input": "A supported media API request, CLI command (muxgate catalog / estimate), configuration and an optional upstream connection.",
         "output": "Lifecycle-tagged model lists, cost estimates with deprecation warnings, job status, order IDs and a filterable CSV ledger.",
-        "try": "Open the offline budget sandbox to compare 2026-12 video models (including Muse Video 2, MAGI-2.5, Wan 3.0 and local comfyui/ltx-2), trigger the Sora deprecation warning with one-click migration to Seedance 2.6, and test six concurrent retries.",
+        "try": "Open the offline budget sandbox to compare 2026-12 video models (including HappyWan / HappyWan Prime 45s slider, Muse Video 2, MAGI-2.5, Wan 3.0 and local comfyui/ltx-2), trigger the Sora deprecation warning with one-click migration to Seedance 2.6, and test six concurrent retries.",
         "limits": "Freezing submissions does not cancel existing work. OpenAI Sora API shut down on 2026-09-24; sora-2 entries remain readable for historical ledgers with deprecated status and migration hints. Check disputed charges against the provider bill before retrying."
       },
       "zh": {
-        "title": "42 模型 2026-12 计价目录、停服生命周期护栏与本地账本",
-        "summary": "升级至 42 模型 2026-12-31 目录（Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），新增 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。",
+        "title": "44 模型 2026-12 计价目录（含 HappyWan 45s）、停服护栏与本地账本",
+        "summary": "升级至 44 模型 2026-12-31 目录（新增阿里 HappyWan 与 HappyWan Prime 最高 45s 长镜 / 70 参考，涵盖 Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），支持 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。",
         "input": "支持的媒体 API 请求、muxgate catalog / estimate 命令行查询、配置和可选的上游连接。",
         "output": "带 active/legacy/deprecated 元数据的模型目录、含停服告警的预算估算、任务订单号与可筛选 CSV 账本。",
-        "try": "打开离线预算沙盘一键对比 2026-12 一线视频模型（含 Muse Video 2、MAGI-2.5、Wan 3.0 与本地免费 comfyui/ltx-2），体验 sora-2 退役告警与一键切换 Seedance 2.6，并测试六路并发幂等与熔断。",
+        "try": "打开离线预算沙盘一键对比 2026-12 一线视频模型（含 HappyWan / HappyWan Prime 45s 滑块、Muse Video 2、MAGI-2.5、Wan 3.0 与本地免费 comfyui/ltx-2），体验 sora-2 退役告警与一键切换 Seedance 2.6，并测试六路并发幂等与熔断。",
         "limits": "暂停接单不会取消已受理的任务。OpenAI Sora API 已于 2026-09-24 停服，历史账本保留兼容但标记 deprecated 并提示迁移。结果不明确时先对照服务方账单，避免重复下单。"
       },
-      "revision": "00130321b127f19dcdcb3504da0ccd6f7d6a3268"
+      "revision": "361c451a13ad012320a0f1031ac6a60ab61fceaa"
     },
     {
       "slug": "taskproof",

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NodeReel — 2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs</title>
-  <meta name="description" content="Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.">
+  <title>NodeReel — 2026-12 model catalog (HappyWan 45s/70 refs), ComfyUI LTX-2 presets and batch sweeps</title>
+  <meta name="description" content="Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/nodereel/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/nodereel/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/nodereel/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="NodeReel — 2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs">
-  <meta property="og:description" content="Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.">
+  <meta property="og:title" content="NodeReel — 2026-12 model catalog (HappyWan 45s/70 refs), ComfyUI LTX-2 presets and batch sweeps">
+  <meta property="og:description" content="Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/nodereel/">
   <meta property="og:image" content="https://xixihhhh.github.io/nodereel/assets/social-preview.png">
-  <meta property="og:image:alt" content="NodeReel — 2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs">
+  <meta property="og:image:alt" content="NodeReel — 2026-12 model catalog (HappyWan 45s/70 refs), ComfyUI LTX-2 presets and batch sweeps">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NodeReel — 2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs">
-  <meta name="twitter:description" content="Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.">
+  <meta name="twitter:title" content="NodeReel — 2026-12 model catalog (HappyWan 45s/70 refs), ComfyUI LTX-2 presets and batch sweeps">
+  <meta name="twitter:description" content="Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/nodereel/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/nodereel/#app",
       "name": "NodeReel",
-      "description": "Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
+      "description": "Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
       "url": "https://xixihhhh.github.io/tools/nodereel/",
       "image": "https://xixihhhh.github.io/nodereel/assets/social-preview.png",
-      "softwareVersion": "0.6.0",
+      "softwareVersion": "0.6.1",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/nodereel/releases/tag/v0.6.0",
+      "downloadUrl": "https://github.com/xixihhhh/nodereel/releases/tag/v0.6.1",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,11 +90,11 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">NodeReel</span>
-        <h1>2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweeps and .nodereel.zip packs</h1><p>Route video, image and LLM nodes with 2026-12 defaults (Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.</p>
+        <h1>2026-12 model catalog (HappyWan 45s/70 refs), ComfyUI LTX-2 presets and batch sweeps</h1><p>Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 &amp; MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/nodereel/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/nodereel">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Switch video nodes across Seedance 2.6, MAGI-2.5 and Muse Video 2 (or test the Sora deprecation banner and one-click migration), preflight ComfyUI LTX-2 / Wan 2.6+ presets, run a parameter sweep and export a verified .nodereel.zip pack.</p>
+        <p>Switch video nodes across Seedance 2.6, Alibaba HappyWan (up to 45s / 70 refs), MAGI-2.5 and Muse Video 2 (or test the Sora deprecation banner and one-click migration), preflight ComfyUI LTX-2 / Wan 2.6+ presets, run a parameter sweep and export a verified .nodereel.zip pack.</p>
 
 
         <dl class="facts">
@@ -105,21 +105,21 @@
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.6.0/nodereel-0.6.0.tgz nodereel validate ai-short-drama</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.6.1/nodereel-0.6.1.tgz nodereel validate ai-short-drama</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
-        <p>Video nodes default to seedance-2.6 (with MAGI-2.5, Muse Video 2, MAGI-2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 presets), block retired OpenAI Sora API calls locally and include ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ preflight presets. Sweep parameter grids with single-execution SQLite SHA-256 CAS reuse, render flamegraph SVGs and package verified .nodereel.zip workflows.</p>
-        <div class="codebox"><pre><code id="sweep-pack-run">npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.6.0/nodereel-0.6.0.tgz nodereel sweep local-delivery --axis captions.style=minimal,bold --svg flamegraph.svg --json
-npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.6.0/nodereel-0.6.0.tgz nodereel pack export local-delivery --out local-delivery.nodereel.zip</code></pre>
+        <p>Video nodes default to seedance-2.6 (with Alibaba HappyWan 45s/70 refs, MAGI-2.5, Muse Video 2, MAGI-2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 presets), block retired OpenAI Sora API calls locally and include ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ preflight presets. Sweep parameter grids with single-execution SQLite SHA-256 CAS reuse, render flamegraph SVGs and package verified .nodereel.zip workflows.</p>
+        <div class="codebox"><pre><code id="sweep-pack-run">npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.6.1/nodereel-0.6.1.tgz nodereel sweep local-delivery --axis captions.style=minimal,bold --svg flamegraph.svg --json
+npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.6.1/nodereel-0.6.1.tgz nodereel pack export local-delivery --out local-delivery.nodereel.zip</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="sweep-pack-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/nodereel</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/tag/v0.6.0">NodeReel · v0.6.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/tag/v0.6.1">NodeReel · v0.6.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.6.0/nodereel-0.6.0.tgz">nodereel-0.6.0.tgz</a><code>8e00eb4f46e1d94afd3a5a143fe03906ab02606bdafd24bf44f863d2872fb7a2</code></li><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.6.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>ef9bbd09fc0e9bb180fc3e067aa487391fd7bacaa592265ed2368124541116fc</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.6.1/nodereel-0.6.1.tgz">nodereel-0.6.1.tgz</a><code>e9fade82dcbcfa5e60c9254cce77e1a1973e58e52a42f5931a76dd06ea8b90a3</code></li><li><a class="inline" href="https://github.com/xixihhhh/nodereel/releases/download/v0.6.1/SHA256SUMS.txt">SHA256SUMS.txt</a><code>945ee348e4ead325d53a9253c4d5e4bfcc1edec43f4dbe44cf8d2eda06fdc72d</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/nodereel/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

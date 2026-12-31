@@ -15,13 +15,13 @@
     {
       "name": "clipforge",
       "project": "clipforge",
-      "version": "0.19.0",
+      "version": "0.19.1",
       "source": "./plugins/clipforge",
-      "revision": "35ef6ae5220b1820009e8b950672db15eeb78ec1",
+      "revision": "eec3d9322a9e48a3da3fc36b952ab77cdbdff453",
       "mcp": true,
-      "file": "clipforge-mcp-0.5.1.tgz",
-      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.19.0/clipforge-mcp-0.5.1.tgz",
-      "sha256": "8c514af81963cced5bd39b069e2af9d7837dbff8a9deb2cb13badbfe3bef4a2c"
+      "file": "clipforge-mcp-0.5.2.tgz",
+      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.19.1/clipforge-mcp-0.5.2.tgz",
+      "sha256": "af3c6af799684af2878f564488035d9163a7b9a220f6c236fe8b5b6a86ab69b3"
     },
     {
       "name": "cutbridge",
@@ -48,9 +48,9 @@
     {
       "name": "dramake",
       "project": "ai-short-drama-skill",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "source": "./plugins/dramake",
-      "revision": "b135de267b7796433533f813881e559000f078ce",
+      "revision": "55c4e856ea6657dcc62d96cbfaddbf802886ff91",
       "mcp": true
     },
     {
@@ -67,20 +67,20 @@
     {
       "name": "nodereel",
       "project": "nodereel",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "source": "./plugins/nodereel",
-      "revision": "794ff40bcf7aebb7c61647fa559763255ed79629",
+      "revision": "75609f486c6c8ae3e782a8f8d910daa05a27451b",
       "mcp": true,
-      "file": "nodereel-0.6.0.tgz",
-      "url": "https://github.com/xixihhhh/nodereel/releases/download/v0.6.0/nodereel-0.6.0.tgz",
-      "sha256": "8e00eb4f46e1d94afd3a5a143fe03906ab02606bdafd24bf44f863d2872fb7a2"
+      "file": "nodereel-0.6.1.tgz",
+      "url": "https://github.com/xixihhhh/nodereel/releases/download/v0.6.1/nodereel-0.6.1.tgz",
+      "sha256": "e9fade82dcbcfa5e60c9254cce77e1a1973e58e52a42f5931a76dd06ea8b90a3"
     },
     {
       "name": "muxgate",
       "project": "muxgate",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "source": "./plugins/muxgate",
-      "revision": "00130321b127f19dcdcb3504da0ccd6f7d6a3268",
+      "revision": "361c451a13ad012320a0f1031ac6a60ab61fceaa",
       "mcp": true
     },
     {

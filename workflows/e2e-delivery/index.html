@@ -143,7 +143,7 @@
         <a class="inline" href="/assets/pier-seven/receipts.json">All hashes and tool versions</a>
       </div>
       <section class="receipt" id="step-1">
-      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.6.0">Dramake v1.6.0</a><h3>Find two continuity errors</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.6.1">Dramake v1.6.1</a><h3>Find two continuity errors</h3></div>
       <div>
         <p>Episode two opens with a red coat and a broken seal. Dramake proposes two field changes. Applying the reviewed patch to a copy restores the yellow coat and sealed letter. Both conflicts clear and all ten lines survive.</p>
 
@@ -190,7 +190,7 @@
           <a class="inline" href="/assets/pier-seven/revision.json" download>revision.json</a>
           <a class="inline" href="/assets/pier-seven/brand-style.v1.json">Brand style</a><a class="inline" href="/assets/pier-seven/corrected.srt">Corrected captions</a>
         </div>
-        <code class="checksum">SHA-256 7d56f86a132bf52127d9c7b3fac9d3b491e348f71617faea4e15c492372255ac</code>
+        <code class="checksum">SHA-256 7970d1ed9b6eaf42203d39f346faa7178484a36ab615624837e418858bc28992</code>
       </div>
     </section><section class="receipt" id="step-5">
       <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0">ScreenForge v0.5.0</a><h3>Mask before zooming</h3></div>
@@ -212,7 +212,7 @@
   set -eu
   cd &quot;$(mktemp -d ./pier-seven.XXXXXX)&quot;
   curl -fLsS --retry 3 -o replay.zip https://xixihhhh.github.io/assets/pier-seven/replay.zip
-  echo 'daa1acce8658ce79d8f38a75366b80aad3c978c2d44aedc4ebd907c21ae6e9a3  replay.zip' | shasum -a 256 -c -
+  echo '44c9740b6682fbe792715a719a944b2ada30ee0a50c4b11819c9189bd473fbe7  replay.zip' | shasum -a 256 -c -
   unzip -q replay.zip
   python3.12 replay.py --prepare
   python3.12 replay.py
