@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mcptape",
-  "version": "0.4.0",
-  "description": "Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.",
+  "version": "0.5.0",
+  "description": "Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "MCPTape",
-        "shortDescription": "Trace an MCP call and locate a prefix change",
-        "longDescription": "Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.",
+        "shortDescription": "SkillGate offline security audit, eval-skill regression and MCP tracing",
+        "longDescription": "Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.",
         "developerName": "xixihhhh",
         "category": "Developer Tools",
         "websiteURL": "https://xixihhhh.github.io/tools/mcptape/"

@@ -20,21 +20,22 @@ export function examples(origin, zh) {
   return [
     ['HotClip', [['hotclip/review-challenge.html', a('Try an old approval on a corrected cut', '把旧批准用在修正版上')]]],
     ['CutBridge', [
-      ['cutbridge/inspector.html', a('Zero-upload browser inspector & repair', '零上传拖拽诊断与修补台')],
+      ['cutbridge/inspector.html', a('Multi-track Timeline Patch v1 & C2PA provenance playground', '多轨 Timeline Patch v1 与 C2PA 血统演练台')],
       ['cutbridge/otio-benchmark.html', a('13 ASWF samples', '13 个 ASWF 样本')],
       ['cutbridge/conformance-matrix.html', a('88 NLE cases', '88 项兼容测试')],
     ]],
+    ['MCPTape', [['mcptape/skill-audit.html', a('SkillGate zero-upload static security audit & SARIF 2.1.0', 'SkillGate 零上传安全审计台（8 规则 + SARIF 2.1.0）')]]],
     ['ScreenForge', [['screenforge/redaction-playground.html', a('Test a mask and inspect recorded events', '推近遮罩，查看记录中有没有输入的文字')]]],
     ['RevCut', [
       ['revcut/dub-review-demo.html#dub-fit', a('Isochronous dub-fit alignment & audition', '多语配音时长拟合试听')],
       ['revcut/dub-review-demo.html', a('Hear the background dip under three voices', '试听三语配音和底轨闪避')],
     ]],
     ['Dramake', [
-      ['ai-short-drama-skill/animatic-lab.html', a('Interactive animatic lab (12 2026-12 models, HappyWan 45s)', '动态分镜实验室（2026-12 12 模型，含 HappyWan 45s）')],
+      ['ai-short-drama-skill/animatic-lab.html', a('Interactive animatic lab (14 2027-01 models, LTX-2.5 & HappyWan)', '动态分镜实验室（2027-01 14 模型，含 LTX-2.5 与 HappyWan）')],
       ['ai-short-drama-skill/continuity-lab.html', a('Find a continuity slip between episodes', '找出两集之间的穿帮镜头')],
     ]],
-    ['NodeReel', [['nodereel/preflight-demo.html', a('Preflight ComfyUI LTX-2 / Wan 2.6+ and compare runs', '预检 ComfyUI LTX-2 / Wan 2.6+，对比两次运行')]]],
-    ['MuxGate', [['muxgate/budget-sandbox.html', a('Compare 44 models (HappyWan 45s), Sora guard & retries', '44 模型比价（HappyWan 45s）、Sora 退役提示与熔断')]]],
+    ['NodeReel', [['nodereel/preflight-demo.html', a('Preflight ComfyUI LTX-2.5 / LTX-2 and compare runs', '预检 ComfyUI LTX-2.5 / LTX-2，对比两次运行')]]],
+    ['MuxGate', [['muxgate/budget-sandbox.html', a('Compare 47 models (LTX-2.5, license_tier), Sora guard & retries', '47 模型比价（LTX-2.5 与许可分层）、Sora 退役提示与熔断')]]],
   ].map(([name, items]) => ({
     name,
     links: items.map(([path, label]) => [url(path), label]),
@@ -47,7 +48,7 @@ export function proofSection({ origin, zh, local, icon }) {
     `<li data-proof="${name}"><strong>${name}</strong><div>${links.map(([url, label]) =>
       `<a href="${url}">${label} ${icon}</a>`).join('')}</div></li>`).join('');
   return `<section id="proofs" class="proofs" aria-labelledby="proof-title">
-    <h2 id="proof-title">${a('Eight demos. No installation.', '8 个免安装互动实测')}</h2>
+    <h2 id="proof-title">${a('Nine demos. No installation.', '9 个免安装互动实测')}</h2>
     <p>${a('Try a single check in 15 seconds, or jump to any step in the one-minute film.',
            '用 15 秒试一项操作，或跳到一分钟短片里的任一步。')}</p>
     <div class="proof-layout">
@@ -188,7 +189,7 @@ export function deliveryPage({ origin, zh, releases, local, project, release, co
   python3.12 replay.py
 )`;
   const body = `<article class="delivery">
-    <a class="back" href="${local('/',zh)}#proofs">‹ ${a('All eight demos','全部 8 个实测')}</a>
+    <a class="back" href="${local('/',zh)}#proofs">‹ ${a('All nine demos','全部 9 个实测')}</a>
     <header class="intro">
       <h1>${a('Pier Seven · A 60-second short in five steps','《七号码头》60 秒交片实测')}</h1>
       <p>${intro}</p>

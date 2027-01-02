@@ -1,7 +1,7 @@
 {
   "name": "cutbridge",
-  "version": "0.8.0",
-  "description": "Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.",
+  "version": "0.9.0",
+  "description": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge, cross-verify ClipForge/NodeReel/C2PA provenance bundles, and run everything zero-upload in the browser multi-track playground.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

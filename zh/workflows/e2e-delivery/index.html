@@ -112,7 +112,7 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#proofs">互动实测</a><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="delivery">
-    <a class="back" href="/zh.html#proofs">‹ 全部 8 个实测</a>
+    <a class="back" href="/zh.html#proofs">‹ 全部 9 个实测</a>
     <header class="intro">
       <h1>《七号码头》60 秒交片实测</h1>
       <p>信使登上七号码头，字幕却写成了四号。从查剧本到遮住取件码，看看这处错误如何被纠正。</p>
@@ -143,7 +143,7 @@
         <a class="inline" href="/assets/pier-seven/receipts.json">全部摘要与工具版本</a>
       </div>
       <section class="receipt" id="step-1">
-      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.6.1">Dramake v1.6.1</a><h3>找出两处穿帮</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.0">Dramake v1.7.0</a><h3>找出两处穿帮</h3></div>
       <div>
         <p>第二集开场，雨衣变红，信封被拆。Dramake 给出两处修改建议。在副本上应用已核对的补丁，雨衣恢复黄色，信封恢复密封。复验后冲突归零，10 句台词完整保留。</p>
 
@@ -154,7 +154,7 @@
         <code class="checksum">SHA-256 c6319b8a86ae120f9a06bde50e7b4bebdcb4e76dc2160dbbcff3ab049d1feabd</code>
       </div>
     </section><section class="receipt" id="step-2">
-      <div><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.8.0">CutBridge v0.8.0</a><h3>保留跨镜原句</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.9.0">CutBridge v0.9.0</a><h3>保留跨镜原句</h3></div>
       <div>
         <p>18.5 至 23.5 秒的台词跨过第 21 秒的剪点。镜头清单保留两段显示区间与一条原句。FCPXML 回读有 7 项黄色提示，交片前请核对媒体路径。格式转换矩阵共 88 例，12 例通过、51 例降级、11 例拒读、14 例失败。未在商业剪辑软件中实机导入。</p>
 
@@ -179,7 +179,7 @@
         <code class="checksum">SHA-256 815c0cafc94272d7557d03f2d559a7db34acd12127d548a222785bdb2c91a2e4</code>
       </div>
     </section><section class="receipt" id="step-4">
-      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.43.1">HotClip v0.43.1</a><h3>把四号改成七号</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.43.2">HotClip v0.43.2</a><h3>把四号改成七号</h3></div>
       <div>
         <p>两版都套用 brand-style.v1。HotClip 用 --captions-only 读取初版剪点，只改错字。7 段剪点、1440 帧的时间戳和解码后的音频完全一致。修正版拒绝了旧批准。</p>
         <div class="caption-pair">
@@ -190,7 +190,7 @@
           <a class="inline" href="/assets/pier-seven/revision.json" download>revision.json</a>
           <a class="inline" href="/assets/pier-seven/brand-style.v1.json">品牌样式</a><a class="inline" href="/assets/pier-seven/corrected.srt">修正版字幕</a>
         </div>
-        <code class="checksum">SHA-256 7970d1ed9b6eaf42203d39f346faa7178484a36ab615624837e418858bc28992</code>
+        <code class="checksum">SHA-256 b50ec5ba0cfdf95f0f442b9f2b762d69af56affb2e2737d50db984fe03613f9d</code>
       </div>
     </section><section class="receipt" id="step-5">
       <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0">ScreenForge v0.5.0</a><h3>先遮挡，再推镜</h3></div>
@@ -212,7 +212,7 @@
   set -eu
   cd &quot;$(mktemp -d ./pier-seven.XXXXXX)&quot;
   curl -fLsS --retry 3 -o replay.zip https://xixihhhh.github.io/assets/pier-seven/replay.zip
-  echo '44c9740b6682fbe792715a719a944b2ada30ee0a50c4b11819c9189bd473fbe7  replay.zip' | shasum -a 256 -c -
+  echo '4ae8c4767755eccd96138317c74c300095be5a630e43b64c8b867c5d3a6a9d42  replay.zip' | shasum -a 256 -c -
   unzip -q replay.zip
   python3.12 replay.py --prepare
   python3.12 replay.py

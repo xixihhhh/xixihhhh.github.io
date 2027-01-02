@@ -1,7 +1,7 @@
 {
   "name": "muxgate",
-  "version": "0.7.1",
-  "description": "Estimate and cap media spend across 44 models (Alibaba HappyWan & HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.",
+  "version": "0.7.2",
+  "description": "Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

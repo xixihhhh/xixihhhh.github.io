@@ -1,8 +1,8 @@
 # NodeReel
 
-Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.
+Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding (13 MCP tools), route 2027-01 models (Lightricks LTX-2.5 Fast/Pro & ComfyUI multi-shot AV preset, HappyWan 45s, Seedance 2.6, MAGI-2.5, Muse Video 2) with full licenseTier badges, and run SQLite CAS sweeps.
 
-视频/生图/文本节点默认升级至 2026-12 一线目录（阿里 HappyWan 45s 长镜与 70 参考、Seedance 2.6、MAGI-2.5 与 MAGI-2、Muse Video 2、Wan 3.0、Veo 3.1、Vidu Q3、LTX-2、GPT Image 2、DeepSeek-V4-Flash），预检拦截已停服 Sora API，新增 ComfyUI LTX-2（4K 50fps）与 Wan 2.6+ 本地预设，并支持 SQLite CAS 扫参、火焰图与 .nodereel.zip 便携包。
+新增 DAG 反向级联血统与商用合规引擎（输出 C2PA 2.1 对齐的 nodereel.provenance.v1，支持防篡改验真、Web Studio 血统抽屉、.nodereel.zip 嵌入与第 13 个 MCP 工具 export_provenance_bundle），同步 Lightricks LTX-2.5 Fast/Pro 与 ComfyUI 多镜头音画本地预设（2027-01 目录全量补齐 licenseTier），保留 SQLite CAS 扫参与火焰图。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
@@ -25,6 +25,6 @@ codex plugin add nodereel@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/nodereel/) · [中文说明](https://xixihhhh.github.io/zh/tools/nodereel/)
 
-[Release v0.6.1](https://github.com/xixihhhh/nodereel/releases/tag/v0.6.1) · [Source](https://github.com/xixihhhh/nodereel/tree/75609f486c6c8ae3e782a8f8d910daa05a27451b) · [License](LICENSE)
+[Release v0.7.0](https://github.com/xixihhhh/nodereel/releases/tag/v0.7.0) · [Source](https://github.com/xixihhhh/nodereel/tree/ccbd946a1c356eaa79a74fcd3e951cb26fe6a802) · [License](LICENSE)
 
-[nodereel-0.6.1.tgz](https://github.com/xixihhhh/nodereel/releases/download/v0.6.1/nodereel-0.6.1.tgz) · SHA-256 e9fade82dcbcfa5e60c9254cce77e1a1973e58e52a42f5931a76dd06ea8b90a3
+[nodereel-0.7.0.tgz](https://github.com/xixihhhh/nodereel/releases/download/v0.7.0/nodereel-0.7.0.tgz) · SHA-256 9eecc49c5e23db1f1743caec6cc0036920d6335676a8036e957b0ff627e88a4b

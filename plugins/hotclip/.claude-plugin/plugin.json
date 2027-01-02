@@ -1,7 +1,7 @@
 {
   "name": "hotclip",
-  "version": "0.43.1",
-  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and upgrade outdated SiliconFlow presets to DeepSeek-V4-Flash without touching custom models.",
+  "version": "0.43.2",
+  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

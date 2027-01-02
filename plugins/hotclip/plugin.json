@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hotclip",
-  "version": "0.43.1",
-  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and upgrade outdated SiliconFlow presets to DeepSeek-V4-Flash without touching custom models.",
+  "version": "0.43.2",
+  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
     "com.openai": {
       "interface": {
         "displayName": "HotClip",
-        "shortDescription": "Reuse a series layout, optical bilingual captions and EBU R128 mastering",
-        "longDescription": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and upgrade outdated SiliconFlow presets to DeepSeek-V4-Flash without touching custom models.",
+        "shortDescription": "Reuse a series layout, optical bilingual captions, EBU R128 mastering and IPv6 SSRF hardening",
+        "longDescription": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/hotclip/"

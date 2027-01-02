@@ -42,105 +42,105 @@
     ]
   },
   "clipforge": {
-    "tag": "v0.19.1",
-    "revision": "eec3d9322a9e48a3da3fc36b952ab77cdbdff453",
+    "tag": "v0.20.0",
+    "revision": "6d4cd2d084d4d74198f0ea9c49396123efa63cb0",
     "assets": [
       {
-        "file": "ClipForge-0.19.1-arm64.dmg",
-        "sha256": "22f8a435c92ffcae3e725f32ff4e3ea80f6da616d75df5e2e4158b4425f26995",
-        "bytes": 171709721
+        "file": "ClipForge-0.20.0-arm64.dmg",
+        "sha256": "1800c55ac257445bac22a22ef7aeccffba368f96fe5aa70aa778585e41fac90b",
+        "bytes": 171428271
       },
       {
-        "file": "ClipForge-0.19.1.AppImage",
-        "sha256": "aa53a1d2f1e78d0f25e426c9e1c9c8ad05feb6495716e43a5fdb947c2ce7806b",
-        "bytes": 177328892
+        "file": "ClipForge-0.20.0.AppImage",
+        "sha256": "1c66b0ec6f9147f9f58c0936df27b6beff3e3d8fd8dd9bb53375a6f5ad6f80b5",
+        "bytes": 177423256
       },
       {
         "file": "clipforge-kitten-tts.zip",
-        "sha256": "2b071bb3a2e74df3af9bf75073b336cdc27c441233bd6d0acb147ab4262a9288",
+        "sha256": "a5c1ffa1b945e5938330cd9792b54fc0b5884915b347234032b64a241f6e96b4",
         "bytes": 4552
       },
       {
-        "file": "clipforge-mcp-0.5.2.tgz",
-        "sha256": "af3c6af799684af2878f564488035d9163a7b9a220f6c236fe8b5b6a86ab69b3",
-        "bytes": 67034
+        "file": "clipforge-mcp-0.6.0.tgz",
+        "sha256": "4936e886438c6c553377adedbcde2078501ec62c0db4fdd97c09820d475bd9d5",
+        "bytes": 69146
       },
       {
         "file": "clipforge-script-judges.zip",
-        "sha256": "778b91f368fe735f43b2df860397ceeb01d30b189b0083bed27ca47968e31fba",
+        "sha256": "142d155db6bcfd94f44f105d09626da0848f5c43472c05af997eeaa42ad6c1bb",
         "bytes": 3199
       },
       {
         "file": "clipforge-skill.zip",
-        "sha256": "615b6ed787cf451eb5bf0e718d94796573f17e715617578b5d2c5e50e7c59b4f",
-        "bytes": 12827
+        "sha256": "64e0af9229af07a0fa966632d0561bd1a2d1ed6c573293b7d93b8c719f8f5024",
+        "bytes": 12886
       },
       {
-        "file": "ClipForge.Setup.0.19.1.exe",
-        "sha256": "9445a7ffdd647fa5a322950b520d631075c67f0d630426016efa3e48759fb48a",
-        "bytes": 184596005
+        "file": "ClipForge.Setup.0.20.0.exe",
+        "sha256": "65802bfedf1bcd1366418fd3919b8d9408ef77de583a3a95251b038364c11145",
+        "bytes": 184689743
       }
     ]
   },
   "hotclip": {
-    "tag": "v0.43.1",
-    "revision": "a0270b975d40f17be8b11dcfeba1d9d0aaa3d670",
+    "tag": "v0.43.2",
+    "revision": "da5a4e5d9e260e43ef56750a87475c37edaddce3",
     "assets": [
       {
-        "file": "HotClip-0.43.1-linux-x86_64.AppImage",
-        "sha256": "a336cab3a9eda05778cc132a26013d2b8006856f213677d5e063930816caf47e",
-        "bytes": 281119038
+        "file": "HotClip-0.43.2-linux-x86_64.AppImage",
+        "sha256": "55390f30432629c05ed1a8103c2b179e7d3235f4a780be7f059bdc900e86e1f6",
+        "bytes": 281119100
       },
       {
-        "file": "HotClip-0.43.1-mac-arm64.dmg",
-        "sha256": "ae240c75bf3c3fc8db32af26fc1bc59c45c04695870c8cba94b2214adf920202",
-        "bytes": 252860390
+        "file": "HotClip-0.43.2-mac-arm64.dmg",
+        "sha256": "ef5170e2737489b5614b5e451036c2fb4179fc41c21c3b31a289fe6cb96a4694",
+        "bytes": 252837897
       },
       {
-        "file": "HotClip-0.43.1-mac-arm64.dmg.blockmap",
-        "sha256": "426f26816e1926380102ab426f61cf74bff2a566d3075f8e5b37bfa785aa8c15",
-        "bytes": 251696
+        "file": "HotClip-0.43.2-mac-arm64.dmg.blockmap",
+        "sha256": "6bfac8433cd4fb3ab5ea0b6edb5a246f9680a24334f4b056c8023ecd11f9c112",
+        "bytes": 252767
       },
       {
-        "file": "HotClip-0.43.1-win-x64.exe",
-        "sha256": "0cb1f82f60db134a405753cc55cca19e2b775a9f77ef993b4a55bfaac4328994",
-        "bytes": 285773445
+        "file": "HotClip-0.43.2-win-x64.exe",
+        "sha256": "6a354a5a558e646f2b5953f56c01f372080a8c5e14356931bdd9141e5c86192c",
+        "bytes": 285774488
       },
       {
-        "file": "HotClip-0.43.1-win-x64.exe.blockmap",
-        "sha256": "9431b84bf26cc88d4a4db101c0e58c4b399e2c8990de282b5a2086140fdccf1e",
-        "bytes": 289403
+        "file": "HotClip-0.43.2-win-x64.exe.blockmap",
+        "sha256": "027e4a90ccb1bb7e82685416cdc131cb74af0818d47e4be4933c20e50cbbb390",
+        "bytes": 289412
       },
       {
-        "file": "HotClip-0.43.1-win-x64.zip",
-        "sha256": "fe1ec1a29324bd97ddc9eb16f538499b30cea0f727a802c99544c6a0db86c1a9",
-        "bytes": 368112570
+        "file": "HotClip-0.43.2-win-x64.zip",
+        "sha256": "a7abb2534e937b73c613f84e8d7eff7b6e0d5738b69c85afbeac6450c27f733f",
+        "bytes": 368115039
       },
       {
-        "file": "hotclip-mcp-0.43.1.tgz",
-        "sha256": "e346181bb1a0186be53fceeed8abef6f5fcc3687ee3d718b99c2ce5bee1791b0",
-        "bytes": 1750671
+        "file": "hotclip-mcp-0.43.2.tgz",
+        "sha256": "feaf66f4753911c527d4de4009eac9b7b8d0de8af8fbb2ab77ac252c270d9241",
+        "bytes": 1753321
       },
       {
         "file": "latest-linux.yml",
-        "sha256": "8d8ea5bb7157e8daf95a770979d51d9a50955af5ed0a481402e7fa8f51547174",
+        "sha256": "a9faaa796f5bf77128e88a9ff0eef1dd31155449be3f1d919ea81e55b81bef4c",
         "bytes": 395
       },
       {
         "file": "latest-mac.yml",
-        "sha256": "d7d1c6ce1fad01254c1e5048a99dae08073ff3b18055e27fb011408d05402b89",
+        "sha256": "fd82a3023c495d0c852cc25ae0d5402de95f7fbbe4c61715fa3efdda65d411ee",
         "bytes": 354
       },
       {
         "file": "latest.yml",
-        "sha256": "96480fd00f043f3145a10d6e1bf3a81eb5ada7061424d0ec18d0e65112aae9b1",
+        "sha256": "890681203fdf688127ebe4608518c94d6b7d3638185d108da06bce12b0a1da21",
         "bytes": 350
       }
     ]
   },
   "ai-short-drama-skill": {
-    "tag": "v1.6.1",
-    "revision": "55c4e856ea6657dcc62d96cbfaddbf802886ff91",
+    "tag": "v1.7.0",
+    "revision": "70e786e96661259ca54949f60b54a089704980bd",
     "assets": [
       {
         "file": "dialogues.v1.json",
@@ -149,8 +149,8 @@
       },
       {
         "file": "dramake.skill",
-        "sha256": "180a86998391140fbbcc7c4b1afc9045a393f286e041608a5f44cbd7e14417b4",
-        "bytes": 286193
+        "sha256": "412561f2c85efffbd11bed15ac4500aafd827f25e5b3a86a78464ea58bb09489",
+        "bytes": 291618
       },
       {
         "file": "last-letter.mp4",
@@ -159,7 +159,7 @@
       },
       {
         "file": "SHA256SUMS",
-        "sha256": "9e6b3d5be6a147ae6a7902c0f2cd2992c26490eb34260516ed20707f903f6f38",
+        "sha256": "820005f715b1c0763620ecb9f1a680d85be8be87d905cb68c517d39d592eceaa",
         "bytes": 331
       },
       {
@@ -170,33 +170,33 @@
     ]
   },
   "cutbridge": {
-    "tag": "v0.8.0",
-    "revision": "579672b2dd44dee8ec63ec5719b46ea1c33259e1",
+    "tag": "v0.9.0",
+    "revision": "b48d816243f624ca02f166351f9d6be808238a0f",
     "assets": [
       {
-        "file": "cutbridge-0.8.0.tgz",
-        "sha256": "f6776134922810a81a46fdaf0ceb702b1d5e99ea061505244e36ddddc26b0bd0",
-        "bytes": 439732
+        "file": "cutbridge-0.9.0.tgz",
+        "sha256": "c2e8f93ac414ad13487c153af543d7284fc5afd7fca51e92b5c67cd41c5974b8",
+        "bytes": 485152
       },
       {
-        "file": "cutbridge-0.8.0.tgz.sha256",
-        "sha256": "eafd76fafe0ae1d6d1ca51ca85c093f280c1f543b75e6777e8a966bdf535f23d",
+        "file": "cutbridge-0.9.0.tgz.sha256",
+        "sha256": "e921cd817e0ec8bde541aa7994bd96448d8b596ee5522dc95cd6f6b6e2fdba8b",
         "bytes": 86
       }
     ]
   },
   "nodereel": {
-    "tag": "v0.6.1",
-    "revision": "75609f486c6c8ae3e782a8f8d910daa05a27451b",
+    "tag": "v0.7.0",
+    "revision": "ccbd946a1c356eaa79a74fcd3e951cb26fe6a802",
     "assets": [
       {
-        "file": "nodereel-0.6.1.tgz",
-        "sha256": "e9fade82dcbcfa5e60c9254cce77e1a1973e58e52a42f5931a76dd06ea8b90a3",
-        "bytes": 1115691
+        "file": "nodereel-0.7.0.tgz",
+        "sha256": "9eecc49c5e23db1f1743caec6cc0036920d6335676a8036e957b0ff627e88a4b",
+        "bytes": 1163774
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "945ee348e4ead325d53a9253c4d5e4bfcc1edec43f4dbe44cf8d2eda06fdc72d",
+        "sha256": "7b5540d7f1c0810d328de662542cb96d32aaddd59dfd6a126ed0f430c5b1ecc4",
         "bytes": 85
       }
     ]
@@ -218,58 +218,58 @@
     ]
   },
   "muxgate": {
-    "tag": "v0.7.1",
-    "revision": "361c451a13ad012320a0f1031ac6a60ab61fceaa",
+    "tag": "v0.7.2",
+    "revision": "13161596dc4066d059a3f2ea7c51fdc8525163c6",
     "assets": [
       {
-        "file": "muxgate_0.7.1_darwin_amd64.tar.gz",
-        "sha256": "b87c9394ca3eb8bf9e347f4f7b17d259c53975d5efb1c498c90a8084574b5c10",
-        "bytes": 3976736
+        "file": "muxgate_0.7.2_darwin_amd64.tar.gz",
+        "sha256": "b649ed0cb0e45dde35be42296df4c367430a35cbf630a36a0937146bae12b33d",
+        "bytes": 3979189
       },
       {
-        "file": "muxgate_0.7.1_darwin_arm64.tar.gz",
-        "sha256": "4b376e04b6f4a1060cbfd509068283703f04d35a29e5c269821df5c656b1da81",
-        "bytes": 3644532
+        "file": "muxgate_0.7.2_darwin_arm64.tar.gz",
+        "sha256": "7b73a3df25b52daa58462cf3b84253c49aa62882bf15b62a0b5a45405b869c50",
+        "bytes": 3645028
       },
       {
-        "file": "muxgate_0.7.1_linux_amd64.tar.gz",
-        "sha256": "1d479afe54cf7ebb676f49d800fb20ae7d43e019ac90617927419153c44b9905",
-        "bytes": 3911948
+        "file": "muxgate_0.7.2_linux_amd64.tar.gz",
+        "sha256": "16e8178cf9b0d05be506af8a19da2af7bd4dff8e8144fb3822c58b37c0173c42",
+        "bytes": 3912854
       },
       {
-        "file": "muxgate_0.7.1_linux_arm64.tar.gz",
-        "sha256": "fb5122887129749d2d7b95173cc26cb3f4c3476a8e1a3b2fccba0434558c7286",
-        "bytes": 3507044
+        "file": "muxgate_0.7.2_linux_arm64.tar.gz",
+        "sha256": "d61edf7d8d12abe96164a2745839b16b72bc72b7cdd013475e8f8ba107be577d",
+        "bytes": 3508378
       },
       {
-        "file": "muxgate_0.7.1_windows_amd64.zip",
-        "sha256": "b95533e3a52938a2e004a51585c7f7c8b5a08cabe0219d1ad181516cb759e3c0",
-        "bytes": 3998756
+        "file": "muxgate_0.7.2_windows_amd64.zip",
+        "sha256": "d23b0dd799e1f6cab6d365431f526e350a5768439e427b8c6cea20f1a2c9320b",
+        "bytes": 3999128
       },
       {
-        "file": "muxgate_0.7.1_windows_arm64.zip",
-        "sha256": "512bed960bcd3e86db990a62fec92986b1a46cc9e781dbc1f8997d34f91f3635",
-        "bytes": 3553344
+        "file": "muxgate_0.7.2_windows_arm64.zip",
+        "sha256": "ea2f7c58b64b05286326870fe608544e42b995b864918739d754f3204815fce1",
+        "bytes": 3556481
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "46f84a82a0eb3b0e614858e8ced0ca17ec86dd99a1653a223a5dd4da08b2ceb4",
+        "sha256": "6187d0f7c281123a5f6a317c0d2ccf872c206e10ae66044b6a2e3a5417e0e9e7",
         "bytes": 594
       }
     ]
   },
   "mcptape": {
-    "tag": "v0.4.0",
-    "revision": "3a72b6e742fbac9ba57b8200eac10a8655ccb9b9",
+    "tag": "v0.5.0",
+    "revision": "7f5a98a96fcad00041356ebcc88b297e6f01a573",
     "assets": [
       {
-        "file": "mcptape-0.4.0.tgz",
-        "sha256": "8c85c640399502839f086203203c5d8c78dde4ee2442bd1b70bde1bb3d054049",
-        "bytes": 847241
+        "file": "mcptape-0.5.0.tgz",
+        "sha256": "a93a431ccedee172748bef7d0ec7e0b565b79c0cdef613cb941edf836dd78d0e",
+        "bytes": 964691
       },
       {
-        "file": "mcptape-0.4.0.tgz.sha256",
-        "sha256": "5037bcddd9669e595b58d2a0dff7d652bc82d444525e3d83a945df36da07b4c5",
+        "file": "mcptape-0.5.0.tgz.sha256",
+        "sha256": "f137e2129f15a559629a3ad4ac7440e20928958ea389a1fcdf96ed311f38bb7c",
         "bytes": 84
       }
     ]

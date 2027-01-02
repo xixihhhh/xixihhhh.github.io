@@ -11,22 +11,22 @@
     {
       "name": "hotclip",
       "source": "./plugins/hotclip",
-      "version": "0.43.1",
-      "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and upgrade outdated SiliconFlow presets to DeepSeek-V4-Flash without touching custom models.",
+      "version": "0.43.2",
+      "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
       "category": "Media"
     },
     {
       "name": "clipforge",
       "source": "./plugins/clipforge",
-      "version": "0.19.1",
-      "description": "Preflight Alibaba HappyWan (Wan 4.0, 45s continuous shots / 70 multimodal refs), Seedance 2.6 / 2.6 Flash, Sand.ai MAGI-2.5 (70 refs) & MAGI-2, Meta Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 with local Sora API deprecation guards, run deterministic FFmpeg export QC and export OTIO/FCPXML/xmeml packages.",
+      "version": "0.20.0",
+      "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and run FFmpeg export QC.",
       "category": "Media"
     },
     {
       "name": "cutbridge",
       "source": "./plugins/cutbridge",
-      "version": "0.8.0",
-      "description": "Drop an OTIO, FCPXML, xmeml, EDL or CapCut draft in the browser to inspect tracks and losses, then run explicit repair flags to flatten nests, split overlapping captions, fix A/V sync and disambiguate relinks.",
+      "version": "0.9.0",
+      "description": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge, cross-verify ClipForge/NodeReel/C2PA provenance bundles, and run everything zero-upload in the browser multi-track playground.",
       "category": "Media"
     },
     {
@@ -39,8 +39,8 @@
     {
       "name": "dramake",
       "source": "./plugins/dramake",
-      "version": "1.6.1",
-      "description": "Plan and validate shots across 12 active 2026-12 video models (Alibaba HappyWan / Wan 4.0 45s continuous shots & 70 refs, Seedance 2.6 / Flash, Sand.ai MAGI-2.5 & MAGI-2, Meta Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with deprecated Sora API blocking, zero-CDN HTML5 animatics, tiered budget routing and two-episode continuity patches.",
+      "version": "1.7.0",
+      "description": "Plan and validate shots across 14 active 2027-01 video presets (adding Lightricks LTX-2.5 Fast 20s/1440p/multi-shot/A2V & LTX-2.5 Pro 10s/DFR alongside HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing and zero-CDN HTML5 animatics.",
       "category": "Media"
     },
     {
@@ -53,15 +53,15 @@
     {
       "name": "nodereel",
       "source": "./plugins/nodereel",
-      "version": "0.6.1",
-      "description": "Route video, image and LLM nodes with 2026-12 defaults (Alibaba HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3, LTX-2, GPT Image 2, DeepSeek-V4-Flash) and Sora deprecation preflight, preflight ComfyUI LTX-2 (4K 50fps) and Wan 2.6+ workflows, sweep parameter grids with SQLite CAS and package .nodereel.zip packs.",
+      "version": "0.7.0",
+      "description": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding (13 MCP tools), route 2027-01 models (Lightricks LTX-2.5 Fast/Pro & ComfyUI multi-shot AV preset, HappyWan 45s, Seedance 2.6, MAGI-2.5, Muse Video 2) with full licenseTier badges, and run SQLite CAS sweeps.",
       "category": "Media"
     },
     {
       "name": "muxgate",
       "source": "./plugins/muxgate",
-      "version": "0.7.1",
-      "description": "Estimate and cap media spend across 44 models (Alibaba HappyWan & HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.",
+      "version": "0.7.2",
+      "description": "Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.",
       "category": "Developer Tools"
     },
     {
@@ -74,8 +74,8 @@
     {
       "name": "mcptape",
       "source": "./plugins/mcptape",
-      "version": "0.4.0",
-      "description": "Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.",
+      "version": "0.5.0",
+      "description": "Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.",
       "category": "Developer Tools"
     },
     {

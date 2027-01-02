@@ -1,12 +1,12 @@
 # MCPTape
 
-Export local OTLP/JSON spans, redact recordings with named RE2 profiles and locate the first changed byte of a prompt prefix.
+Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.
 
-把本地调用导出为 OTLP/JSON，按 RE2 规则脱敏。前缀诊断可定位到首次变化的字段和字节。
+新增 SkillGate 零云端静态安全审计引擎（audit-skill + GitHub Action + SARIF 2.1.0，8 大规则精准拦截提示词注入、Trojan Source 隐形字符、远程执行管道、密钥外泄、危险删除、IPv6 SSRF 绕过、清单漂移与危险浏览器标志）及确定性技能回归评测 eval-skill，并保留 OTLP 导出、RE2 脱敏与前缀差异定位。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
-Without a bill, billing.usdDelta is null. Live checks can launch configured programs. Review redactions before sharing and check backups before editing settings.
+SkillGate static rules catch known high-risk patterns and do not replace code review or runtime isolation. Without a bill, billing.usdDelta is null. Review redactions and backups before editing settings.
 
 This plugin provides a skill for the local CLI.
 
@@ -25,6 +25,6 @@ codex plugin add mcptape@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/mcptape/) · [中文说明](https://xixihhhh.github.io/zh/tools/mcptape/)
 
-[Release v0.4.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0) · [Source](https://github.com/xixihhhh/mcptape/tree/3a72b6e742fbac9ba57b8200eac10a8655ccb9b9) · [License](LICENSE)
+[Release v0.5.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.5.0) · [Source](https://github.com/xixihhhh/mcptape/tree/7f5a98a96fcad00041356ebcc88b297e6f01a573) · [License](LICENSE)
 
-[mcptape-0.4.0.tgz](https://github.com/xixihhhh/mcptape/releases/download/v0.4.0/mcptape-0.4.0.tgz) · SHA-256 8c85c640399502839f086203203c5d8c78dde4ee2442bd1b70bde1bb3d054049
+[mcptape-0.5.0.tgz](https://github.com/xixihhhh/mcptape/releases/download/v0.5.0/mcptape-0.5.0.tgz) · SHA-256 a93a431ccedee172748bef7d0ec7e0b565b79c0cdef613cb941edf836dd78d0e

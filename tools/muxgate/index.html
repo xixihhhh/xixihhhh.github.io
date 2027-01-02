@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MuxGate — 44-model 2026-12 pricing catalog (HappyWan 45s), lifecycle guards and local ledger</title>
-  <meta name="description" content="Estimate and cap media spend across 44 models (Alibaba HappyWan &amp; HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 &amp; MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.">
+  <title>MuxGate — 47-model 2027-01 catalog (LTX-2.5 &amp; HappyWan), license_tier compliance filtering and local ledger</title>
+  <meta name="description" content="Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro &amp; local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/muxgate/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/muxgate/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/muxgate/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="MuxGate — 44-model 2026-12 pricing catalog (HappyWan 45s), lifecycle guards and local ledger">
-  <meta property="og:description" content="Estimate and cap media spend across 44 models (Alibaba HappyWan &amp; HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 &amp; MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.">
+  <meta property="og:title" content="MuxGate — 47-model 2027-01 catalog (LTX-2.5 &amp; HappyWan), license_tier compliance filtering and local ledger">
+  <meta property="og:description" content="Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro &amp; local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/muxgate/">
   <meta property="og:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
-  <meta property="og:image:alt" content="MuxGate — 44-model 2026-12 pricing catalog (HappyWan 45s), lifecycle guards and local ledger">
+  <meta property="og:image:alt" content="MuxGate — 47-model 2027-01 catalog (LTX-2.5 &amp; HappyWan), license_tier compliance filtering and local ledger">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MuxGate — 44-model 2026-12 pricing catalog (HappyWan 45s), lifecycle guards and local ledger">
-  <meta name="twitter:description" content="Estimate and cap media spend across 44 models (Alibaba HappyWan &amp; HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 &amp; MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.">
+  <meta name="twitter:title" content="MuxGate — 47-model 2027-01 catalog (LTX-2.5 &amp; HappyWan), license_tier compliance filtering and local ledger">
+  <meta name="twitter:description" content="Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro &amp; local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/muxgate/#app",
       "name": "MuxGate",
-      "description": "Estimate and cap media spend across 44 models (Alibaba HappyWan & HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.",
+      "description": "Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.",
       "url": "https://xixihhhh.github.io/tools/muxgate/",
       "image": "https://xixihhhh.github.io/muxgate/assets/social-preview.png",
-      "softwareVersion": "0.7.1",
+      "softwareVersion": "0.7.2",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.7.1",
+      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.7.2",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,17 +90,17 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">MuxGate</span>
-        <h1>44-model 2026-12 pricing catalog (HappyWan 45s), lifecycle guards and local ledger</h1><p>Estimate and cap media spend across 44 models (Alibaba HappyWan &amp; HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 &amp; MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.</p>
+        <h1>47-model 2027-01 catalog (LTX-2.5 &amp; HappyWan), license_tier compliance filtering and local ledger</h1><p>Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro &amp; local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/muxgate/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/muxgate">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Open the offline budget sandbox to compare 2026-12 video models (including HappyWan / HappyWan Prime 45s slider, Muse Video 2, MAGI-2.5, Wan 3.0 and local comfyui/ltx-2), trigger the Sora deprecation warning with one-click migration to Seedance 2.6, and test six concurrent retries.</p>
+        <p>Open the offline budget sandbox to filter by license tier and 1440p across 47 2027-01 models (including LTX-2.5 Fast/Pro, local comfyui/ltx-2.5 and HappyWan 45s), trigger the Sora deprecation guard and test six concurrent retries.</p>
 
 
         <dl class="facts">
-          <div><dt>Input</dt><dd>A supported media API request, CLI command (muxgate catalog / estimate), configuration and an optional upstream connection.</dd></div>
-          <div><dt>Output</dt><dd>Lifecycle-tagged model lists, cost estimates with deprecation warnings, job status, order IDs and a filterable CSV ledger.</dd></div>
-          <div><dt>Limits</dt><dd>Freezing submissions does not cancel existing work. OpenAI Sora API shut down on 2026-09-24; sora-2 entries remain readable for historical ledgers with deprecated status and migration hints. Check disputed charges against the provider bill before retrying.</dd></div>
+          <div><dt>Input</dt><dd>A supported media API request, CLI command (muxgate catalog --license-tier / estimate), configuration and an optional upstream connection.</dd></div>
+          <div><dt>Output</dt><dd>License-tier and lifecycle-tagged model catalogs, cost estimates with deprecation warnings, job status, order IDs and a filterable CSV ledger.</dd></div>
+          <div><dt>Limits</dt><dd>Freezing submissions does not cancel existing work. Built-in prices are configurable reference rates. OpenAI Sora API shut down on 2026-09-24; sora-2 entries remain readable for historical ledgers with deprecated status and migration hints.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
@@ -108,22 +108,22 @@
         <div class="codebox"><pre><code id="first-run">brew install xixihhhh/tap/muxgate
 muxgate serve --mode dry-run</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
-        <p>Inspect all 44 models in the 2026-12 catalog with active/legacy/deprecated lifecycle status (including Alibaba HappyWan & HappyWan Prime up to 45s/70 refs, Seedance 2.6, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) and see deprecation migration warnings for retired sora-2.</p>
-        <div class="codebox"><pre><code id="catalog-run">muxgate catalog --modality video
-muxgate estimate --model happywan --duration 45 --resolution 1080p --audio
+        <p>Inspect all 47 models in the 2027-01 catalog with license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and active/legacy/deprecated lifecycle status — including Lightricks ltx-2.5-fast, ltx-2.5-pro and local $0.00 comfyui/ltx-2.5 alongside Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2 and Muse Video 2 — plus Sora deprecation migration warnings.</p>
+        <div class="codebox"><pre><code id="catalog-run">muxgate catalog --modality video --license-tier commercial-api
+muxgate estimate --model ltx-2.5-fast --duration 20 --resolution 1440p --audio
 muxgate estimate --model sora-2</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="catalog-run">Copy</button></div>
 
 
-        <div class="codebox"><pre><code id="docker-pull">docker pull ghcr.io/xixihhhh/muxgate:0.7.1</code></pre>
+        <div class="codebox"><pre><code id="docker-pull">docker pull ghcr.io/xixihhhh/muxgate:0.7.2</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="docker-pull">Copy</button></div>
         <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
 scoop install xixihhhh/muxgate</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">Copy</button></div>
-        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.7.1">MuxGate · v0.7.1 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.7.2">MuxGate · v0.7.2 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_darwin_amd64.tar.gz">muxgate_0.7.1_darwin_amd64.tar.gz</a><code>b87c9394ca3eb8bf9e347f4f7b17d259c53975d5efb1c498c90a8084574b5c10</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_darwin_arm64.tar.gz">muxgate_0.7.1_darwin_arm64.tar.gz</a><code>4b376e04b6f4a1060cbfd509068283703f04d35a29e5c269821df5c656b1da81</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_linux_amd64.tar.gz">muxgate_0.7.1_linux_amd64.tar.gz</a><code>1d479afe54cf7ebb676f49d800fb20ae7d43e019ac90617927419153c44b9905</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_linux_arm64.tar.gz">muxgate_0.7.1_linux_arm64.tar.gz</a><code>fb5122887129749d2d7b95173cc26cb3f4c3476a8e1a3b2fccba0434558c7286</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_windows_amd64.zip">muxgate_0.7.1_windows_amd64.zip</a><code>b95533e3a52938a2e004a51585c7f7c8b5a08cabe0219d1ad181516cb759e3c0</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_windows_arm64.zip">muxgate_0.7.1_windows_arm64.zip</a><code>512bed960bcd3e86db990a62fec92986b1a46cc9e781dbc1f8997d34f91f3635</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/SHA256SUMS.txt">SHA256SUMS.txt</a><code>46f84a82a0eb3b0e614858e8ced0ca17ec86dd99a1653a223a5dd4da08b2ceb4</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_darwin_amd64.tar.gz">muxgate_0.7.2_darwin_amd64.tar.gz</a><code>b649ed0cb0e45dde35be42296df4c367430a35cbf630a36a0937146bae12b33d</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_darwin_arm64.tar.gz">muxgate_0.7.2_darwin_arm64.tar.gz</a><code>7b73a3df25b52daa58462cf3b84253c49aa62882bf15b62a0b5a45405b869c50</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_linux_amd64.tar.gz">muxgate_0.7.2_linux_amd64.tar.gz</a><code>16e8178cf9b0d05be506af8a19da2af7bd4dff8e8144fb3822c58b37c0173c42</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_linux_arm64.tar.gz">muxgate_0.7.2_linux_arm64.tar.gz</a><code>d61edf7d8d12abe96164a2745839b16b72bc72b7cdd013475e8f8ba107be577d</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_windows_amd64.zip">muxgate_0.7.2_windows_amd64.zip</a><code>d23b0dd799e1f6cab6d365431f526e350a5768439e427b8c6cea20f1a2c9320b</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_windows_arm64.zip">muxgate_0.7.2_windows_arm64.zip</a><code>ea2f7c58b64b05286326870fe608544e42b995b864918739d754f3204815fce1</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/SHA256SUMS.txt">SHA256SUMS.txt</a><code>6187d0f7c281123a5f6a317c0d2ccf872c206e10ae66044b6a2e3a5417e0e9e7</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/muxgate/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "hotclip",
-      "version": "0.43.1",
+      "version": "0.43.2",
       "source": {
         "source": "local",
         "path": "./plugins/hotclip"
@@ -19,7 +19,7 @@
     },
     {
       "name": "clipforge",
-      "version": "0.19.1",
+      "version": "0.20.0",
       "source": {
         "source": "local",
         "path": "./plugins/clipforge"
@@ -32,7 +32,7 @@
     },
     {
       "name": "cutbridge",
-      "version": "0.8.0",
+      "version": "0.9.0",
       "source": {
         "source": "local",
         "path": "./plugins/cutbridge"
@@ -58,7 +58,7 @@
     },
     {
       "name": "dramake",
-      "version": "1.6.1",
+      "version": "1.7.0",
       "source": {
         "source": "local",
         "path": "./plugins/dramake"
@@ -84,7 +84,7 @@
     },
     {
       "name": "nodereel",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "source": {
         "source": "local",
         "path": "./plugins/nodereel"
@@ -97,7 +97,7 @@
     },
     {
       "name": "muxgate",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "source": {
         "source": "local",
         "path": "./plugins/muxgate"
@@ -123,7 +123,7 @@
     },
     {
       "name": "mcptape",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/mcptape"

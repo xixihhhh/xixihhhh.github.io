@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MuxGate — 44 模型 2026-12 计价目录（含 HappyWan 45s）、停服护栏与本地账本</title>
-  <meta name="description" content="升级至 44 模型 2026-12-31 目录（新增阿里 HappyWan 与 HappyWan Prime 最高 45s 长镜 / 70 参考，涵盖 Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），支持 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。">
+  <title>MuxGate — 47 模型 2027-01 目录（新增 LTX-2.5）、商用许可分层过滤与本地账本</title>
+  <meta name="description" content="升级至 47 模型 2027-01 目录（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，涵盖 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2、wan3.0-video、Kling 4.5、Vidu Q3 等），全链路建模与透出 license_tier 四档商用许可并支持 API/CLI/MCP 过滤，保留 Sora 停服护栏与本地模拟账本。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/muxgate/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/muxgate/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/muxgate/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="MuxGate — 44 模型 2026-12 计价目录（含 HappyWan 45s）、停服护栏与本地账本">
-  <meta property="og:description" content="升级至 44 模型 2026-12-31 目录（新增阿里 HappyWan 与 HappyWan Prime 最高 45s 长镜 / 70 参考，涵盖 Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），支持 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。">
+  <meta property="og:title" content="MuxGate — 47 模型 2027-01 目录（新增 LTX-2.5）、商用许可分层过滤与本地账本">
+  <meta property="og:description" content="升级至 47 模型 2027-01 目录（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，涵盖 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2、wan3.0-video、Kling 4.5、Vidu Q3 等），全链路建模与透出 license_tier 四档商用许可并支持 API/CLI/MCP 过滤，保留 Sora 停服护栏与本地模拟账本。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/muxgate/">
   <meta property="og:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
-  <meta property="og:image:alt" content="MuxGate — 44 模型 2026-12 计价目录（含 HappyWan 45s）、停服护栏与本地账本">
+  <meta property="og:image:alt" content="MuxGate — 47 模型 2027-01 目录（新增 LTX-2.5）、商用许可分层过滤与本地账本">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MuxGate — 44 模型 2026-12 计价目录（含 HappyWan 45s）、停服护栏与本地账本">
-  <meta name="twitter:description" content="升级至 44 模型 2026-12-31 目录（新增阿里 HappyWan 与 HappyWan Prime 最高 45s 长镜 / 70 参考，涵盖 Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），支持 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。">
+  <meta name="twitter:title" content="MuxGate — 47 模型 2027-01 目录（新增 LTX-2.5）、商用许可分层过滤与本地账本">
+  <meta name="twitter:description" content="升级至 47 模型 2027-01 目录（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，涵盖 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2、wan3.0-video、Kling 4.5、Vidu Q3 等），全链路建模与透出 license_tier 四档商用许可并支持 API/CLI/MCP 过滤，保留 Sora 停服护栏与本地模拟账本。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/muxgate/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/muxgate/#app",
       "name": "MuxGate",
-      "description": "升级至 44 模型 2026-12-31 目录（新增阿里 HappyWan 与 HappyWan Prime 最高 45s 长镜 / 70 参考，涵盖 Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），支持 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。",
+      "description": "升级至 47 模型 2027-01 目录（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，涵盖 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2、wan3.0-video、Kling 4.5、Vidu Q3 等），全链路建模与透出 license_tier 四档商用许可并支持 API/CLI/MCP 过滤，保留 Sora 停服护栏与本地模拟账本。",
       "url": "https://xixihhhh.github.io/zh/tools/muxgate/",
       "image": "https://xixihhhh.github.io/muxgate/assets/social-preview.png",
-      "softwareVersion": "0.7.1",
+      "softwareVersion": "0.7.2",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.7.1",
+      "downloadUrl": "https://github.com/xixihhhh/muxgate/releases/tag/v0.7.2",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,17 +90,17 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 视频制作与交付</a>
       <header class="intro"><span class="product">MuxGate</span>
-        <h1>44 模型 2026-12 计价目录（含 HappyWan 45s）、停服护栏与本地账本</h1><p>升级至 44 模型 2026-12-31 目录（新增阿里 HappyWan 与 HappyWan Prime 最高 45s 长镜 / 70 参考，涵盖 Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），支持 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。</p>
+        <h1>47 模型 2027-01 目录（新增 LTX-2.5）、商用许可分层过滤与本地账本</h1><p>升级至 47 模型 2027-01 目录（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，涵盖 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2、wan3.0-video、Kling 4.5、Vidu Q3 等），全链路建模与透出 license_tier 四档商用许可并支持 API/CLI/MCP 过滤，保留 Sora 停服护栏与本地模拟账本。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/muxgate/">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/muxgate">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>打开离线预算沙盘一键对比 2026-12 一线视频模型（含 HappyWan / HappyWan Prime 45s 滑块、Muse Video 2、MAGI-2.5、Wan 3.0 与本地免费 comfyui/ltx-2），体验 sora-2 退役告警与一键切换 Seedance 2.6，并测试六路并发幂等与熔断。</p>
+        <p>打开离线预算沙盘体验 47 模型 2027-01 目录、许可等级徽章、1440p 选项与 LTX-2.5 Fast/Pro/ComfyUI 预设，触发 sora-2 退役告警并测试六路并发幂等与熔断。</p>
 
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>支持的媒体 API 请求、muxgate catalog / estimate 命令行查询、配置和可选的上游连接。</dd></div>
-          <div><dt>输出</dt><dd>带 active/legacy/deprecated 元数据的模型目录、含停服告警的预算估算、任务订单号与可筛选 CSV 账本。</dd></div>
-          <div><dt>使用边界</dt><dd>暂停接单不会取消已受理的任务。OpenAI Sora API 已于 2026-09-24 停服，历史账本保留兼容但标记 deprecated 并提示迁移。结果不明确时先对照服务方账单，避免重复下单。</dd></div>
+          <div><dt>输入</dt><dd>支持的媒体 API 请求、muxgate catalog --license-tier / estimate 命令行查询、配置和可选的上游连接。</dd></div>
+          <div><dt>输出</dt><dd>带 license_tier 商用许可与 active/legacy/deprecated 元数据的模型目录、含停服告警的预算估算、任务订单号与可筛选 CSV 账本。</dd></div>
+          <div><dt>使用边界</dt><dd>暂停接单不会取消已受理的任务，内置费率为可配置参考单价。OpenAI Sora API 已于 2026-09-24 停服，历史账本保留兼容但标记 deprecated 并提示迁移。结果不明确时先对照服务方账单。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
@@ -108,22 +108,22 @@
         <div class="codebox"><pre><code id="first-run">brew install xixihhhh/tap/muxgate
 muxgate serve --mode dry-run</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
-        <p>用 muxgate catalog 查询 2026-12 44 模型目录及其 active/legacy/deprecated 生命周期状态（含阿里 HappyWan 与 HappyWan Prime 45s 长镜、Seedance 2.6、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），并查看 sora-2 停服迁移提示。</p>
-        <div class="codebox"><pre><code id="catalog-run">muxgate catalog --modality video
-muxgate estimate --model happywan --duration 45 --resolution 1080p --audio
+        <p>用 muxgate catalog 查询 2027-01 47 模型目录及其 license_tier 四档商用许可与生命周期状态（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，含阿里 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2 等），支持按许可分层过滤并透出 sora-2 停服迁移提示。</p>
+        <div class="codebox"><pre><code id="catalog-run">muxgate catalog --modality video --license-tier commercial-api
+muxgate estimate --model ltx-2.5-fast --duration 20 --resolution 1440p --audio
 muxgate estimate --model sora-2</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="catalog-run">复制</button></div>
 
 
-        <div class="codebox"><pre><code id="docker-pull">docker pull ghcr.io/xixihhhh/muxgate:0.7.1</code></pre>
+        <div class="codebox"><pre><code id="docker-pull">docker pull ghcr.io/xixihhhh/muxgate:0.7.2</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="docker-pull">复制</button></div>
         <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
 scoop install xixihhhh/muxgate</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">复制</button></div>
-        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.7.1">MuxGate · v0.7.1 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/tag/v0.7.2">MuxGate · v0.7.2 · MIT · Go <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_darwin_amd64.tar.gz">muxgate_0.7.1_darwin_amd64.tar.gz</a><code>b87c9394ca3eb8bf9e347f4f7b17d259c53975d5efb1c498c90a8084574b5c10</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_darwin_arm64.tar.gz">muxgate_0.7.1_darwin_arm64.tar.gz</a><code>4b376e04b6f4a1060cbfd509068283703f04d35a29e5c269821df5c656b1da81</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_linux_amd64.tar.gz">muxgate_0.7.1_linux_amd64.tar.gz</a><code>1d479afe54cf7ebb676f49d800fb20ae7d43e019ac90617927419153c44b9905</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_linux_arm64.tar.gz">muxgate_0.7.1_linux_arm64.tar.gz</a><code>fb5122887129749d2d7b95173cc26cb3f4c3476a8e1a3b2fccba0434558c7286</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_windows_amd64.zip">muxgate_0.7.1_windows_amd64.zip</a><code>b95533e3a52938a2e004a51585c7f7c8b5a08cabe0219d1ad181516cb759e3c0</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/muxgate_0.7.1_windows_arm64.zip">muxgate_0.7.1_windows_arm64.zip</a><code>512bed960bcd3e86db990a62fec92986b1a46cc9e781dbc1f8997d34f91f3635</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.1/SHA256SUMS.txt">SHA256SUMS.txt</a><code>46f84a82a0eb3b0e614858e8ced0ca17ec86dd99a1653a223a5dd4da08b2ceb4</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_darwin_amd64.tar.gz">muxgate_0.7.2_darwin_amd64.tar.gz</a><code>b649ed0cb0e45dde35be42296df4c367430a35cbf630a36a0937146bae12b33d</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_darwin_arm64.tar.gz">muxgate_0.7.2_darwin_arm64.tar.gz</a><code>7b73a3df25b52daa58462cf3b84253c49aa62882bf15b62a0b5a45405b869c50</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_linux_amd64.tar.gz">muxgate_0.7.2_linux_amd64.tar.gz</a><code>16e8178cf9b0d05be506af8a19da2af7bd4dff8e8144fb3822c58b37c0173c42</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_linux_arm64.tar.gz">muxgate_0.7.2_linux_arm64.tar.gz</a><code>d61edf7d8d12abe96164a2745839b16b72bc72b7cdd013475e8f8ba107be577d</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_windows_amd64.zip">muxgate_0.7.2_windows_amd64.zip</a><code>d23b0dd799e1f6cab6d365431f526e350a5768439e427b8c6cea20f1a2c9320b</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/muxgate_0.7.2_windows_arm64.zip">muxgate_0.7.2_windows_arm64.zip</a><code>ea2f7c58b64b05286326870fe608544e42b995b864918739d754f3204815fce1</code></li><li><a class="inline" href="https://github.com/xixihhhh/muxgate/releases/download/v0.7.2/SHA256SUMS.txt">SHA256SUMS.txt</a><code>6187d0f7c281123a5f6a317c0d2ccf872c206e10ae66044b6a2e3a5417e0e9e7</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/muxgate/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

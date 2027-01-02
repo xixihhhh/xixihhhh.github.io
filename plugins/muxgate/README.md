@@ -1,12 +1,12 @@
 # MuxGate
 
-Estimate and cap media spend across 44 models (Alibaba HappyWan & HappyWan Prime up to 45s / 70 refs, Seedance 2.6 / Flash, MAGI-2.5 & MAGI-2, Muse Video 2 at $0.08/s, wan3.0-video, Kling 4.5, MiniMax H3, Vidu Q3, Luma Ray 3, LTX-2 and local $0.00 comfyui/ltx-2) with active/legacy/deprecated lifecycle metadata, Sora shutdown migration warnings, dry-run dedupe and CSV ledger export.
+Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.
 
-升级至 44 模型 2026-12-31 目录（新增阿里 HappyWan 与 HappyWan Prime 最高 45s 长镜 / 70 参考，涵盖 Seedance 2.6 / Flash、MAGI-2.5 与 MAGI-2、Muse Video 2 $0.08/s、wan3.0-video、Kling 4.5、MiniMax H3、Vidu Q3、Luma Ray 3、LTX-2 与本地免费 comfyui/ltx-2），支持 muxgate catalog 与生命周期字段，保留 sora-2 历史账本兼容并透出 2026-09-24 停服迁移告警。
+升级至 47 模型 2027-01 目录（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，涵盖 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2、wan3.0-video、Kling 4.5、Vidu Q3 等），全链路建模与透出 license_tier 四档商用许可并支持 API/CLI/MCP 过滤，保留 Sora 停服护栏与本地模拟账本。
 
-Install MuxGate v0.7.1 on PATH using the Studio tap or Scoop bucket. MCP starts in dry-run mode.
+Install MuxGate v0.7.2 on PATH using the Studio tap or Scoop bucket. MCP starts in dry-run mode.
 
-Freezing submissions does not cancel existing work. OpenAI Sora API shut down on 2026-09-24; sora-2 entries remain readable for historical ledgers with deprecated status and migration hints. Check disputed charges against the provider bill before retrying.
+Freezing submissions does not cancel existing work. Built-in prices are configurable reference rates. OpenAI Sora API shut down on 2026-09-24; sora-2 entries remain readable for historical ledgers with deprecated status and migration hints.
 
 Includes a local stdio MCP server configuration. Review the command before enabling it.
 
@@ -25,4 +25,4 @@ codex plugin add muxgate@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/muxgate/) · [中文说明](https://xixihhhh.github.io/zh/tools/muxgate/)
 
-[Release v0.7.1](https://github.com/xixihhhh/muxgate/releases/tag/v0.7.1) · [Source](https://github.com/xixihhhh/muxgate/tree/361c451a13ad012320a0f1031ac6a60ab61fceaa) · [License](LICENSE)
+[Release v0.7.2](https://github.com/xixihhhh/muxgate/releases/tag/v0.7.2) · [Source](https://github.com/xixihhhh/muxgate/tree/13161596dc4066d059a3f2ea7c51fdc8525163c6) · [License](LICENSE)

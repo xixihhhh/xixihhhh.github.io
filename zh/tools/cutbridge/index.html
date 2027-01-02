@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CutBridge — 零上传浏览器拖拽诊断、时间线互转与显式修补</title>
-  <meta name="description" content="浏览器零上传拖拽诊断 OTIO、FCPXML、xmeml、EDL 与剪映草稿，通过显式修补开关展平嵌套、拆分重叠字幕轨、校准音画偏移与回链消歧，默认转换结果保持不变。">
+  <title>CutBridge — 开源 Agent 非破坏性时间线补丁协议、C2PA 血统验真与多轨演练台</title>
+  <meta name="description" content="推出零依赖开源 Agent 非破坏性时间线补丁协议 Timeline Patch v1（5 类原子操作 + 逐帧无损 inversePatch 撤销，与 ClipForge v0.20.0 互通）及跨格式 C2PA/ClipForge/NodeReel 血统验真（verify-provenance），内置 16 个 MCP 工具并全面升级纯浏览器零上传多轨互动演练台。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/cutbridge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/cutbridge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/cutbridge/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="CutBridge — 零上传浏览器拖拽诊断、时间线互转与显式修补">
-  <meta property="og:description" content="浏览器零上传拖拽诊断 OTIO、FCPXML、xmeml、EDL 与剪映草稿，通过显式修补开关展平嵌套、拆分重叠字幕轨、校准音画偏移与回链消歧，默认转换结果保持不变。">
+  <meta property="og:title" content="CutBridge — 开源 Agent 非破坏性时间线补丁协议、C2PA 血统验真与多轨演练台">
+  <meta property="og:description" content="推出零依赖开源 Agent 非破坏性时间线补丁协议 Timeline Patch v1（5 类原子操作 + 逐帧无损 inversePatch 撤销，与 ClipForge v0.20.0 互通）及跨格式 C2PA/ClipForge/NodeReel 血统验真（verify-provenance），内置 16 个 MCP 工具并全面升级纯浏览器零上传多轨互动演练台。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/cutbridge/">
   <meta property="og:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
-  <meta property="og:image:alt" content="CutBridge — 零上传浏览器拖拽诊断、时间线互转与显式修补">
+  <meta property="og:image:alt" content="CutBridge — 开源 Agent 非破坏性时间线补丁协议、C2PA 血统验真与多轨演练台">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CutBridge — 零上传浏览器拖拽诊断、时间线互转与显式修补">
-  <meta name="twitter:description" content="浏览器零上传拖拽诊断 OTIO、FCPXML、xmeml、EDL 与剪映草稿，通过显式修补开关展平嵌套、拆分重叠字幕轨、校准音画偏移与回链消歧，默认转换结果保持不变。">
+  <meta name="twitter:title" content="CutBridge — 开源 Agent 非破坏性时间线补丁协议、C2PA 血统验真与多轨演练台">
+  <meta name="twitter:description" content="推出零依赖开源 Agent 非破坏性时间线补丁协议 Timeline Patch v1（5 类原子操作 + 逐帧无损 inversePatch 撤销，与 ClipForge v0.20.0 互通）及跨格式 C2PA/ClipForge/NodeReel 血统验真（verify-provenance），内置 16 个 MCP 工具并全面升级纯浏览器零上传多轨互动演练台。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/cutbridge/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/cutbridge/#app",
       "name": "CutBridge",
-      "description": "浏览器零上传拖拽诊断 OTIO、FCPXML、xmeml、EDL 与剪映草稿，通过显式修补开关展平嵌套、拆分重叠字幕轨、校准音画偏移与回链消歧，默认转换结果保持不变。",
+      "description": "推出零依赖开源 Agent 非破坏性时间线补丁协议 Timeline Patch v1（5 类原子操作 + 逐帧无损 inversePatch 撤销，与 ClipForge v0.20.0 互通）及跨格式 C2PA/ClipForge/NodeReel 血统验真（verify-provenance），内置 16 个 MCP 工具并全面升级纯浏览器零上传多轨互动演练台。",
       "url": "https://xixihhhh.github.io/zh/tools/cutbridge/",
       "image": "https://xixihhhh.github.io/cutbridge/assets/social-preview.png",
-      "softwareVersion": "0.8.0",
+      "softwareVersion": "0.9.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.8.0",
+      "downloadUrl": "https://github.com/xixihhhh/cutbridge/releases/tag/v0.9.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,13 +90,13 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 视频制作与交付</a>
       <header class="intro"><span class="product">CutBridge</span>
-        <h1>零上传浏览器拖拽诊断、时间线互转与显式修补</h1><p>浏览器零上传拖拽诊断 OTIO、FCPXML、xmeml、EDL 与剪映草稿，通过显式修补开关展平嵌套、拆分重叠字幕轨、校准音画偏移与回链消歧，默认转换结果保持不变。</p>
+        <h1>开源 Agent 非破坏性时间线补丁协议、C2PA 血统验真与多轨演练台</h1><p>推出零依赖开源 Agent 非破坏性时间线补丁协议 Timeline Patch v1（5 类原子操作 + 逐帧无损 inversePatch 撤销，与 ClipForge v0.20.0 互通）及跨格式 C2PA/ClipForge/NodeReel 血统验真（verify-provenance），内置 16 个 MCP 工具并全面升级纯浏览器零上传多轨互动演练台。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/cutbridge/?lang=zh">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/cutbridge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>打开零上传浏览器诊断台，直接加载 9 组内置样本或拖入本地工程勾选显式修复并预览前后差异，也可查看 13 个 ASWF OTIO 样本与 88 例兼容矩阵（12 通过、51 降级、11 拒读、14 失败）。</p>
+        <p>打开零上传多轨时间线演练台实测 5 种原子补丁、一键无损撤销与多格式本地导出，加载绿/黄/红三组真实样本体验 C2PA 血统验真，也可查看 13 个 ASWF OTIO 样本与零变动的 88 例兼容矩阵。</p>
         <div class="receipt-links">
-          <a class="inline" href="https://xixihhhh.github.io/cutbridge/inspector.html?lang=zh">零上传浏览器拖拽诊断台 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+          <a class="inline" href="https://xixihhhh.github.io/cutbridge/inspector.html?lang=zh">多轨时间线补丁与 C2PA 血统演练台 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
           <a class="inline" href="https://xixihhhh.github.io/cutbridge/otio-benchmark.html?lang=zh">13 个 ASWF OTIO 样本 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
           <a class="inline" href="https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=zh">88 例兼容矩阵 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
           <a class="inline" href="https://xixihhhh.github.io/cutbridge/sync-report.html">音画同步报告 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
@@ -104,33 +104,37 @@
         </div>
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>可读草稿、交换文件或镜头清单。检查音画同步时另备成片和参考音轨。</dd></div>
-          <div><dt>输出</dt><dd>可编辑时间线、转换损失与修补报告、修复标记 CSV 及 OTIO、FCPXML、xmeml、剪映与镜头清单导出，原工程保持不动。</dd></div>
-          <div><dt>使用边界</dt><dd>修补流水线默认关闭、按需显式启用。时间线结构一致也可能缺片，请对可信文件启用 --check-media 并在目标剪辑软件中复核回放。</dd></div>
+          <div><dt>输入</dt><dd>可读草稿、交换文件或镜头清单，以及可选的 Timeline Patch v1 补丁文件或 C2PA/ClipForge/NodeReel 血统清单。</dd></div>
+          <div><dt>输出</dt><dd>补丁后时间线与可逆 inversePatch 撤销包、红黄绿灯血统合规报告、修补前后差异、修复标记 CSV 及 OTIO/FCPXML/xmeml/剪映/镜头清单导出。</dd></div>
+          <div><dt>使用边界</dt><dd>运行时零外部依赖，默认转换与 88 组原始语料保持零变动。时间线结构一致不代表原片齐全，请对可信路径启用 --check-media 或 --check-files 并在目标剪辑软件复核。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz cutbridge convert --example hotclip --to fcpxml -o handoff.fcpxml</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
         <p>转换后可在 handoff.fcpxml 里看到两段画面和两条字幕。内置样例没有附原片，下面的命令应报告缺片并返回 1。请只对可信工程检查本机路径。</p>
-        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
+        <div class="codebox"><pre><code id="media-check">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz cutbridge inspect --example hotclip --to manifest --check-media --fail-on-red --json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="media-check">复制</button></div>
+        <p>使用 cutbridge patch 执行可逆非破坏性 Timeline Patch v1 编辑并生成无损撤销补丁，或用 cutbridge verify-provenance 跨格式验真 ClipForge/NodeReel/C2PA 镜头血统与商用许可合规。</p>
+        <div class="codebox"><pre><code id="patch-provenance-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz cutbridge patch input.otio --patch edit.patch.json --to otio --out patched.otio --inverse-out undo.patch.json
+npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz cutbridge verify-provenance input.otio --provenance provenance.json --fail-on-red --json</code></pre>
+    <button type="button" class="copy-btn" data-copy-btn data-copy-target="patch-provenance-run">复制</button></div>
         <p>需要修补嵌套、重叠字幕轨、音画偏移或回链冲突时，可显式启用 cutbridge repair 开关；默认转换语义保持不变。</p>
-        <div class="codebox"><pre><code id="repair-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge repair input.xml --to otio --all-safe --out repaired.otio --report-json repair-report.json</code></pre>
+        <div class="codebox"><pre><code id="repair-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz cutbridge repair input.xml --to otio --all-safe --out repaired.otio --report-json repair-report.json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="repair-run">复制</button></div>
         <p>退出码 0 表示矩阵执行完毕。请查看 summary.fail 中的失败数，再到目标剪辑软件里验证实际效果。</p>
-        <div class="codebox"><pre><code id="matrix-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz cutbridge conformance run --json</code></pre>
+        <div class="codebox"><pre><code id="matrix-run">npx -y --ignore-scripts --package https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz cutbridge conformance run --json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="matrix-run">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/cutbridge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.8.0">CutBridge · v0.8.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.9.0">CutBridge · v0.9.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz">cutbridge-0.8.0.tgz</a><code>f6776134922810a81a46fdaf0ceb702b1d5e99ea061505244e36ddddc26b0bd0</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.8.0/cutbridge-0.8.0.tgz.sha256">cutbridge-0.8.0.tgz.sha256</a><code>eafd76fafe0ae1d6d1ca51ca85c093f280c1f543b75e6777e8a966bdf535f23d</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz">cutbridge-0.9.0.tgz</a><code>c2e8f93ac414ad13487c153af543d7284fc5afd7fca51e92b5c67cd41c5974b8</code></li><li><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz.sha256">cutbridge-0.9.0.tgz.sha256</a><code>e921cd817e0ec8bde541aa7994bd96448d8b596ee5522dc95cd6f6b6e2fdba8b</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/cutbridge/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

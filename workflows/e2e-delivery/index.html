@@ -112,7 +112,7 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#proofs">Demos</a><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="delivery">
-    <a class="back" href="/#proofs">‹ All eight demos</a>
+    <a class="back" href="/#proofs">‹ All nine demos</a>
     <header class="intro">
       <h1>Pier Seven · A 60-second short in five steps</h1>
       <p>A courier arrives on Pier Seven. The caption says Four. Follow the correction from the script to the masked master.</p>
@@ -143,7 +143,7 @@
         <a class="inline" href="/assets/pier-seven/receipts.json">All hashes and tool versions</a>
       </div>
       <section class="receipt" id="step-1">
-      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.6.1">Dramake v1.6.1</a><h3>Find two continuity errors</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.0">Dramake v1.7.0</a><h3>Find two continuity errors</h3></div>
       <div>
         <p>Episode two opens with a red coat and a broken seal. Dramake proposes two field changes. Applying the reviewed patch to a copy restores the yellow coat and sealed letter. Both conflicts clear and all ten lines survive.</p>
 
@@ -154,7 +154,7 @@
         <code class="checksum">SHA-256 c6319b8a86ae120f9a06bde50e7b4bebdcb4e76dc2160dbbcff3ab049d1feabd</code>
       </div>
     </section><section class="receipt" id="step-2">
-      <div><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.8.0">CutBridge v0.8.0</a><h3>Keep a line across the cut</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/cutbridge/releases/tag/v0.9.0">CutBridge v0.9.0</a><h3>Keep a line across the cut</h3></div>
       <div>
         <p>The line from 18.5 to 23.5 seconds spans the 21-second cut. The manifest keeps both fragments and one whole cue. FCPXML read-back flags 7 warnings. Check the media paths before opening the edit. Adapter results for 88 cases include 12 passes, 51 degradations, 11 rejected inputs and 14 failures. Commercial editors were not tested.</p>
 
@@ -179,7 +179,7 @@
         <code class="checksum">SHA-256 815c0cafc94272d7557d03f2d559a7db34acd12127d548a222785bdb2c91a2e4</code>
       </div>
     </section><section class="receipt" id="step-4">
-      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.43.1">HotClip v0.43.1</a><h3>Fix Four to Seven</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.43.2">HotClip v0.43.2</a><h3>Fix Four to Seven</h3></div>
       <div>
         <p>Both exports use brand-style.v1. HotClip reuses the first edit with --captions-only. All seven segments, 1440 frame times and the decoded audio match. The old approval is rejected on the corrected edit.</p>
         <div class="caption-pair">
@@ -190,7 +190,7 @@
           <a class="inline" href="/assets/pier-seven/revision.json" download>revision.json</a>
           <a class="inline" href="/assets/pier-seven/brand-style.v1.json">Brand style</a><a class="inline" href="/assets/pier-seven/corrected.srt">Corrected captions</a>
         </div>
-        <code class="checksum">SHA-256 7970d1ed9b6eaf42203d39f346faa7178484a36ab615624837e418858bc28992</code>
+        <code class="checksum">SHA-256 b50ec5ba0cfdf95f0f442b9f2b762d69af56affb2e2737d50db984fe03613f9d</code>
       </div>
     </section><section class="receipt" id="step-5">
       <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0">ScreenForge v0.5.0</a><h3>Mask before zooming</h3></div>
@@ -212,7 +212,7 @@
   set -eu
   cd &quot;$(mktemp -d ./pier-seven.XXXXXX)&quot;
   curl -fLsS --retry 3 -o replay.zip https://xixihhhh.github.io/assets/pier-seven/replay.zip
-  echo '44c9740b6682fbe792715a719a944b2ada30ee0a50c4b11819c9189bd473fbe7  replay.zip' | shasum -a 256 -c -
+  echo '4ae8c4767755eccd96138317c74c300095be5a630e43b64c8b867c5d3a6a9d42  replay.zip' | shasum -a 256 -c -
   unzip -q replay.zip
   python3.12 replay.py --prepare
   python3.12 replay.py

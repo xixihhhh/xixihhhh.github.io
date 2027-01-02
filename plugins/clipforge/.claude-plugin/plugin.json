@@ -1,7 +1,7 @@
 {
   "name": "clipforge",
-  "version": "0.19.1",
-  "description": "Preflight Alibaba HappyWan (Wan 4.0, 45s continuous shots / 70 multimodal refs), Seedance 2.6 / 2.6 Flash, Sand.ai MAGI-2.5 (70 refs) & MAGI-2, Meta Muse Video 2, Wan 3.0, Veo 3.1, Vidu Q3 and LTX-2 with local Sora API deprecation guards, run deterministic FFmpeg export QC and export OTIO/FCPXML/xmeml packages.",
+  "version": "0.20.0",
+  "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and run FFmpeg export QC.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
