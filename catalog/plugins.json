@@ -4,117 +4,139 @@
     {
       "name": "hotclip",
       "project": "hotclip",
-      "version": "0.43.2",
+      "version": "0.43.3",
       "source": "./plugins/hotclip",
-      "revision": "da5a4e5d9e260e43ef56750a87475c37edaddce3",
+      "revision": "c84eaca63e2fda641f71f0d7d5971900c423eefb",
       "mcp": true,
-      "file": "hotclip-mcp-0.43.2.tgz",
-      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.43.2/hotclip-mcp-0.43.2.tgz",
-      "sha256": "feaf66f4753911c527d4de4009eac9b7b8d0de8af8fbb2ab77ac252c270d9241"
+      "file": "hotclip-mcp-0.43.3.tgz",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.43.3/hotclip-mcp-0.43.3.tgz",
+      "sha256": "3af8fea5f2e35ca810e89279c3079bac566bd3fef6037efb02fe6e93c0865050"
     },
     {
       "name": "clipforge",
       "project": "clipforge",
-      "version": "0.20.0",
+      "version": "0.20.1",
       "source": "./plugins/clipforge",
-      "revision": "6d4cd2d084d4d74198f0ea9c49396123efa63cb0",
+      "revision": "c6b7d0666a8d849e4518c271b26fe0efb617057d",
       "mcp": true,
-      "file": "clipforge-mcp-0.6.0.tgz",
-      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.20.0/clipforge-mcp-0.6.0.tgz",
-      "sha256": "4936e886438c6c553377adedbcde2078501ec62c0db4fdd97c09820d475bd9d5"
+      "file": "clipforge-mcp-0.6.1.tgz",
+      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.20.1/clipforge-mcp-0.6.1.tgz",
+      "sha256": "1439790b4f62af1b122dec5cfc3df68b30933369dece001a967616e678e90fcb"
     },
     {
       "name": "cutbridge",
       "project": "cutbridge",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "source": "./plugins/cutbridge",
-      "revision": "b48d816243f624ca02f166351f9d6be808238a0f",
+      "revision": "0d7ee98703be40e3692fd3086fb67f814f37604d",
       "mcp": true,
-      "file": "cutbridge-0.9.0.tgz",
-      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.9.0/cutbridge-0.9.0.tgz",
-      "sha256": "c2e8f93ac414ad13487c153af543d7284fc5afd7fca51e92b5c67cd41c5974b8"
+      "file": "cutbridge-0.9.1.tgz",
+      "url": "https://github.com/xixihhhh/cutbridge/releases/download/v0.9.1/cutbridge-0.9.1.tgz",
+      "sha256": "8d3ebdcf14f6ac7bd79985f473b27064f7feefffe0c384312e2140dd0edf1f3b"
+    },
+    {
+      "name": "cutstudio",
+      "project": "cutstudio",
+      "version": "0.1.0",
+      "source": "./plugins/cutstudio",
+      "revision": "3ba3bece7c498a43c1463a5f99a749dac223e5c8",
+      "mcp": true,
+      "file": "cutstudio-0.1.0.tgz",
+      "url": "https://github.com/xixihhhh/cutstudio/releases/download/v0.1.0/cutstudio-0.1.0.tgz",
+      "sha256": "47bd38ff4ca0f18b52ca800a34c0d88ddd23a9339e7f3b15d8c11b4fc01b988f"
+    },
+    {
+      "name": "beatdeck",
+      "project": "beatdeck",
+      "version": "0.1.0",
+      "source": "./plugins/beatdeck",
+      "revision": "da353d52318f1b00d3cf363fc361a65660e11721",
+      "mcp": true,
+      "file": "beatdeck-0.1.0.tgz",
+      "url": "https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz",
+      "sha256": "aaa89cd35fb018c4589f95aabbe7157f34af99044aaad57127bae591b04a68cb"
     },
     {
       "name": "revcut",
       "project": "revcut",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "source": "./plugins/revcut",
-      "revision": "c685f5b01ce7ba30b4254a62a80f326021d3bccb",
+      "revision": "516e719ce64fa02d0247b46cf446bd1e3b0d3fa5",
       "mcp": true,
-      "file": "revcut-0.4.0.tgz",
-      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz",
-      "sha256": "246547d3fe585a9653fadd4d1490f6360301690f585849f8ddf9f43f999dd1fa"
+      "file": "revcut-0.4.1.tgz",
+      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz",
+      "sha256": "8fe8249d4693ae49b01b57a8b8ede6ba8ece45167d52c23697ff47945302f12f"
     },
     {
       "name": "dramake",
       "project": "ai-short-drama-skill",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "source": "./plugins/dramake",
-      "revision": "70e786e96661259ca54949f60b54a089704980bd",
+      "revision": "10e8ff9b0969964bfc23d1a2cc3abf510f9846b9",
       "mcp": true
     },
     {
       "name": "screenforge",
       "project": "screenforge",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "source": "./plugins/screenforge",
-      "revision": "22e83856a460b33bb512fdd8a60ca9a3669240e5",
+      "revision": "1a0e1268d534a8247f90fbfb8fc518509bdb9160",
       "mcp": true,
-      "file": "screenforge-0.5.0.tgz",
-      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.5.0/screenforge-0.5.0.tgz",
-      "sha256": "b561bf9edb723e247b0cbf160654753fb416848d69893a1dddb9e25cd2f56141"
+      "file": "screenforge-0.5.1.tgz",
+      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.5.1/screenforge-0.5.1.tgz",
+      "sha256": "c077359f99ddc710d740c9f6d42814305b1e655431abd3f81be4212ab48b0d21"
     },
     {
       "name": "nodereel",
       "project": "nodereel",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "source": "./plugins/nodereel",
-      "revision": "ccbd946a1c356eaa79a74fcd3e951cb26fe6a802",
+      "revision": "e494b2c784b5f9ffa1edefa7d5f7a7f985236cbd",
       "mcp": true,
-      "file": "nodereel-0.7.0.tgz",
-      "url": "https://github.com/xixihhhh/nodereel/releases/download/v0.7.0/nodereel-0.7.0.tgz",
-      "sha256": "9eecc49c5e23db1f1743caec6cc0036920d6335676a8036e957b0ff627e88a4b"
+      "file": "nodereel-0.7.1.tgz",
+      "url": "https://github.com/xixihhhh/nodereel/releases/download/v0.7.1/nodereel-0.7.1.tgz",
+      "sha256": "cc71e4862a401efaf0199f9e616d5054fd02aba9cab6ab5ca07aaa58308fbd3a"
     },
     {
       "name": "muxgate",
       "project": "muxgate",
-      "version": "0.7.2",
+      "version": "0.7.3",
       "source": "./plugins/muxgate",
-      "revision": "13161596dc4066d059a3f2ea7c51fdc8525163c6",
+      "revision": "40cf2fdfa531327a6cc35225787a0350698f33a7",
       "mcp": true
     },
     {
       "name": "taskproof",
       "project": "taskproof",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "source": "./plugins/taskproof",
-      "revision": "8bab6780d9e1c828b7a5456b4703eb05d3923449",
+      "revision": "61b2740cc791e439c26ebf8a9107d85a243fdddd",
       "mcp": true,
-      "file": "taskproof-0.3.0.tgz",
-      "url": "https://github.com/xixihhhh/taskproof/releases/download/v0.3.0/taskproof-0.3.0.tgz",
-      "sha256": "09b18b8183cfebe23eae87f8b4fa1d2587675df836dbdde8ce4f0fa3a1a25dbe"
+      "file": "taskproof-0.3.1.tgz",
+      "url": "https://github.com/xixihhhh/taskproof/releases/download/v0.3.1/taskproof-0.3.1.tgz",
+      "sha256": "15b889358c90ecfaef40b8a05f1610b6fbfed83e31d099576ecca55bc16c2189"
     },
     {
       "name": "mcptape",
       "project": "mcptape",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": "./plugins/mcptape",
-      "revision": "7f5a98a96fcad00041356ebcc88b297e6f01a573",
+      "revision": "fc6fad73df26f707d66b08ab517a0ceec1d46d8f",
       "mcp": false,
-      "file": "mcptape-0.5.0.tgz",
-      "url": "https://github.com/xixihhhh/mcptape/releases/download/v0.5.0/mcptape-0.5.0.tgz",
-      "sha256": "a93a431ccedee172748bef7d0ec7e0b565b79c0cdef613cb941edf836dd78d0e"
+      "file": "mcptape-0.6.0.tgz",
+      "url": "https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz",
+      "sha256": "b64912efec735193560210eb7b2711cc9c2ab32dcbae1a1936868ed1633dc293"
     },
     {
       "name": "uiproof",
       "project": "uiproof",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "source": "./plugins/uiproof",
-      "revision": "3f5dde15dedc4cba7126ab52d7644ba3aec39e2d",
+      "revision": "f38cf011445fdc488397bf5cb61c367d70b0ccd7",
       "mcp": true,
-      "file": "uiproof-0.4.0.tgz",
-      "url": "https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz",
-      "sha256": "5b693be371a9f06570bb394caf691cc778d6d92fd41b7a218831912d59720af7"
+      "file": "uiproof-0.4.1.tgz",
+      "url": "https://github.com/xixihhhh/uiproof/releases/download/v0.4.1/uiproof-0.4.1.tgz",
+      "sha256": "5b9b7f3480489d24ffe390e63a68ce7c51bf879c261052755ce70925f6e4e5d8"
     },
     {
       "name": "cleanscan",
@@ -174,13 +196,13 @@
     {
       "name": "thumblab",
       "project": "thumblab",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "source": "./plugins/thumblab",
-      "revision": "eb54a8e4489cd3ac2cc48d33223b688aba5048ed",
+      "revision": "3530a15d1cd4bbd952aca22bc670db43cf2dbb48",
       "mcp": true,
-      "file": "thumblab-0.4.0.tgz",
-      "url": "https://github.com/xixihhhh/thumblab/releases/download/v0.4.0/thumblab-0.4.0.tgz",
-      "sha256": "04a2de38006776c3ae62edf43ee17e0459a62b0de780b75609d05afbb54b5b77"
+      "file": "thumblab-0.4.1.tgz",
+      "url": "https://github.com/xixihhhh/thumblab/releases/download/v0.4.1/thumblab-0.4.1.tgz",
+      "sha256": "0bf2a73f9310acbd27e7655e3c3229b52510f6a099212437c492f3383c762bc9"
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "name": "cutstudio",
+  "version": "0.1.0",
+  "description": "Orchestrate Dramake, ClipForge, HotClip, RevCut, CutBridge and ScreenForge/BeatDeck from one zero-dependency three-pane NLE workbench with a deterministic bilingual director-intent compiler, frame-exact reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 shot provenance and 8/8 annotated MCP tools.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/cutstudio/",
+  "repository": "https://github.com/xixihhhh/cutstudio",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}

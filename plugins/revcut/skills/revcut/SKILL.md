@@ -2,7 +2,7 @@
 name: revcut
 description: "Use RevCut to keep approved takes and fit multilingual dub durations. 复核改版配音，多语言配音时长自适应拟合。"
 metadata:
-  version: 0.4.0
+  version: 0.4.1
 ---
 
 # RevCut
@@ -25,4 +25,4 @@ Use the revcut server after checking that the client is connected. Inspect the a
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/revcut/) · [Release and checksums](https://github.com/xixihhhh/revcut/releases/tag/v0.4.0)
+[Guide](https://xixihhhh.github.io/tools/revcut/) · [Release and checksums](https://github.com/xixihhhh/revcut/releases/tag/v0.4.1)

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>UIProof — Compare light and dark themes and catch layout shifts</title>
-  <meta name="description" content="Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.">
+  <meta name="description" content="Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/uiproof/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/uiproof/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/uiproof/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
   <meta property="og:title" content="UIProof — Compare light and dark themes and catch layout shifts">
-  <meta property="og:description" content="Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.">
+  <meta property="og:description" content="Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/uiproof/">
   <meta property="og:image" content="https://xixihhhh.github.io/uiproof/assets/social-preview.png">
   <meta property="og:image:alt" content="UIProof — Compare light and dark themes and catch layout shifts">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="UIProof — Compare light and dark themes and catch layout shifts">
-  <meta name="twitter:description" content="Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.">
+  <meta name="twitter:description" content="Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/uiproof/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/uiproof/#app",
       "name": "UIProof",
-      "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
+      "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.",
       "url": "https://xixihhhh.github.io/tools/uiproof/",
       "image": "https://xixihhhh.github.io/uiproof/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.4.1",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/uiproof/releases/tag/v0.4.1",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,7 +90,7 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#engineering">‹ Agent verification</a>
       <header class="intro"><span class="product">UIProof</span>
-        <h1>Compare light and dark themes and catch layout shifts</h1><p>Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.</p>
+        <h1>Compare light and dark themes and catch layout shifts</h1><p>Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/uiproof/assets/vitals-report.html">Open the 128 KB report <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/uiproof">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
@@ -105,17 +105,17 @@
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz uiproof --help</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/uiproof/releases/download/v0.4.1/uiproof-0.4.1.tgz uiproof --help</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/uiproof</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0">UIProof · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/tag/v0.4.1">UIProof · v0.4.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/demo-report.html">demo-report.html</a><code>7589f4c49b784d2f654397b5eae06d87b0f4fb0e9e0cf75e3d314380b8fd3f8d</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/proof-strip.png">proof-strip.png</a><code>8ebed58cc23fa5684fd44a06091b08cc37aa0fcb2293ce444f988ddb83399f7c</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz">uiproof-0.4.0.tgz</a><code>5b693be371a9f06570bb394caf691cc778d6d92fd41b7a218831912d59720af7</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/uiproof-0.4.0.tgz.sha256">uiproof-0.4.0.tgz.sha256</a><code>c95d7840954c657ab7605d4884c8c490f4f96ba34a5102fe18bfdaf567b1a855</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.0/vitals-report.html">vitals-report.html</a><code>3310f765374b1e269ce85af2cab7ec2824cd10aff258a72789e181234a7029a4</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.1/demo-report.html">demo-report.html</a><code>7589f4c49b784d2f654397b5eae06d87b0f4fb0e9e0cf75e3d314380b8fd3f8d</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.1/proof-strip.png">proof-strip.png</a><code>8ebed58cc23fa5684fd44a06091b08cc37aa0fcb2293ce444f988ddb83399f7c</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.1/uiproof-0.4.1.tgz">uiproof-0.4.1.tgz</a><code>5b9b7f3480489d24ffe390e63a68ce7c51bf879c261052755ce70925f6e4e5d8</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.1/uiproof-0.4.1.tgz.sha256">uiproof-0.4.1.tgz.sha256</a><code>e1c52f837afdec72708e81e03ea605b38cf3038a1951e663a4db138fbfc47f45</code></li><li><a class="inline" href="https://github.com/xixihhhh/uiproof/releases/download/v0.4.1/vitals-report.html">vitals-report.html</a><code>3310f765374b1e269ce85af2cab7ec2824cd10aff258a72789e181234a7029a4</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/uiproof/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

@@ -1,8 +1,8 @@
 # Dramake
 
-Plan and validate shots across 14 active 2027-01 video presets (adding Lightricks LTX-2.5 Fast 20s/1440p/multi-shot/A2V & LTX-2.5 Pro 10s/DFR alongside HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing and zero-CDN HTML5 animatics.
+Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).
 
-扩至 14 套 2027-01 一线视频模型分镜与预算路由（新增 Lightricks LTX-2.5 Fast 20s/1440p/多镜/A2V 与 Pro 10s/DFR，全覆盖 HappyWan 45s/70 参考、Seedance 2.6、MAGI-2.5/2、Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），全量补齐 license_tier 与 provenance_disclosure 商用合规元数据，新增 --commercial-safe-only 商用安全路由并向三生态生产包全量透传。
+覆盖 14 套 2027-01 一线视频模型分镜与预算路由（Lightricks LTX-2.5 Fast/Pro、HappyWan 45s/70 参考、Seedance 2.6、MAGI-2.5/2、Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），全量透传 license_tier 与 provenance_disclosure 合规元数据、支持 --commercial-safe-only 路由，并补齐 9/9 全标注 MCP 工具（兼容 Python SDK 1.x/2.x）与 512×512 插件图标。
 
 Python 3.10+. FFmpeg and ffprobe are needed for media checks.
 
@@ -25,4 +25,4 @@ codex plugin add dramake@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [中文说明](https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/)
 
-[Release v1.7.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.0) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/70e786e96661259ca54949f60b54a089704980bd) · [License](LICENSE)
+[Release v1.7.1](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.1) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/10e8ff9b0969964bfc23d1a2cc3abf510f9846b9) · [License](LICENSE)

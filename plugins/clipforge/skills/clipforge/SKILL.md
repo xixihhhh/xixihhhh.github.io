@@ -1,8 +1,8 @@
 ---
 name: clipforge
-description: "Use ClipForge to timeline Patch v1, C2PA shot provenance, LTX-2.5 catalog and IPv6 SSRF hardening. 时间线非破坏补丁协议、C2PA 镜头血统合规、LTX-2.5 目录与 IPv6 SSRF 加固。"
+description: "Use ClipForge to timeline Patch v1, C2PA shot provenance, LTX-2.5 catalog and 46/46 annotated MCP tools. 时间线非破坏补丁协议、C2PA 镜头血统合规、LTX-2.5 目录与 46 项全标注 MCP。"
 metadata:
-  version: 0.20.0
+  version: 0.20.1
 ---
 
 # ClipForge
@@ -25,4 +25,4 @@ Use the clipforge server after checking that the client is connected. Inspect th
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/clipforge/) · [Release and checksums](https://github.com/xixihhhh/clipforge/releases/tag/v0.20.0)
+[Guide](https://xixihhhh.github.io/tools/clipforge/) · [Release and checksums](https://github.com/xixihhhh/clipforge/releases/tag/v0.20.1)

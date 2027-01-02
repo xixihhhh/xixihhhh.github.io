@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "revcut",
-  "version": "0.4.0",
-  "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
+  "version": "0.4.1",
+  "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -10,12 +10,13 @@
   "homepage": "https://xixihhhh.github.io/tools/revcut/",
   "repository": "https://github.com/xixihhhh/revcut",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "RevCut",
         "shortDescription": "Keep approved takes and fit multilingual dub durations",
-        "longDescription": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
+        "longDescription": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/revcut/"

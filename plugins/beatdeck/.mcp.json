@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "beatdeck": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz",
+        "beatdeck",
+        "mcp"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
 name: uiproof
 description: "Use UIProof to compare light and dark themes and catch layout shifts. 对照亮暗双主题，找出页面跳动。"
 metadata:
-  version: 0.4.0
+  version: 0.4.1
 ---
 
 # UIProof
@@ -25,4 +25,4 @@ Use the uiproof server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/uiproof/) · [Release and checksums](https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0)
+[Guide](https://xixihhhh.github.io/tools/uiproof/) · [Release and checksums](https://github.com/xixihhhh/uiproof/releases/tag/v0.4.1)

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RevCut — Keep approved takes and fit multilingual dub durations</title>
-  <meta name="description" content="Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds and export back to FCPXML or OTIO.">
+  <meta name="description" content="Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/revcut/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/revcut/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/revcut/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
   <meta property="og:title" content="RevCut — Keep approved takes and fit multilingual dub durations">
-  <meta property="og:description" content="Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds and export back to FCPXML or OTIO.">
+  <meta property="og:description" content="Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/revcut/">
   <meta property="og:image" content="https://xixihhhh.github.io/revcut/assets/social-preview.png">
   <meta property="og:image:alt" content="RevCut — Keep approved takes and fit multilingual dub durations">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="RevCut — Keep approved takes and fit multilingual dub durations">
-  <meta name="twitter:description" content="Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds and export back to FCPXML or OTIO.">
+  <meta name="twitter:description" content="Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/revcut/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/revcut/#app",
       "name": "RevCut",
-      "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
+      "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
       "url": "https://xixihhhh.github.io/tools/revcut/",
       "image": "https://xixihhhh.github.io/revcut/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.4.1",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/revcut/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/revcut/releases/tag/v0.4.1",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,7 +90,7 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">RevCut</span>
-        <h1>Keep approved takes and fit multilingual dub durations</h1><p>Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds and export back to FCPXML or OTIO.</p>
+        <h1>Keep approved takes and fit multilingual dub durations</h1><p>Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (&gt;1.25x), duck M&amp;E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/revcut/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/revcut">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
@@ -108,20 +108,20 @@
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 22.14+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz revcut demo --out revcut-quickstart</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz revcut demo --out revcut-quickstart</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
         <p>Evaluate multilingual dub slot ratios (green/amber/red) and optionally render pitch-preserving atempo (−16 LUFS) aligned stems without speeding red overruns (>1.25x).</p>
-        <div class="codebox"><pre><code id="fit-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz revcut fit --plan revcut-quickstart/plan.json --lang en --report fit-report.json</code></pre>
+        <div class="codebox"><pre><code id="fit-run">npx -y --package https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz revcut fit --plan revcut-quickstart/plan.json --lang en --report fit-report.json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="fit-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/revcut</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.4.0">RevCut · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.4.1">RevCut · v0.4.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/course.zip">course.zip</a><code>c4612766694b1890c888fadb52898d060a1648b7d16a9fa019077d58d62ecf82</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/project.schema.json">project.schema.json</a><code>0c0b6492b38e822f30eeaabab227369ca94b23bd1cef1a987a2c914f42001e35</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz">revcut-0.4.0.tgz</a><code>246547d3fe585a9653fadd4d1490f6360301690f585849f8ddf9f43f999dd1fa</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz.sha256">revcut-0.4.0.tgz.sha256</a><code>918065b4d851d4ee1d1aac6430e63fd4bdc7cc0ec0fded7883e4d2133418197c</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.1/course.zip">course.zip</a><code>c4612766694b1890c888fadb52898d060a1648b7d16a9fa019077d58d62ecf82</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.1/project.schema.json">project.schema.json</a><code>0c0b6492b38e822f30eeaabab227369ca94b23bd1cef1a987a2c914f42001e35</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz">revcut-0.4.1.tgz</a><code>8fe8249d4693ae49b01b57a8b8ede6ba8ece45167d52c23697ff47945302f12f</code></li><li><a class="inline" href="https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz.sha256">revcut-0.4.1.tgz.sha256</a><code>bb1920da86ec8a48b685414c93ef478f3c291802c86e89455249484862205281</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/revcut/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hotclip",
-  "version": "0.43.2",
-  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
+  "version": "0.43.3",
+  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, harden remote URL/RSS/media downloads against IPv6/IPv4-mapped SSRF, and ship 16/16 annotated MCP 2026 tools with a 512×512 directory-ready plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -10,12 +10,13 @@
   "homepage": "https://xixihhhh.github.io/tools/hotclip/",
   "repository": "https://github.com/xixihhhh/hotclip",
   "license": "AGPL-3.0-only",
+  "icon": "./.claude-plugin/icon.png",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "HotClip",
-        "shortDescription": "Reuse a series layout, optical bilingual captions, EBU R128 mastering and IPv6 SSRF hardening",
-        "longDescription": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
+        "shortDescription": "Reuse a series layout, optical bilingual captions, EBU R128 mastering and 16/16 annotated MCP tools",
+        "longDescription": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, harden remote URL/RSS/media downloads against IPv6/IPv4-mapped SSRF, and ship 16/16 annotated MCP 2026 tools with a 512×512 directory-ready plugin icon.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/hotclip/"

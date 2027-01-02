@@ -1,8 +1,8 @@
 ---
 name: nodereel
-description: "Use NodeReel to dAG C2PA provenance bundles, LTX-2.5 & licenseTier catalog and batch sweeps. DAG 级联 C2PA 血统证明、LTX-2.5 与全目录许可分层和批产扫参。"
+description: "Use NodeReel to dAG C2PA provenance bundles, LTX-2.5 & licenseTier catalog and 13/13 annotated MCP. DAG 级联 C2PA 血统证明、LTX-2.5 目录与 13 项全标注 MCP。"
 metadata:
-  version: 0.7.0
+  version: 0.7.1
 ---
 
 # NodeReel
@@ -25,4 +25,4 @@ Use the nodereel server after checking that the client is connected. Inspect the
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/nodereel/) · [Release and checksums](https://github.com/xixihhhh/nodereel/releases/tag/v0.7.0)
+[Guide](https://xixihhhh.github.io/tools/nodereel/) · [Release and checksums](https://github.com/xixihhhh/nodereel/releases/tag/v0.7.1)

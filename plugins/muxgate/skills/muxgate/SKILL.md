@@ -1,8 +1,8 @@
 ---
 name: muxgate
-description: "Use MuxGate to 47-model 2027-01 catalog (LTX-2.5 & HappyWan), license_tier compliance filtering and local ledger. 47 模型 2027-01 目录（新增 LTX-2.5）、商用许可分层过滤与本地账本。"
+description: "Use MuxGate to 47-model 2027-01 catalog (LTX-2.5 & HappyWan), license_tier filtering and 10/10 annotated MCP. 47 模型 2027-01 目录（含 LTX-2.5）、商用许可分层与 10 项全标注 MCP。"
 metadata:
-  version: 0.7.2
+  version: 0.7.3
 ---
 
 # MuxGate
@@ -19,10 +19,10 @@ Freezing submissions does not cancel existing work. Built-in prices are configur
 
 ## Local setup
 
-Install MuxGate v0.7.2 on PATH using the Studio tap or Scoop bucket. MCP starts in dry-run mode.
+Install MuxGate v0.7.3 on PATH using the Studio tap or Scoop bucket. MCP starts in dry-run mode.
 
 Use the muxgate server after checking that the client is connected. Inspect the available tools before calling one.
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/muxgate/) · [Release and checksums](https://github.com/xixihhhh/muxgate/releases/tag/v0.7.2)
+[Guide](https://xixihhhh.github.io/tools/muxgate/) · [Release and checksums](https://github.com/xixihhhh/muxgate/releases/tag/v0.7.3)

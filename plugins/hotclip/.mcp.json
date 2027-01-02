@@ -6,7 +6,7 @@
       "args": [
         "-y",
         "--package",
-        "https://github.com/xixihhhh/hotclip/releases/download/v0.43.2/hotclip-mcp-0.43.2.tgz",
+        "https://github.com/xixihhhh/hotclip/releases/download/v0.43.3/hotclip-mcp-0.43.3.tgz",
         "hotclip-mcp"
       ],
       "env": {

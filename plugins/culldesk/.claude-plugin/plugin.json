@@ -8,5 +8,6 @@
   },
   "homepage": "https://xixihhhh.github.io/tools/culldesk/",
   "repository": "https://github.com/xixihhhh/culldesk",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }

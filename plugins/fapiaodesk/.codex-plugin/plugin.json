@@ -9,6 +9,7 @@
   "homepage": "https://xixihhhh.github.io/tools/fapiaodesk/",
   "repository": "https://github.com/xixihhhh/fapiaodesk",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "interface": {
     "displayName": "FapiaoDesk",

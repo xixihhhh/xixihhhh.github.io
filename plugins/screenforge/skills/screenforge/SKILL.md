@@ -1,8 +1,8 @@
 ---
 name: screenforge
-description: "Use ScreenForge to studio device bezels, velocity 3D tilt and keystroke HUD. 工作室设备边框、速度联动 3D 倾斜与快捷键 HUD。"
+description: "Use ScreenForge to studio device bezels, velocity 3D tilt, keystroke HUD and 9/9 annotated MCP. 工作室设备边框、速度联动 3D 倾斜、快捷键 HUD 与 9 项全标注 MCP。"
 metadata:
-  version: 0.5.0
+  version: 0.5.1
 ---
 
 # ScreenForge
@@ -25,4 +25,4 @@ Use the screenforge server after checking that the client is connected. Inspect 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/screenforge/) · [Release and checksums](https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0)
+[Guide](https://xixihhhh.github.io/tools/screenforge/) · [Release and checksums](https://github.com/xixihhhh/screenforge/releases/tag/v0.5.1)

@@ -1,6 +1,6 @@
 {
   "schema": "cutbridge.conformance.v1",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "reader": "CutBridge",
   "commercialNle": {
     "Premiere Pro": "Unverified in Commercial NLE",

@@ -8,5 +8,6 @@
   },
   "homepage": "https://xixihhhh.github.io/tools/subhunter/",
   "repository": "https://github.com/xixihhhh/subhunter",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }

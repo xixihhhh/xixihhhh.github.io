@@ -1,7 +1,7 @@
 {
   "name": "cutbridge",
-  "version": "0.9.0",
-  "description": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge, cross-verify ClipForge/NodeReel/C2PA provenance bundles, and run everything zero-upload in the browser multi-track playground.",
+  "version": "0.9.1",
+  "description": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge and CutStudio, cross-verify C2PA provenance bundles, and expose 16/16 annotated MCP 2026 tools with zero runtime dependencies.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -9,12 +9,13 @@
   "homepage": "https://xixihhhh.github.io/tools/cutbridge/",
   "repository": "https://github.com/xixihhhh/cutbridge",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "CutBridge",
     "shortDescription": "Agentic Timeline Patch v1, C2PA provenance verification and zero-upload multi-track playground",
-    "longDescription": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge, cross-verify ClipForge/NodeReel/C2PA provenance bundles, and run everything zero-upload in the browser multi-track playground.",
+    "longDescription": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge and CutStudio, cross-verify C2PA provenance bundles, and expose 16/16 annotated MCP 2026 tools with zero runtime dependencies.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/cutbridge/"

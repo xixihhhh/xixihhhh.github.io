@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "beatdeck",
+  "version": "0.1.0",
+  "description": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/beatdeck/",
+  "repository": "https://github.com/xixihhhh/beatdeck",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BeatDeck",
+        "shortDescription": "No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export",
+        "longDescription": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
+        "developerName": "xixihhhh",
+        "category": "Media",
+        "websiteURL": "https://xixihhhh.github.io/tools/beatdeck/"
+      }
+    }
+  }
+}

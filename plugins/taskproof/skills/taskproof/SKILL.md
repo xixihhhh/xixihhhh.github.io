@@ -2,7 +2,7 @@
 name: taskproof
 description: "Use TaskProof to check what an agent saved after a task. 智能体显示成功，结果真的保存了吗。"
 metadata:
-  version: 0.3.0
+  version: 0.3.1
 ---
 
 # TaskProof
@@ -25,4 +25,4 @@ Use the taskproof server after checking that the client is connected. Inspect th
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/taskproof/) · [Release and checksums](https://github.com/xixihhhh/taskproof/releases/tag/v0.3.0)
+[Guide](https://xixihhhh.github.io/tools/taskproof/) · [Release and checksums](https://github.com/xixihhhh/taskproof/releases/tag/v0.3.1)

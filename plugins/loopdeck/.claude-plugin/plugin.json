@@ -8,5 +8,6 @@
   },
   "homepage": "https://xixihhhh.github.io/tools/loopdeck/",
   "repository": "https://github.com/xixihhhh/loopdeck",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }

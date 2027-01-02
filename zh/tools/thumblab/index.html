@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ThumbLab — 检查封面版式与安全区遮挡</title>
-  <meta name="description" content="切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡。命令行和 MCP 可在本机读取 WebP、AVIF 封面。">
+  <meta name="description" content="切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡，支持本机 CLI 与 3/3 全标注 MCP 2026 工具读取 WebP/AVIF 封面并补齐 512×512 插件图标。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/thumblab/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/thumblab/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/thumblab/">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
   <meta property="og:title" content="ThumbLab — 检查封面版式与安全区遮挡">
-  <meta property="og:description" content="切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡。命令行和 MCP 可在本机读取 WebP、AVIF 封面。">
+  <meta property="og:description" content="切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡，支持本机 CLI 与 3/3 全标注 MCP 2026 工具读取 WebP/AVIF 封面并补齐 512×512 插件图标。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/thumblab/">
   <meta property="og:image" content="https://xixihhhh.github.io/thumblab/assets/social-preview.png">
   <meta property="og:image:alt" content="ThumbLab — 检查封面版式与安全区遮挡">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ThumbLab — 检查封面版式与安全区遮挡">
-  <meta name="twitter:description" content="切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡。命令行和 MCP 可在本机读取 WebP、AVIF 封面。">
+  <meta name="twitter:description" content="切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡，支持本机 CLI 与 3/3 全标注 MCP 2026 工具读取 WebP/AVIF 封面并补齐 512×512 插件图标。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/thumblab/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/thumblab/#app",
       "name": "ThumbLab",
-      "description": "切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡。命令行和 MCP 可在本机读取 WebP、AVIF 封面。",
+      "description": "切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡，支持本机 CLI 与 3/3 全标注 MCP 2026 工具读取 WebP/AVIF 封面并补齐 512×512 插件图标。",
       "url": "https://xixihhhh.github.io/zh/tools/thumblab/",
       "image": "https://xixihhhh.github.io/thumblab/assets/social-preview.png",
-      "softwareVersion": "0.4.0",
+      "softwareVersion": "0.4.1",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web, Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/thumblab/releases/tag/v0.4.0",
+      "downloadUrl": "https://github.com/xixihhhh/thumblab/releases/tag/v0.4.1",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,7 +90,7 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#labs">‹ Labs · 日常离线工具</a>
       <header class="intro"><span class="product">ThumbLab</span>
-        <h1>检查封面版式与安全区遮挡</h1><p>切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡。命令行和 MCP 可在本机读取 WebP、AVIF 封面。</p>
+        <h1>检查封面版式与安全区遮挡</h1><p>切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡，支持本机 CLI 与 3/3 全标注 MCP 2026 工具读取 WebP/AVIF 封面并补齐 512×512 插件图标。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/thumblab/?lang=zh">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/thumblab">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
@@ -105,16 +105,16 @@
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.4.0/thumblab-0.4.0.tgz thumblab --help</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/thumblab/releases/download/v0.4.1/thumblab-0.4.1.tgz thumblab --help</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
 
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/tag/v0.4.0">ThumbLab · v0.4.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/tag/v0.4.1">ThumbLab · v0.4.1 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/download/v0.4.0/social-preview.png">social-preview.png</a><code>c52a2564b4f8bda5c8c73541fd00e5f6a1062f236d857b7b57b43ff11b851a4a</code></li><li><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/download/v0.4.0/thumblab-0.4.0.tgz">thumblab-0.4.0.tgz</a><code>04a2de38006776c3ae62edf43ee17e0459a62b0de780b75609d05afbb54b5b77</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/download/v0.4.1/social-preview.png">social-preview.png</a><code>c52a2564b4f8bda5c8c73541fd00e5f6a1062f236d857b7b57b43ff11b851a4a</code></li><li><a class="inline" href="https://github.com/xixihhhh/thumblab/releases/download/v0.4.1/thumblab-0.4.1.tgz">thumblab-0.4.1.tgz</a><code>0bf2a73f9310acbd27e7655e3c3229b52510f6a099212437c492f3383c762bc9</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/thumblab/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

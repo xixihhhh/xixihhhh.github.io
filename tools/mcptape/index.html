@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MCPTape — SkillGate offline security audit, eval-skill regression and MCP tracing</title>
-  <meta name="description" content="Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.">
+  <title>MCPTape — 5-layer runtime MCP firewall (guard), SkillGate Leaderboard &amp; SVG badges</title>
+  <meta name="description" content="Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/mcptape/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/mcptape/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/mcptape/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="MCPTape — SkillGate offline security audit, eval-skill regression and MCP tracing">
-  <meta property="og:description" content="Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.">
+  <meta property="og:title" content="MCPTape — 5-layer runtime MCP firewall (guard), SkillGate Leaderboard &amp; SVG badges">
+  <meta property="og:description" content="Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/mcptape/">
   <meta property="og:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
-  <meta property="og:image:alt" content="MCPTape — SkillGate offline security audit, eval-skill regression and MCP tracing">
+  <meta property="og:image:alt" content="MCPTape — 5-layer runtime MCP firewall (guard), SkillGate Leaderboard &amp; SVG badges">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MCPTape — SkillGate offline security audit, eval-skill regression and MCP tracing">
-  <meta name="twitter:description" content="Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.">
+  <meta name="twitter:title" content="MCPTape — 5-layer runtime MCP firewall (guard), SkillGate Leaderboard &amp; SVG badges">
+  <meta name="twitter:description" content="Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/mcptape/#app",
       "name": "MCPTape",
-      "description": "Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.",
+      "description": "Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.",
       "url": "https://xixihhhh.github.io/tools/mcptape/",
       "image": "https://xixihhhh.github.io/mcptape/assets/social-preview.png",
-      "softwareVersion": "0.5.0",
+      "softwareVersion": "0.6.0",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.5.0",
+      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.6.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,36 +90,41 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#engineering">‹ Agent verification</a>
       <header class="intro"><span class="product">MCPTape</span>
-        <h1>SkillGate offline security audit, eval-skill regression and MCP tracing</h1><p>Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.</p>
+        <h1>5-layer runtime MCP firewall (guard), SkillGate Leaderboard &amp; SVG badges</h1><p>Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/mcptape/">Project site <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/mcptape">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Open the zero-upload SkillGate browser audit playground to load three built-in samples (Trojan Source skill, weak IPv6 SSRF + manifest drift plugin, clean production skill) or paste your own SKILL.md and export SARIF 2.1.0, or run audit --demo locally.</p>
-        <a class="inline" href="https://xixihhhh.github.io/mcptape/skill-audit.html?lang=en">Open the zero-upload SkillGate audit playground <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>Explore the SkillGate Public Security Leaderboard (17 real open-source plugins + 4 adversarial benchmarks) or open the zero-upload browser audit playground to scan skills and copy SVG badges, then test mcptape guard locally.</p>
+        <div class="receipt-links">
+          <a class="inline" href="https://xixihhhh.github.io/mcptape/leaderboard.html?lang=en">SkillGate Public Security Leaderboard <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+          <a class="inline" href="https://xixihhhh.github.io/mcptape/skill-audit.html?lang=en">Zero-upload SkillGate audit playground <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        </div>
 
         <dl class="facts">
-          <div><dt>Input</dt><dd>A skill/plugin directory or SKILL.md, an eval-skill JSON suite with .mcptape.jsonl recordings, or a supported MCP client configuration.</dd></div>
-          <div><dt>Output</dt><dd>A scored SkillGate report with file:line findings (text/JSON/Markdown/SARIF 2.1.0), eval-skill P/R/F1 regression reports, redacted OTLP spans and UTF-8 byte-offset prefix diffs.</dd></div>
-          <div><dt>Limits</dt><dd>SkillGate static rules catch known high-risk patterns and do not replace code review or runtime isolation. Without a bill, billing.usdDelta is null. Review redactions and backups before editing settings.</dd></div>
+          <div><dt>Input</dt><dd>An upstream stdio MCP server with a guard policy JSON, a skill/plugin directory or SKILL.md, an eval-skill suite, or a supported MCP client configuration.</dd></div>
+          <div><dt>Output</dt><dd>Real-time -32003 firewall enforcement with redacted audit JSONL and summary reports, self-contained SkillGate SVG badges, SARIF 2.1.0 static audit reports and eval-skill P/R/F1 regression scores.</dd></div>
+          <div><dt>Limits</dt><dd>Static rules and runtime proxy guards do not replace OS sandboxing or manual code review. Without a bill, billing.usdDelta is null. Review redactions and backups before editing settings.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.5.0/mcptape-0.5.0.tgz mcptape audit --demo --html report.html</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape audit --demo --html report.html</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
-        <p>Run SkillGate zero-cloud static security audits across Agent Skills and MCP plugins (8 rules with file:line findings and SARIF 2.1.0 output), and evaluate trigger precision, recall and tool sequences deterministically with eval-skill.</p>
-        <div class="codebox"><pre><code id="skillgate-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.5.0/mcptape-0.5.0.tgz mcptape audit-skill ./my-skill --format sarif --fail-on high --out skillgate.sarif
-npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.5.0/mcptape-0.5.0.tgz mcptape eval-skill ./skill-eval-suite.json --fail-under 90</code></pre>
+        <p>Protect any stdio MCP server with the 5-layer runtime sandbox firewall (mcptape guard), generate self-contained SkillGate SVG badges (mcptape badge), run 8-rule static audits with SARIF 2.1.0, and evaluate trigger precision with eval-skill.</p>
+        <div class="codebox"><pre><code id="skillgate-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape guard --policy guard-policy.json --report guard-summary.json -- npx -y @example/mcp
+npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape badge ./my-skill --out skillgate-badge.svg
+npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape audit-skill ./my-skill --format sarif --fail-on high --out skillgate.sarif
+npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape eval-skill ./skill-eval-suite.json --fail-under 90</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="skillgate-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/mcptape</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.5.0">MCPTape · v0.5.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.6.0">MCPTape · v0.6.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.5.0/mcptape-0.5.0.tgz">mcptape-0.5.0.tgz</a><code>a93a431ccedee172748bef7d0ec7e0b565b79c0cdef613cb941edf836dd78d0e</code></li><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.5.0/mcptape-0.5.0.tgz.sha256">mcptape-0.5.0.tgz.sha256</a><code>f137e2129f15a559629a3ad4ac7440e20928958ea389a1fcdf96ed311f38bb7c</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz">mcptape-0.6.0.tgz</a><code>b64912efec735193560210eb7b2711cc9c2ab32dcbae1a1936868ed1633dc293</code></li><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz.sha256">mcptape-0.6.0.tgz.sha256</a><code>58247693b4d4f947d473c3d5b703d912a92c6621fc25cd49a5a3ddd501e9d210</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/mcptape/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

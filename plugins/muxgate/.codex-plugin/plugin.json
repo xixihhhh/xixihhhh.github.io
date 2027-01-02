@@ -1,7 +1,7 @@
 {
   "name": "muxgate",
-  "version": "0.7.2",
-  "description": "Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.",
+  "version": "0.7.3",
+  "description": "Estimate, filter by license_tier and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings, dry-run dedupe, and 10/10 annotated MCP 2026 tools.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -9,12 +9,13 @@
   "homepage": "https://xixihhhh.github.io/tools/muxgate/",
   "repository": "https://github.com/xixihhhh/muxgate",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "MuxGate",
-    "shortDescription": "47-model 2027-01 catalog (LTX-2.5 & HappyWan), license_tier compliance filtering and local ledger",
-    "longDescription": "Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.",
+    "shortDescription": "47-model 2027-01 catalog (LTX-2.5 & HappyWan), license_tier filtering and 10/10 annotated MCP",
+    "longDescription": "Estimate, filter by license_tier and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings, dry-run dedupe, and 10/10 annotated MCP 2026 tools.",
     "developerName": "xixihhhh",
     "category": "Developer Tools",
     "websiteURL": "https://xixihhhh.github.io/tools/muxgate/"

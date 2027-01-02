@@ -1,12 +1,13 @@
 {
   "name": "clipforge",
-  "version": "0.20.0",
-  "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and run FFmpeg export QC.",
+  "version": "0.20.1",
+  "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 46/46 annotated MCP 2026 tools with a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
   },
   "homepage": "https://xixihhhh.github.io/tools/clipforge/",
   "repository": "https://github.com/xixihhhh/clipforge",
-  "license": "AGPL-3.0-only"
+  "license": "AGPL-3.0-only",
+  "icon": "./.claude-plugin/icon.png"
 }

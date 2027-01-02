@@ -19,12 +19,17 @@ export function examples(origin, zh) {
   };
   return [
     ['HotClip', [['hotclip/review-challenge.html', a('Try an old approval on a corrected cut', '把旧批准用在修正版上')]]],
+    ['CutStudio', [['cutstudio/', a('Three-pane local NLE studio, director commands & 6-stage suite', '三栏式本地非编总台、自然语言导演指令与六阶段闭环')]]],
+    ['BeatDeck', [[zh ? 'beatdeck/zh/' : 'beatdeck/', a('Audio beat-driven motion video studio, 8 templates & Alpha WebM', '音频卡点动效工作台、8 大商业模板与真透明 Alpha WebM')]]],
     ['CutBridge', [
       ['cutbridge/inspector.html', a('Multi-track Timeline Patch v1 & C2PA provenance playground', '多轨 Timeline Patch v1 与 C2PA 血统演练台')],
       ['cutbridge/otio-benchmark.html', a('13 ASWF samples', '13 个 ASWF 样本')],
       ['cutbridge/conformance-matrix.html', a('88 NLE cases', '88 项兼容测试')],
     ]],
-    ['MCPTape', [['mcptape/skill-audit.html', a('SkillGate zero-upload static security audit & SARIF 2.1.0', 'SkillGate 零上传安全审计台（8 规则 + SARIF 2.1.0）')]]],
+    ['MCPTape', [
+      ['mcptape/leaderboard.html', a('SkillGate public security leaderboard & SVG badges', 'SkillGate 开源技能安全体检公开榜与 SVG 徽章')],
+      ['mcptape/skill-audit.html', a('Zero-upload static security audit & SARIF 2.1.0', '零上传安全审计台（8 规则 + SARIF 2.1.0）')],
+    ]],
     ['ScreenForge', [['screenforge/redaction-playground.html', a('Test a mask and inspect recorded events', '推近遮罩，查看记录中有没有输入的文字')]]],
     ['RevCut', [
       ['revcut/dub-review-demo.html#dub-fit', a('Isochronous dub-fit alignment & audition', '多语配音时长拟合试听')],
@@ -38,7 +43,10 @@ export function examples(origin, zh) {
     ['MuxGate', [['muxgate/budget-sandbox.html', a('Compare 47 models (LTX-2.5, license_tier), Sora guard & retries', '47 模型比价（LTX-2.5 与许可分层）、Sora 退役提示与熔断')]]],
   ].map(([name, items]) => ({
     name,
-    links: items.map(([path, label]) => [url(path), label]),
+    links: items.map(([path, label]) => [
+      path.endsWith('/') ? origin + '/' + path : url(path),
+      label,
+    ]),
   }));
 }
 
@@ -48,9 +56,9 @@ export function proofSection({ origin, zh, local, icon }) {
     `<li data-proof="${name}"><strong>${name}</strong><div>${links.map(([url, label]) =>
       `<a href="${url}">${label} ${icon}</a>`).join('')}</div></li>`).join('');
   return `<section id="proofs" class="proofs" aria-labelledby="proof-title">
-    <h2 id="proof-title">${a('Nine demos. No installation.', '9 个免安装互动实测')}</h2>
-    <p>${a('Try a single check in 15 seconds, or jump to any step in the one-minute film.',
-           '用 15 秒试一项操作，或跳到一分钟短片里的任一步。')}</p>
+    <h2 id="proof-title">${a('Eleven demos. No installation.', '11 个免安装互动实测')}</h2>
+    <p>${a('Try a single check in 15 seconds, open CutStudio or BeatDeck in the browser, or jump to any step in the one-minute film.',
+           '用 15 秒试一项操作、免安装体验 CutStudio 与 BeatDeck，或跳到一分钟短片里的任一步。')}</p>
     <div class="proof-layout">
       <ul class="proof-list">${rows}</ul>
       <a class="proof-film" data-proof="Pier Seven" href="${local('/'+slug+'/',zh)}">
@@ -189,7 +197,7 @@ export function deliveryPage({ origin, zh, releases, local, project, release, co
   python3.12 replay.py
 )`;
   const body = `<article class="delivery">
-    <a class="back" href="${local('/',zh)}#proofs">‹ ${a('All nine demos','全部 9 个实测')}</a>
+    <a class="back" href="${local('/',zh)}#proofs">‹ ${a('All eleven demos','全部 11 个实测')}</a>
     <header class="intro">
       <h1>${a('Pier Seven · A 60-second short in five steps','《七号码头》60 秒交片实测')}</h1>
       <p>${intro}</p>

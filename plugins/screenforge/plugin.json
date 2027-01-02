@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "screenforge",
-  "version": "0.5.0",
-  "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
+  "version": "0.5.1",
+  "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -10,12 +10,13 @@
   "homepage": "https://xixihhhh.github.io/tools/screenforge/",
   "repository": "https://github.com/xixihhhh/screenforge",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "ScreenForge",
-        "shortDescription": "Studio device bezels, velocity 3D tilt and keystroke HUD",
-        "longDescription": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
+        "shortDescription": "Studio device bezels, velocity 3D tilt, keystroke HUD and 9/9 annotated MCP",
+        "longDescription": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/screenforge/"

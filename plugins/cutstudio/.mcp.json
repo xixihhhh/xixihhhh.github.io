@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "cutstudio": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "https://github.com/xixihhhh/cutstudio/releases/download/v0.1.0/cutstudio-0.1.0.tgz",
+        "cutstudio",
+        "mcp"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      }
+    }
+  }
+}

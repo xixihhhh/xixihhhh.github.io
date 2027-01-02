@@ -1,12 +1,13 @@
 {
   "name": "uiproof",
-  "version": "0.4.0",
-  "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
+  "version": "0.4.1",
+  "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
   },
   "homepage": "https://xixihhhh.github.io/tools/uiproof/",
   "repository": "https://github.com/xixihhhh/uiproof",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }

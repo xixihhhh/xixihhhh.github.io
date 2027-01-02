@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "hotclip",
-      "version": "0.43.2",
+      "version": "0.43.3",
       "source": {
         "source": "local",
         "path": "./plugins/hotclip"
@@ -19,7 +19,7 @@
     },
     {
       "name": "clipforge",
-      "version": "0.20.0",
+      "version": "0.20.1",
       "source": {
         "source": "local",
         "path": "./plugins/clipforge"
@@ -32,7 +32,7 @@
     },
     {
       "name": "cutbridge",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "source": {
         "source": "local",
         "path": "./plugins/cutbridge"
@@ -44,8 +44,34 @@
       "category": "Media"
     },
     {
+      "name": "cutstudio",
+      "version": "0.1.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cutstudio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Media"
+    },
+    {
+      "name": "beatdeck",
+      "version": "0.1.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/beatdeck"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Media"
+    },
+    {
       "name": "revcut",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "source": {
         "source": "local",
         "path": "./plugins/revcut"
@@ -58,7 +84,7 @@
     },
     {
       "name": "dramake",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "source": {
         "source": "local",
         "path": "./plugins/dramake"
@@ -71,7 +97,7 @@
     },
     {
       "name": "screenforge",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "source": {
         "source": "local",
         "path": "./plugins/screenforge"
@@ -84,7 +110,7 @@
     },
     {
       "name": "nodereel",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "source": {
         "source": "local",
         "path": "./plugins/nodereel"
@@ -97,7 +123,7 @@
     },
     {
       "name": "muxgate",
-      "version": "0.7.2",
+      "version": "0.7.3",
       "source": {
         "source": "local",
         "path": "./plugins/muxgate"
@@ -110,7 +136,7 @@
     },
     {
       "name": "taskproof",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "source": {
         "source": "local",
         "path": "./plugins/taskproof"
@@ -123,7 +149,7 @@
     },
     {
       "name": "mcptape",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": {
         "source": "local",
         "path": "./plugins/mcptape"
@@ -136,7 +162,7 @@
     },
     {
       "name": "uiproof",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "source": {
         "source": "local",
         "path": "./plugins/uiproof"
@@ -214,7 +240,7 @@
     },
     {
       "name": "thumblab",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "source": {
         "source": "local",
         "path": "./plugins/thumblab"

@@ -2,7 +2,7 @@
 name: cutbridge
 description: "Use CutBridge to agentic Timeline Patch v1, C2PA provenance verification and zero-upload multi-track playground. 开源 Agent 非破坏性时间线补丁协议、C2PA 血统验真与多轨演练台。"
 metadata:
-  version: 0.9.0
+  version: 0.9.1
 ---
 
 # CutBridge
@@ -25,4 +25,4 @@ Use the cutbridge server after checking that the client is connected. Inspect th
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/cutbridge/) · [Release and checksums](https://github.com/xixihhhh/cutbridge/releases/tag/v0.9.0)
+[Guide](https://xixihhhh.github.io/tools/cutbridge/) · [Release and checksums](https://github.com/xixihhhh/cutbridge/releases/tag/v0.9.1)

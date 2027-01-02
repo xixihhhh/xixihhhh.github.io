@@ -1,7 +1,7 @@
 {
   "name": "thumblab",
-  "version": "0.4.0",
-  "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
+  "version": "0.4.1",
+  "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls, check local WebP and AVIF files from the CLI or 3/3 annotated MCP 2026 tools without uploading the image, and ship a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -9,12 +9,13 @@
   "homepage": "https://xixihhhh.github.io/tools/thumblab/",
   "repository": "https://github.com/xixihhhh/thumblab",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "ThumbLab",
     "shortDescription": "Check thumbnail layout and safe zones",
-    "longDescription": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
+    "longDescription": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls, check local WebP and AVIF files from the CLI or 3/3 annotated MCP 2026 tools without uploading the image, and ship a 512×512 plugin icon.",
     "developerName": "xixihhhh",
     "category": "Productivity",
     "websiteURL": "https://xixihhhh.github.io/tools/thumblab/"

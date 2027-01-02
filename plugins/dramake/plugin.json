@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dramake",
-  "version": "1.7.0",
-  "description": "Plan and validate shots across 14 active 2027-01 video presets (adding Lightricks LTX-2.5 Fast 20s/1440p/multi-shot/A2V & LTX-2.5 Pro 10s/DFR alongside HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing and zero-CDN HTML5 animatics.",
+  "version": "1.7.1",
+  "description": "Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -10,12 +10,13 @@
   "homepage": "https://xixihhhh.github.io/tools/ai-short-drama-skill/",
   "repository": "https://github.com/xixihhhh/ai-short-drama-skill",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Dramake",
-        "shortDescription": "14-model 2027-01 storyboards (LTX-2.5 & HappyWan), commercial-safe budget routing and license provenance",
-        "longDescription": "Plan and validate shots across 14 active 2027-01 video presets (adding Lightricks LTX-2.5 Fast 20s/1440p/multi-shot/A2V & LTX-2.5 Pro 10s/DFR alongside HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing and zero-CDN HTML5 animatics.",
+        "shortDescription": "14-model 2027-01 storyboards (LTX-2.5 & HappyWan), commercial-safe budget routing and 9/9 annotated MCP",
+        "longDescription": "Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/ai-short-drama-skill/"

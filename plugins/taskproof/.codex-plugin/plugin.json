@@ -1,7 +1,7 @@
 {
   "name": "taskproof",
-  "version": "0.3.0",
-  "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
+  "version": "0.3.1",
+  "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record, now with 5/5 annotated MCP 2026 tools and a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -9,12 +9,13 @@
   "homepage": "https://xixihhhh.github.io/tools/taskproof/",
   "repository": "https://github.com/xixihhhh/taskproof",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "TaskProof",
     "shortDescription": "Check what an agent saved after a task",
-    "longDescription": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
+    "longDescription": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record, now with 5/5 annotated MCP 2026 tools and a 512×512 plugin icon.",
     "developerName": "xixihhhh",
     "category": "Developer Tools",
     "websiteURL": "https://xixihhhh.github.io/tools/taskproof/"

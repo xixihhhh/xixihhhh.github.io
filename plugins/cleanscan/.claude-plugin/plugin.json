@@ -8,5 +8,6 @@
   },
   "homepage": "https://xixihhhh.github.io/tools/cleanscan/",
   "repository": "https://github.com/xixihhhh/cleanscan",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }

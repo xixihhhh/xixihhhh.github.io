@@ -9,6 +9,7 @@
   "homepage": "https://xixihhhh.github.io/tools/loopdeck/",
   "repository": "https://github.com/xixihhhh/loopdeck",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "interface": {
     "displayName": "LoopDeck",

@@ -1,12 +1,13 @@
 {
   "name": "screenforge",
-  "version": "0.5.0",
-  "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
+  "version": "0.5.1",
+  "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
   },
   "homepage": "https://xixihhhh.github.io/tools/screenforge/",
   "repository": "https://github.com/xixihhhh/screenforge",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }

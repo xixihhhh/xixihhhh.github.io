@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "nodereel",
-  "version": "0.7.0",
-  "description": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding (13 MCP tools), route 2027-01 models (Lightricks LTX-2.5 Fast/Pro & ComfyUI multi-shot AV preset, HappyWan 45s, Seedance 2.6, MAGI-2.5, Muse Video 2) with full licenseTier badges, and run SQLite CAS sweeps.",
+  "version": "0.7.1",
+  "description": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding, expose 13/13 annotated MCP 2026 tools with a 512×512 plugin icon, route 2027-01 models (LTX-2.5 Fast/Pro & ComfyUI preset, HappyWan 45s) with licenseTier badges, and run SQLite CAS sweeps.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -10,12 +10,13 @@
   "homepage": "https://xixihhhh.github.io/tools/nodereel/",
   "repository": "https://github.com/xixihhhh/nodereel",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "NodeReel",
-        "shortDescription": "DAG C2PA provenance bundles, LTX-2.5 & licenseTier catalog and batch sweeps",
-        "longDescription": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding (13 MCP tools), route 2027-01 models (Lightricks LTX-2.5 Fast/Pro & ComfyUI multi-shot AV preset, HappyWan 45s, Seedance 2.6, MAGI-2.5, Muse Video 2) with full licenseTier badges, and run SQLite CAS sweeps.",
+        "shortDescription": "DAG C2PA provenance bundles, LTX-2.5 & licenseTier catalog and 13/13 annotated MCP",
+        "longDescription": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding, expose 13/13 annotated MCP 2026 tools with a 512×512 plugin icon, route 2027-01 models (LTX-2.5 Fast/Pro & ComfyUI preset, HappyWan 45s) with licenseTier badges, and run SQLite CAS sweeps.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/nodereel/"

@@ -14,7 +14,7 @@
       "keywords": "AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 weekly-recap podcast-dual-speaker gaming-facecam-pip course-chapter-reel recipes locked captions 周报 双人播客 游戏画中画 课程章节 配方 锁剪点 review challenge episode delivery 审片挑战 旧批准 第二期 timed JSON edited words speaker IDs 逐词校对 字幕重导 说话人 bilingual optical wrap kinsoku CPS ASS EBU R128 loudnorm sidechaincompress auto-ducking 双语字幕 光学断行 禁则 响度母带 自动避让 SiliconFlow DeepSeek-V4-Flash Qwen3.5 硅基流动 IPv6 SSRF redirect security hardening 安全加固",
       "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.43.2",
+      "version": "v0.43.3",
       "action": null,
       "brew": "cask",
       "scoop": true,
@@ -25,23 +25,23 @@
         "/hotclip/review-challenge.html"
       ],
       "en": {
-        "title": "Reuse a series layout, optical bilingual captions, EBU R128 mastering and IPv6 SSRF hardening",
-        "summary": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
+        "title": "Reuse a series layout, optical bilingual captions, EBU R128 mastering and 16/16 annotated MCP tools",
+        "summary": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, harden remote URL/RSS/media downloads against IPv6/IPv4-mapped SSRF, and ship 16/16 annotated MCP 2026 tools with a 512×512 directory-ready plugin icon.",
         "input": "A video, audio or stream recording, optional primary and secondary SRT/WebVTT/timed JSON captions, and an optional BGM track.",
         "output": "A captioned cut, dual-style ASS/SRT/WebVTT sidecars, two-pass mastered audio (−14/−16/−23 LUFS), review folder and edit list.",
         "try": "The platform number changes from 04 to 07. Try both approvals on A′ and compare the delivery IDs.",
         "limits": "New exports need fresh approval. Bilingual wrapping, two-pass loudness and IPv6/IPv4-mapped SSRF validation run locally with zero external dependencies. Optional cloud tools may send audio, sampled frames or text to a provider."
       },
       "zh": {
-        "title": "沿用栏目版式、双语光学排版、响度母带与 IPv6 SSRF 安全加固",
-        "summary": "同源校字保留剪点和原词时间，支持双语字幕光学断行与 CPS 校对（ASS/SRT/WebVTT）、真两遍 EBU R128 响度母带与人声包络 BGM 自动避让，并零依赖彻底加固 URL 导入与远端媒体下载的 IPv6/IPv4 映射 SSRF 与逐跳 3xx 重定向防护。",
+        "title": "沿用栏目版式、双语光学排版、响度母带与全标注 MCP 工具",
+        "summary": "同源校字保留剪点和原词时间，支持双语字幕光学断行与 CPS 校对（ASS/SRT/WebVTT）、真两遍 EBU R128 响度母带与人声包络 BGM 自动避让、IPv6/IPv4 映射 SSRF 防护，并补齐 16/16 个 MCP 2026 标准 annotations 与 512×512 官方插件目录图标。",
         "input": "视频、音频或直播回放，可选主副 SRT、WebVTT 或带时间 JSON 字幕，以及可选 BGM 音轨。",
         "output": "带字幕成片、双样式 ASS/SRT/WebVTT 字幕、两遍响度母带音频（−14/−16/−23 LUFS）、审片文件夹和剪辑清单。",
         "try": "站台号从 04 改成 07。把 A 版的批准导入修正版 A′，查看拒收原因，再用 A′ 的新批准复验。",
         "limits": "重新导出后需要重新审片。双语光学断行、两遍响度母带及 IPv6/IPv4 映射 SSRF 校验均在本地零外网运行。选用云端功能时，音频、抽帧或文字稿可能发给服务商。"
       },
       "previewPath": "/social-preview.png",
-      "revision": "da5a4e5d9e260e43ef56750a87475c37edaddce3"
+      "revision": "c84eaca63e2fda641f71f0d7d5971900c423eefb"
     },
     {
       "slug": "clipforge",
@@ -50,7 +50,7 @@
       "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客 预检 逐镜预览 恢复任务 job ID resume provider preview video-qc blackdetect freezedetect OTIO FCPXML xmeml NLE export offline sandbox 出片质检 硬质检 NLE直出 离线沙箱 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2.5 LTX-2 Sora deprecated Timeline Patch v1 inversePatch C2PA provenance commercial license compliance IPv6 SSRF 时间线补丁 血统审计 商用合规 安全加固",
       "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.20.0",
+      "version": "v0.20.1",
       "action": null,
       "brew": "cask",
       "scoop": true,
@@ -70,23 +70,23 @@
         "/clipforge/faq.html"
       ],
       "en": {
-        "title": "Timeline Patch v1, C2PA shot provenance, LTX-2.5 catalog and IPv6 SSRF hardening",
-        "summary": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and run FFmpeg export QC.",
+        "title": "Timeline Patch v1, C2PA shot provenance, LTX-2.5 catalog and 46/46 annotated MCP tools",
+        "summary": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 46/46 annotated MCP 2026 tools with a 512×512 plugin icon.",
         "input": "A product image, link, topic, exported video, Timeline Patch v1 JSON or supported shot manifest.",
         "output": "An editable draft, lossless inversePatch undo receipts, C2PA 2.1 provenance audit bundles (green/amber/red), PASS/WARN/FAIL QC scorecards, portable NLE ZIPs and zero-spend 2027-01 sandbox payloads.",
         "try": "Watch the four-shot coffee ad here. Test Dry-Run → Apply → Undo timeline patches, verify C2PA shot provenance bundles, run FFmpeg export QC and preflight Lightricks LTX-2.5 Fast/Pro and HappyWan 45s with zero network calls.",
         "limits": "Caption edits leave speech and burnt-in text intact. OpenAI Sora API shut down on 2026-09-24 and is blocked locally (MODEL_DEPRECATED). Enabling live generation sends your prompt and selected media to a provider and may cost money."
       },
       "zh": {
-        "title": "时间线非破坏补丁协议、C2PA 镜头血统合规、LTX-2.5 目录与 IPv6 SSRF 加固",
-        "summary": "新增与 CutBridge 互通的可逆非破坏性 Timeline Patch v1 时间线补丁引擎与撤销、C2PA 2.1 镜头级商用许可血统审计包及防篡改验真、Lightricks LTX-2.5 Fast/Pro（2027-01 目录）与 IPv6/IPv4 映射 SSRF 安全加固，内置 46 个 MCP 工具、FFmpeg 出片硬质检与 NLE 便携导出。",
+        "title": "时间线非破坏补丁协议、C2PA 镜头血统合规、LTX-2.5 目录与 46 项全标注 MCP",
+        "summary": "与 CutBridge 互通的可逆非破坏性 Timeline Patch v1 时间线补丁与撤销、C2PA 2.1 镜头级商用许可血统审计包及防篡改验真、Lightricks LTX-2.5 Fast/Pro（2027-01 目录）与 IPv6 SSRF 安全加固，并补齐 46/46 个 MCP 2026 标准 annotations 与 512×512 官方插件目录图标。",
         "input": "商品图、链接、主题、已导出成片、Timeline Patch v1 补丁或支持的镜头清单。",
         "output": "可编辑草稿、可无损撤销的 inversePatch 回执、红黄绿灯 C2PA 2.1 血统审计包、PASS/WARN/FAIL 质检评分卡、带离线回链核验的 NLE 便携包及零外网 2027-01 预检载荷。",
         "try": "播放咖啡四镜样片，在导出页实测时间线补丁 Dry-Run → Apply → Undo 无损回滚、C2PA 血统防篡改验真与 FFmpeg 硬质检，并在设置页零外网沙箱预检 Lightricks LTX-2.5 Fast/Pro 与阿里 HappyWan 45s。",
         "limits": "改字幕不会重录口播或抹掉画面里的字。OpenAI Sora API 已于 2026-09-24 停服并在本地拦截（MODEL_DEPRECATED）。启用外部生成会向第三方发送提示词与素材并可能产生费用。"
       },
       "previewPath": "/social-preview.png",
-      "revision": "6d4cd2d084d4d74198f0ea9c49396123efa63cb0"
+      "revision": "c6b7d0666a8d849e4518c271b26fe0efb617057d"
     },
     {
       "slug": "cutbridge",
@@ -95,7 +95,7 @@
       "keywords": "CapCut Jianying DaVinci Resolve FCPXML EDL xmeml NLE OTIO SRT timeline converter conform diff format lint Premiere Pro 剪映 达芬奇 草稿 转换 时间线 互转 保真 verify-sync microphone audio alignment fcpxmld sync drift 话筒替换 声音错位 音画同步 HTML sync evidence evidence markers verify-sync EDL chapters 音画 取证 证据链 同步报告 标记 NLE 修复 ASWF OpenTimelineIO OTIO benchmark media missing 缺片 样本 基准 tail-dissolve tail-gap 片尾叠化 片尾留空 兼容矩阵 OTIO FCPXML XMEML browser inspector zero-upload repair flatten-nests split-caption-lanes fix-sync disambiguate-relink 浏览器诊断 零上传 工程修补 展平嵌套 字幕分轨 timeline-patch v1 inversePatch undo verify-provenance C2PA commercial license 时间线补丁 非破坏编辑 多轨演练台 血统验真",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "action": "convert --example hotclip --to fcpxml -o handoff.fcpxml",
       "brew": "formula",
       "pages": [
@@ -107,7 +107,7 @@
       ],
       "en": {
         "title": "Agentic Timeline Patch v1, C2PA provenance verification and zero-upload multi-track playground",
-        "summary": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge, cross-verify ClipForge/NodeReel/C2PA provenance bundles, and run everything zero-upload in the browser multi-track playground.",
+        "summary": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge and CutStudio, cross-verify C2PA provenance bundles, and expose 16/16 annotated MCP 2026 tools with zero runtime dependencies.",
         "input": "A supported draft, interchange file or shot manifest, plus optional Timeline Patch v1 JSON or C2PA/ClipForge/NodeReel provenance manifests.",
         "output": "Patched timelines with lossless inversePatch JSON, green/amber/red provenance compliance reports, repair diffs, fix markers CSV and OTIO/FCPXML/xmeml/CapCut/manifest exports.",
         "try": "Open the zero-upload multi-track playground to run live split_at, ripple_delete, replace_shot, attach_dub_track and apply_qc_fix patches with one-click Undo, verify green/amber/red C2PA provenance bundles, and inspect the 13 ASWF OTIO samples and unchanged 88-case matrix.",
@@ -115,13 +115,78 @@
       },
       "zh": {
         "title": "开源 Agent 非破坏性时间线补丁协议、C2PA 血统验真与多轨演练台",
-        "summary": "推出零依赖开源 Agent 非破坏性时间线补丁协议 Timeline Patch v1（5 类原子操作 + 逐帧无损 inversePatch 撤销，与 ClipForge v0.20.0 互通）及跨格式 C2PA/ClipForge/NodeReel 血统验真（verify-provenance），内置 16 个 MCP 工具并全面升级纯浏览器零上传多轨互动演练台。",
+        "summary": "零依赖开源 Agent 非破坏性时间线补丁协议 Timeline Patch v1（5 类原子操作 + 逐帧无损 inversePatch 撤销，与 ClipForge 与 CutStudio 互通）及跨格式 C2PA 血统验真（verify-provenance），内置 16/16 全标注 MCP 2026 工具、512×512 插件图标与纯浏览器零上传多轨互动演练台。",
         "input": "可读草稿、交换文件或镜头清单，以及可选的 Timeline Patch v1 补丁文件或 C2PA/ClipForge/NodeReel 血统清单。",
         "output": "补丁后时间线与可逆 inversePatch 撤销包、红黄绿灯血统合规报告、修补前后差异、修复标记 CSV 及 OTIO/FCPXML/xmeml/剪映/镜头清单导出。",
         "try": "打开零上传多轨时间线演练台实测 5 种原子补丁、一键无损撤销与多格式本地导出，加载绿/黄/红三组真实样本体验 C2PA 血统验真，也可查看 13 个 ASWF OTIO 样本与零变动的 88 例兼容矩阵。",
         "limits": "运行时零外部依赖，默认转换与 88 组原始语料保持零变动。时间线结构一致不代表原片齐全，请对可信路径启用 --check-media 或 --check-files 并在目标剪辑软件复核。"
       },
-      "revision": "b48d816243f624ca02f166351f9d6be808238a0f"
+      "revision": "0d7ee98703be40e3692fd3086fb67f814f37604d"
+    },
+    {
+      "slug": "cutstudio",
+      "name": "CutStudio",
+      "tier": "core",
+      "keywords": "CutStudio unified video production studio xixihhhh-video-suite 6-stage orchestrator NLE web studio director intent compiler reversible Timeline Patch v1 C2PA 2.1 provenance OTIO FCPXML Premiere XMEML MCP 统一制片总台 六阶段编排 非编工作台 导演指令 可逆补丁 血统审计",
+      "license": "MIT",
+      "language": "TypeScript",
+      "version": "v0.1.0",
+      "action": "doctor --json",
+      "brew": "formula",
+      "pages": [
+        "/cutstudio/"
+      ],
+      "en": {
+        "title": "Unified 6-stage AI video production orchestrator and three-pane local NLE studio",
+        "summary": "Orchestrate Dramake, ClipForge, HotClip, RevCut, CutBridge and ScreenForge/BeatDeck from one zero-dependency three-pane NLE workbench with a deterministic bilingual director-intent compiler, frame-exact reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 shot provenance and 8/8 annotated MCP tools.",
+        "input": "Natural-language director commands (EN/ZH), a 6-stage production brief, or an existing Timeline Patch v1 / shot manifest.",
+        "output": "Live 4-track timeline state with lossless Undo/Redo receipts, 6-engine doctor diagnostics, C2PA 2.1 provenance audits and downloadable .otio, .fcpxml, Premiere .xml and provenance.v1.json bundles.",
+        "try": "Open the three-pane Web Studio (zero cloud upload) to fire director command chips that trim frozen tail frames, switch A1 to ja-JP dub slots and split shots, undo step-by-step back to the exact frame count, and export .otio, .fcpxml and C2PA provenance JSON.",
+        "limits": "Zero runtime dependencies. The static Web Studio runs its built-in offline delivery core without cloud uploads; local CLI mode (`cutstudio serve` / `cutstudio doctor`) detects installed FFmpeg, Python and companion engines on your machine."
+      },
+      "zh": {
+        "title": "统一六阶段 AI 视频制片总台与三栏式本地非编工作台",
+        "summary": "将 Dramake、ClipForge、HotClip、RevCut、CutBridge 与 ScreenForge/BeatDeck 串接为一套零运行时依赖的三栏式专业非编总台，内置中英文确定性导演意图编译器、逐帧可逆 Timeline Patch v1 撤销重做、C2PA 2.1 镜头血统审计与 8/8 全标注 MCP 工具。",
+        "input": "中英文自然语言导演指令、六阶段制片需求，或已有 Timeline Patch v1 / 镜头清单。",
+        "output": "实时四轨同步时间线与逐帧无损撤销回执、六引擎环境探测报告、C2PA 2.1 镜头血统红绿灯与本地导出的 .otio、.fcpxml、Premiere .xml 及 provenance.v1.json。",
+        "try": "打开零上传三栏式 Web Studio，点击导演指令芯片一键裁掉冻结尾帧、挂载日语配音槽位并切分镜头，再连续撤销精确复原帧数，最后一键导出 .otio、.fcpxml 与 C2PA 血统包。",
+        "limits": "核心零运行时依赖。静态网页版运行内置离线制片内核且零云端上传；本机运行 cutstudio serve 或 cutstudio doctor 时可自动探测本地 FFmpeg、Python 与各生态引擎状态。"
+      },
+      "previewPath": "/assets/icon-512.png",
+      "revision": "3ba3bece7c498a43c1463a5f99a749dac223e5c8"
+    },
+    {
+      "slug": "beatdeck",
+      "name": "BeatDeck",
+      "tier": "core",
+      "keywords": "BeatDeck no-code Remotion audio beat detection BPM spectral flux spring physics motion graphics 8 commercial templates FFmpeg H.264 MP4 true Alpha VP9 yuva420p WebM overlay MCP 无代码动效引擎 音频卡点 弹簧物理 商业模板 真透明通道",
+      "license": "MIT",
+      "language": "TypeScript",
+      "version": "v0.1.0",
+      "action": "templates --json",
+      "brew": "formula",
+      "pages": [
+        "/beatdeck/",
+        "/beatdeck/zh/"
+      ],
+      "en": {
+        "title": "No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export",
+        "summary": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
+        "input": "A local WAV/MP3 audio track or built-in synthesized beat loop, template selection and a declarative beatdeck.recipe.v1 JSON recipe.",
+        "output": "Beat-snapped scene timelines, preview PNG/SVG frames, FFmpeg-rendered H.264/AAC MP4 videos, true-alpha yuva420p VP9 WebM overlays and pixel-inspected media reports.",
+        "try": "Open the bilingual zero-upload Web Studio, switch across all 8 commercial templates (including the alpha-overlay checkerboard mode), synthesize or drop an audio track to inspect real BPM and vermilion beat markers, and preview spring motion live.",
+        "limits": "Zero runtime npm dependencies. Local MP4 and VP9 alpha WebM rendering via CLI or MCP requires FFmpeg and ffprobe on PATH. The browser workbench runs 100% locally without uploading audio."
+      },
+      "zh": {
+        "title": "无代码音频卡点动效引擎、8 大商业模板与真透明 Alpha WebM 导出",
+        "summary": "纯本地频谱通量 DSP 实时检出 BPM、强拍与语速停顿，用确定性二阶弹簧物理驱动 8 大商业级模板（16:9/9:16/1:1），支持本机 FFmpeg 导出 H.264 MP4 与真透明 yuva420p VP9 WebM 贴片，零运行时 npm 依赖并内置 8/8 全标注 MCP 工具。",
+        "input": "本地 WAV/MP3 音频或内置合成节拍，模板选项与 beatdeck.recipe.v1 声明式动效配方 JSON。",
+        "output": "强拍吸附的场景切点时间轴、预览帧、FFmpeg 渲染的 H.264/AAC MP4、真透明 yuva420p VP9 WebM 叠加层及像素级质检报告。",
+        "try": "打开零上传双语 Web Studio，切换全部 8 套商业模板（含真透明棋盘格 alpha-overlay 贴片），合成或拖入音频实时检出 BPM 与朱红强拍红线，即时预览弹簧卡点动效。",
+        "limits": "零运行时 npm 依赖。通过 CLI 或 MCP 导出本机 MP4 与 VP9 透明 WebM 需要 PATH 中安装 FFmpeg 与 ffprobe。浏览器工作台全程纯本地运行，不上传音频。"
+      },
+      "previewPath": "/assets/icon.png",
+      "revision": "da353d52318f1b00d3cf363fc361a65660e11721"
     },
     {
       "slug": "revcut",
@@ -130,7 +195,7 @@
       "keywords": "localization dubbing multilingual three-way merge translation SRT WAV subtitles revision approval cut conflict timecode 审批 改版 母片 多语 配音 字幕 冲突 600 takes CutBridge subtitle-only dubbing SRT 剪辑桥 逐句导出 纯字幕 M&E sidechain ducking stems export-nle FCPXML OTIO NLE 闪避混音 配音回写 音乐音效 译文 isochronous dub fit atempo LUFS needs_script_trim 时长拟合 槽位对齐 无变调",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.4.0",
+      "version": "v0.4.1",
       "action": "demo --out revcut-quickstart",
       "brew": "formula",
       "pages": [
@@ -139,7 +204,7 @@
       ],
       "en": {
         "title": "Keep approved takes and fit multilingual dub durations",
-        "summary": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
+        "summary": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
         "input": "Two versions of the master, aligned translations, optional voice takes, M&E audio or dub slots for revcut fit.",
         "output": "A review plan, fit-report.json with green/amber/red grades, aligned 48 kHz dry stems and ducked mixes, subtitles and FCPXML/OTIO/shot-manifest exports.",
         "try": "Open the #dub-fit panel to switch zh→en, zh→ja and zh→es dubs, click to apply pitch-preserving atempo so collisions drop to zero while red lines stay flagged for script trimming, and audition the fitted −16 LUFS audio.",
@@ -147,14 +212,14 @@
       },
       "zh": {
         "title": "复核改版配音，多语言配音时长自适应拟合",
-        "summary": "逐句核对改版配音沿用资格，新增 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并支持 M&E 闪避混音与 NLE 回写。",
+        "summary": "逐句核对改版配音沿用资格，支持 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并补齐 4/4 全标注 MCP 2026 工具与 512×512 插件图标。",
         "input": "两版母片时间线、对应译文、可选逐句配音与 M&E 底轨，或传给 revcut fit 的多语槽位清单。",
         "output": "逐句复核计划、绿/黄/红分级拟合报告 fit-report.json、对齐后的 48 kHz 干声与闪避混音、字幕及 FCPXML/OTIO/镜头清单。",
         "try": "打开演示页 #dub-fit 面板切换中→英/日/西语配音，点击一键应用无变调拟合让撞轨归零并真实试听 −16 LUFS 对齐音频，核对超 1.25x 红牌句保持拒加速提示。",
         "limits": "音轨渲染与 revcut fit --apply 需逐句 WAV、FFmpeg 与 ffprobe。超 1.25x 红牌句拒绝加速、需人工精简译文，导出后请在目标软件复核回放。"
       },
       "node": "22.14+",
-      "revision": "c685f5b01ce7ba30b4254a62a80f326021d3bccb"
+      "revision": "516e719ce64fa02d0247b46cf446bd1e3b0d3fa5"
     },
     {
       "slug": "ai-short-drama-skill",
@@ -163,7 +228,7 @@
       "keywords": "dramake drama agent skills scripts edit-timeline.csv Python FFmpeg storyboard roughcut edl manifest jianying ai short drama 短剧 编剧 导演 角色 剪映 预剪 分镜 dialogues.v1 dialogue_id continuity bible episodic RevCut CutBridge 跨集 连续性 伤痕 服装 道具 说话人 台词 continuity_patch Patch 补丁 修复 分镜 提示词 HappyWan Wan 4.0 Seedance 2.6 Flash MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Kling 4.5 MiniMax H3 Veo 3.1 Vidu Q3 LTX-2.5 LTX-2 Sora deprecated model_shots animatic beatboard pacing hook-3s budget router split shots commercial-safe-only license_tier provenance_disclosure 动态分镜 故事板 节奏热力图 分层预算 拆镜 商用许可合规",
       "license": "MIT",
       "language": "Python",
-      "version": "v1.7.0",
+      "version": "v1.7.1",
       "action": null,
       "pages": [
         "/ai-short-drama-skill/",
@@ -172,22 +237,22 @@
         "/ai-short-drama-skill/animatic-lab.html"
       ],
       "en": {
-        "title": "14-model 2027-01 storyboards (LTX-2.5 & HappyWan), commercial-safe budget routing and license provenance",
-        "summary": "Plan and validate shots across 14 active 2027-01 video presets (adding Lightricks LTX-2.5 Fast 20s/1440p/multi-shot/A2V & LTX-2.5 Pro 10s/DFR alongside HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing and zero-CDN HTML5 animatics.",
+        "title": "14-model 2027-01 storyboards (LTX-2.5 & HappyWan), commercial-safe budget routing and 9/9 annotated MCP",
+        "summary": "Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).",
         "input": "A continuity bible, shot-manifest.json with dialogues.v1.json, a model shot list or shot-plan.csv, or an edit timeline with subtitles.",
         "output": "Validated 14-model storyboard prompts with license_tier metadata, zero-CDN HTML5 animatics, commercial-safe tiered budget packs for ClipForge/MuxGate/NodeReel, continuity patches and rough-cut exports.",
         "try": "Open the interactive animatic lab to switch across 14 2027-01 models (including LTX-2.5 Fast/Pro and HappyWan 45s), test --commercial-safe-only budget routing, or verify the silver key patch in the continuity lab.",
         "limits": "Built-in model prices in budget_router.py are user-configurable reference rates, not live API quotes (override with --rates). OpenAI Sora API shut down on 2026-09-24 and is blocked locally. Check footage, lip sync and provider terms before delivery."
       },
       "zh": {
-        "title": "14 套 2027-01 模型分镜预设（新增 LTX-2.5）、商用安全预算路由与许可血统透传",
-        "summary": "扩至 14 套 2027-01 一线视频模型分镜与预算路由（新增 Lightricks LTX-2.5 Fast 20s/1440p/多镜/A2V 与 Pro 10s/DFR，全覆盖 HappyWan 45s/70 参考、Seedance 2.6、MAGI-2.5/2、Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），全量补齐 license_tier 与 provenance_disclosure 商用合规元数据，新增 --commercial-safe-only 商用安全路由并向三生态生产包全量透传。",
+        "title": "14 套 2027-01 模型分镜预设（含 LTX-2.5）、商用安全预算路由与 9 项全标注 MCP",
+        "summary": "覆盖 14 套 2027-01 一线视频模型分镜与预算路由（Lightricks LTX-2.5 Fast/Pro、HappyWan 45s/70 参考、Seedance 2.6、MAGI-2.5/2、Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），全量透传 license_tier 与 provenance_disclosure 合规元数据、支持 --commercial-safe-only 路由，并补齐 9/9 全标注 MCP 工具（兼容 Python SDK 1.x/2.x）与 512×512 插件图标。",
         "input": "带台词时间的连续性档案、shot-manifest.json 与 dialogues.v1.json、分镜表 shot-plan.csv，或剪辑时间线和字幕。",
         "output": "带 license_tier 合规标签的 14 模型分镜提示词、零外链 HTML5 动态故事板、透传合规血统的 ClipForge/MuxGate/NodeReel 生产包、逐字段连续性补丁与粗剪台词表。",
         "try": "打开动态分镜实验室切换 14 套 2027-01 目标模型（含 LTX-2.5 Fast/Pro 与 HappyWan 45s）、体验 --commercial-safe-only 商用安全路由并导出离线 HTML；也可在两集连续性靶场复验银钥匙补丁。",
         "limits": "budget_router.py 内置单价为用户可配置参考费率而非平台实时 API 报价（支持 --rates 覆写）。OpenAI Sora API 已于 2026-09-24 停服并在本地拦截。交片前请检查画面、口型与服务商条款。"
       },
-      "revision": "70e786e96661259ca54949f60b54a089704980bd"
+      "revision": "10e8ff9b0969964bfc23d1a2cc3abf510f9846b9"
     },
     {
       "slug": "screenforge",
@@ -196,7 +261,7 @@
       "keywords": "automatic zoom screen studio alternative recording recorder product demo spring editor MP4 4K FCPXML WebM FFmpeg MCP 录屏 自动缩放 教程 演示 剪静音 source mask spring camera before blur 局部遮罩 源画面 隐私 VideoToolbox NVENC VAAPI H.264 LUFS podcast-16lufs clean-voice telemetry clicks 遥测 点击 录屏 硬件编码 降噪 设备边框 device bezels 3D tilt keystroke HUD 快捷键浮层 3D透视倾斜 工作室边框",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "action": "init-demo walkthrough.sforge.json",
       "brew": "formula",
       "pages": [
@@ -204,22 +269,22 @@
         "/screenforge/redaction-playground.html"
       ],
       "en": {
-        "title": "Studio device bezels, velocity 3D tilt and keystroke HUD",
-        "summary": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
+        "title": "Studio device bezels, velocity 3D tilt, keystroke HUD and 9/9 annotated MCP",
+        "summary": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
         "input": "An authorized screen recording, optional webcam and audio, and optional click/shortcut telemetry in .sforge-telemetry.json.",
         "output": "A browser WebM preview, a local FFmpeg MP4 render with bezels, 3D tilt and keystroke HUD, or FCPXML 1.10 and shot-manifest 1.0.",
         "try": "Switch all four device bezels, adjust 3D tilt strength, insert ⌘K / ⇧⌘P / Enter keystroke HUD badges on bottom-left/center/right, and test source masks in the redaction playground.",
         "limits": "Keystroke HUD imports only allowlisted shortcuts and filters free-text typing. Hardware encoding depends on host support. Keep source recordings and editable projects private."
       },
       "zh": {
-        "title": "工作室设备边框、速度联动 3D 倾斜与快捷键 HUD",
-        "summary": "支持 macOS 窗口、浏览器 Chrome 与 9:16 手机设备边框及 12 套壁纸，提供随弹簧运镜速度联动的轻 3D 透视倾斜、白名单快捷键 HUD 叠加、源图层遮罩与硬件探测 H.264 导出。",
+        "title": "工作室设备边框、速度联动 3D 倾斜、快捷键 HUD 与 9 项全标注 MCP",
+        "summary": "支持 macOS 窗口、浏览器 Chrome 与 9:16 手机设备边框及 12 套壁纸，提供随弹簧运镜速度联动的轻 3D 透视倾斜、白名单快捷键 HUD 叠加、源图层遮罩、硬件探测 H.264 导出，并补齐 9/9 全标注 MCP 2026 工具与 512×512 插件图标。",
         "input": "经授权的录屏、可选摄像头与人声轨，以及可选的 .sforge-telemetry.json 点击与快捷键遥测。",
         "output": "网页 WebM 预览、带工作室边框/3D 倾斜/快捷键 HUD 的本机 FFmpeg MP4 成片，或 FCPXML 1.10 与镜头清单 1.0。",
         "try": "在 Studio 中切换四种设备边框、拖动 3D 透视倾斜强度并在左下/中下/右下插入 ⌘K、⇧⌘P、Enter 快捷键胶囊，或在遮罩靶场核验源画面隐私保护。",
         "limits": "快捷键 HUD 仅解析白名单组合键并严格过滤普通文本。硬件编码取决于本机支持，请妥善保管含原始内容的录屏与工程文件。"
       },
-      "revision": "22e83856a460b33bb512fdd8a60ca9a3669240e5"
+      "revision": "1a0e1268d534a8247f90fbfb8fc518509bdb9160"
     },
     {
       "slug": "nodereel",
@@ -228,7 +293,7 @@
       "keywords": "node graph automation video audio workflow AI DAG cache CSV batch sha256 CAS SQLite FFmpeg BYOK templates mcp 画布 节点 批量 任务 缓存 多模态 local-delivery run snapshots restore MP4 ZIP 运行快照 恢复订单 ComfyUI workflow bridge no key local-delivery podcast-chapter-cut social-multi-aspect-pack comfyui-workflow-bridge 免密钥 本机模板 多画幅 播客 接触表 batch sweep parameter matrix flamegraph profiler critical path nodereel.zip pack export verify 批产扫参 火焰图 关键路径 工作流包 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2.5 LTX-2 Sora deprecated C2PA provenance licenseTier DAG 级联血统 商用合规证明",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "action": "validate ai-short-drama",
       "brew": "formula",
       "pages": [
@@ -236,22 +301,22 @@
         "/nodereel/preflight-demo.html"
       ],
       "en": {
-        "title": "DAG C2PA provenance bundles, LTX-2.5 & licenseTier catalog and batch sweeps",
-        "summary": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding (13 MCP tools), route 2027-01 models (Lightricks LTX-2.5 Fast/Pro & ComfyUI multi-shot AV preset, HappyWan 45s, Seedance 2.6, MAGI-2.5, Muse Video 2) with full licenseTier badges, and run SQLite CAS sweeps.",
+        "title": "DAG C2PA provenance bundles, LTX-2.5 & licenseTier catalog and 13/13 annotated MCP",
+        "summary": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding, expose 13/13 annotated MCP 2026 tools with a 512×512 plugin icon, route 2027-01 models (LTX-2.5 Fast/Pro & ComfyUI preset, HappyWan 45s) with licenseTier badges, and run SQLite CAS sweeps.",
         "input": "A typed node graph, CAS run record, local media references, ComfyUI API workflow JSON and optional parameter sweep axes.",
         "output": "C2PA 2.1 nodereel.provenance.v1 compliance bundles (green/amber/red), rendered MP4/ZIP deliveries, sweep matrices with CAS reuse stats, flamegraph SVGs and provenance-embedded .nodereel.zip packs.",
         "try": "Open the Web Studio Provenance Drawer to inspect DAG lineage, test tamper rejection and export provenance-embedded .nodereel.zip packs, switch LTX-2.5 Fast/Pro and ComfyUI ltx-2.5-multi-shot-av presets, or preflight ComfyUI workflows.",
         "limits": "Local rendering needs FFmpeg and ffprobe. OpenAI Sora API shut down on 2026-09-24; live calls are blocked locally while legacy workflows remain readable in dry-run with migration alerts. External providers can charge for use."
       },
       "zh": {
-        "title": "DAG 级联 C2PA 血统证明、LTX-2.5 与全目录许可分层和批产扫参",
-        "summary": "新增 DAG 反向级联血统与商用合规引擎（输出 C2PA 2.1 对齐的 nodereel.provenance.v1，支持防篡改验真、Web Studio 血统抽屉、.nodereel.zip 嵌入与第 13 个 MCP 工具 export_provenance_bundle），同步 Lightricks LTX-2.5 Fast/Pro 与 ComfyUI 多镜头音画本地预设（2027-01 目录全量补齐 licenseTier），保留 SQLite CAS 扫参与火焰图。",
+        "title": "DAG 级联 C2PA 血统证明、LTX-2.5 目录与 13 项全标注 MCP",
+        "summary": "DAG 反向级联血统与商用合规引擎（C2PA 2.1 对齐的 nodereel.provenance.v1、防篡改验真、Web Studio 血统抽屉与 .nodereel.zip 嵌入），补齐 13/13 全标注 MCP 2026 工具与 512×512 插件图标，同步 Lightricks LTX-2.5 Fast/Pro 与 ComfyUI 本地预设及 SQLite CAS 扫参。",
         "input": "带类型的节点图、CAS 运行记录、本地素材路径、ComfyUI API 工作流 JSON 与可选参数扫描维度。",
         "output": "红黄绿灯 C2PA 2.1 血统证明（nodereel.provenance.v1）、MP4/ZIP 成片、含逐节点 CAS 复用统计的扫参矩阵、火焰图 SVG 及内嵌血统验真的 .nodereel.zip 包。",
         "try": "在 Web Studio 打开血统抽屉查看 DAG 级联血统、测试篡改拦截并导出含血统 .nodereel.zip 包，切换 Lightricks LTX-2.5 Fast/Pro 与 ComfyUI ltx-2.5-multi-shot-av 预设，或体验 ComfyUI 预检沙盘。",
         "limits": "本地渲染需要 FFmpeg 和 ffprobe。OpenAI Sora API 已于 2026-09-24 停服，实时请求在本地拦截，老工作流保持 dry-run 兼容并输出迁移提示。外部模型可能收费。"
       },
-      "revision": "ccbd946a1c356eaa79a74fcd3e951cb26fe6a802"
+      "revision": "e494b2c784b5f9ffa1edefa7d5f7a7f985236cbd"
     },
     {
       "slug": "muxgate",
@@ -260,7 +325,7 @@
       "keywords": "Go multimodal gateway OpenAI API media proxy OpenAPI image video audio webhook router budget Vault queue ComfyUI cache 网关 兼容代理 图像 队列 缓存 预算 Idempotency-Key recovery HTTP 409 X-MuxGate-Mode 订单号 恢复 对账 Sora deprecated Luma Runway circuit breaker freeze key rotation 熔断 暂停 接单 账本 密钥轮换 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Kling 4.5 Vidu Q3 LTX-2.5 LTX-2 catalog license_tier commercial-api open-weights 许可分层 商用合规",
       "license": "MIT",
       "language": "Go",
-      "version": "v0.7.2",
+      "version": "v0.7.3",
       "action": "serve --mode dry-run",
       "brew": "formula",
       "scoop": true,
@@ -269,22 +334,22 @@
         "/muxgate/budget-sandbox.html"
       ],
       "en": {
-        "title": "47-model 2027-01 catalog (LTX-2.5 & HappyWan), license_tier compliance filtering and local ledger",
-        "summary": "Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.",
+        "title": "47-model 2027-01 catalog (LTX-2.5 & HappyWan), license_tier filtering and 10/10 annotated MCP",
+        "summary": "Estimate, filter by license_tier and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings, dry-run dedupe, and 10/10 annotated MCP 2026 tools.",
         "input": "A supported media API request, CLI command (muxgate catalog --license-tier / estimate), configuration and an optional upstream connection.",
         "output": "License-tier and lifecycle-tagged model catalogs, cost estimates with deprecation warnings, job status, order IDs and a filterable CSV ledger.",
         "try": "Open the offline budget sandbox to filter by license tier and 1440p across 47 2027-01 models (including LTX-2.5 Fast/Pro, local comfyui/ltx-2.5 and HappyWan 45s), trigger the Sora deprecation guard and test six concurrent retries.",
         "limits": "Freezing submissions does not cancel existing work. Built-in prices are configurable reference rates. OpenAI Sora API shut down on 2026-09-24; sora-2 entries remain readable for historical ledgers with deprecated status and migration hints."
       },
       "zh": {
-        "title": "47 模型 2027-01 目录（新增 LTX-2.5）、商用许可分层过滤与本地账本",
-        "summary": "升级至 47 模型 2027-01 目录（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，涵盖 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2、wan3.0-video、Kling 4.5、Vidu Q3 等），全链路建模与透出 license_tier 四档商用许可并支持 API/CLI/MCP 过滤，保留 Sora 停服护栏与本地模拟账本。",
+        "title": "47 模型 2027-01 目录（含 LTX-2.5）、商用许可分层与 10 项全标注 MCP",
+        "summary": "47 模型 2027-01 目录（Lightricks ltx-2.5-fast/pro 与本地免费 comfyui/ltx-2.5、HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2 等），支持 license_tier 四档商用许可 API/CLI/MCP 过滤、Sora 停服护栏与本地模拟账本，并补齐 10/10 全标注 MCP 2026 工具与 512×512 插件图标。",
         "input": "支持的媒体 API 请求、muxgate catalog --license-tier / estimate 命令行查询、配置和可选的上游连接。",
         "output": "带 license_tier 商用许可与 active/legacy/deprecated 元数据的模型目录、含停服告警的预算估算、任务订单号与可筛选 CSV 账本。",
         "try": "打开离线预算沙盘体验 47 模型 2027-01 目录、许可等级徽章、1440p 选项与 LTX-2.5 Fast/Pro/ComfyUI 预设，触发 sora-2 退役告警并测试六路并发幂等与熔断。",
         "limits": "暂停接单不会取消已受理的任务，内置费率为可配置参考单价。OpenAI Sora API 已于 2026-09-24 停服，历史账本保留兼容但标记 deprecated 并提示迁移。结果不明确时先对照服务方账单。"
       },
-      "revision": "13161596dc4066d059a3f2ea7c51fdc8525163c6"
+      "revision": "40cf2fdfa531327a6cc35225787a0350698f33a7"
     },
     {
       "slug": "taskproof",
@@ -293,7 +358,7 @@
       "keywords": "task.yaml agent software training regression walkthrough checks SQLite evidence role success mcp 软件实训 权限 智能体 回归 只读 邮件 adapter-check external adapters GitHub Action JUnit 外部适配器 回归检查 evidence card embed iframe walkthrough payment webhook tenant 支付 重复扣款 嵌入卡片 跨租户",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
       "action": "demo",
       "brew": "formula",
       "pages": [
@@ -302,7 +367,7 @@
       ],
       "en": {
         "title": "Check what an agent saved after a task",
-        "summary": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
+        "summary": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record, now with 5/5 annotated MCP 2026 tools and a 512×512 plugin icon.",
         "input": "A task definition, an initial state and the actions taken in a practice workspace.",
         "output": "A verdict with saved evidence. Export an interactive HTML card, a script-free SVG, an iframe snippet or a ScreenForge walkthrough plan.",
         "try": "Invite a viewer in the two practice builds. Inspect E0003 to find the build that saved an admin. Then try the payment exercise and check whether one webhook charged twice.",
@@ -310,47 +375,48 @@
       },
       "zh": {
         "title": "智能体显示成功，结果真的保存了吗",
-        "summary": "把证据卡嵌入培训页，或在代码评审中贴出预览。对照成功提示和保存记录，检查角色、重复扣款与跨租户读写。",
+        "summary": "把证据卡嵌入培训页，或在代码评审中贴出预览。对照成功提示和保存记录，检查角色、重复扣款与跨租户读写，补齐 5/5 全标注 MCP 2026 工具与 512×512 插件图标。",
         "input": "任务定义、练习工作区的初始状态和操作记录。",
         "output": "带证据的判定、可交互的 HTML 卡片、静态 SVG 预览、嵌入代码或 ScreenForge 演示运镜方案。",
         "try": "在两个示例版本里各邀请一名只读成员。打开 E0003，找出误存为管理员的版本。再试支付卡片，核对同一个回调有没有重复扣款。",
         "limits": "网页只演示预置场景。真实项目需接入可信的状态适配器，缺少观测时保留“无法验证”。安装请用本项目的完整发布地址或 Tap，npm 和 PyPI 的同名包属于第三方。"
       },
       "node": "22.15+",
-      "revision": "8bab6780d9e1c828b7a5456b4703eb05d3923449"
+      "revision": "61b2740cc791e439c26ebf8a9107d85a243fdddd"
     },
     {
       "slug": "mcptape",
       "name": "MCPTape",
       "tier": "engineering",
-      "keywords": "mcp inspector stdio doctor tools proxy security audit HTML token report SARIF firewall devtools config 体检 配置 安全 调试 报告 OTLP JSON OpenTelemetry diff-prefix RE2 redaction prefix 追踪 脱敏 前缀诊断 字节偏移 SkillGate audit-skill eval-skill Trojan Source prompt injection SSRF manifest drift 静态安全审计 技能评测 零上传审计台",
+      "keywords": "mcp inspector stdio doctor tools proxy security audit HTML token report SARIF firewall devtools config 体检 配置 安全 调试 报告 OTLP JSON OpenTelemetry diff-prefix RE2 redaction prefix 追踪 脱敏 前缀诊断 字节偏移 SkillGate audit-skill eval-skill Trojan Source prompt injection SSRF manifest drift 静态安全审计 技能评测 零上传审计台 guard runtime sandbox firewall badge SVG leaderboard 运行时防火墙 安全体检公开榜 徽章",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.5.0",
+      "version": "v0.6.0",
       "action": "audit --demo --html report.html",
       "brew": "formula",
       "pages": [
         "/mcptape/",
         "/mcptape/zh.html",
-        "/mcptape/skill-audit.html"
+        "/mcptape/skill-audit.html",
+        "/mcptape/leaderboard.html"
       ],
       "en": {
-        "title": "SkillGate offline security audit, eval-skill regression and MCP tracing",
-        "summary": "Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.",
-        "input": "A skill/plugin directory or SKILL.md, an eval-skill JSON suite with .mcptape.jsonl recordings, or a supported MCP client configuration.",
-        "output": "A scored SkillGate report with file:line findings (text/JSON/Markdown/SARIF 2.1.0), eval-skill P/R/F1 regression reports, redacted OTLP spans and UTF-8 byte-offset prefix diffs.",
-        "try": "Open the zero-upload SkillGate browser audit playground to load three built-in samples (Trojan Source skill, weak IPv6 SSRF + manifest drift plugin, clean production skill) or paste your own SKILL.md and export SARIF 2.1.0, or run audit --demo locally.",
-        "limits": "SkillGate static rules catch known high-risk patterns and do not replace code review or runtime isolation. Without a bill, billing.usdDelta is null. Review redactions and backups before editing settings."
+        "title": "5-layer runtime MCP firewall (guard), SkillGate Leaderboard & SVG badges",
+        "summary": "Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.",
+        "input": "An upstream stdio MCP server with a guard policy JSON, a skill/plugin directory or SKILL.md, an eval-skill suite, or a supported MCP client configuration.",
+        "output": "Real-time -32003 firewall enforcement with redacted audit JSONL and summary reports, self-contained SkillGate SVG badges, SARIF 2.1.0 static audit reports and eval-skill P/R/F1 regression scores.",
+        "try": "Explore the SkillGate Public Security Leaderboard (17 real open-source plugins + 4 adversarial benchmarks) or open the zero-upload browser audit playground to scan skills and copy SVG badges, then test mcptape guard locally.",
+        "limits": "Static rules and runtime proxy guards do not replace OS sandboxing or manual code review. Without a bill, billing.usdDelta is null. Review redactions and backups before editing settings."
       },
       "zh": {
-        "title": "SkillGate 零云端安全审计、技能评测与 MCP 调用追踪",
-        "summary": "新增 SkillGate 零云端静态安全审计引擎（audit-skill + GitHub Action + SARIF 2.1.0，8 大规则精准拦截提示词注入、Trojan Source 隐形字符、远程执行管道、密钥外泄、危险删除、IPv6 SSRF 绕过、清单漂移与危险浏览器标志）及确定性技能回归评测 eval-skill，并保留 OTLP 导出、RE2 脱敏与前缀差异定位。",
-        "input": "Agent Skill / 插件目录或单文件、带 .mcptape.jsonl 黄金录像的 eval-skill JSON 评测集，或受支持的 MCP 客户端配置。",
-        "output": "带精确文件行号与评分卡的 SkillGate 报告（text/JSON/Markdown/SARIF 2.1.0）、eval-skill 触发精确率/召回率/F1 报告、脱敏 OTLP 追踪与 UTF-8 字节偏移差异。",
-        "try": "打开零上传浏览器 SkillGate 审计台，一键加载三套内置样本（Trojan Source 恶意 Skill、弱 IPv6 SSRF + 清单漂移插件、干净生产 Skill）或粘贴自定义 SKILL.md 实时定位风险行号并导出 SARIF 2.1.0，也可在空目录运行 audit --demo。",
-        "limits": "SkillGate 静态规则覆盖高危已知模式，不可替代人工代码审阅或运行时沙箱隔离。无账单时 billing.usdDelta 为 null，修改本地配置前请核实备份。"
+        "title": "5 层运行时 MCP 防火墙（guard）、SkillGate 公开榜与 SVG 安全徽章",
+        "summary": "新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。",
+        "input": "上游 stdio MCP 服务与 5 层防护策略 JSON、Agent Skill / 插件目录或单文件、eval-skill 评测集，或受支持的 MCP 客户端配置。",
+        "output": "实时 -32003 防火墙阻断与脱敏审计流 JSONL/汇总报告、零外链 SkillGate SVG 徽章、SARIF 2.1.0 安全报告及 eval-skill 回归评分卡。",
+        "try": "打开 SkillGate 开源技能安全体检公开榜（实测 17 款真实插件 100/A + 4 套对抗基准样本 100% 检出），或在零上传浏览器审计台扫描自定义 SKILL.md 并一键复制 SVG 徽章。",
+        "limits": "静态规则与运行时代理防火墙不可替代系统级沙箱隔离或人工代码审阅。无账单时 billing.usdDelta 为 null，修改本地配置前请核实备份。"
       },
-      "revision": "7f5a98a96fcad00041356ebcc88b297e6f01a573"
+      "revision": "fc6fad73df26f707d66b08ab517a0ceec1d46d8f"
     },
     {
       "slug": "uiproof",
@@ -359,7 +425,7 @@
       "keywords": "ui visual regression playwright chrome accessibility diff contrast responsive matrix WCAG screenshot browser MCP 页面 视觉 证据 对比 亮暗 可访问性 截图 CLS Web Vitals lights dark theme --themes --vitals layout shift YAML 双主题 亮暗 互动报告 布局偏移 页面跳动",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.4.0",
+      "version": "v0.4.1",
       "action": "--help",
       "brew": "formula",
       "pages": [
@@ -367,7 +433,7 @@
       ],
       "en": {
         "title": "Compare light and dark themes and catch layout shifts",
-        "summary": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
+        "summary": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.",
         "input": "Two pages or local HTML fixtures, viewports and a sequence of browser actions.",
         "output": "A local interactive report, before and after captures, layout-shift evidence and a Markdown summary for code review.",
         "try": "In the 128 KB report, open dark-bug in the dark theme to spot the missing total. Select jump to see why a CLS of 0.203 failed the 0.1 limit.",
@@ -375,13 +441,13 @@
       },
       "zh": {
         "title": "对照亮暗双主题，找出页面跳动",
-        "summary": "用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，再查看各检查点的累计布局偏移 CLS。",
+        "summary": "用同一组操作检查亮暗主题，对照截图、键盘焦点和对比度，查看各检查点的累计布局偏移 CLS，并补齐 8/8 全标注 MCP 2026 工具与 512×512 插件图标。",
         "input": "两个页面或本地 HTML 样例、视口尺寸和浏览器操作序列。",
         "output": "可离线打开的交互报告、前后截图、布局偏移记录和可用于代码评审的 Markdown 摘要。",
         "try": "打开 128 KB 的双主题报告，在 dark-bug 下切到暗色查看消失的订单总额。再选 jump，核对布局偏移值 0.203 为什么超过 0.1 的上限。",
         "limits": "init 只生成配置文件，实测需要本机浏览器。vitals.yaml 内含故障样本，预期退出码为 1。分享前检查截图及网址。"
       },
-      "revision": "3f5dde15dedc4cba7126ab52d7644ba3aec39e2d"
+      "revision": "f38cf011445fdc488397bf5cb61c367d70b0ccd7"
     },
     {
       "slug": "cleanscan",
@@ -540,14 +606,14 @@
       "keywords": "封测实验室 封面 缩略图 小红书 抖音 B站 YouTube thumbnail visual audit A/B safe zones contrast preview PWA CTR Twitch VOD YouTube Shorts Grid WebP AVIF WebAssembly 遮挡 直播回放 网格 缩略图",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.4.0",
+      "version": "v0.4.1",
       "action": "--help",
       "pages": [
         "/thumblab/"
       ],
       "en": {
         "title": "Check thumbnail layout and safe zones",
-        "summary": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
+        "summary": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls, check local WebP and AVIF files from the CLI or 3/3 annotated MCP 2026 tools without uploading the image, and ship a 512×512 plugin icon.",
         "input": "One to three cover images or a local video frame.",
         "output": "Platform previews, a downloadable comparison and local layout checks through the CLI or MCP.",
         "try": "Load a sample, move the title near a corner and compare the two overlays at feed size. Check whether a badge covers a key word.",
@@ -555,13 +621,13 @@
       },
       "zh": {
         "title": "检查封面版式与安全区遮挡",
-        "summary": "切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡。命令行和 MCP 可在本机读取 WebP、AVIF 封面。",
+        "summary": "切换 Twitch 回放与 YouTube Shorts 网格，检查标题是否被控件遮挡，支持本机 CLI 与 3/3 全标注 MCP 2026 工具读取 WebP/AVIF 封面并补齐 512×512 插件图标。",
         "input": "一至三张封面图，或从本地视频选出的画面。",
         "output": "平台预览、可下载的封面对比图，以及通过命令行或 MCP 输出的布局检查结果。",
         "try": "载入样例，把标题放在角落，按信息流尺寸切换两种平台预览，查看角标是否盖住关键词。",
         "limits": "分数只反映布局遮挡、对比度和可读性，不能预测曝光或点击率。真实效果需另做受众实验。"
       },
-      "revision": "eb54a8e4489cd3ac2cc48d33223b688aba5048ed"
+      "revision": "3530a15d1cd4bbd952aca22bc670db43cf2dbb48"
     }
   ]
 }

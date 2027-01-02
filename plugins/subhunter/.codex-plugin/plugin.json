@@ -9,6 +9,7 @@
   "homepage": "https://xixihhhh.github.io/tools/subhunter/",
   "repository": "https://github.com/xixihhhh/subhunter",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": "./skills",
   "interface": {
     "displayName": "SubHunter",

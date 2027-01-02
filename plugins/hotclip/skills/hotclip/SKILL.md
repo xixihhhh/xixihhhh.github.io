@@ -1,8 +1,8 @@
 ---
 name: hotclip
-description: "Use HotClip to reuse a series layout, optical bilingual captions, EBU R128 mastering and IPv6 SSRF hardening. 沿用栏目版式、双语光学排版、响度母带与 IPv6 SSRF 安全加固。"
+description: "Use HotClip to reuse a series layout, optical bilingual captions, EBU R128 mastering and 16/16 annotated MCP tools. 沿用栏目版式、双语光学排版、响度母带与全标注 MCP 工具。"
 metadata:
-  version: 0.43.2
+  version: 0.43.3
 ---
 
 # HotClip
@@ -25,4 +25,4 @@ Use the hotclip server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/hotclip/) · [Release and checksums](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.2)
+[Guide](https://xixihhhh.github.io/tools/hotclip/) · [Release and checksums](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.3)

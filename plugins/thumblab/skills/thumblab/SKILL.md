@@ -2,7 +2,7 @@
 name: thumblab
 description: "Use ThumbLab to check thumbnail layout and safe zones. 检查封面版式与安全区遮挡。"
 metadata:
-  version: 0.4.0
+  version: 0.4.1
 ---
 
 # ThumbLab
@@ -25,4 +25,4 @@ Use the thumblab server after checking that the client is connected. Inspect the
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/thumblab/) · [Release and checksums](https://github.com/xixihhhh/thumblab/releases/tag/v0.4.0)
+[Guide](https://xixihhhh.github.io/tools/thumblab/) · [Release and checksums](https://github.com/xixihhhh/thumblab/releases/tag/v0.4.1)

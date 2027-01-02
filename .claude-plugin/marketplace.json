@@ -11,78 +11,92 @@
     {
       "name": "hotclip",
       "source": "./plugins/hotclip",
-      "version": "0.43.2",
-      "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, and harden remote URL/RSS/media downloads against IPv6 and IPv4-mapped SSRF and unsafe 3xx redirects.",
+      "version": "0.43.3",
+      "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, harden remote URL/RSS/media downloads against IPv6/IPv4-mapped SSRF, and ship 16/16 annotated MCP 2026 tools with a 512×512 directory-ready plugin icon.",
       "category": "Media"
     },
     {
       "name": "clipforge",
       "source": "./plugins/clipforge",
-      "version": "0.20.0",
-      "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and run FFmpeg export QC.",
+      "version": "0.20.1",
+      "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 46/46 annotated MCP 2026 tools with a 512×512 plugin icon.",
       "category": "Media"
     },
     {
       "name": "cutbridge",
       "source": "./plugins/cutbridge",
-      "version": "0.9.0",
-      "description": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge, cross-verify ClipForge/NodeReel/C2PA provenance bundles, and run everything zero-upload in the browser multi-track playground.",
+      "version": "0.9.1",
+      "description": "Apply frame-exact reversible Timeline Patch v1 edits (ripple_delete, split_at, replace_shot, attach_dub_track, apply_qc_fix) with lossless inversePatch undo interoperable with ClipForge and CutStudio, cross-verify C2PA provenance bundles, and expose 16/16 annotated MCP 2026 tools with zero runtime dependencies.",
+      "category": "Media"
+    },
+    {
+      "name": "cutstudio",
+      "source": "./plugins/cutstudio",
+      "version": "0.1.0",
+      "description": "Orchestrate Dramake, ClipForge, HotClip, RevCut, CutBridge and ScreenForge/BeatDeck from one zero-dependency three-pane NLE workbench with a deterministic bilingual director-intent compiler, frame-exact reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 shot provenance and 8/8 annotated MCP tools.",
+      "category": "Media"
+    },
+    {
+      "name": "beatdeck",
+      "source": "./plugins/beatdeck",
+      "version": "0.1.0",
+      "description": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
       "category": "Media"
     },
     {
       "name": "revcut",
       "source": "./plugins/revcut",
-      "version": "0.4.0",
-      "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds and export back to FCPXML or OTIO.",
+      "version": "0.4.1",
+      "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
       "category": "Media"
     },
     {
       "name": "dramake",
       "source": "./plugins/dramake",
-      "version": "1.7.0",
-      "description": "Plan and validate shots across 14 active 2027-01 video presets (adding Lightricks LTX-2.5 Fast 20s/1440p/multi-shot/A2V & LTX-2.5 Pro 10s/DFR alongside HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing and zero-CDN HTML5 animatics.",
+      "version": "1.7.1",
+      "description": "Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).",
       "category": "Media"
     },
     {
       "name": "screenforge",
       "source": "./plugins/screenforge",
-      "version": "0.5.0",
-      "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks and H.264 export.",
+      "version": "0.5.1",
+      "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
       "category": "Media"
     },
     {
       "name": "nodereel",
       "source": "./plugins/nodereel",
-      "version": "0.7.0",
-      "description": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding (13 MCP tools), route 2027-01 models (Lightricks LTX-2.5 Fast/Pro & ComfyUI multi-shot AV preset, HappyWan 45s, Seedance 2.6, MAGI-2.5, Muse Video 2) with full licenseTier badges, and run SQLite CAS sweeps.",
+      "version": "0.7.1",
+      "description": "Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles with tamper-evident SHA-256 verification and .nodereel.zip embedding, expose 13/13 annotated MCP 2026 tools with a 512×512 plugin icon, route 2027-01 models (LTX-2.5 Fast/Pro & ComfyUI preset, HappyWan 45s) with licenseTier badges, and run SQLite CAS sweeps.",
       "category": "Media"
     },
     {
       "name": "muxgate",
       "source": "./plugins/muxgate",
-      "version": "0.7.2",
-      "description": "Estimate, filter by license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings and dry-run dedupe.",
+      "version": "0.7.3",
+      "description": "Estimate, filter by license_tier and cap media spend across 47 models including Lightricks LTX-2.5 Fast/Pro & local $0.00 comfyui/ltx-2.5, Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, Vidu Q3 and LTX-2 with Sora deprecation warnings, dry-run dedupe, and 10/10 annotated MCP 2026 tools.",
       "category": "Developer Tools"
     },
     {
       "name": "taskproof",
       "source": "./plugins/taskproof",
-      "version": "0.3.0",
-      "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record.",
+      "version": "0.3.1",
+      "description": "Embed a short evidence challenge in a lesson or pull request. Compare the visible success message with the saved role, charge or tenant record, now with 5/5 annotated MCP 2026 tools and a 512×512 plugin icon.",
       "category": "Developer Tools"
     },
     {
       "name": "mcptape",
       "source": "./plugins/mcptape",
-      "version": "0.5.0",
-      "description": "Audit Agent Skills and MCP plugins offline with SkillGate (8 rules covering prompt injection, Trojan Source Unicode, remote exec pipes, secret exfiltration, destructive FS, IPv6 SSRF bypass, manifest drift and unsafe sandbox flags + SARIF 2.1.0), run deterministic eval-skill checks on golden tapes, and trace OTLP spans or prefix diffs.",
+      "version": "0.6.0",
+      "description": "Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.",
       "category": "Developer Tools"
     },
     {
       "name": "uiproof",
       "source": "./plugins/uiproof",
-      "version": "0.4.0",
-      "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, then inspect cumulative layout shift (CLS) at each checkpoint.",
+      "version": "0.4.1",
+      "description": "Run the same browser steps in both themes. Compare screenshots, keyboard focus and contrast, inspect cumulative layout shift (CLS) at each checkpoint, and expose 8/8 annotated MCP 2026 tools with a 512×512 plugin icon.",
       "category": "Developer Tools"
     },
     {
@@ -123,8 +137,8 @@
     {
       "name": "thumblab",
       "source": "./plugins/thumblab",
-      "version": "0.4.0",
-      "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls. Check local WebP and AVIF files from the CLI or MCP without uploading the image.",
+      "version": "0.4.1",
+      "description": "Compare a thumbnail under Twitch VOD and YouTube Shorts grid controls, check local WebP and AVIF files from the CLI or 3/3 annotated MCP 2026 tools without uploading the image, and ship a 512×512 plugin icon.",
       "category": "Productivity"
     }
   ]

@@ -6,7 +6,7 @@
       "args": [
         "-y",
         "--package",
-        "https://github.com/xixihhhh/revcut/releases/download/v0.4.0/revcut-0.4.0.tgz",
+        "https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz",
         "revcut",
         "mcp"
       ],

@@ -1,8 +1,8 @@
 ---
 name: dramake
-description: "Use Dramake to 14-model 2027-01 storyboards (LTX-2.5 & HappyWan), commercial-safe budget routing and license provenance. 14 套 2027-01 模型分镜预设（新增 LTX-2.5）、商用安全预算路由与许可血统透传。"
+description: "Use Dramake to 14-model 2027-01 storyboards (LTX-2.5 & HappyWan), commercial-safe budget routing and 9/9 annotated MCP. 14 套 2027-01 模型分镜预设（含 LTX-2.5）、商用安全预算路由与 9 项全标注 MCP。"
 metadata:
-  version: 1.7.0
+  version: 1.7.1
 ---
 
 # Dramake
@@ -25,4 +25,4 @@ Use the dramake server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.0)
+[Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [Release and checksums](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.1)
