@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "orbitreel": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "https://github.com/xixihhhh/orbitreel/releases/download/v0.1.0/orbitreel-0.1.0.tgz",
+        "orbitreel",
+        "mcp"
+      ],
+      "env": {
+        "npm_config_ignore_scripts": "true",
+        "npm_config_audit": "false",
+        "npm_config_fund": "false"
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "name": "mcptape",
-  "version": "0.6.0",
-  "description": "Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.",
+  "version": "0.7.0",
+  "description": "Enforce 12 security rules statically and at runtime in mcptape guard (blocking Tool Poisoning, mid-session Rug-Pull schema mutations via SHA-256 tool locking, obfuscated payloads, annotations mismatches, path traversal & 128-bit IPv6 SSRF with -32003), scaffold 5 policies via guard-init, render idempotent GitHub PR comments (mcptape pr-comment), and explore the 25-entry SkillGate Public Security Leaderboard.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -13,8 +13,8 @@
   "skills": "./skills",
   "interface": {
     "displayName": "MCPTape",
-    "shortDescription": "5-layer runtime MCP firewall (guard), SkillGate Leaderboard & SVG badges",
-    "longDescription": "Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.",
+    "shortDescription": "12-rule MCP firewall (Tool Poisoning & Rug-Pull lock), 5 guard-init presets, PR comment renderer & 25-entry leaderboard",
+    "longDescription": "Enforce 12 security rules statically and at runtime in mcptape guard (blocking Tool Poisoning, mid-session Rug-Pull schema mutations via SHA-256 tool locking, obfuscated payloads, annotations mismatches, path traversal & 128-bit IPv6 SSRF with -32003), scaffold 5 policies via guard-init, render idempotent GitHub PR comments (mcptape pr-comment), and explore the 25-entry SkillGate Public Security Leaderboard.",
     "developerName": "xixihhhh",
     "category": "Developer Tools",
     "websiteURL": "https://xixihhhh.github.io/tools/mcptape/"

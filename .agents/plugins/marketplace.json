@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "hotclip",
-      "version": "0.43.3",
+      "version": "0.44.0",
       "source": {
         "source": "local",
         "path": "./plugins/hotclip"
@@ -19,7 +19,7 @@
     },
     {
       "name": "clipforge",
-      "version": "0.20.1",
+      "version": "0.20.2",
       "source": {
         "source": "local",
         "path": "./plugins/clipforge"
@@ -45,7 +45,7 @@
     },
     {
       "name": "cutstudio",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "source": {
         "source": "local",
         "path": "./plugins/cutstudio"
@@ -57,8 +57,34 @@
       "category": "Media"
     },
     {
-      "name": "beatdeck",
+      "name": "dubforge",
       "version": "0.1.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dubforge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Media"
+    },
+    {
+      "name": "orbitreel",
+      "version": "0.1.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/orbitreel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Media"
+    },
+    {
+      "name": "beatdeck",
+      "version": "0.2.0",
       "source": {
         "source": "local",
         "path": "./plugins/beatdeck"
@@ -71,7 +97,7 @@
     },
     {
       "name": "revcut",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "source": {
         "source": "local",
         "path": "./plugins/revcut"
@@ -97,7 +123,7 @@
     },
     {
       "name": "screenforge",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "source": {
         "source": "local",
         "path": "./plugins/screenforge"
@@ -149,7 +175,7 @@
     },
     {
       "name": "mcptape",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "source": {
         "source": "local",
         "path": "./plugins/mcptape"

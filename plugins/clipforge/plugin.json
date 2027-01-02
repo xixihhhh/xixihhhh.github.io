@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clipforge",
-  "version": "0.20.1",
-  "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 46/46 annotated MCP 2026 tools with a 512×512 plugin icon.",
+  "version": "0.20.2",
+  "description": "Export deterministic cutstudio.project.v1 bundles (with zero host-path leakage, optional FFmpeg video-qc & C2PA 2.1 provenance), apply reversible Timeline Patch v1 edits interoperable with CutBridge, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 47/47 annotated MCP 2026 tools (clipforge-mcp@0.6.2) with a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -15,8 +15,8 @@
     "com.openai": {
       "interface": {
         "displayName": "ClipForge",
-        "shortDescription": "Timeline Patch v1, C2PA shot provenance, LTX-2.5 catalog and 46/46 annotated MCP tools",
-        "longDescription": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 46/46 annotated MCP 2026 tools with a 512×512 plugin icon.",
+        "shortDescription": "CutStudio project bundle export, Timeline Patch v1, C2PA provenance & 47/47 annotated MCP tools",
+        "longDescription": "Export deterministic cutstudio.project.v1 bundles (with zero host-path leakage, optional FFmpeg video-qc & C2PA 2.1 provenance), apply reversible Timeline Patch v1 edits interoperable with CutBridge, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 47/47 annotated MCP 2026 tools (clipforge-mcp@0.6.2) with a 512×512 plugin icon.",
         "developerName": "xixihhhh",
         "category": "Media",
         "websiteURL": "https://xixihhhh.github.io/tools/clipforge/"

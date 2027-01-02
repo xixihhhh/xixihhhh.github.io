@@ -18,21 +18,26 @@ export function examples(origin, zh) {
     return origin + '/' + path + '?lang=' + (zh ? 'zh' : 'en') + (hash ? '#' + hash : '');
   };
   return [
-    ['HotClip', [['hotclip/review-challenge.html', a('Try an old approval on a corrected cut', '把旧批准用在修正版上')]]],
-    ['CutStudio', [['cutstudio/', a('Three-pane local NLE studio, director commands & 6-stage suite', '三栏式本地非编总台、自然语言导演指令与六阶段闭环')]]],
-    ['BeatDeck', [[zh ? 'beatdeck/zh/' : 'beatdeck/', a('Audio beat-driven motion video studio, 8 templates & Alpha WebM', '音频卡点动效工作台、8 大商业模板与真透明 Alpha WebM')]]],
+    ['CutStudio', [[zh ? 'cutstudio/zh/' : 'cutstudio/', a('v1.0 WebGPU WGSL + WebCodecs 4K browser NLE, OPFS & Live AI MCP Bridge', 'v1.0 WebGPU WGSL + WebCodecs 4K 浏览器非编、OPFS 与实时 AI 桥接')]]],
+    ['DubForge', [[zh ? 'dubforge/zh/' : 'dubforge/', a('Zero-upload Split-Screen Wipe Review Studio, 3-stem mixer & voice refs', '零上传分屏卷帘审片台、三轨声部混音与等时槽位拟合')]]],
+    ['OrbitReel', [[zh ? 'orbitreel/zh/' : 'orbitreel/', a('Zero-Blender WebGL2 3D product launch studio, 5 device rigs & keyframes', '零 Blender WebGL2 3D 产品发布台、5 设备样机与关键帧运镜')]]],
+    ['HotClip', [
+      [zh ? 'hotclip/zh/multicam-studio.html' : 'hotclip/multicam-studio.html', a('v0.44 Multi-Cam Studio: GCC-PHAT auto-sync, Auto-Director & ripple filler cut', 'v0.44 多机位导播演练台：GCC-PHAT 对齐、自动导播与文本联动删词')],
+      ['hotclip/review-challenge.html', a('Try an old approval on a corrected cut', '把旧批准用在修正版上')],
+    ]],
+    ['BeatDeck', [[zh ? 'beatdeck/zh/' : 'beatdeck/', a('v0.2 Caption import, multi-scene 6 transitions, 12 templates & browser WebM export', 'v0.2 字幕导入卡点、多场景 6 转场、12 套模板与浏览器真 WebM 导出')]]],
     ['CutBridge', [
       ['cutbridge/inspector.html', a('Multi-track Timeline Patch v1 & C2PA provenance playground', '多轨 Timeline Patch v1 与 C2PA 血统演练台')],
       ['cutbridge/otio-benchmark.html', a('13 ASWF samples', '13 个 ASWF 样本')],
       ['cutbridge/conformance-matrix.html', a('88 NLE cases', '88 项兼容测试')],
     ]],
     ['MCPTape', [
-      ['mcptape/leaderboard.html', a('SkillGate public security leaderboard & SVG badges', 'SkillGate 开源技能安全体检公开榜与 SVG 徽章')],
-      ['mcptape/skill-audit.html', a('Zero-upload static security audit & SARIF 2.1.0', '零上传安全审计台（8 规则 + SARIF 2.1.0）')],
+      ['mcptape/leaderboard.html', a('v0.7 25-entry SkillGate security leaderboard (12 rules)', 'v0.7 25 条实测 SkillGate 公开榜（12 条安全规则）')],
+      ['mcptape/skill-audit.html', a('Zero-upload 12-rule audit (Tool Poisoning, Rug-Pull) & PR comment', '零上传 12 规则审计台（防投毒/Rug-Pull）与 PR 评论导出')],
     ]],
-    ['ScreenForge', [['screenforge/redaction-playground.html', a('Test a mask and inspect recorded events', '推近遮罩，查看记录中有没有输入的文字')]]],
+    ['ScreenForge', [['screenforge/redaction-playground.html', a('Smart Click Spotlight, source masks & recorded event inspector', '点击聚光灯、源图层遮罩与记录事件检查')]]],
     ['RevCut', [
-      ['revcut/dub-review-demo.html#dub-fit', a('Isochronous dub-fit alignment & audition', '多语配音时长拟合试听')],
+      ['revcut/dub-review-demo.html#dub-fit', a('Isochronous dub-fit audition & CutBridge Timeline Patch v1 export', '多语配音时长拟合试听与 CutBridge Timeline Patch v1 导出')],
       ['revcut/dub-review-demo.html', a('Hear the background dip under three voices', '试听三语配音和底轨闪避')],
     ]],
     ['Dramake', [
@@ -44,7 +49,7 @@ export function examples(origin, zh) {
   ].map(([name, items]) => ({
     name,
     links: items.map(([path, label]) => [
-      path.endsWith('/') ? origin + '/' + path : url(path),
+      path.endsWith('/') || path.includes('multicam-studio.html') ? origin + '/' + path : url(path),
       label,
     ]),
   }));
@@ -56,9 +61,9 @@ export function proofSection({ origin, zh, local, icon }) {
     `<li data-proof="${name}"><strong>${name}</strong><div>${links.map(([url, label]) =>
       `<a href="${url}">${label} ${icon}</a>`).join('')}</div></li>`).join('');
   return `<section id="proofs" class="proofs" aria-labelledby="proof-title">
-    <h2 id="proof-title">${a('Eleven demos. No installation.', '11 个免安装互动实测')}</h2>
-    <p>${a('Try a single check in 15 seconds, open CutStudio or BeatDeck in the browser, or jump to any step in the one-minute film.',
-           '用 15 秒试一项操作、免安装体验 CutStudio 与 BeatDeck，或跳到一分钟短片里的任一步。')}</p>
+    <h2 id="proof-title">${a('Thirteen studios & demos. No installation.', '13 个免安装 Web Studio 与实测')}</h2>
+    <p>${a('Launch the four heavyweight zero-upload studios — CutStudio v1.0 WebGPU NLE, DubForge, OrbitReel 3D & HotClip v0.44 Multi-Cam — or jump to any step in the one-minute film.',
+           '免安装直开四大旗舰零上传工作室 —— CutStudio v1.0 WebGPU 非编、DubForge 本地配音、OrbitReel 3D 发布台与 HotClip v0.44 多机位导播，或跳到一分钟短片里的任一步。')}</p>
     <div class="proof-layout">
       <ul class="proof-list">${rows}</ul>
       <a class="proof-film" data-proof="Pier Seven" href="${local('/'+slug+'/',zh)}">
@@ -197,7 +202,7 @@ export function deliveryPage({ origin, zh, releases, local, project, release, co
   python3.12 replay.py
 )`;
   const body = `<article class="delivery">
-    <a class="back" href="${local('/',zh)}#proofs">‹ ${a('All eleven demos','全部 11 个实测')}</a>
+    <a class="back" href="${local('/',zh)}#proofs">‹ ${a('All thirteen studios & demos','全部 13 个 Web Studio 与实测')}</a>
     <header class="intro">
       <h1>${a('Pier Seven · A 60-second short in five steps','《七号码头》60 秒交片实测')}</h1>
       <p>${intro}</p>

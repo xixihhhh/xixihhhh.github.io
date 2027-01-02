@@ -11,15 +11,15 @@
     {
       "name": "hotclip",
       "source": "./plugins/hotclip",
-      "version": "0.43.3",
-      "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, harden remote URL/RSS/media downloads against IPv6/IPv4-mapped SSRF, and ship 16/16 annotated MCP 2026 tools with a 512×512 directory-ready plugin icon.",
+      "version": "0.44.0",
+      "description": "Sync 2–6 camera angles locally via frequency-domain GCC-PHAT, auto-direct multi-cam podcasts with J-cut pre-roll, crosstalk wide cuts and anti-whiplash guardrails, ripple-delete fillers across all synced angles with 25ms audio crossfades, export to CutStudio/CutBridge/BeatDeck, and ship 20/20 annotated MCP 2026 tools with optical bilingual captions and two-pass EBU R128 mastering.",
       "category": "Media"
     },
     {
       "name": "clipforge",
       "source": "./plugins/clipforge",
-      "version": "0.20.1",
-      "description": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 46/46 annotated MCP 2026 tools with a 512×512 plugin icon.",
+      "version": "0.20.2",
+      "description": "Export deterministic cutstudio.project.v1 bundles (with zero host-path leakage, optional FFmpeg video-qc & C2PA 2.1 provenance), apply reversible Timeline Patch v1 edits interoperable with CutBridge, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 47/47 annotated MCP 2026 tools (clipforge-mcp@0.6.2) with a 512×512 plugin icon.",
       "category": "Media"
     },
     {
@@ -32,22 +32,36 @@
     {
       "name": "cutstudio",
       "source": "./plugins/cutstudio",
+      "version": "1.0.0",
+      "description": "Edit 4K video directly in the browser with genuine WebGPU WGSL shaders (4 cinematic LUTs, YCbCr chroma key, 4 GPU transitions + WebGL2/Canvas2D fallback), pure-TS zero-dep ISO-BMFF hardware MP4 export via WebCodecs, OPFS local vault, loopback RFC-6455 Live AI Agent Bridge, reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 provenance and 14/14 annotated MCP tools.",
+      "category": "Media"
+    },
+    {
+      "name": "dubforge",
+      "source": "./plugins/dubforge",
       "version": "0.1.0",
-      "description": "Orchestrate Dramake, ClipForge, HotClip, RevCut, CutBridge and ScreenForge/BeatDeck from one zero-dependency three-pane NLE workbench with a deterministic bilingual director-intent compiler, frame-exact reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 shot provenance and 8/8 annotated MCP tools.",
+      "description": "Run an 8-stage local video dubbing pipeline with zero runtime npm dependencies: extract vocal & stereo M&E beds (Demucs or built-in Mid-Side), slice −16 LUFS zero-shot voice-cloning references (CosyVoice/F5-TTS/Fish-Speech), fit 8-language isochronous dub slots, auto-duck M&E to −14 LUFS, dispatch audio-only/MuseTalk/LatentSync/RunPod lip-sync, render side-by-side comparison MP4s, and expose 10/10 annotated MCP tools.",
+      "category": "Media"
+    },
+    {
+      "name": "orbitreel",
+      "source": "./plugins/orbitreel",
+      "version": "0.1.0",
+      "description": "Build Apple-grade 3D product launch videos without Blender: 5 procedural metallic/glass device rigs (MacBook Pro, iPhone Pro, Browser Glass, Dual Stage, Isometric Deck), 8 launch presets, exact Cubic-Bezier & damped spring camera choreography, live video/image screen textures, pure-TS Z-buffered + FFmpeg MP4 & transparent VP9 Alpha WebM export, CutStudio/ScreenForge interop and 10/10 annotated MCP tools.",
       "category": "Media"
     },
     {
       "name": "beatdeck",
       "source": "./plugins/beatdeck",
-      "version": "0.1.0",
-      "description": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
+      "version": "0.2.0",
+      "description": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.",
       "category": "Media"
     },
     {
       "name": "revcut",
       "source": "./plugins/revcut",
-      "version": "0.4.1",
-      "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
+      "version": "0.5.0",
+      "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), deterministically compile green/amber fits into standard CutBridge Timeline Patch v1 JSON (revcut patch / export_timeline_patch) while isolating red needs_script_trim cues, duck M&E beds, and expose 5/5 annotated MCP 2026 tools with a 512×512 plugin icon.",
       "category": "Media"
     },
     {
@@ -60,8 +74,8 @@
     {
       "name": "screenforge",
       "source": "./plugins/screenforge",
-      "version": "0.5.1",
-      "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
+      "version": "0.6.0",
+      "description": "Highlight click hotspots with 120Hz spring-damped Smart Click Spotlight vignettes, export cutstudio.overlay.v1 V2 track bundles, wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, velocity 3D tilt, allowlisted keystroke HUD badges, source masks, H.264 export, and 10/10 annotated MCP 2026 tools.",
       "category": "Media"
     },
     {
@@ -88,8 +102,8 @@
     {
       "name": "mcptape",
       "source": "./plugins/mcptape",
-      "version": "0.6.0",
-      "description": "Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.",
+      "version": "0.7.0",
+      "description": "Enforce 12 security rules statically and at runtime in mcptape guard (blocking Tool Poisoning, mid-session Rug-Pull schema mutations via SHA-256 tool locking, obfuscated payloads, annotations mismatches, path traversal & 128-bit IPv6 SSRF with -32003), scaffold 5 policies via guard-init, render idempotent GitHub PR comments (mcptape pr-comment), and explore the 25-entry SkillGate Public Security Leaderboard.",
       "category": "Developer Tools"
     },
     {

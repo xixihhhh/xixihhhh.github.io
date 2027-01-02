@@ -1,0 +1,13 @@
+{
+  "name": "orbitreel",
+  "version": "0.1.0",
+  "description": "Build Apple-grade 3D product launch videos without Blender: 5 procedural metallic/glass device rigs (MacBook Pro, iPhone Pro, Browser Glass, Dual Stage, Isometric Deck), 8 launch presets, exact Cubic-Bezier & damped spring camera choreography, live video/image screen textures, pure-TS Z-buffered + FFmpeg MP4 & transparent VP9 Alpha WebM export, CutStudio/ScreenForge interop and 10/10 annotated MCP tools.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/orbitreel/",
+  "repository": "https://github.com/xixihhhh/orbitreel",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}

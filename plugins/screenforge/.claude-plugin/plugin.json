@@ -1,7 +1,7 @@
 {
   "name": "screenforge",
-  "version": "0.5.1",
-  "description": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
+  "version": "0.6.0",
+  "description": "Highlight click hotspots with 120Hz spring-damped Smart Click Spotlight vignettes, export cutstudio.overlay.v1 V2 track bundles, wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, velocity 3D tilt, allowlisted keystroke HUD badges, source masks, H.264 export, and 10/10 annotated MCP 2026 tools.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

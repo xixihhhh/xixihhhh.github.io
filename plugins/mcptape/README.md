@@ -1,8 +1,8 @@
 # MCPTape
 
-Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.
+Enforce 12 security rules statically and at runtime in mcptape guard (blocking Tool Poisoning, mid-session Rug-Pull schema mutations via SHA-256 tool locking, obfuscated payloads, annotations mismatches, path traversal & 128-bit IPv6 SSRF with -32003), scaffold 5 policies via guard-init, render idempotent GitHub PR comments (mcptape pr-comment), and explore the 25-entry SkillGate Public Security Leaderboard.
 
-新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。
+静态与运行时 mcptape guard 双落地 12 条前沿安全规则（实时阻断工具投毒、首次 tools/list SHA-256 锁定防中途 Rug-Pull 篡改、Base64 混淆载荷、annotations 伪报、路径穿越与 128 位 IPv6 SSRF 并返回 -32003），新增 5 套 guard-init 策略预设、GitHub PR 评论渲染器（pr-comment）与 25 条实测 SkillGate 公开榜。
 
 Node.js 20+ and npm. The first download requires a network connection.
 
@@ -25,6 +25,6 @@ codex plugin add mcptape@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/mcptape/) · [中文说明](https://xixihhhh.github.io/zh/tools/mcptape/)
 
-[Release v0.6.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.6.0) · [Source](https://github.com/xixihhhh/mcptape/tree/fc6fad73df26f707d66b08ab517a0ceec1d46d8f) · [License](LICENSE)
+[Release v0.7.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.7.0) · [Source](https://github.com/xixihhhh/mcptape/tree/55960733951331690b5504cbaf754c6b498e60f3) · [License](LICENSE)
 
-[mcptape-0.6.0.tgz](https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz) · SHA-256 b64912efec735193560210eb7b2711cc9c2ab32dcbae1a1936868ed1633dc293
+[mcptape-0.7.0.tgz](https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz) · SHA-256 bf885c44d33af3d75a027561f2d60276e16c413aa1a627213765012676928c53

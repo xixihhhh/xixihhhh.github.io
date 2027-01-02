@@ -1,7 +1,7 @@
 {
   "name": "cutstudio",
-  "version": "0.1.0",
-  "description": "Orchestrate Dramake, ClipForge, HotClip, RevCut, CutBridge and ScreenForge/BeatDeck from one zero-dependency three-pane NLE workbench with a deterministic bilingual director-intent compiler, frame-exact reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 shot provenance and 8/8 annotated MCP tools.",
+  "version": "1.0.0",
+  "description": "Edit 4K video directly in the browser with genuine WebGPU WGSL shaders (4 cinematic LUTs, YCbCr chroma key, 4 GPU transitions + WebGL2/Canvas2D fallback), pure-TS zero-dep ISO-BMFF hardware MP4 export via WebCodecs, OPFS local vault, loopback RFC-6455 Live AI Agent Bridge, reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 provenance and 14/14 annotated MCP tools.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "CutStudio",
-    "shortDescription": "Unified 6-stage AI video production orchestrator and three-pane local NLE studio",
-    "longDescription": "Orchestrate Dramake, ClipForge, HotClip, RevCut, CutBridge and ScreenForge/BeatDeck from one zero-dependency three-pane NLE workbench with a deterministic bilingual director-intent compiler, frame-exact reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 shot provenance and 8/8 annotated MCP tools.",
+    "shortDescription": "WebGPU WGSL + WebCodecs 4K browser NLE, OPFS vault & RFC-6455 Live AI MCP Bridge (14 tools)",
+    "longDescription": "Edit 4K video directly in the browser with genuine WebGPU WGSL shaders (4 cinematic LUTs, YCbCr chroma key, 4 GPU transitions + WebGL2/Canvas2D fallback), pure-TS zero-dep ISO-BMFF hardware MP4 export via WebCodecs, OPFS local vault, loopback RFC-6455 Live AI Agent Bridge, reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 provenance and 14/14 annotated MCP tools.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/cutstudio/"

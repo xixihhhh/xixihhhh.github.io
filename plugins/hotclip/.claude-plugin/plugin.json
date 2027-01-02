@@ -1,7 +1,7 @@
 {
   "name": "hotclip",
-  "version": "0.43.3",
-  "description": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, harden remote URL/RSS/media downloads against IPv6/IPv4-mapped SSRF, and ship 16/16 annotated MCP 2026 tools with a 512×512 directory-ready plugin icon.",
+  "version": "0.44.0",
+  "description": "Sync 2–6 camera angles locally via frequency-domain GCC-PHAT, auto-direct multi-cam podcasts with J-cut pre-roll, crosstalk wide cuts and anti-whiplash guardrails, ripple-delete fillers across all synced angles with 25ms audio crossfades, export to CutStudio/CutBridge/BeatDeck, and ship 20/20 annotated MCP 2026 tools with optical bilingual captions and two-pass EBU R128 mastering.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

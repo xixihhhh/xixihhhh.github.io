@@ -112,14 +112,14 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="Mobile menu"><a href="/#proofs">Demos</a><a href="/#directory">Tools</a><a href="/workflows/video-pipeline/">Workflow</a><a href="/benchmarks/timeline-fidelity/">Benchmarks</a><a href="/#agents">Install</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="delivery">
-    <a class="back" href="/#proofs">‹ All eleven demos</a>
+    <a class="back" href="/#proofs">‹ All thirteen studios & demos</a>
     <header class="intro">
       <h1>Pier Seven · A 60-second short in five steps</h1>
       <p>A courier arrives on Pier Seven. The caption says Four. Follow the correction from the script to the masked master.</p>
     </header>
     <div class="screening">
       <video id="master" playsinline controls preload="none" width="1280" height="720" aria-label="Pier Seven · A 60-second edit in five local tools"
-        poster="/assets/pier-seven/poster.jpg" src="/assets/pier-seven/pier-seven.mp4" data-sha="a46490580f119fbc60f1d79e16a8769aef0efaf51faf91e7920b4485b2499ddc">
+        poster="/assets/pier-seven/poster.jpg" src="/assets/pier-seven/pier-seven.mp4" data-sha="1ab2d7e95777408bfddb5bc6b2e0e39c899c853b718c543b3444dc755010cdcd">
         <track kind="subtitles" srclang="en" label="English" src="/assets/pier-seven/en.vtt"><track kind="subtitles" srclang="es" label="Español" src="/assets/pier-seven/es.vtt"><track kind="subtitles" srclang="zh" label="中文" src="/assets/pier-seven/zh.vtt">
         <a href="/assets/pier-seven/pier-seven.mp4">Download MP4</a>
       </video>
@@ -165,7 +165,7 @@
         <code class="checksum">SHA-256 98192b11e8df8cceb6bdbf844ec38516dc328d0a684d6817293c0862efbf2f75</code>
       </div>
     </section><section class="receipt" id="step-3">
-      <div><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.4.1">RevCut v0.4.1</a><h3>Listen for the waves</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.5.0">RevCut v0.5.0</a><h3>Listen for the waves</h3></div>
       <div>
         <p>RevCut blocks the sixth Spanish take while it is unconfirmed. After confirmation, the bed drops 12 dB under speech and returns between lines. All three 48 kHz mixes passed sample checks with no clipping.</p>
         <div class="takes"><div><span>English</span>
@@ -179,7 +179,7 @@
         <code class="checksum">SHA-256 815c0cafc94272d7557d03f2d559a7db34acd12127d548a222785bdb2c91a2e4</code>
       </div>
     </section><section class="receipt" id="step-4">
-      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.43.3">HotClip v0.43.3</a><h3>Fix Four to Seven</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.44.0">HotClip v0.44.0</a><h3>Fix Four to Seven</h3></div>
       <div>
         <p>Both exports use brand-style.v1. HotClip reuses the first edit with --captions-only. All seven segments, 1440 frame times and the decoded audio match. The old approval is rejected on the corrected edit.</p>
         <div class="caption-pair">
@@ -190,10 +190,10 @@
           <a class="inline" href="/assets/pier-seven/revision.json" download>revision.json</a>
           <a class="inline" href="/assets/pier-seven/brand-style.v1.json">Brand style</a><a class="inline" href="/assets/pier-seven/corrected.srt">Corrected captions</a>
         </div>
-        <code class="checksum">SHA-256 282be25c5b5df42b89fb34ed34eb31ad26a09d649bce66b741a19bea132e0e9e</code>
+        <code class="checksum">SHA-256 4d3f39749fd77b4c351a587fcb4868906ce84f8befdfedbaf7ae11810938d17d</code>
       </div>
     </section><section class="receipt" id="step-5">
-      <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.5.1">ScreenForge v0.5.1</a><h3>Mask before zooming</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.6.0">ScreenForge v0.6.0</a><h3>Mask before zooming</h3></div>
       <div>
         <p>ScreenForge masks the source before zoom and motion blur. A magenta test patch appears in all 1440 source frames and none of the published frames. This checks the rendered picture only. Keep source files private and review speech and captions separately.</p>
 
@@ -201,7 +201,7 @@
           <a class="inline" href="/assets/pier-seven/pier-seven.mp4" download>pier-seven.mp4</a>
           <a class="inline" href="/assets/pier-seven/render-check.json">Frame scan</a><a class="inline" href="/assets/pier-seven/edit.sforge.json">Mask project</a>
         </div>
-        <code class="checksum">SHA-256 a46490580f119fbc60f1d79e16a8769aef0efaf51faf91e7920b4485b2499ddc</code>
+        <code class="checksum">SHA-256 1ab2d7e95777408bfddb5bc6b2e0e39c899c853b718c543b3444dc755010cdcd</code>
       </div>
     </section>
     </section>
@@ -212,7 +212,7 @@
   set -eu
   cd &quot;$(mktemp -d ./pier-seven.XXXXXX)&quot;
   curl -fLsS --retry 3 -o replay.zip https://xixihhhh.github.io/assets/pier-seven/replay.zip
-  echo '0f5abb8e4daccfc0f2cd577e628ed7d76c9ebe010a5b12ea0f989cb4eb7ffd20  replay.zip' | shasum -a 256 -c -
+  echo '56bdfb435c7cf0a3e0a5808d6ef89def1fb87aa8cd2781cc7eb3efa376eb4e80  replay.zip' | shasum -a 256 -c -
   unzip -q replay.zip
   python3.12 replay.py --prepare
   python3.12 replay.py

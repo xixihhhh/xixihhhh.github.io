@@ -4,24 +4,24 @@
     {
       "name": "hotclip",
       "project": "hotclip",
-      "version": "0.43.3",
+      "version": "0.44.0",
       "source": "./plugins/hotclip",
-      "revision": "c84eaca63e2fda641f71f0d7d5971900c423eefb",
+      "revision": "5ec1ca130e1e9076ff7d28e1e9b372a74071113b",
       "mcp": true,
-      "file": "hotclip-mcp-0.43.3.tgz",
-      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.43.3/hotclip-mcp-0.43.3.tgz",
-      "sha256": "3af8fea5f2e35ca810e89279c3079bac566bd3fef6037efb02fe6e93c0865050"
+      "file": "hotclip-mcp-0.44.0.tgz",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.44.0/hotclip-mcp-0.44.0.tgz",
+      "sha256": "85982578bca03637172a140c70a68a4f608ff55e24e62fe7b22a7fc9c683e23d"
     },
     {
       "name": "clipforge",
       "project": "clipforge",
-      "version": "0.20.1",
+      "version": "0.20.2",
       "source": "./plugins/clipforge",
-      "revision": "c6b7d0666a8d849e4518c271b26fe0efb617057d",
+      "revision": "48910022a0a543865e13104089302455a5102834",
       "mcp": true,
-      "file": "clipforge-mcp-0.6.1.tgz",
-      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.20.1/clipforge-mcp-0.6.1.tgz",
-      "sha256": "1439790b4f62af1b122dec5cfc3df68b30933369dece001a967616e678e90fcb"
+      "file": "clipforge-mcp-0.6.2.tgz",
+      "url": "https://github.com/xixihhhh/clipforge/releases/download/v0.20.2/clipforge-mcp-0.6.2.tgz",
+      "sha256": "4d12a03bf45262bfd7158ff9a846ad9e6cbae821eee47864a81be13aaff1c3a9"
     },
     {
       "name": "cutbridge",
@@ -37,35 +37,57 @@
     {
       "name": "cutstudio",
       "project": "cutstudio",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "source": "./plugins/cutstudio",
-      "revision": "3ba3bece7c498a43c1463a5f99a749dac223e5c8",
+      "revision": "3ebad29fe7f37f66e47e2e5d95436f32042be22b",
       "mcp": true,
-      "file": "cutstudio-0.1.0.tgz",
-      "url": "https://github.com/xixihhhh/cutstudio/releases/download/v0.1.0/cutstudio-0.1.0.tgz",
-      "sha256": "47bd38ff4ca0f18b52ca800a34c0d88ddd23a9339e7f3b15d8c11b4fc01b988f"
+      "file": "cutstudio-1.0.0.tgz",
+      "url": "https://github.com/xixihhhh/cutstudio/releases/download/v1.0.0/cutstudio-1.0.0.tgz",
+      "sha256": "f27b65c5b690bc9f2c60265e3caf22d3b2cec01eff1a8a8ad43877b03806262f"
+    },
+    {
+      "name": "dubforge",
+      "project": "dubforge",
+      "version": "0.1.0",
+      "source": "./plugins/dubforge",
+      "revision": "11183dc82e083bf855c11ff6f7d1de791a462987",
+      "mcp": true,
+      "file": "dubforge-0.1.0.tgz",
+      "url": "https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/dubforge-0.1.0.tgz",
+      "sha256": "a69a936378da16a70aa44ec13d0fcee12a99fdf9c5e9f5e409b5aeb55a36cea9"
+    },
+    {
+      "name": "orbitreel",
+      "project": "orbitreel",
+      "version": "0.1.0",
+      "source": "./plugins/orbitreel",
+      "revision": "4133fee963bea55f56866013e4dfc0e4eefb6380",
+      "mcp": true,
+      "file": "orbitreel-0.1.0.tgz",
+      "url": "https://github.com/xixihhhh/orbitreel/releases/download/v0.1.0/orbitreel-0.1.0.tgz",
+      "sha256": "9995848399568faa0a86602bd8619e1434572065f486959b87d74b1a3b692c5b"
     },
     {
       "name": "beatdeck",
       "project": "beatdeck",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "./plugins/beatdeck",
-      "revision": "da353d52318f1b00d3cf363fc361a65660e11721",
+      "revision": "dad597fd4134f1b1e9688afbdb5420b2b1c4878f",
       "mcp": true,
-      "file": "beatdeck-0.1.0.tgz",
-      "url": "https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz",
-      "sha256": "aaa89cd35fb018c4589f95aabbe7157f34af99044aaad57127bae591b04a68cb"
+      "file": "beatdeck-0.2.0.tgz",
+      "url": "https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz",
+      "sha256": "19d1c35f314127c18fe8ed554e979dbdbc634feed35ab338a53e4d7dec9d34cd"
     },
     {
       "name": "revcut",
       "project": "revcut",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "source": "./plugins/revcut",
-      "revision": "516e719ce64fa02d0247b46cf446bd1e3b0d3fa5",
+      "revision": "290b5c6071e60c8cf9816cd224eeebd8dc9118e7",
       "mcp": true,
-      "file": "revcut-0.4.1.tgz",
-      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz",
-      "sha256": "8fe8249d4693ae49b01b57a8b8ede6ba8ece45167d52c23697ff47945302f12f"
+      "file": "revcut-0.5.0.tgz",
+      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.5.0/revcut-0.5.0.tgz",
+      "sha256": "92c4ea0be34af87dcb3258940d2a2ba231dec89b123d1fa384ec788420648dd7"
     },
     {
       "name": "dramake",
@@ -78,13 +100,13 @@
     {
       "name": "screenforge",
       "project": "screenforge",
-      "version": "0.5.1",
+      "version": "0.6.0",
       "source": "./plugins/screenforge",
-      "revision": "1a0e1268d534a8247f90fbfb8fc518509bdb9160",
+      "revision": "35d37f538d14d3d5e3ad6a058c83e4b85af6b1b9",
       "mcp": true,
-      "file": "screenforge-0.5.1.tgz",
-      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.5.1/screenforge-0.5.1.tgz",
-      "sha256": "c077359f99ddc710d740c9f6d42814305b1e655431abd3f81be4212ab48b0d21"
+      "file": "screenforge-0.6.0.tgz",
+      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.6.0/screenforge-0.6.0.tgz",
+      "sha256": "bd46859e27f2683ecb07118347bc4b66d4ff900db59d59e58d217c58e1e8a57f"
     },
     {
       "name": "nodereel",
@@ -119,13 +141,13 @@
     {
       "name": "mcptape",
       "project": "mcptape",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "source": "./plugins/mcptape",
-      "revision": "fc6fad73df26f707d66b08ab517a0ceec1d46d8f",
+      "revision": "55960733951331690b5504cbaf754c6b498e60f3",
       "mcp": false,
-      "file": "mcptape-0.6.0.tgz",
-      "url": "https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz",
-      "sha256": "b64912efec735193560210eb7b2711cc9c2ab32dcbae1a1936868ed1633dc293"
+      "file": "mcptape-0.7.0.tgz",
+      "url": "https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz",
+      "sha256": "bf885c44d33af3d75a027561f2d60276e16c413aa1a627213765012676928c53"
     },
     {
       "name": "uiproof",

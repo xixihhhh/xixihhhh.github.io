@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BeatDeck — No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export</title>
-  <meta name="description" content="Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.">
+  <title>BeatDeck — Caption-driven multi-scene beat motion engine: 12 templates, 6 transitions, 4K60/ProRes 4444 &amp; 10 MCP tools</title>
+  <meta name="description" content="Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.">
   <link rel="canonical" href="https://xixihhhh.github.io/tools/beatdeck/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/beatdeck/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/beatdeck/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="BeatDeck — No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export">
-  <meta property="og:description" content="Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.">
+  <meta property="og:title" content="BeatDeck — Caption-driven multi-scene beat motion engine: 12 templates, 6 transitions, 4K60/ProRes 4444 &amp; 10 MCP tools">
+  <meta property="og:description" content="Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.">
   <meta property="og:url" content="https://xixihhhh.github.io/tools/beatdeck/">
   <meta property="og:image" content="https://xixihhhh.github.io/beatdeck/assets/icon.png">
-  <meta property="og:image:alt" content="BeatDeck — No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export">
+  <meta property="og:image:alt" content="BeatDeck — Caption-driven multi-scene beat motion engine: 12 templates, 6 transitions, 4K60/ProRes 4444 &amp; 10 MCP tools">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BeatDeck — No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export">
-  <meta name="twitter:description" content="Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.">
+  <meta name="twitter:title" content="BeatDeck — Caption-driven multi-scene beat motion engine: 12 templates, 6 transitions, 4K60/ProRes 4444 &amp; 10 MCP tools">
+  <meta name="twitter:description" content="Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.">
   <meta name="twitter:image" content="https://xixihhhh.github.io/beatdeck/assets/icon.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/beatdeck/#app",
       "name": "BeatDeck",
-      "description": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
+      "description": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.",
       "url": "https://xixihhhh.github.io/tools/beatdeck/",
       "image": "https://xixihhhh.github.io/beatdeck/assets/icon.png",
-      "softwareVersion": "0.1.0",
+      "softwareVersion": "0.2.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/beatdeck/releases/tag/v0.1.0",
+      "downloadUrl": "https://github.com/xixihhhh/beatdeck/releases/tag/v0.2.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,37 +90,38 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/#core">‹ Video production and delivery</a>
       <header class="intro"><span class="product">BeatDeck</span>
-        <h1>No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export</h1><p>Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.</p>
+        <h1>Caption-driven multi-scene beat motion engine: 12 templates, 6 transitions, 4K60/ProRes 4444 &amp; 10 MCP tools</h1><p>Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/beatdeck/">Open app <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/beatdeck">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>Try the sample</h2>
-        <p>Open the bilingual zero-upload Web Studio, switch across all 8 commercial templates (including the alpha-overlay checkerboard mode), synthesize or drop an audio track to inspect real BPM and vermilion beat markers, and preview spring motion live.</p>
-        <a class="inline" href="https://xixihhhh.github.io/beatdeck/">Open the BeatDeck audio-reactive motion studio <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>Open the bilingual zero-upload Web Studio to switch all 12 templates (including podcast-audiogram, code-diff-reveal, timeline-milestone &amp; social-quote), load the 4-scene mashup, import SRT/HotClip captions and click Export .webm Video locally.</p>
+        <a class="inline" href="https://xixihhhh.github.io/beatdeck/">Open the BeatDeck 12-template motion studio <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
-          <div><dt>Input</dt><dd>A local WAV/MP3 audio track or built-in synthesized beat loop, template selection and a declarative beatdeck.recipe.v1 JSON recipe.</dd></div>
-          <div><dt>Output</dt><dd>Beat-snapped scene timelines, preview PNG/SVG frames, FFmpeg-rendered H.264/AAC MP4 videos, true-alpha yuva420p VP9 WebM overlays and pixel-inspected media reports.</dd></div>
-          <div><dt>Limits</dt><dd>Zero runtime npm dependencies. Local MP4 and VP9 alpha WebM rendering via CLI or MCP requires FFmpeg and ffprobe on PATH. The browser workbench runs 100% locally without uploading audio.</dd></div>
+          <div><dt>Input</dt><dd>A local WAV/MP3 audio track or synthesized beat loop, optional SRT/WebVTT/HotClip transcript captions, and a multi-scene beatdeck.recipe.v1 JSON recipe.</dd></div>
+          <div><dt>Output</dt><dd>Beat-snapped multi-scene videos exported locally in browser (.webm) or via FFmpeg (1080p30/1080p60/4k60 MP4, VP9 yuva420p Alpha WebM, ProRes 4444 16-bit Alpha MOV).</dd></div>
+          <div><dt>Limits</dt><dd>Zero runtime npm dependencies. Local 4K60 MP4, ProRes 4444 MOV and VP9 alpha WebM rendering via CLI or MCP requires FFmpeg and ffprobe on PATH. The browser workbench runs and exports .webm 100% locally without uploading media.</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>Run locally</h2>
         <p>Use the pinned release with Node.js 20+. Review the source and digest before running.</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz beatdeck templates --json</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz beatdeck templates --json</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">Copy</button></div>
-        <p>Detect real WAV/MP3 BPM locally, render H.264/AAC MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, or start the 8-tool annotated MCP server.</p>
-        <div class="codebox"><pre><code id="beatdeck-run">npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz beatdeck init --template alpha-overlay --out recipe.json
-npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz beatdeck render --recipe recipe.json --alpha --out overlay.webm
-npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz beatdeck mcp</code></pre>
+        <p>Import SRT/WebVTT/HotClip captions into beat-snapped multi-scene recipes, render 4K60 MP4 / Apple ProRes 4444 / VP9 Alpha WebM via FFmpeg, or start the 10-tool annotated MCP server.</p>
+        <div class="codebox"><pre><code id="beatdeck-run">npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz beatdeck from-captions captions.srt --audio beat.wav --out recipe.json
+npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz beatdeck render --recipe recipe.json --preset 4k60 --out launch-4k60.mp4
+npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz beatdeck render --recipe recipe.json --preset prores4444 --out overlay.mov
+npx -y --package https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz beatdeck mcp</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="beatdeck-run">Copy</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/beatdeck</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">Copy</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/beatdeck/releases/tag/v0.1.0">BeatDeck · v0.1.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/beatdeck/releases/tag/v0.2.0">BeatDeck · v0.2.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>Release files and SHA-256</summary>
           <p>Check the downloaded file before running it. Use shasum -a 256 on macOS or Get-FileHash on Windows.</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/beatdeck-0.1.0.tgz">beatdeck-0.1.0.tgz</a><code>aaa89cd35fb018c4589f95aabbe7157f34af99044aaad57127bae591b04a68cb</code></li><li><a class="inline" href="https://github.com/xixihhhh/beatdeck/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>a4b32ba4667952da3f78ad190a9d8fa5127be7aec69b77a40e59778ef38bc1b4</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz">beatdeck-0.2.0.tgz</a><code>19d1c35f314127c18fe8ed554e979dbdbc634feed35ab338a53e4d7dec9d34cd</code></li><li><a class="inline" href="https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>06bd0ad395a2755a38249346488402f58cd59f22df128e1cb2c2edb691177235</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/#directory">Browse all tools</a><a href="https://github.com/xixihhhh/beatdeck/issues">Report a problem <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

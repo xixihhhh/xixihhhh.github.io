@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MCPTape — 5 层运行时 MCP 防火墙（guard）、SkillGate 公开榜与 SVG 安全徽章</title>
-  <meta name="description" content="新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。">
+  <title>MCPTape — 12 规则 MCP 安全防火墙（防工具投毒与 Rug-Pull 锁）、5 套策略预设、PR 评论渲染与 25 条公开榜</title>
+  <meta name="description" content="静态与运行时 mcptape guard 双落地 12 条前沿安全规则（实时阻断工具投毒、首次 tools/list SHA-256 锁定防中途 Rug-Pull 篡改、Base64 混淆载荷、annotations 伪报、路径穿越与 128 位 IPv6 SSRF 并返回 -32003），新增 5 套 guard-init 策略预设、GitHub PR 评论渲染器（pr-comment）与 25 条实测 SkillGate 公开榜。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/mcptape/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/mcptape/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/mcptape/">
@@ -13,17 +13,17 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="MCPTape — 5 层运行时 MCP 防火墙（guard）、SkillGate 公开榜与 SVG 安全徽章">
-  <meta property="og:description" content="新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。">
+  <meta property="og:title" content="MCPTape — 12 规则 MCP 安全防火墙（防工具投毒与 Rug-Pull 锁）、5 套策略预设、PR 评论渲染与 25 条公开榜">
+  <meta property="og:description" content="静态与运行时 mcptape guard 双落地 12 条前沿安全规则（实时阻断工具投毒、首次 tools/list SHA-256 锁定防中途 Rug-Pull 篡改、Base64 混淆载荷、annotations 伪报、路径穿越与 128 位 IPv6 SSRF 并返回 -32003），新增 5 套 guard-init 策略预设、GitHub PR 评论渲染器（pr-comment）与 25 条实测 SkillGate 公开榜。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/mcptape/">
   <meta property="og:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
-  <meta property="og:image:alt" content="MCPTape — 5 层运行时 MCP 防火墙（guard）、SkillGate 公开榜与 SVG 安全徽章">
+  <meta property="og:image:alt" content="MCPTape — 12 规则 MCP 安全防火墙（防工具投毒与 Rug-Pull 锁）、5 套策略预设、PR 评论渲染与 25 条公开榜">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MCPTape — 5 层运行时 MCP 防火墙（guard）、SkillGate 公开榜与 SVG 安全徽章">
-  <meta name="twitter:description" content="新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。">
+  <meta name="twitter:title" content="MCPTape — 12 规则 MCP 安全防火墙（防工具投毒与 Rug-Pull 锁）、5 套策略预设、PR 评论渲染与 25 条公开榜">
+  <meta name="twitter:description" content="静态与运行时 mcptape guard 双落地 12 条前沿安全规则（实时阻断工具投毒、首次 tools/list SHA-256 锁定防中途 Rug-Pull 篡改、Base64 混淆载荷、annotations 伪报、路径穿越与 128 位 IPv6 SSRF 并返回 -32003），新增 5 套 guard-init 策略预设、GitHub PR 评论渲染器（pr-comment）与 25 条实测 SkillGate 公开榜。">
   <meta name="twitter:image" content="https://xixihhhh.github.io/mcptape/assets/social-preview.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/mcptape/#app",
       "name": "MCPTape",
-      "description": "新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。",
+      "description": "静态与运行时 mcptape guard 双落地 12 条前沿安全规则（实时阻断工具投毒、首次 tools/list SHA-256 锁定防中途 Rug-Pull 篡改、Base64 混淆载荷、annotations 伪报、路径穿越与 128 位 IPv6 SSRF 并返回 -32003），新增 5 套 guard-init 策略预设、GitHub PR 评论渲染器（pr-comment）与 25 条实测 SkillGate 公开榜。",
       "url": "https://xixihhhh.github.io/zh/tools/mcptape/",
       "image": "https://xixihhhh.github.io/mcptape/assets/social-preview.png",
-      "softwareVersion": "0.6.0",
+      "softwareVersion": "0.7.0",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.6.0",
+      "downloadUrl": "https://github.com/xixihhhh/mcptape/releases/tag/v0.7.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,41 +90,41 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#engineering">‹ 开发者验证工具</a>
       <header class="intro"><span class="product">MCPTape</span>
-        <h1>5 层运行时 MCP 防火墙（guard）、SkillGate 公开榜与 SVG 安全徽章</h1><p>新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。</p>
+        <h1>12 规则 MCP 安全防火墙（防工具投毒与 Rug-Pull 锁）、5 套策略预设、PR 评论渲染与 25 条公开榜</h1><p>静态与运行时 mcptape guard 双落地 12 条前沿安全规则（实时阻断工具投毒、首次 tools/list SHA-256 锁定防中途 Rug-Pull 篡改、Base64 混淆载荷、annotations 伪报、路径穿越与 128 位 IPv6 SSRF 并返回 -32003），新增 5 套 guard-init 策略预设、GitHub PR 评论渲染器（pr-comment）与 25 条实测 SkillGate 公开榜。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/mcptape/zh.html">项目官网 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/mcptape">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>打开 SkillGate 开源技能安全体检公开榜（实测 17 款真实插件 100/A + 4 套对抗基准样本 100% 检出），或在零上传浏览器审计台扫描自定义 SKILL.md 并一键复制 SVG 徽章。</p>
+        <p>打开 25 条实测 SkillGate 公开榜（19 款开源插件 100/A 零误报 + 6 套对抗基准样本 12/12 规则全拦截），或在零上传审计台实测 Tool Poisoning 与 Base64 混淆样本并一键复制 PR Comment。</p>
         <div class="receipt-links">
           <a class="inline" href="https://xixihhhh.github.io/mcptape/leaderboard.html?lang=zh">SkillGate 开源技能安全体检公开榜 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
           <a class="inline" href="https://xixihhhh.github.io/mcptape/skill-audit.html?lang=zh">SkillGate 零上传安全审计台 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
         </div>
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>上游 stdio MCP 服务与 5 层防护策略 JSON、Agent Skill / 插件目录或单文件、eval-skill 评测集，或受支持的 MCP 客户端配置。</dd></div>
-          <div><dt>输出</dt><dd>实时 -32003 防火墙阻断与脱敏审计流 JSONL/汇总报告、零外链 SkillGate SVG 徽章、SARIF 2.1.0 安全报告及 eval-skill 回归评分卡。</dd></div>
+          <div><dt>输入</dt><dd>上游 stdio MCP 服务与策略 JSON（含 5 套 guard-init 预设）、Agent Skill/插件目录或单文件（支持 --baseline 锁比对）、eval-skill 评测集或受支持的 MCP 客户端配置。</dd></div>
+          <div><dt>输出</dt><dd>实时 -32003 防火墙阻断与工具指纹锁、脱敏审计流 JSONL、幂等 GitHub PR 评审评论 Markdown、零外链 SVG 徽章、12 规则 SARIF 2.1.0 报告及 eval-skill 评分卡。</dd></div>
           <div><dt>使用边界</dt><dd>静态规则与运行时代理防火墙不可替代系统级沙箱隔离或人工代码审阅。无账单时 billing.usdDelta 为 null，修改本地配置前请核实备份。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape audit --demo --html report.html</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz mcptape audit --demo --html report.html</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
-        <p>用 mcptape guard 为任意 stdio MCP 服务套上 5 层运行时沙箱防火墙（-32003 拦截路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用），用 mcptape badge 生成零外链 SVG 徽章，并用 audit-skill / eval-skill 完成静态安全审计与回归评测。</p>
-        <div class="codebox"><pre><code id="skillgate-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape guard --policy guard-policy.json --report guard-summary.json -- npx -y @example/mcp
-npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape badge ./my-skill --out skillgate-badge.svg
-npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape audit-skill ./my-skill --format sarif --fail-on high --out skillgate.sarif
-npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz mcptape eval-skill ./skill-eval-suite.json --fail-under 90</code></pre>
+        <p>用 guard-init 一键生成 5 套生产安全策略，用 mcptape guard 运行时强制执行 12 条规则（含防工具投毒与 SHA-256 Rug-Pull 锁），并用 audit-skill / pr-comment / badge 产出 SARIF 2.1.0、GitHub PR 评论与零外链 SVG 徽章。</p>
+        <div class="codebox"><pre><code id="skillgate-run">npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz mcptape guard-init --preset zero-trust-untrusted --out guard-policy.json
+npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz mcptape guard --policy guard-policy.json --report guard-summary.json -- npx -y @example/mcp
+npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz mcptape audit-skill ./my-skill --format sarif --pr-comment pr-comment.md --fail-on high
+npx -y --package https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz mcptape pr-comment ./guard-summary.json --out comment.md</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="skillgate-run">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/mcptape</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
 
 
 
-        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.6.0">MCPTape · v0.6.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/tag/v0.7.0">MCPTape · v0.7.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz">mcptape-0.6.0.tgz</a><code>b64912efec735193560210eb7b2711cc9c2ab32dcbae1a1936868ed1633dc293</code></li><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.6.0/mcptape-0.6.0.tgz.sha256">mcptape-0.6.0.tgz.sha256</a><code>58247693b4d4f947d473c3d5b703d912a92c6621fc25cd49a5a3ddd501e9d210</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz">mcptape-0.7.0.tgz</a><code>bf885c44d33af3d75a027561f2d60276e16c413aa1a627213765012676928c53</code></li><li><a class="inline" href="https://github.com/xixihhhh/mcptape/releases/download/v0.7.0/mcptape-0.7.0.tgz.sha256">mcptape-0.7.0.tgz.sha256</a><code>38d77eade85bfbfc4befb2787dab0a83aab516f0b91b672a37d602ee51b1d061</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/mcptape/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

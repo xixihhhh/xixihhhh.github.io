@@ -1,7 +1,7 @@
 {
   "name": "beatdeck",
-  "version": "0.1.0",
-  "description": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
+  "version": "0.2.0",
+  "description": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

@@ -1,7 +1,7 @@
 {
   "name": "revcut",
-  "version": "0.4.1",
-  "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
+  "version": "0.5.0",
+  "description": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), deterministically compile green/amber fits into standard CutBridge Timeline Patch v1 JSON (revcut patch / export_timeline_patch) while isolating red needs_script_trim cues, duck M&E beds, and expose 5/5 annotated MCP 2026 tools with a 512×512 plugin icon.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "RevCut",
-    "shortDescription": "Keep approved takes and fit multilingual dub durations",
-    "longDescription": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
+    "shortDescription": "Keep approved takes, fit dub durations & compile CutBridge Timeline Patch v1 (5 MCP tools)",
+    "longDescription": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), deterministically compile green/amber fits into standard CutBridge Timeline Patch v1 JSON (revcut patch / export_timeline_patch) while isolating red needs_script_trim cues, duck M&E beds, and expose 5/5 annotated MCP 2026 tools with a 512×512 plugin icon.",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/revcut/"

@@ -13,22 +13,22 @@
       "sha256": "8d3ebdcf14f6ac7bd79985f473b27064f7feefffe0c384312e2140dd0edf1f3b"
     },
     "revcut": {
-      "tag": "v0.4.1",
-      "revision": "516e719ce64fa02d0247b46cf446bd1e3b0d3fa5",
-      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.4.1/revcut-0.4.1.tgz",
-      "sha256": "8fe8249d4693ae49b01b57a8b8ede6ba8ece45167d52c23697ff47945302f12f"
+      "tag": "v0.5.0",
+      "revision": "290b5c6071e60c8cf9816cd224eeebd8dc9118e7",
+      "url": "https://github.com/xixihhhh/revcut/releases/download/v0.5.0/revcut-0.5.0.tgz",
+      "sha256": "92c4ea0be34af87dcb3258940d2a2ba231dec89b123d1fa384ec788420648dd7"
     },
     "hotclip": {
-      "tag": "v0.43.3",
-      "revision": "c84eaca63e2fda641f71f0d7d5971900c423eefb",
-      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.43.3/hotclip-mcp-0.43.3.tgz",
-      "sha256": "3af8fea5f2e35ca810e89279c3079bac566bd3fef6037efb02fe6e93c0865050"
+      "tag": "v0.44.0",
+      "revision": "5ec1ca130e1e9076ff7d28e1e9b372a74071113b",
+      "url": "https://github.com/xixihhhh/hotclip/releases/download/v0.44.0/hotclip-mcp-0.44.0.tgz",
+      "sha256": "85982578bca03637172a140c70a68a4f608ff55e24e62fe7b22a7fc9c683e23d"
     },
     "screenforge": {
-      "tag": "v0.5.1",
-      "revision": "1a0e1268d534a8247f90fbfb8fc518509bdb9160",
-      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.5.1/screenforge-0.5.1.tgz",
-      "sha256": "c077359f99ddc710d740c9f6d42814305b1e655431abd3f81be4212ab48b0d21"
+      "tag": "v0.6.0",
+      "revision": "35d37f538d14d3d5e3ad6a058c83e4b85af6b1b9",
+      "url": "https://github.com/xixihhhh/screenforge/releases/download/v0.6.0/screenforge-0.6.0.tgz",
+      "sha256": "bd46859e27f2683ecb07118347bc4b66d4ff900db59d59e58d217c58e1e8a57f"
     }
   },
   "outputs": {
@@ -43,7 +43,7 @@
     "cutbridge": {
       "handoff.json": "98192b11e8df8cceb6bdbf844ec38516dc328d0a684d6817293c0862efbf2f75",
       "matrix.json": "b44a278a64a6e285ee24ca2be8f3c0791876af6ce7112c1b05ece009a0534a37",
-      "cut.json": "ea9ebe384e72b2145a7e5110edf7bc62d29834fb633a2937ebf8dc7e1bbb3382",
+      "cut.json": "b382e29bd3025bc025d5121e87a9680b230f2716409b73cf5af2596a535f7ed9",
       "pier.fcpxml": "83501fd4500980750dde3553ca21b1dd5ff18f341e4283358bdf15e31ec226e1"
     },
     "revcut": {
@@ -55,15 +55,15 @@
       "delivery/zh/mix.wav": "10f67317ecbde902ea0af6cec784e52df7ac5ce42cff261a49360d96f8500cca"
     },
     "hotclip": {
-      "revision.json": "282be25c5b5df42b89fb34ed34eb31ad26a09d649bce66b741a19bea132e0e9e",
-      "first-approval.json": "99df99d84a7ee47ab2d8845cd5bc0ba02258e997a57a50df8080beab5b44342e",
-      "corrected-approval.json": "8c2db10248b0022103ecdf2106d00fe5ef3cd64bf08d7c1ae308ad4504516557"
+      "revision.json": "4d3f39749fd77b4c351a587fcb4868906ce84f8befdfedbaf7ae11810938d17d",
+      "first-approval.json": "d8ca0feccfdfa3f78541004f9d8450ea2c921a4e6da09139e20257c2290e7806",
+      "corrected-approval.json": "27460d1e8846a0fae5dc564e3b27a922b05b5841e54400328bee95ce2190ab3a"
     },
     "screenforge": {
-      "pier-seven.mp4": "a46490580f119fbc60f1d79e16a8769aef0efaf51faf91e7920b4485b2499ddc",
-      "render-check.json": "0384e9275741c64b0a6f641dc6f836361d4186156a5d4ecdda9d5ec1cfec30b9",
+      "pier-seven.mp4": "1ab2d7e95777408bfddb5bc6b2e0e39c899c853b718c543b3444dc755010cdcd",
+      "render-check.json": "080d51bb323f22825ef911292db4ea06c973e0c7fdf059d361a5f6da4fe1bce4",
       "edit.sforge.json": "f7b8c3d87f78a44a95e77982e527a85e0b35a59fcfa68e10db787387812158e5",
-      "masked.mp4": "340a756fe3f73fd7dfdb8d5f5ec0baac499712ee0dc5b742d6dd0fc6ae34f390"
+      "masked.mp4": "994e96c7f2e1c98292d6f394d12bbe5c0ed26e0d17f2adc7a7b169fbdb3e3548"
     }
   },
   "runtime": {

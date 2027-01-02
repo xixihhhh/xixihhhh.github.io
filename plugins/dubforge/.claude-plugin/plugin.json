@@ -1,0 +1,13 @@
+{
+  "name": "dubforge",
+  "version": "0.1.0",
+  "description": "Run an 8-stage local video dubbing pipeline with zero runtime npm dependencies: extract vocal & stereo M&E beds (Demucs or built-in Mid-Side), slice −16 LUFS zero-shot voice-cloning references (CosyVoice/F5-TTS/Fish-Speech), fit 8-language isochronous dub slots, auto-duck M&E to −14 LUFS, dispatch audio-only/MuseTalk/LatentSync/RunPod lip-sync, render side-by-side comparison MP4s, and expose 10/10 annotated MCP tools.",
+  "author": {
+    "name": "xixihhhh",
+    "url": "https://github.com/xixihhhh"
+  },
+  "homepage": "https://xixihhhh.github.io/tools/dubforge/",
+  "repository": "https://github.com/xixihhhh/dubforge",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
+}

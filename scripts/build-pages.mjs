@@ -195,16 +195,20 @@ const groups = {
   labs: ['Labs — Offline Everyday Utilities', 'Labs · 日常离线工具'],
 };
 function heading(p, zh) {
-  const isApp = p.tier === 'labs' || ['taskproof','revcut','nodereel','screenforge','beatdeck','cutstudio'].includes(p.slug);
+  const isApp = p.tier === 'labs' || ['taskproof','revcut','nodereel','screenforge','beatdeck','cutstudio','dubforge','orbitreel'].includes(p.slug);
   return isApp ? t(zh,'Open app','打开应用') : t(zh,'Project site','项目官网');
 }
 const challenge = origin + '/hotclip/review-challenge.html';
+const multicamLive = origin + '/hotclip/multicam-studio.html';
+const multicamLiveZh = origin + '/hotclip/zh/multicam-studio.html';
 const inspector = origin + '/cutbridge/inspector.html';
 const benchmark = origin + '/cutbridge/otio-benchmark.html';
 const animaticLab = origin + '/ai-short-drama-skill/animatic-lab.html';
 const skillAudit = origin + '/mcptape/skill-audit.html';
 const leaderboard = origin + '/mcptape/leaderboard.html';
 const cutstudioLive = origin + '/cutstudio/';
+const dubforgeLive = origin + '/dubforge/';
+const orbitreelLive = origin + '/orbitreel/';
 const beatdeckLive = origin + '/beatdeck/';
 const coffee = origin + '/clipforge/videos/demo-coffee-film.mp4';
 const reviewURL = zh => zh ? challenge : challenge + '?lang=en';
@@ -214,7 +218,7 @@ const animaticURL = zh => zh ? animaticLab + '?lang=zh' : animaticLab + '?lang=e
 const skillAuditURL = zh => zh ? skillAudit + '?lang=zh' : skillAudit + '?lang=en';
 const leaderboardURL = zh => zh ? leaderboard + '?lang=zh' : leaderboard + '?lang=en';
 assert.deepEqual(projects.slice(0,3).map(p=>p.slug), ['hotclip','clipforge','cutbridge']);
-for (const url of [challenge,inspector,benchmark,animaticLab,skillAudit,leaderboard,cutstudioLive,beatdeckLive]) {
+for (const url of [challenge,multicamLive,multicamLiveZh,inspector,benchmark,animaticLab,skillAudit,leaderboard,cutstudioLive,dubforgeLive,orbitreelLive,beatdeckLive]) {
   const { pathname } = new URL(url);
   assert.ok(project(pathname.split('/')[1]).pages.includes(pathname), 'Missing demo in sitemap: '+pathname);
 }
@@ -281,14 +285,17 @@ function localVideo(p, zh) {
       ${code(cli+' clip episode.mp4 --recipe weekly-recap --clips weekly-cuts.json --subtitles episode.srt --no-jump-cut --out this-week',zh,'local-cut')}
       <p>${a('To share this cut for review, create a separate folder with its video and review page.', '要送审这条周报，可将视频与审片页一起导出到新目录。')}</p>
       ${code(cli+' review this-week --portable --out this-week-review --json',zh,'local-review')}
+      <h3>${a('Multi-Cam Auto-Sync, Auto-Director & BeatDeck export','多机位自动对齐导播与 BeatDeck 动效导出')}</h3>
+      <p>${a('Auto-sync 2–6 camera angles with frequency-domain GCC-PHAT, run Active-Speaker Auto-Director with J-cut pre-roll and crosstalk wide cuts, ripple-cut fillers across all synced angles, or export transcripts straight into BeatDeck motion recipes.', '使用纯本地频域 GCC-PHAT 自动对齐 2–6 路机位、开启发言人自动导播与文本删词多机位连带裁剪，或一键导出 BeatDeck 卡点动效配方。')}</p>
+      ${code(cli+' multicam demo --out ./multicam-demo --json\n'+cli+' export-beatdeck episode.srt --aspect 9:16 --out recipe.beatdeck.json',zh,'local-multicam')}
       <h3>${a('Optical bilingual captions & EBU R128 mastering','双语光学排版与 EBU R128 响度母带')}</h3>
       <p>${a('Wrap primary and translated subtitles with CJK/Latin kinsoku rules and CPS checks into ASS, SRT or WebVTT, or run two-pass linear EBU R128 mastering (−14/−16/−23 LUFS) with voice-envelope BGM auto-ducking.', '使用中英禁则光学断行与 CPS 热力校对导出双样式 ASS/SRT/WebVTT，或执行真两遍 EBU R128 响度母带（−14/−16/−23 LUFS）与人声包络 BGM 自动避让。')}</p>
       ${code(cli+' bilingual episode.srt --secondary episode.en.srt --format all --out ./bilingual --json\n'+cli+' master this-week/clip-1.mp4 --preset bilibili --bgm bgm.mp3 --duck-db 12 --out mastered.mp4 --json',zh,'local-master')}`;
   }
   return `<p>${a('With curl and FFmpeg, run these commands in an empty folder. They download the same coffee ad and save four frames in coffee-grid.jpg. To check your own 15-second video, skip the download and replace coffee.mp4 with its path.', '准备 curl 和 FFmpeg，在空目录运行。下载同一支咖啡广告后，命令会抽取四帧，拼成 coffee-grid.jpg。自有的 15 秒短片可跳过下载，把第二行的 coffee.mp4 换成文件路径。')}</p>
     ${code('curl -fL '+coffee+' -o coffee.mp4\nffmpeg -n -i coffee.mp4 -vf "fps=1/4,scale=240:-2,tile=4x1" -frames:v 1 -update 1 coffee-grid.jpg',zh,'first-run')}
-    <h3>${a('Timeline Patch v1, C2PA shot provenance, export QC and 2027-01 sandbox','时间线非破坏补丁、C2PA 血统审计、出片质检与 2027-01 离线预检')}</h3>
-    <p>${a('Start a local ClipForge instance on port 3000. On the export page, dry-run, apply and undo CutBridge-interoperable Timeline Patch v1 edits, generate and verify C2PA 2.1 shot-level commercial-license provenance bundles (clipforge.provenance.v1), run deterministic FFmpeg video-qc or export zero-drift OTIO/FCPXML/xmeml portable packages. Open Settings → Offline sandbox to preflight 2027-01 providers (including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan 45s/70 refs) with IPv6/IPv4-mapped SSRF hardening and local Sora deprecation blocking at zero network calls.', '启动本机 3000 端口的 ClipForge 实例。在导出页可预演、应用并一键撤销与 CutBridge v0.9.1 互通的 Timeline Patch v1 时间线补丁，导出并防篡改验真 C2PA 2.1 镜头级商用许可血统审计包（clipforge.provenance.v1），运行基于 FFmpeg 的出片硬质检或直出 OTIO/FCPXML/xmeml 便携工程包；设置页「离线预检」可零外网预检 2027-01 模型目录（新增 Lightricks LTX-2.5 Fast/Pro，含阿里 HappyWan 45s/70 参考、Seedance 2.6 等），并内置 IPv6/IPv4 映射 SSRF 安全加固与 Sora 停服拦截。')}</p>
+    <h3>${a('CutStudio bundle export, Timeline Patch v1, C2PA provenance & export QC','CutStudio 工程包导出、时间线补丁、C2PA 血统与出片质检')}</h3>
+    <p>${a('Start a local ClipForge instance on port 3000. On the export page, click Export CutStudio Bundle to download a zero-host-path cutstudio.project.v1.json (with optional FFmpeg video-qc and C2PA 2.1 provenance), dry-run/apply/undo CutBridge-interoperable Timeline Patch v1 edits, run deterministic FFmpeg video-qc or export zero-drift OTIO/FCPXML/xmeml portable packages. Open Settings → Offline sandbox to preflight 2027-01 providers (including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan 45s/70 refs) with IPv6/IPv4-mapped SSRF hardening and local Sora deprecation blocking at zero network calls.', '启动本机 3000 端口的 ClipForge 实例。在导出页可一键打包零本机路径泄漏的标准 CutStudio 制片工程包（cutstudio.project.v1.json，可选实时 FFmpeg 硬质检与 C2PA 2.1 血统），预演/应用/撤销与 CutBridge 互通的 Timeline Patch v1 时间线补丁，运行 FFmpeg 硬质检或直出 OTIO/FCPXML/xmeml 便携工程包；设置页「离线预检」可零外网预检 2027-01 模型目录并内置 IPv6 SSRF 加固与 Sora 停服拦截。')}</p>
     <a class="inline" href="${repo(p)}/blob/${p.version}/install.md">${a('Local setup and requirements','本机实例与环境说明')} ${icon}</a>
     ${code('node bin/clipforge.mjs list\nnode bin/clipforge.mjs video-qc --project PROJECT_ID\nnode bin/clipforge.mjs export-nle --project PROJECT_ID --portable',zh,'local-qc')}
     <h3>${a('Verify a portable revision or NLE relink pack','核验便携修改包或 NLE 回链包')}</h3>
@@ -363,16 +370,16 @@ function install(zh) {
       <div class="install-grid">
         <div><h3><a href="${owner}/homebrew-tap">Homebrew ${icon}</a></h3>
           ${code('brew install xixihhhh/tap/cutbridge',zh,'brew-try')}
-          <details><summary>${a('All ten formulas and desktop casks','全部十个命令行工具与桌面应用')}</summary>
+          <details><summary>${a('All twelve formulas and desktop casks','全部十二个命令行工具与桌面应用')}</summary>
           ${code('brew install '+tap,zh,'brew-set')}
           ${code('brew install --cask xixihhhh/tap/clipforge xixihhhh/tap/hotclip',zh,'brew-apps')}</details>
         </div>
         <div><h3><a href="${owner}/scoop-bucket">Scoop ${icon}</a></h3>
-          ${code('scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket\nscoop install xixihhhh/muxgate',zh,'scoop')}
+          ${code('scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket\nscoop install xixihhhh/muxgate xixihhhh/dubforge xixihhhh/orbitreel',zh,'scoop')}
         </div>
       </div>
       <h3>${a('Connect an agent','连接智能体')}</h3>
-      <p><a class="inline" href="${owner}/xixihhhh.github.io/tree/main/plugins">${a('Browse '+plugins.length+' plugins','查看 '+plugins.length+' 个插件')}</a> · ${a(servers+' include local MCP servers (155 fully annotated tools). Every plugin ships a 512×512 PNG icon. The example installs HotClip. Replace hotclip with the plugin you want and review its launch command first.',servers+' 个插件提供本地 MCP 服务（共 155 个全标注工具），全部 19 款插件均内置 512×512 品牌图标。示例安装 HotClip，换成需要的插件名即可。启用前请先核对启动命令。')}</p>
+      <p><a class="inline" href="${owner}/xixihhhh.github.io/tree/main/plugins">${a('Browse '+plugins.length+' plugins','查看 '+plugins.length+' 个插件')}</a> · ${a(servers+' include local MCP servers (190 fully annotated tools). Every plugin ships a 512×512 PNG icon. The example installs HotClip. Replace hotclip with the plugin you want and review its launch command first.',servers+' 个插件提供本地 MCP 服务（共 190 个全标注工具），全部 21 款插件均内置 512×512 品牌图标。示例安装 HotClip，换成需要的插件名即可。启用前请先核对启动命令。')}</p>
       <div class="tabs" role="tablist" aria-label="${a('Agent client','智能体客户端')}">
       ${panels.map(([id,name],i)=>`<button type="button" role="tab" id="tab-${id}" aria-selected="${i===0}" aria-controls="panel-${id}" tabindex="${i===0?0:-1}">${name}</button>`).join('')}
       </div>
@@ -402,17 +409,17 @@ for (const zh of [false, true]) {
   const film = deliveryPage({ origin, zh, releases, project, release, code, profile, local });
   write(local(film.path,zh)+'index.html',shell({ zh, ...film }));
   const links = stories.map(item=>`<a class="story" href="${local('/'+item.path+'/',zh)}"><span>${esc(item.label)}</span><strong>${esc(item.title)} ${icon}</strong></a>`).join('');
-  const title = a('Local video delivery tools · xixihhhh Studio','本地视频交付工具 · xixihhhh Studio');
-  const description = a('19 local-first open-source tools: orchestrate 6 video engines in CutStudio, generate beat-synced motion videos & Alpha WebM in BeatDeck, reuse layouts in HotClip, run reversible Timeline Patch v1 edits across CutBridge and ClipForge, and protect MCP agents with MCPTape guard & SkillGate Leaderboard (13 MCP servers, 155 annotated tools).','19 款本地优先开源工具：用 CutStudio 统一编排六大视频引擎，用 BeatDeck 零代码生成音频卡点动效与真透明 WebM，用 HotClip 复用栏目版式，用 CutBridge 与 ClipForge 跑通可逆时间线补丁，并用 MCPTape 5 层运行时防火墙与 SkillGate 公开榜护航（13 个 MCP 服务、155 个全标注工具）。');
+  const title = a('Local video delivery & 3D/dubbing/NLE studios · xixihhhh Studio','本地视频制片、3D 发布会、配音与浏览器非编工具集 · xixihhhh Studio');
+  const description = a('21 local-first open-source products (15 MCP servers, 190 annotated tools): CutStudio v1.0 WebGPU + WebCodecs 4K browser NLE, DubForge local video translation & lip-sync dubbing, OrbitReel zero-Blender 3D product launch studio, HotClip v0.44 Multi-Cam auto-director, BeatDeck v0.2 12-template motion engine, and MCPTape v0.7 12-rule MCP firewall.','21 款本地优先开源产品（15 个 MCP 服务、190 个全标注工具）：CutStudio v1.0 WebGPU + WebCodecs 4K 浏览器非编、DubForge 本地视频翻译与口型配音、OrbitReel 零 Blender 3D 产品发布台、HotClip v0.44 多机位自动导播、BeatDeck v0.2 12 模板卡点动效与 MCPTape v0.7 12 规则安全防火墙。');
   const body = `<section class="hero">
     <div>
-      <h1>${a('Which cut did you approve?','只改一处字幕，<br>还要再审片吗？')}</h1>
-      <p>${a('Test an old approval on a corrected cut, open the new CutStudio 6-stage NLE workbench or BeatDeck beat-driven motion studio, or explore the MCPTape SkillGate Public Security Leaderboard & 5-layer runtime MCP firewall — 19 open-source tools, 13 MCP servers (155/155 annotated tools), zero cloud uploads.','把旧批准导入修正版核验防串版，免安装打开全新 CutStudio 六阶段制片总台与 BeatDeck 无代码音频卡点动效引擎，或查阅 MCPTape SkillGate 开源技能安全公开榜与 5 层运行时防火墙 —— 19 款开源工具、13 个 MCP 服务（155/155 全标注工具），零云端上传。')}</p>
+      <h1>${a('Local-first 4K NLE, 3D launch, dubbing & multi-cam studios.','浏览器 4K 非编、3D 发布会、<br>本地配音与多机位导播。')}</h1>
+      <p>${a('Launch four zero-upload flagship studios right in the browser — CutStudio v1.0 WebGPU WGSL + WebCodecs NLE, DubForge voice-cloning & lip-sync dubbing, OrbitReel zero-Blender 3D camera studio, and HotClip v0.44 GCC-PHAT Multi-Cam Auto-Director — backed by 21 open-source products, 15 MCP servers (190/190 annotated tools) and zero cloud uploads.','免安装直开四大旗舰零上传工作室 —— CutStudio v1.0 WebGPU WGSL + WebCodecs 4K 非编、DubForge 本地声纹参考与口型配音、OrbitReel 零 Blender 3D 运镜发布台、HotClip v0.44 GCC-PHAT 多机位自动导播 —— 覆盖 21 款开源产品、15 个 MCP 服务（190/190 全标注工具），全程零云端上传。')}</p>
       <div class="hero-actions">
-        <a class="button" href="${reviewURL(zh)}">${a('Try HotClip review','试试 HotClip 审片挑战')} ${icon}</a>
-        <a class="button outline" href="${cutstudioLive}">${a('Open CutStudio NLE','打开 CutStudio 制片总台')} ${icon}</a>
-        <a class="button outline" href="${zh ? origin + '/beatdeck/zh/' : beatdeckLive}">${a('Open BeatDeck studio','打开 BeatDeck 动效引擎')} ${icon}</a>
-        <a class="button outline" href="${leaderboardURL(zh)}">${a('SkillGate Leaderboard','SkillGate 安全公开榜')} ${icon}</a>
+        <a class="button" href="${zh ? origin + '/cutstudio/zh/' : cutstudioLive}">${a('CutStudio v1.0 WebGPU NLE','CutStudio v1.0 浏览器非编')} ${icon}</a>
+        <a class="button outline" href="${zh ? origin + '/dubforge/zh/' : dubforgeLive}">${a('DubForge Dubbing Studio','DubForge 本地配音')} ${icon}</a>
+        <a class="button outline" href="${zh ? origin + '/orbitreel/zh/' : orbitreelLive}">${a('OrbitReel 3D Studio','OrbitReel 3D 发布台')} ${icon}</a>
+        <a class="button outline" href="${zh ? multicamLiveZh : multicamLive}">${a('HotClip v0.44 Multi-Cam','HotClip v0.44 多机位导播')} ${icon}</a>
       </div>
     </div>
     ${featureDemo(zh)}
@@ -445,14 +452,16 @@ for (const zh of [false, true]) {
         : a('Use the pinned release with Node.js '+(p.node||'20+')+'. Review the source and digest before running.','使用 Node.js '+(p.node||'20+')+' 运行指定版本，请先核对来源和摘要。');
     const sampleLink = {
       taskproof: [origin+'/taskproof/embed.html#'+a('en','zh'),a('Try the payment exercise','打开支付实训卡片')],
-      hotclip: [reviewURL(zh),a('Try the HotClip review challenge','试试 HotClip 审片挑战')],
+      hotclip: [zh ? multicamLiveZh : multicamLive,a('Open the Multi-Cam Studio Playground','打开零上传多机位导播演练台')],
       'ai-short-drama-skill': [animaticURL(zh),a('Open the interactive animatic lab','打开动态分镜故事板实验室')],
       clipforge: [coffee,a('Play the four-shot coffee example','播放咖啡四镜样片')],
       cutbridge: [inspectorURL(zh),a('Multi-track Timeline Patch v1 & C2PA playground','多轨时间线补丁与 C2PA 血统演练台')],
-      cutstudio: [cutstudioLive,a('Open the three-pane CutStudio Web Studio','打开三栏式 CutStudio 制片总台')],
-      beatdeck: [zh ? origin+'/beatdeck/zh/' : beatdeckLive,a('Open the BeatDeck audio-reactive motion studio','打开 BeatDeck 音频卡点动效工作台')],
-      mcptape: [leaderboardURL(zh),a('Open the SkillGate Public Security Leaderboard','打开 SkillGate 开源技能安全体检公开榜')],
-      revcut: [origin+'/revcut/dub-review-demo.html?lang='+a('en','zh')+'#dub-fit',a('Try isochronous dub-fit audition','试听多语配音时长拟合')],
+      cutstudio: [zh ? origin+'/cutstudio/zh/' : cutstudioLive,a('Open CutStudio v1.0 WebGPU NLE','打开 CutStudio v1.0 WebGPU 浏览器非编')],
+      dubforge: [zh ? origin+'/dubforge/zh/' : dubforgeLive,a('Open the Split-Screen Dubbing Review Studio','打开分屏卷帘配音审片台')],
+      orbitreel: [zh ? origin+'/orbitreel/zh/' : orbitreelLive,a('Open the WebGL2 3D Product Launch Studio','打开 WebGL2 3D 产品发布工作台')],
+      beatdeck: [zh ? origin+'/beatdeck/zh/' : beatdeckLive,a('Open the BeatDeck 12-template motion studio','打开 BeatDeck 12 模板音频卡点工作台')],
+      mcptape: [leaderboardURL(zh),a('Open the 25-entry SkillGate Security Leaderboard','打开 25 条实测 SkillGate 安全公开榜')],
+      revcut: [origin+'/revcut/dub-review-demo.html?lang='+a('en','zh')+'#dub-fit',a('Try dub-fit & CutBridge Timeline Patch export','试听多语拟合与 CutBridge 补丁导出')],
       uiproof: [origin+'/uiproof/assets/vitals-report.html',a('Open the 128 KB report','打开 128 KB 轻量报告')],
       cleanscan: [origin+'/cleanscan/?mode=composer',a('Open the worksheet composer','打开错题排版')],
       fapiaodesk: [repo(p)+'/tree/'+p.version+'/tests/fixtures/travel',a('Get the four travel fixtures','下载四份出行样例')],
@@ -511,16 +520,20 @@ for (const zh of [false, true]) {
         ${code(command(p,'repair input.xml --to otio --all-safe --out repaired.otio --report-json repair-report.json'),zh,'repair-run')}
         <p>${a('Exit code 0 means the matrix finished. Check summary.fail for failed cases. These tests run the converters only. Verify the results in your editor.', '退出码 0 表示矩阵执行完毕。请查看 summary.fail 中的失败数，再到目标剪辑软件里验证实际效果。')}</p>
         ${code(command(p,'conformance run --json'),zh,'matrix-run')}
-        `:''}${p.slug==='cutstudio' ? `<p>${a('Plan the 6-stage ecosystem workflow, launch the local NLE Web Studio backed by real host engine detection, or start the 8-tool annotated MCP server.', '一键规划六阶段视频制片流水线、启动联动本机引擎探测的本地 Web Studio，或接入 8 个全标注 MCP 工具。')}</p>
-        ${code(command(p,'plan --brief "Product launch 45s" --json')+'\n'+command(p,'serve --port 4402')+'\n'+command(p,'mcp'),zh,'cutstudio-run')}
-        `:''}${p.slug==='beatdeck' ? `<p>${a('Detect real WAV/MP3 BPM locally, render H.264/AAC MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, or start the 8-tool annotated MCP server.', '纯本地频谱通量检出 BPM 与强拍、调用本机 FFmpeg 导出 H.264 MP4 或真透明 yuva420p VP9 WebM 贴片，或启动 8 项全标注 MCP 服务。')}</p>
-        ${code(command(p,'init --template alpha-overlay --out recipe.json')+'\n'+command(p,'render --recipe recipe.json --alpha --out overlay.webm')+'\n'+command(p,'mcp'),zh,'beatdeck-run')}
-        `:''}${p.slug==='mcptape' ? `<p>${a('Protect any stdio MCP server with the 5-layer runtime sandbox firewall (mcptape guard), generate self-contained SkillGate SVG badges (mcptape badge), run 8-rule static audits with SARIF 2.1.0, and evaluate trigger precision with eval-skill.', '用 mcptape guard 为任意 stdio MCP 服务套上 5 层运行时沙箱防火墙（-32003 拦截路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用），用 mcptape badge 生成零外链 SVG 徽章，并用 audit-skill / eval-skill 完成静态安全审计与回归评测。')}</p>
-        ${code(command(p,'guard --policy guard-policy.json --report guard-summary.json -- npx -y @example/mcp')+'\n'+command(p,'badge ./my-skill --out skillgate-badge.svg')+'\n'+command(p,'audit-skill ./my-skill --format sarif --fail-on high --out skillgate.sarif')+'\n'+command(p,'eval-skill ./skill-eval-suite.json --fail-under 90'),zh,'skillgate-run')}
-        `:''}${p.slug==='revcut' ? `<p>${a('Evaluate multilingual dub slot ratios (green/amber/red) and optionally render pitch-preserving atempo (−16 LUFS) aligned stems without speeding red overruns (>1.25x).', '用 revcut fit 按绿/黄/红分级评估多语配音槽位，并可选通过 --apply 执行无变调 atempo 与两遍 −16 LUFS 对齐渲染（超 1.25x 红牌句拒绝加速）。')}</p>
-        ${code(command(p,'fit --plan revcut-quickstart/plan.json --lang en --report fit-report.json'),zh,'fit-run')}
-        `:''}${p.slug==='screenforge' ? `<p>${a('Apply macOS window, browser chrome or 9:16 phone bezels, velocity-driven 3D tilt and allowlisted keystroke HUD badges via CLI or MCP before rendering.', '渲染前可用 CLI 或 MCP 配置 macOS 窗口/浏览器/手机边框、速度联动轻 3D 透视倾斜与白名单快捷键 HUD。')}</p>
-        ${code(command(p,'present walkthrough.sforge.json --bezel macos-window --wallpaper alpine-slate --tilt-3d on --tilt-strength 0.75 --keystroke-hud on --keystroke-position bottom-right'),zh,'present-run')}
+        `:''}${p.slug==='cutstudio' ? `<p>${a('Launch the local RFC-6455 Live AI MCP Bridge & WebGPU 4K NLE studio, inspect GPU looks & WebCodecs profiles, or start the 14-tool annotated MCP server.', '启动本地 RFC-6455 实时 AI MCP 桥接与 WebGPU 4K 浏览器非编、查看内置电影 LUT 与 WebCodecs 编码配置，或接入 14 个全标注 MCP 工具。')}</p>
+        ${code(command(p,'studio --port 4310')+'\n'+command(p,'looks --json')+'\n'+command(p,'webcodecs-profile --preset 4k-uhd --json')+'\n'+command(p,'mcp'),zh,'cutstudio-run')}
+        `:''}${p.slug==='dubforge' ? `<p>${a('Inspect available FFmpeg filters and 3-tier hardware capabilities, run the zero-key 12-second dual-speaker comparison demo, or start the 10-tool annotated MCP server.', '查看本地 FFmpeg 滤镜与三档硬件能力、零密钥运行 12 秒双人端到端分屏配音演示，或启动 10 项全标注 MCP 服务。')}</p>
+        ${code(command(p,'engines --json')+'\n'+command(p,'demo --to zh --out ./dub-demo')+'\n'+command(p,'mcp'),zh,'dubforge-run')}
+        `:''}${p.slug==='orbitreel' ? `<p>${a('List the 5 procedural device rigs & 8 launch presets, render a real 3D MP4 demo or transparent VP9 Alpha WebM, or start the 10-tool annotated MCP server.', '查看 5 套程序化设备样机与 8 套发布预设、渲染真实 3D MP4 或真透明 VP9 Alpha WebM 演示，或启动 10 项全标注 MCP 服务。')}</p>
+        ${code(command(p,'presets --json')+'\n'+command(p,'render --preset mobile-app-launch --device iphone-pro --format alpha-webm --out launch.webm')+'\n'+command(p,'mcp'),zh,'orbitreel-run')}
+        `:''}${p.slug==='beatdeck' ? `<p>${a('Import SRT/WebVTT/HotClip captions into beat-snapped multi-scene recipes, render 4K60 MP4 / Apple ProRes 4444 / VP9 Alpha WebM via FFmpeg, or start the 10-tool annotated MCP server.', '导入 SRT/WebVTT/HotClip 字幕生成强拍多场景配方、用本机 FFmpeg 渲染 4K60 MP4 / Apple ProRes 4444 / VP9 透明 WebM，或启动 10 项全标注 MCP 服务。')}</p>
+        ${code(command(p,'from-captions captions.srt --audio beat.wav --out recipe.json')+'\n'+command(p,'render --recipe recipe.json --preset 4k60 --out launch-4k60.mp4')+'\n'+command(p,'render --recipe recipe.json --preset prores4444 --out overlay.mov')+'\n'+command(p,'mcp'),zh,'beatdeck-run')}
+        `:''}${p.slug==='mcptape' ? `<p>${a('Scaffold one of 5 production security policies (guard-init), enforce all 12 rules at runtime with SHA-256 Rug-Pull schema locking (mcptape guard), audit skills with SARIF 2.1.0 & idempotent GitHub PR comments (pr-comment), and generate SkillGate SVG badges.', '用 guard-init 一键生成 5 套生产安全策略，用 mcptape guard 运行时强制执行 12 条规则（含防工具投毒与 SHA-256 Rug-Pull 锁），并用 audit-skill / pr-comment / badge 产出 SARIF 2.1.0、GitHub PR 评论与零外链 SVG 徽章。')}</p>
+        ${code(command(p,'guard-init --preset zero-trust-untrusted --out guard-policy.json')+'\n'+command(p,'guard --policy guard-policy.json --report guard-summary.json -- npx -y @example/mcp')+'\n'+command(p,'audit-skill ./my-skill --format sarif --pr-comment pr-comment.md --fail-on high')+'\n'+command(p,'pr-comment ./guard-summary.json --out comment.md'),zh,'skillgate-run')}
+        `:''}${p.slug==='revcut' ? `<p>${a('Evaluate multilingual dub slot ratios (green/amber/red), render pitch-preserving atempo (−16 LUFS) aligned stems without speeding red overruns (>1.25x), and compile green/amber fits deterministically into standard CutBridge Timeline Patch v1 JSON (revcut patch).', '用 revcut fit 按绿/黄/红分级评估多语配音槽位并可选 --apply 执行无变调 atempo 与两遍 −16 LUFS 对齐，再用 revcut patch 将绿黄拟合槽位确定性编译为标准 CutBridge Timeline Patch v1 JSON（红牌句隔离在 needsScriptTrim）。')}</p>
+        ${code(command(p,'fit --plan revcut-quickstart/plan.json --lang en --report fit-report.json')+'\n'+command(p,'patch --fit-report fit-report.json --lang en --out dub-fit.timeline-patch.v1.json'),zh,'fit-run')}
+        `:''}${p.slug==='screenforge' ? `<p>${a('Configure Smart Click Spotlight vignettes, macOS/browser/9:16 phone bezels, velocity 3D tilt and allowlisted keystroke HUD badges via CLI or MCP, and export CutStudio V2 track bundles (cutstudio.overlay.v1).', '通过 CLI 或 MCP 配置点击聚光灯暗角、macOS/浏览器/手机边框、速度联动 3D 倾斜与白名单快捷键 HUD，并一键导出 CutStudio V2 叠加轨包（cutstudio.overlay.v1）。')}</p>
+        ${code(command(p,'present walkthrough.sforge.json --bezel macos-window --spotlight on --spotlight-strength 0.65 --tilt-3d on --keystroke-hud on')+'\n'+command(p,'export-cutstudio walkthrough.sforge.json --out overlay.cutstudio.json'),zh,'present-run')}
         `:''}${p.slug==='nodereel' ? `<p>${a('Trace cascading DAG lineage into C2PA 2.1 compliant nodereel.provenance.v1 bundles (with --include-provenance for .nodereel.zip and verify tamper checks), route 2027-01 models with full licenseTier badges (Lightricks LTX-2.5 Fast/Pro & ComfyUI ltx-2.5-multi-shot-av preset, HappyWan 45s, Seedance 2.6, MAGI-2.5, Muse Video 2), block retired Sora calls locally and run SQLite CAS sweeps.', '支持 DAG 反向级联 C2PA 2.1 血统导出与防篡改验真（nodereel provenance / verify，并可随 --include-provenance 嵌入 .nodereel.zip），全目录补齐 licenseTier 并新增 Lightricks LTX-2.5 Fast/Pro 与 ComfyUI ltx-2.5-multi-shot-av 本地预设，兼容 SQLite CAS 多维扫参与火焰图。')}</p>
         ${code(command(p,'provenance ai-short-drama --dry-run --out provenance.json')+'\n'+command(p,'provenance verify provenance.json --workflow ai-short-drama')+'\n'+command(p,'pack export local-delivery --include-provenance --out local-delivery.nodereel.zip'),zh,'sweep-pack-run')}
         `:''}${p.slug==='muxgate' ? `<p>${a('Inspect all 47 models in the 2027-01 catalog with license_tier (commercial-api / open-weights-apache2 / open-weights-community / local-demo) and active/legacy/deprecated lifecycle status — including Lightricks ltx-2.5-fast, ltx-2.5-pro and local $0.00 comfyui/ltx-2.5 alongside Alibaba HappyWan 45s, Seedance 2.6, MAGI-2.5/2 and Muse Video 2 — plus Sora deprecation migration warnings.', '用 muxgate catalog 查询 2027-01 47 模型目录及其 license_tier 四档商用许可与生命周期状态（新增 Lightricks ltx-2.5-fast、ltx-2.5-pro 与本地免费 comfyui/ltx-2.5，含阿里 HappyWan 45s、Seedance 2.6、MAGI-2.5/2、Muse Video 2 等），支持按许可分层过滤并透出 sora-2 停服迁移提示。')}</p>

@@ -11,10 +11,10 @@
       "slug": "hotclip",
       "name": "HotClip",
       "tier": "core",
-      "keywords": "AI livestream highlight cutter OpusClip shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 切片 高光 智能剪辑 长视频 竖屏 弹幕 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 weekly-recap podcast-dual-speaker gaming-facecam-pip course-chapter-reel recipes locked captions 周报 双人播客 游戏画中画 课程章节 配方 锁剪点 review challenge episode delivery 审片挑战 旧批准 第二期 timed JSON edited words speaker IDs 逐词校对 字幕重导 说话人 bilingual optical wrap kinsoku CPS ASS EBU R128 loudnorm sidechaincompress auto-ducking 双语字幕 光学断行 禁则 响度母带 自动避让 SiliconFlow DeepSeek-V4-Flash Qwen3.5 硅基流动 IPv6 SSRF redirect security hardening 安全加固",
+      "keywords": "AI livestream highlight cutter OpusClip Descript multicam GCC-PHAT active speaker auto-director ripple editing filler cut crossfade podcast shorts ASR SRT WebVTT video editing FCPXML subtitles 直播 播客 多机位 自动导播 自动对齐 文本剪辑 切片 高光 智能剪辑 长视频 竖屏 portable review recipe SHA-256 captions 栏目配方 便携审片 防串版 BeatDeck CutStudio CutBridge bilingual optical wrap kinsoku CPS ASS EBU R128 loudnorm sidechaincompress auto-ducking 双语字幕 光学断行 响度母带 自动避让 IPv6 SSRF",
       "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.43.3",
+      "version": "v0.44.0",
       "action": null,
       "brew": "cask",
       "scoop": true,
@@ -22,35 +22,37 @@
         "/hotclip/",
         "/hotclip/en.html",
         "/hotclip/alternatives/opus-clip.html",
-        "/hotclip/review-challenge.html"
+        "/hotclip/review-challenge.html",
+        "/hotclip/multicam-studio.html",
+        "/hotclip/zh/multicam-studio.html"
       ],
       "en": {
-        "title": "Reuse a series layout, optical bilingual captions, EBU R128 mastering and 16/16 annotated MCP tools",
-        "summary": "Correct captions without moving cuts, wrap bilingual ASS/SRT/WebVTT optically with CPS checks, run two-pass EBU R128 mastering with voice-envelope BGM auto-ducking, harden remote URL/RSS/media downloads against IPv6/IPv4-mapped SSRF, and ship 16/16 annotated MCP 2026 tools with a 512×512 directory-ready plugin icon.",
-        "input": "A video, audio or stream recording, optional primary and secondary SRT/WebVTT/timed JSON captions, and an optional BGM track.",
-        "output": "A captioned cut, dual-style ASS/SRT/WebVTT sidecars, two-pass mastered audio (−14/−16/−23 LUFS), review folder and edit list.",
-        "try": "The platform number changes from 04 to 07. Try both approvals on A′ and compare the delivery IDs.",
-        "limits": "New exports need fresh approval. Bilingual wrapping, two-pass loudness and IPv6/IPv4-mapped SSRF validation run locally with zero external dependencies. Optional cloud tools may send audio, sampled frames or text to a provider."
+        "title": "Local Descript multi-cam GCC-PHAT auto-sync, Active-Speaker Auto-Director, text ripple editing & 20/20 MCP tools",
+        "summary": "Sync 2–6 camera angles locally via frequency-domain GCC-PHAT, auto-direct multi-cam podcasts with J-cut pre-roll, crosstalk wide cuts and anti-whiplash guardrails, ripple-delete fillers across all synced angles with 25ms audio crossfades, export to CutStudio/CutBridge/BeatDeck, and ship 20/20 annotated MCP 2026 tools with optical bilingual captions and two-pass EBU R128 mastering.",
+        "input": "2–6 synced or offset camera recordings, a video/podcast recording, optional SRT/WebVTT/timed JSON captions, and an optional BGM track.",
+        "output": "Switched multi-cam program MP4s, CutStudio/CutBridge/BeatDeck recipes, captioned cuts, dual-style ASS/SRT/WebVTT sidecars, two-pass mastered audio (−14/−16/−23 LUFS) and portable review folders.",
+        "try": "Open the zero-upload Multi-Cam Studio Playground to auto-cut EN/ZH fillers across 3 synced cameras with live RED TALLY switching and GCC-PHAT peak inspection, or try the 15-second review challenge.",
+        "limits": "New exports need fresh approval. GCC-PHAT sync, auto-director, ripple editing, bilingual wrapping, two-pass loudness and IPv6/IPv4-mapped SSRF validation run locally with zero external dependencies. Optional cloud tools may send audio, sampled frames or text to a provider."
       },
       "zh": {
-        "title": "沿用栏目版式、双语光学排版、响度母带与全标注 MCP 工具",
-        "summary": "同源校字保留剪点和原词时间，支持双语字幕光学断行与 CPS 校对（ASS/SRT/WebVTT）、真两遍 EBU R128 响度母带与人声包络 BGM 自动避让、IPv6/IPv4 映射 SSRF 防护，并补齐 16/16 个 MCP 2026 标准 annotations 与 512×512 官方插件目录图标。",
-        "input": "视频、音频或直播回放，可选主副 SRT、WebVTT 或带时间 JSON 字幕，以及可选 BGM 音轨。",
-        "output": "带字幕成片、双样式 ASS/SRT/WebVTT 字幕、两遍响度母带音频（−14/−16/−23 LUFS）、审片文件夹和剪辑清单。",
-        "try": "站台号从 04 改成 07。把 A 版的批准导入修正版 A′，查看拒收原因，再用 A′ 的新批准复验。",
-        "limits": "重新导出后需要重新审片。双语光学断行、两遍响度母带及 IPv6/IPv4 映射 SSRF 校验均在本地零外网运行。选用云端功能时，音频、抽帧或文字稿可能发给服务商。"
+        "title": "开源本地 Descript 多机位 GCC-PHAT 自动对齐、发言人自动导播、文本联动裁剪与 20 项全标注 MCP",
+        "summary": "纯本地频域 GCC-PHAT 多机位音画自动对齐（2–6 机位）、发言人自动导播引擎（J-cut 预切、插话自动切全景、防频闪与节拍防闷）、像改文档一样删词自动连带裁剪全部机位并自动加 25ms 音频淡化，一键导出 CutStudio/CutBridge/BeatDeck 配方，并完整保留双语光学排版、两遍 EBU R128 响度母带、IPv6 SSRF 防护与 20/20 全标注 MCP 工具。",
+        "input": "2–6 路不同步多机位录像、单机位视频/播客回放、可选主副 SRT/WebVTT/带时间 JSON 字幕及可选 BGM 音轨。",
+        "output": "自动导播切镜成片 MP4、CutStudio/CutBridge/BeatDeck 工程配方、带字幕成片、双样式 ASS/SRT/WebVTT、两遍响度母带音频与便携审片包。",
+        "try": "打开零上传多机位导播演练台，一键删口癖词实时联动裁剪 3 路机位与红灯 Tally 切镜，查看 GCC-PHAT 频域对齐峰值，也可试试 15 秒审片挑战。",
+        "limits": "重新导出后需要重新审片。GCC-PHAT 同步、自动导播、多机位删词连带裁剪、双语光学断行、两遍响度母带与 IPv6 SSRF 校验均在本地零外网运行。选用云端功能时，音频、抽帧或文字稿可能发给服务商。"
       },
       "previewPath": "/social-preview.png",
-      "revision": "c84eaca63e2fda641f71f0d7d5971900c423eefb"
+      "revision": "5ec1ca130e1e9076ff7d28e1e9b372a74071113b"
     },
     {
       "slug": "clipforge",
       "name": "ClipForge",
       "tier": "core",
-      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客 预检 逐镜预览 恢复任务 job ID resume provider preview video-qc blackdetect freezedetect OTIO FCPXML xmeml NLE export offline sandbox 出片质检 硬质检 NLE直出 离线沙箱 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 MAGI-2 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2.5 LTX-2 Sora deprecated Timeline Patch v1 inversePatch C2PA provenance commercial license compliance IPv6 SSRF 时间线补丁 血统审计 商用合规 安全加固",
+      "keywords": "ai commerce UGC vertical clips video templates shot-manifest product photo ecommerce FFmpeg ComfyUI 商品 短视频 带货 快剪 商业素材 portable review ZIP review.html final.mp4 便携审片包 离线对版 防串版 OpenRouter captions price template SaaS podcast 局部改字 改价 样片 播客 预检 逐镜预览 video-qc OTIO FCPXML xmeml NLE export offline sandbox CutStudio bundle export cutstudio.project.v1 HappyWan Wan 4.0 Seedance 2.6 MAGI-2.5 Muse Video 2 Wan 3.0 Veo 3.1 Vidu Q3 LTX-2.5 Timeline Patch v1 inversePatch C2PA provenance IPv6 SSRF 时间线补丁 血统审计 工程包导出",
       "license": "AGPL-3.0-only",
       "language": "TypeScript",
-      "version": "v0.20.1",
+      "version": "v0.20.2",
       "action": null,
       "brew": "cask",
       "scoop": true,
@@ -70,23 +72,23 @@
         "/clipforge/faq.html"
       ],
       "en": {
-        "title": "Timeline Patch v1, C2PA shot provenance, LTX-2.5 catalog and 46/46 annotated MCP tools",
-        "summary": "Apply reversible non-destructive Timeline Patch v1 edits interoperable with CutBridge, export shot-level C2PA 2.1 commercial-license provenance bundles with SHA-256 verification, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 46/46 annotated MCP 2026 tools with a 512×512 plugin icon.",
+        "title": "CutStudio project bundle export, Timeline Patch v1, C2PA provenance & 47/47 annotated MCP tools",
+        "summary": "Export deterministic cutstudio.project.v1 bundles (with zero host-path leakage, optional FFmpeg video-qc & C2PA 2.1 provenance), apply reversible Timeline Patch v1 edits interoperable with CutBridge, preflight 2027-01 video models including Lightricks LTX-2.5 Fast/Pro and Alibaba HappyWan with IPv6 SSRF hardening, and ship 47/47 annotated MCP 2026 tools (clipforge-mcp@0.6.2) with a 512×512 plugin icon.",
         "input": "A product image, link, topic, exported video, Timeline Patch v1 JSON or supported shot manifest.",
-        "output": "An editable draft, lossless inversePatch undo receipts, C2PA 2.1 provenance audit bundles (green/amber/red), PASS/WARN/FAIL QC scorecards, portable NLE ZIPs and zero-spend 2027-01 sandbox payloads.",
-        "try": "Watch the four-shot coffee ad here. Test Dry-Run → Apply → Undo timeline patches, verify C2PA shot provenance bundles, run FFmpeg export QC and preflight Lightricks LTX-2.5 Fast/Pro and HappyWan 45s with zero network calls.",
+        "output": "An editable draft, cutstudio.project.v1 bundles, lossless inversePatch undo receipts, C2PA 2.1 provenance audit bundles (green/amber/red), PASS/WARN/FAIL QC scorecards, portable NLE ZIPs and zero-spend 2027-01 sandbox payloads.",
+        "try": "Watch the four-shot coffee ad here. Export a CutStudio project bundle directly from the export page, test Dry-Run → Apply → Undo timeline patches, verify C2PA shot provenance bundles, run FFmpeg export QC and preflight Lightricks LTX-2.5 Fast/Pro and HappyWan 45s with zero network calls.",
         "limits": "Caption edits leave speech and burnt-in text intact. OpenAI Sora API shut down on 2026-09-24 and is blocked locally (MODEL_DEPRECATED). Enabling live generation sends your prompt and selected media to a provider and may cost money."
       },
       "zh": {
-        "title": "时间线非破坏补丁协议、C2PA 镜头血统合规、LTX-2.5 目录与 46 项全标注 MCP",
-        "summary": "与 CutBridge 互通的可逆非破坏性 Timeline Patch v1 时间线补丁与撤销、C2PA 2.1 镜头级商用许可血统审计包及防篡改验真、Lightricks LTX-2.5 Fast/Pro（2027-01 目录）与 IPv6 SSRF 安全加固，并补齐 46/46 个 MCP 2026 标准 annotations 与 512×512 官方插件目录图标。",
+        "title": "一键导出 CutStudio 工程包、Timeline Patch v1、C2PA 血统与 47 项全标注 MCP",
+        "summary": "新增一键导出标准 CutStudio 制片工程包（cutstudio.project.v1，零本机路径泄漏，可带实时 FFmpeg 质检与 C2PA 2.1 血统），完整保留与 CutBridge 互通的可逆 Timeline Patch v1、Lightricks LTX-2.5 Fast/Pro（2027-01 目录）与 IPv6 SSRF 加固，并升级至 47/47 全标注 MCP 2026 工具（clipforge-mcp@0.6.2）与 512×512 插件图标。",
         "input": "商品图、链接、主题、已导出成片、Timeline Patch v1 补丁或支持的镜头清单。",
-        "output": "可编辑草稿、可无损撤销的 inversePatch 回执、红黄绿灯 C2PA 2.1 血统审计包、PASS/WARN/FAIL 质检评分卡、带离线回链核验的 NLE 便携包及零外网 2027-01 预检载荷。",
-        "try": "播放咖啡四镜样片，在导出页实测时间线补丁 Dry-Run → Apply → Undo 无损回滚、C2PA 血统防篡改验真与 FFmpeg 硬质检，并在设置页零外网沙箱预检 Lightricks LTX-2.5 Fast/Pro 与阿里 HappyWan 45s。",
+        "output": "可编辑草稿、cutstudio.project.v1 工程包、可无损撤销的 inversePatch 回执、红黄绿灯 C2PA 2.1 血统审计包、PASS/WARN/FAIL 质检评分卡、带离线回链核验的 NLE 便携包及零外网 2027-01 预检载荷。",
+        "try": "播放咖啡四镜样片，在导出页一键打包 CutStudio 工程包并实测时间线补丁 Dry-Run → Apply → Undo 无损回滚、C2PA 血统防篡改验真与 FFmpeg 硬质检，在设置页零外网沙箱预检 Lightricks LTX-2.5 Fast/Pro 与阿里 HappyWan 45s。",
         "limits": "改字幕不会重录口播或抹掉画面里的字。OpenAI Sora API 已于 2026-09-24 停服并在本地拦截（MODEL_DEPRECATED）。启用外部生成会向第三方发送提示词与素材并可能产生费用。"
       },
       "previewPath": "/social-preview.png",
-      "revision": "c6b7d0666a8d849e4518c271b26fe0efb617057d"
+      "revision": "48910022a0a543865e13104089302455a5102834"
     },
     {
       "slug": "cutbridge",
@@ -127,42 +129,111 @@
       "slug": "cutstudio",
       "name": "CutStudio",
       "tier": "core",
-      "keywords": "CutStudio unified video production studio xixihhhh-video-suite 6-stage orchestrator NLE web studio director intent compiler reversible Timeline Patch v1 C2PA 2.1 provenance OTIO FCPXML Premiere XMEML MCP 统一制片总台 六阶段编排 非编工作台 导演指令 可逆补丁 血统审计",
+      "keywords": "CutStudio v1.0 WebGPU WGSL WebCodecs 4K browser NLE ISO-BMFF MP4 muxer OPFS local vault RFC-6455 Live AI MCP Bridge LUT color grading YCbCr chroma key transitions reversible Timeline Patch v1 C2PA 2.1 provenance OTIO FCPXML Premiere XMEML 14 MCP tools 浏览器非编 WebGPU着色器 硬件MP4导出 绿幕抠像 实时AI桥接 统一制片总台",
+      "license": "MIT",
+      "language": "TypeScript",
+      "version": "v1.0.0",
+      "action": "studio --no-open",
+      "brew": "formula",
+      "pages": [
+        "/cutstudio/",
+        "/cutstudio/zh/"
+      ],
+      "en": {
+        "title": "WebGPU WGSL + WebCodecs 4K browser NLE, OPFS vault & RFC-6455 Live AI MCP Bridge (14 tools)",
+        "summary": "Edit 4K video directly in the browser with genuine WebGPU WGSL shaders (4 cinematic LUTs, YCbCr chroma key, 4 GPU transitions + WebGL2/Canvas2D fallback), pure-TS zero-dep ISO-BMFF hardware MP4 export via WebCodecs, OPFS local vault, loopback RFC-6455 Live AI Agent Bridge, reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 provenance and 14/14 annotated MCP tools.",
+        "input": "Local MP4/WebM/MOV media dropped in browser, natural-language EN/ZH director commands, Live MCP WebSocket patches or CutStudio project bundles.",
+        "output": "Hardware-encoded faststart .mp4 videos via WebCodecs + ISO-BMFF muxer, OPFS local project vaults, signed Live Bridge ACKs, C2PA 2.1 audits and downloadable .otio/.fcpxml/Premiere .xml bundles.",
+        "try": "Open CutStudio v1.0 in your browser (zero upload) to inspect real WebGPU/WebGL2 telemetry, switch Kodak 2383 / Teal-Orange / Noir LUT looks, enable YCbCr green screen chroma key, fire director commands, save to OPFS vault and export a real hardware MP4.",
+        "limits": "Zero runtime npm dependencies. Live AI MCP Bridge binds strictly to 127.0.0.1 with 32-byte Bearer token and loopback Origin checks (CSWSH defense). Hardware MP4 export uses browser WebCodecs VideoEncoder and falls back honestly to MediaRecorder WebM if unavailable."
+      },
+      "zh": {
+        "title": "WebGPU WGSL + WebCodecs 4K 浏览器非编、OPFS 工程库与实时 AI MCP 桥接（14 工具）",
+        "summary": "零运行时依赖的浏览器 4K 专业非编：内置真 WebGPU WGSL 着色器管线（4 套电影 LUT、YCbCr 绿幕抠像、4 种 GPU 转场 + WebGL2/Canvas2D 自动回退）、纯 TS 零依赖 ISO-BMFF WebCodecs 硬件 MP4 直出、OPFS 本地工程库、仅绑定回环的 RFC-6455 实时 AI Agent 双向桥接、逐帧可逆 Timeline Patch v1、C2PA 2.1 血统与 14/14 全标注 MCP 工具。",
+        "input": "浏览器拖入的本地 MP4/WebM/MOV 素材、中英文自然语言导演指令、实时 AI MCP 补丁或 CutStudio 工程包。",
+        "output": "WebCodecs + ISO-BMFF 硬件编码 faststart .mp4 成片、OPFS 本地持久化工程库、双向签名 ACK、C2PA 2.1 血统红绿灯与 .otio/.fcpxml/Premiere .xml 交付包。",
+        "try": "免安装打开 CutStudio v1.0 浏览器非编（零云端上传），查看真实 WebGPU/WebGL2 帧率与延迟遥测、切换柯达 2383/青橙/黑白 LUT、开启 YCbCr 绿幕抠像、执行自然语言导演指令、保存至 OPFS 并直出真硬件 MP4。",
+        "limits": "零运行时 npm 依赖。实时 AI MCP 桥接严格绑定 127.0.0.1 并校验 32 字节 Bearer Token 与回环 Origin。硬件 MP4 导出调用浏览器 WebCodecs VideoEncoder，若浏览器不支持则如实回退至 MediaRecorder WebM。"
+      },
+      "previewPath": "/assets/icon-512.png",
+      "revision": "3ebad29fe7f37f66e47e2e5d95436f32042be22b"
+    },
+    {
+      "slug": "dubforge",
+      "name": "DubForge",
+      "tier": "core",
+      "keywords": "DubForge local video translation dubbing voice cloning zero-shot refs MuseTalk LatentSync RunPod lip-sync stem separation Demucs Mid-Side M&E auto-ducking isochronous fit EBU R128 ASS SRT CutBridge CutStudio RevCut C2PA 10 MCP tools 本地视频翻译 声纹克隆 口型同步 保留背景音 配音工作站",
       "license": "MIT",
       "language": "TypeScript",
       "version": "v0.1.0",
-      "action": "doctor --json",
+      "action": "demo --to zh",
       "brew": "formula",
+      "scoop": true,
       "pages": [
-        "/cutstudio/"
+        "/dubforge/",
+        "/dubforge/zh/"
       ],
       "en": {
-        "title": "Unified 6-stage AI video production orchestrator and three-pane local NLE studio",
-        "summary": "Orchestrate Dramake, ClipForge, HotClip, RevCut, CutBridge and ScreenForge/BeatDeck from one zero-dependency three-pane NLE workbench with a deterministic bilingual director-intent compiler, frame-exact reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 shot provenance and 8/8 annotated MCP tools.",
-        "input": "Natural-language director commands (EN/ZH), a 6-stage production brief, or an existing Timeline Patch v1 / shot manifest.",
-        "output": "Live 4-track timeline state with lossless Undo/Redo receipts, 6-engine doctor diagnostics, C2PA 2.1 provenance audits and downloadable .otio, .fcpxml, Premiere .xml and provenance.v1.json bundles.",
-        "try": "Open the three-pane Web Studio (zero cloud upload) to fire director command chips that trim frozen tail frames, switch A1 to ja-JP dub slots and split shots, undo step-by-step back to the exact frame count, and export .otio, .fcpxml and C2PA provenance JSON.",
-        "limits": "Zero runtime dependencies. The static Web Studio runs its built-in offline delivery core without cloud uploads; local CLI mode (`cutstudio serve` / `cutstudio doctor`) detects installed FFmpeg, Python and companion engines on your machine."
+        "title": "Open-source local video translation, voice-cloning refs & lip-sync dubbing workstation (10 MCP tools)",
+        "summary": "Run an 8-stage local video dubbing pipeline with zero runtime npm dependencies: extract vocal & stereo M&E beds (Demucs or built-in Mid-Side), slice −16 LUFS zero-shot voice-cloning references (CosyVoice/F5-TTS/Fish-Speech), fit 8-language isochronous dub slots, auto-duck M&E to −14 LUFS, dispatch audio-only/MuseTalk/LatentSync/RunPod lip-sync, render side-by-side comparison MP4s, and expose 10/10 annotated MCP tools.",
+        "input": "A local video file with SRT/WebVTT/Whisper/HotClip subtitles (or automatic FFmpeg silencedetect VAD), target language (en/zh/ja/ko/es/fr/de/pt) and optional TTS/lip-sync backend.",
+        "output": "Loudness-mastered dubbed MP4 (−14 LUFS with M&E preserved), 1280×720 side-by-side comparison MP4, 24kHz mono zero-shot speaker WAV references, bilingual ASS/SRT subtitles, CutBridge/RevCut/CutStudio bundles and C2PA provenance.",
+        "try": "Open the zero-upload Split-Screen Wipe Review Studio to drag the ORIGINAL | DUBBED wipe bar, solo/mute 3 stems, fix an overflowing cue from OVERFLOW to OPTIMAL live, switch EN/ZH/JA/ES, and copy honest 3-tier CPU/GPU/RunPod commands.",
+        "limits": "Zero runtime npm dependencies. Local media processing requires FFmpeg and ffprobe on PATH. Built-in CPU mode runs lossless video remux with honestly tagged Mid-Side M&E; neural lip-sync requires local NVIDIA GPU (MuseTalk/LatentSync) or explicit user-authorized RunPod GPU."
       },
       "zh": {
-        "title": "统一六阶段 AI 视频制片总台与三栏式本地非编工作台",
-        "summary": "将 Dramake、ClipForge、HotClip、RevCut、CutBridge 与 ScreenForge/BeatDeck 串接为一套零运行时依赖的三栏式专业非编总台，内置中英文确定性导演意图编译器、逐帧可逆 Timeline Patch v1 撤销重做、C2PA 2.1 镜头血统审计与 8/8 全标注 MCP 工具。",
-        "input": "中英文自然语言导演指令、六阶段制片需求，或已有 Timeline Patch v1 / 镜头清单。",
-        "output": "实时四轨同步时间线与逐帧无损撤销回执、六引擎环境探测报告、C2PA 2.1 镜头血统红绿灯与本地导出的 .otio、.fcpxml、Premiere .xml 及 provenance.v1.json。",
-        "try": "打开零上传三栏式 Web Studio，点击导演指令芯片一键裁掉冻结尾帧、挂载日语配音槽位并切分镜头，再连续撤销精确复原帧数，最后一键导出 .otio、.fcpxml 与 C2PA 血统包。",
-        "limits": "核心零运行时依赖。静态网页版运行内置离线制片内核且零云端上传；本机运行 cutstudio serve 或 cutstudio doctor 时可自动探测本地 FFmpeg、Python 与各生态引擎状态。"
+        "title": "开源本地视频翻译、零样本声纹参考提取与口型同步配音工作站（10 MCP 工具）",
+        "summary": "零运行时 npm 依赖的 8 阶段本地视频配音管线：人声与立体声 M&E 伴奏分离（Demucs 或内置中侧分离）、自动切片 −16 LUFS 零样本声纹参考（直连 CosyVoice/F5-TTS/Fish-Speech）、8 语种等时槽位拟合与超长防爆、M&E 自动闪避混音至 −14 LUFS、三档诚实硬件调度（CPU/本地显卡 MuseTalk & LatentSync/RunPod）、分屏对比成片与 10/10 全标注 MCP 工具。",
+        "input": "本地视频文件与可选 SRT/WebVTT/Whisper/HotClip 字幕（无字幕自动 FFmpeg 静音分句）、目标语言（en/zh/ja/ko/es/fr/de/pt）与可选配音/口型引擎。",
+        "output": "保留 M&E 背景音的 −14 LUFS 配音成片、1280×720 左右分屏对比 MP4、24kHz 零样本声纹参考 WAV、双语光学 ASS/SRT、CutBridge/RevCut/CutStudio 互导包与 C2PA 血统清单。",
+        "try": "免安装打开零上传分屏卷帘审片台，左右拖动原片与译制版对比条、切换三轨声部独奏静音、把超长告警台词改短至自然贴合，并切换 CPU/本地显卡/RunPod 三档命令。",
+        "limits": "零运行时 npm 依赖，本地管线需 PATH 中具备 FFmpeg 与 ffprobe。CPU 模式诚实标注内置中侧伴奏分离与无损视频流重封装，神经网络口型同步需本地 NVIDIA 显卡或经用户明确授权的 RunPod 远端 GPU。"
       },
-      "previewPath": "/assets/icon-512.png",
-      "revision": "3ba3bece7c498a43c1463a5f99a749dac223e5c8"
+      "previewPath": "/assets/icon.png",
+      "revision": "11183dc82e083bf855c11ff6f7d1de791a462987"
+    },
+    {
+      "slug": "orbitreel",
+      "name": "OrbitReel",
+      "tier": "core",
+      "keywords": "OrbitReel zero-Blender 3D product launch keyframe camera choreography WebGL2 PBR MacBook Pro iPhone Pro glass browser dual stage isometric deck cubic-bezier spring FFmpeg MP4 transparent Alpha WebM CutStudio ScreenForge 10 MCP tools 零Blender 3D产品发布 关键帧运镜 样机动画",
+      "license": "MIT",
+      "language": "TypeScript",
+      "version": "v0.1.0",
+      "action": "demo",
+      "brew": "formula",
+      "scoop": true,
+      "pages": [
+        "/orbitreel/",
+        "/orbitreel/zh/"
+      ],
+      "en": {
+        "title": "Zero-Blender 3D product launch & keyframe camera choreography studio (10 MCP tools)",
+        "summary": "Build Apple-grade 3D product launch videos without Blender: 5 procedural metallic/glass device rigs (MacBook Pro, iPhone Pro, Browser Glass, Dual Stage, Isometric Deck), 8 launch presets, exact Cubic-Bezier & damped spring camera choreography, live video/image screen textures, pure-TS Z-buffered + FFmpeg MP4 & transparent VP9 Alpha WebM export, CutStudio/ScreenForge interop and 10/10 annotated MCP tools.",
+        "input": "A local screenshot or screen recording (PNG/JPG/MP4/WebM), ScreenForge .sforge.json project, or declarative orbitreel.project.v1 camera keyframe timeline.",
+        "output": "Hardware-rendered WebGL2 3D browser previews/videos, FFmpeg H.264 MP4 or transparent yuva420p VP9 Alpha WebM product launches, CutStudio bundles, CutBridge patches and C2PA provenance.",
+        "try": "Open the zero-upload WebGL2 3D Studio to orbit 5 metallic/glass device rigs live, switch all 8 launch presets across 16:9 / 9:16 / 1:1, scrub & add cubic-bezier camera keyframes, drop a screen video texture and export video locally.",
+        "limits": "Zero runtime npm dependencies. Offline CLI/MCP MP4 and Alpha WebM rendering requires FFmpeg and ffprobe on PATH. Browser studio runs 100% locally using WebGL2 PBR shaders with automatic Canvas2D 3D fallback."
+      },
+      "zh": {
+        "title": "零 Blender 3D 产品发布与关键帧运镜工作台（10 MCP 工具）",
+        "summary": "无需 Blender 即可制作发布会级 3D 产品演示视频：内置 5 套程序化金属/玻璃设备样机（MacBook Pro、iPhone Pro、悬浮浏览器、双机协同舞台、等轴测特性叠卡）、8 套商业发布预设、精确三次贝塞尔与阻尼弹簧关键帧相机、动态视频屏幕贴图、纯 TS Z-buffer + FFmpeg MP4 与真透明 VP9 Alpha WebM 渲染，及 10/10 全标注 MCP 工具。",
+        "input": "本地应用截图或录屏（PNG/JPG/MP4/WebM）、ScreenForge .sforge.json 工程，或 orbitreel.project.v1 关键帧运镜工程文件。",
+        "output": "浏览器 WebGL2 PBR 实时 3D 预览与本地导出、FFmpeg H.264 MP4 或真透明 yuva420p VP9 Alpha WebM 3D 样机片、CutStudio 工程包与 C2PA 血统清单。",
+        "try": "免安装打开零上传 WebGL2 3D 工作室，实时拖拽环绕 5 套设备样机、切换 8 套商业发布预设与 16:9/9:16/1:1 画幅、在时间轴添加贝塞尔运镜关键帧并本地导出视频。",
+        "limits": "零运行时 npm 依赖。本地 CLI/MCP 渲染 MP4 与透明通道 Alpha WebM 需要 PATH 中安装 FFmpeg 与 ffprobe。浏览器工作室 100% 本地运行 WebGL2 着色器并在受限环境自动回退 Canvas2D 3D。"
+      },
+      "previewPath": "/assets/icon.png",
+      "revision": "4133fee963bea55f56866013e4dfc0e4eefb6380"
     },
     {
       "slug": "beatdeck",
       "name": "BeatDeck",
       "tier": "core",
-      "keywords": "BeatDeck no-code Remotion audio beat detection BPM spectral flux spring physics motion graphics 8 commercial templates FFmpeg H.264 MP4 true Alpha VP9 yuva420p WebM overlay MCP 无代码动效引擎 音频卡点 弹簧物理 商业模板 真透明通道",
+      "keywords": "BeatDeck no-code Remotion SRT WebVTT HotClip caption import multi-scene 6 beat transitions audio beat detection BPM spectral flux spring physics motion graphics 12 commercial templates browser WebM export FFmpeg 4K60 ProRes 4444 true Alpha VP9 yuva420p 10 MCP tools 无代码动效引擎 字幕导入 多场景转场 音频卡点 12套模板 4K60 ProRes",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "action": "templates --json",
       "brew": "formula",
       "pages": [
@@ -170,32 +241,32 @@
         "/beatdeck/zh/"
       ],
       "en": {
-        "title": "No-code audio beat-driven motion video engine with 8 templates and Alpha WebM export",
-        "summary": "Detect BPM, downbeats and speech pauses locally with spectral-flux DSP, lock second-order spring motion across 8 commercial templates (16:9, 9:16, 1:1), render H.264 MP4 or true-alpha yuva420p VP9 WebM overlays with FFmpeg, and expose 8/8 annotated MCP tools with zero runtime npm dependencies.",
-        "input": "A local WAV/MP3 audio track or built-in synthesized beat loop, template selection and a declarative beatdeck.recipe.v1 JSON recipe.",
-        "output": "Beat-snapped scene timelines, preview PNG/SVG frames, FFmpeg-rendered H.264/AAC MP4 videos, true-alpha yuva420p VP9 WebM overlays and pixel-inspected media reports.",
-        "try": "Open the bilingual zero-upload Web Studio, switch across all 8 commercial templates (including the alpha-overlay checkerboard mode), synthesize or drop an audio track to inspect real BPM and vermilion beat markers, and preview spring motion live.",
-        "limits": "Zero runtime npm dependencies. Local MP4 and VP9 alpha WebM rendering via CLI or MCP requires FFmpeg and ffprobe on PATH. The browser workbench runs 100% locally without uploading audio."
+        "title": "Caption-driven multi-scene beat motion engine: 12 templates, 6 transitions, 4K60/ProRes 4444 & 10 MCP tools",
+        "summary": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.",
+        "input": "A local WAV/MP3 audio track or synthesized beat loop, optional SRT/WebVTT/HotClip transcript captions, and a multi-scene beatdeck.recipe.v1 JSON recipe.",
+        "output": "Beat-snapped multi-scene videos exported locally in browser (.webm) or via FFmpeg (1080p30/1080p60/4k60 MP4, VP9 yuva420p Alpha WebM, ProRes 4444 16-bit Alpha MOV).",
+        "try": "Open the bilingual zero-upload Web Studio to switch all 12 templates (including podcast-audiogram, code-diff-reveal, timeline-milestone & social-quote), load the 4-scene mashup, import SRT/HotClip captions and click Export .webm Video locally.",
+        "limits": "Zero runtime npm dependencies. Local 4K60 MP4, ProRes 4444 MOV and VP9 alpha WebM rendering via CLI or MCP requires FFmpeg and ffprobe on PATH. The browser workbench runs and exports .webm 100% locally without uploading media."
       },
       "zh": {
-        "title": "无代码音频卡点动效引擎、8 大商业模板与真透明 Alpha WebM 导出",
-        "summary": "纯本地频谱通量 DSP 实时检出 BPM、强拍与语速停顿，用确定性二阶弹簧物理驱动 8 大商业级模板（16:9/9:16/1:1），支持本机 FFmpeg 导出 H.264 MP4 与真透明 yuva420p VP9 WebM 贴片，零运行时 npm 依赖并内置 8/8 全标注 MCP 工具。",
-        "input": "本地 WAV/MP3 音频或内置合成节拍，模板选项与 beatdeck.recipe.v1 声明式动效配方 JSON。",
-        "output": "强拍吸附的场景切点时间轴、预览帧、FFmpeg 渲染的 H.264/AAC MP4、真透明 yuva420p VP9 WebM 叠加层及像素级质检报告。",
-        "try": "打开零上传双语 Web Studio，切换全部 8 套商业模板（含真透明棋盘格 alpha-overlay 贴片），合成或拖入音频实时检出 BPM 与朱红强拍红线，即时预览弹簧卡点动效。",
-        "limits": "零运行时 npm 依赖。通过 CLI 或 MCP 导出本机 MP4 与 VP9 透明 WebM 需要 PATH 中安装 FFmpeg 与 ffprobe。浏览器工作台全程纯本地运行，不上传音频。"
+        "title": "字幕导入多场景音频卡点动效引擎：12 模板、6 转场、浏览器真导出与 4K60/ProRes 4444（10 MCP）",
+        "summary": "原生导入 SRT/WebVTT/HotClip 逐词字幕并自动吸附本地频谱通量强拍，支持异构多场景时间线与 6 种物理转场串联 12 套商业模板，浏览器零上传一键导出真 .webm 视频，本机 FFmpeg 支持 4K60 MP4、Apple ProRes 4444 透明母版与 VP9 Alpha WebM，零运行时依赖并内置 10/10 全标注 MCP 工具。",
+        "input": "本地 WAV/MP3 音频或内置合成节拍、可选 SRT/WebVTT/HotClip 逐词字幕文件与多场景 beatdeck.recipe.v1 动效配方。",
+        "output": "浏览器零上传本地导出的 .webm 成片，或 FFmpeg 渲染的 1080p/4K60 H.264 MP4、VP9 yuva420p 透明 WebM 与 ProRes 4444 透明通道 MOV 母版。",
+        "try": "打开零上传双语 Web Studio，切换全部 12 套商业模板（含播客声波卡、Git Diff 终端卡、时间轴与热评叠卡）、一键加载 4 场景串烧、导入字幕并直接点击导出本地 .webm 视频。",
+        "limits": "零运行时 npm 依赖。通过 CLI 或 MCP 导出本机 4K60、ProRes 4444 与 VP9 透明 WebM 需要 PATH 中安装 FFmpeg 与 ffprobe。浏览器工作台全程纯本地运行与导出，不上传任何素材。"
       },
       "previewPath": "/assets/icon.png",
-      "revision": "da353d52318f1b00d3cf363fc361a65660e11721"
+      "revision": "dad597fd4134f1b1e9688afbdb5420b2b1c4878f"
     },
     {
       "slug": "revcut",
       "name": "RevCut",
       "tier": "core",
-      "keywords": "localization dubbing multilingual three-way merge translation SRT WAV subtitles revision approval cut conflict timecode 审批 改版 母片 多语 配音 字幕 冲突 600 takes CutBridge subtitle-only dubbing SRT 剪辑桥 逐句导出 纯字幕 M&E sidechain ducking stems export-nle FCPXML OTIO NLE 闪避混音 配音回写 音乐音效 译文 isochronous dub fit atempo LUFS needs_script_trim 时长拟合 槽位对齐 无变调",
+      "keywords": "localization dubbing multilingual three-way merge translation SRT WAV subtitles revision approval cut conflict timecode 审批 改版 母片 多语 配音 字幕 冲突 600 takes CutBridge Timeline Patch v1 attach_dub_track subtitle-only dubbing SRT 剪辑桥 逐句导出 纯字幕 M&E sidechain ducking stems export-nle FCPXML OTIO NLE 闪避混音 配音回写 isochronous dub fit atempo LUFS needs_script_trim 时长拟合 槽位对齐 无变调 补丁导出",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.4.1",
+      "version": "v0.5.0",
       "action": "demo --out revcut-quickstart",
       "brew": "formula",
       "pages": [
@@ -203,23 +274,23 @@
         "/revcut/dub-review-demo.html"
       ],
       "en": {
-        "title": "Keep approved takes and fit multilingual dub durations",
-        "summary": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), duck M&E beds, export back to FCPXML or OTIO, and expose 4/4 annotated MCP 2026 tools with a 512×512 plugin icon.",
-        "input": "Two versions of the master, aligned translations, optional voice takes, M&E audio or dub slots for revcut fit.",
-        "output": "A review plan, fit-report.json with green/amber/red grades, aligned 48 kHz dry stems and ducked mixes, subtitles and FCPXML/OTIO/shot-manifest exports.",
-        "try": "Open the #dub-fit panel to switch zh→en, zh→ja and zh→es dubs, click to apply pitch-preserving atempo so collisions drop to zero while red lines stay flagged for script trimming, and audition the fitted −16 LUFS audio.",
-        "limits": "Audio rendering and revcut fit --apply need WAV takes, FFmpeg and ffprobe. Red slots (>1.25x) are refused for speedup and require script trimming. Check playback in the destination editor."
+        "title": "Keep approved takes, fit dub durations & compile CutBridge Timeline Patch v1 (5 MCP tools)",
+        "summary": "Review changed lines, fit overrun dubs with pitch-preserving atempo and two-pass −16 LUFS without speeding red overruns (>1.25x), deterministically compile green/amber fits into standard CutBridge Timeline Patch v1 JSON (revcut patch / export_timeline_patch) while isolating red needs_script_trim cues, duck M&E beds, and expose 5/5 annotated MCP 2026 tools with a 512×512 plugin icon.",
+        "input": "Two versions of the master, aligned translations, optional voice takes, M&E audio or dub slots for revcut fit and revcut patch.",
+        "output": "A review plan, fit-report.json with green/amber/red grades, standard cutbridge.timeline-patch.v1 JSON, aligned 48 kHz dry stems and ducked mixes, subtitles and FCPXML/OTIO/shot-manifest exports.",
+        "try": "Open the #dub-fit panel to switch zh→en, zh→ja and zh→es dubs, apply pitch-preserving atempo, inspect live CutBridge Timeline Patch v1 JSON and download revcut-dub-fit.timeline-patch.v1.json locally.",
+        "limits": "Audio rendering and revcut fit --apply need WAV takes, FFmpeg and ffprobe. Red slots (>1.25x) are refused for speedup and isolated in needsScriptTrim metadata for script trimming. Check playback in the destination editor."
       },
       "zh": {
-        "title": "复核改版配音，多语言配音时长自适应拟合",
-        "summary": "逐句核对改版配音沿用资格，支持 Isochronous Dub Fit 按绿/黄/红分级执行无变调 atempo 与两遍 −16 LUFS 槽位对齐，超 1.25x 标红要求精简文案绝不粗暴加速，并补齐 4/4 全标注 MCP 2026 工具与 512×512 插件图标。",
-        "input": "两版母片时间线、对应译文、可选逐句配音与 M&E 底轨，或传给 revcut fit 的多语槽位清单。",
-        "output": "逐句复核计划、绿/黄/红分级拟合报告 fit-report.json、对齐后的 48 kHz 干声与闪避混音、字幕及 FCPXML/OTIO/镜头清单。",
-        "try": "打开演示页 #dub-fit 面板切换中→英/日/西语配音，点击一键应用无变调拟合让撞轨归零并真实试听 −16 LUFS 对齐音频，核对超 1.25x 红牌句保持拒加速提示。",
-        "limits": "音轨渲染与 revcut fit --apply 需逐句 WAV、FFmpeg 与 ffprobe。超 1.25x 红牌句拒绝加速、需人工精简译文，导出后请在目标软件复核回放。"
+        "title": "复核改版配音、多语时长拟合与 CutBridge Timeline Patch v1 确定性导出（5 MCP）",
+        "summary": "逐句核对改版配音沿用资格，支持 Isochronous Dub Fit 绿/黄/红分级无变调 atempo 与两遍 −16 LUFS 槽位对齐，并新增 revcut patch / export_timeline_patch 将绿黄拟合结果确定性编译为标准 CutBridge Timeline Patch v1 JSON（红牌超限句隔离至 needsScriptTrim 绝不加速塞轨），补齐 5/5 全标注 MCP 工具与 512×512 插件图标。",
+        "input": "两版母片时间线、对应译文、可选逐句配音与 M&E 底轨，或传给 revcut fit / revcut patch 的多语槽位与拟合报告。",
+        "output": "逐句复核计划、绿/黄/红分级拟合报告、标准 cutbridge.timeline-patch.v1 补丁 JSON、对齐后的 48 kHz 干声与闪避混音、字幕及 FCPXML/OTIO/镜头清单。",
+        "try": "打开演示页 #dub-fit 面板切换中→英/日/西语配音，一键无变调拟合并实时预览与下载标准 CutBridge Timeline Patch v1 JSON，核对超 1.25x 红牌句保持拒加速隔离。",
+        "limits": "音轨渲染与 revcut fit --apply 需逐句 WAV、FFmpeg 与 ffprobe。超 1.25x 红牌句拒绝加速、仅写入 needsScriptTrim 供人工删减译文，导出后请在目标软件复核回放。"
       },
       "node": "22.14+",
-      "revision": "516e719ce64fa02d0247b46cf446bd1e3b0d3fa5"
+      "revision": "290b5c6071e60c8cf9816cd224eeebd8dc9118e7"
     },
     {
       "slug": "ai-short-drama-skill",
@@ -258,10 +329,10 @@
       "slug": "screenforge",
       "name": "ScreenForge",
       "tier": "core",
-      "keywords": "automatic zoom screen studio alternative recording recorder product demo spring editor MP4 4K FCPXML WebM FFmpeg MCP 录屏 自动缩放 教程 演示 剪静音 source mask spring camera before blur 局部遮罩 源画面 隐私 VideoToolbox NVENC VAAPI H.264 LUFS podcast-16lufs clean-voice telemetry clicks 遥测 点击 录屏 硬件编码 降噪 设备边框 device bezels 3D tilt keystroke HUD 快捷键浮层 3D透视倾斜 工作室边框",
+      "keywords": "automatic zoom screen studio alternative recording recorder product demo spring editor MP4 4K FCPXML WebM FFmpeg MCP 录屏 自动缩放 教程 演示 剪静音 source mask spring camera before blur 局部遮罩 源画面 隐私 VideoToolbox NVENC VAAPI H.264 LUFS podcast-16lufs clean-voice telemetry clicks 遥测 点击 硬件编码 降噪 设备边框 device bezels 3D tilt keystroke HUD Smart Click Spotlight vignette CutStudio overlay V2 cutstudio.overlay.v1 点击聚光灯 暗角 叠加轨导出",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.5.1",
+      "version": "v0.6.0",
       "action": "init-demo walkthrough.sforge.json",
       "brew": "formula",
       "pages": [
@@ -269,22 +340,22 @@
         "/screenforge/redaction-playground.html"
       ],
       "en": {
-        "title": "Studio device bezels, velocity 3D tilt, keystroke HUD and 9/9 annotated MCP",
-        "summary": "Wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, subtle spring-damped 3D tilt linked to camera motion, allowlisted keystroke HUD badges, source masks, H.264 export, and 9/9 annotated MCP 2026 tools with a 512×512 plugin icon.",
+        "title": "Smart Click Spotlight vignettes, CutStudio V2 overlay export, 3D tilt & 10/10 annotated MCP",
+        "summary": "Highlight click hotspots with 120Hz spring-damped Smart Click Spotlight vignettes, export cutstudio.overlay.v1 V2 track bundles, wrap recordings in macOS window, browser chrome or 9:16 phone bezels with 12 wallpapers, velocity 3D tilt, allowlisted keystroke HUD badges, source masks, H.264 export, and 10/10 annotated MCP 2026 tools.",
         "input": "An authorized screen recording, optional webcam and audio, and optional click/shortcut telemetry in .sforge-telemetry.json.",
-        "output": "A browser WebM preview, a local FFmpeg MP4 render with bezels, 3D tilt and keystroke HUD, or FCPXML 1.10 and shot-manifest 1.0.",
-        "try": "Switch all four device bezels, adjust 3D tilt strength, insert ⌘K / ⇧⌘P / Enter keystroke HUD badges on bottom-left/center/right, and test source masks in the redaction playground.",
+        "output": "A browser WebM preview, a local FFmpeg MP4 render with Click Spotlight, bezels, 3D tilt and keystroke HUD, cutstudio.overlay.v1 JSON, or FCPXML 1.10 and shot-manifest 1.0.",
+        "try": "Toggle Smart Click Spotlight vignette strength & radius, switch all four device bezels, adjust 3D tilt, download cutstudio.overlay.v1.json, and test source masks in the redaction playground.",
         "limits": "Keystroke HUD imports only allowlisted shortcuts and filters free-text typing. Hardware encoding depends on host support. Keep source recordings and editable projects private."
       },
       "zh": {
-        "title": "工作室设备边框、速度联动 3D 倾斜、快捷键 HUD 与 9 项全标注 MCP",
-        "summary": "支持 macOS 窗口、浏览器 Chrome 与 9:16 手机设备边框及 12 套壁纸，提供随弹簧运镜速度联动的轻 3D 透视倾斜、白名单快捷键 HUD 叠加、源图层遮罩、硬件探测 H.264 导出，并补齐 9/9 全标注 MCP 2026 工具与 512×512 插件图标。",
+        "title": "智能点击聚焦聚光灯、CutStudio V2 叠加包导出、3D 倾斜与 10 项全标注 MCP",
+        "summary": "新增 120Hz 临界阻尼弹簧驱动的智能点击聚焦聚光灯暗角（Smart Click Spotlight）与 CutStudio V2 叠加轨包导出（cutstudio.overlay.v1），完整保留 macOS 窗口/浏览器/9:16 手机设备边框、速度联动轻 3D 倾斜、白名单快捷键 HUD、源图层遮罩、硬件探测 H.264 导出与 10/10 全标注 MCP 工具。",
         "input": "经授权的录屏、可选摄像头与人声轨，以及可选的 .sforge-telemetry.json 点击与快捷键遥测。",
-        "output": "网页 WebM 预览、带工作室边框/3D 倾斜/快捷键 HUD 的本机 FFmpeg MP4 成片，或 FCPXML 1.10 与镜头清单 1.0。",
-        "try": "在 Studio 中切换四种设备边框、拖动 3D 透视倾斜强度并在左下/中下/右下插入 ⌘K、⇧⌘P、Enter 快捷键胶囊，或在遮罩靶场核验源画面隐私保护。",
+        "output": "网页 WebM 预览、带点击聚光灯/工作室边框/3D 倾斜/快捷键 HUD 的本机 FFmpeg MP4 成片、cutstudio.overlay.v1.json 叠加包，或 FCPXML 1.10 与镜头清单 1.0。",
+        "try": "在 Studio 中开启点击聚光灯并调节暗角强度与半径、切换四种设备边框与 3D 倾斜、一键下载 cutstudio.overlay.v1.json，或在遮罩靶场核验源画面隐私保护。",
         "limits": "快捷键 HUD 仅解析白名单组合键并严格过滤普通文本。硬件编码取决于本机支持，请妥善保管含原始内容的录屏与工程文件。"
       },
-      "revision": "1a0e1268d534a8247f90fbfb8fc518509bdb9160"
+      "revision": "35d37f538d14d3d5e3ad6a058c83e4b85af6b1b9"
     },
     {
       "slug": "nodereel",
@@ -388,10 +459,10 @@
       "slug": "mcptape",
       "name": "MCPTape",
       "tier": "engineering",
-      "keywords": "mcp inspector stdio doctor tools proxy security audit HTML token report SARIF firewall devtools config 体检 配置 安全 调试 报告 OTLP JSON OpenTelemetry diff-prefix RE2 redaction prefix 追踪 脱敏 前缀诊断 字节偏移 SkillGate audit-skill eval-skill Trojan Source prompt injection SSRF manifest drift 静态安全审计 技能评测 零上传审计台 guard runtime sandbox firewall badge SVG leaderboard 运行时防火墙 安全体检公开榜 徽章",
+      "keywords": "mcp inspector stdio doctor tools proxy security audit HTML token report SARIF firewall devtools config Tool Poisoning Rug-Pull schema lock OBFUSCATED_PAYLOAD ANNOTATIONS_MISMATCH guard-init presets pr-comment SkillGate audit-skill eval-skill 12 security rules 25 leaderboard 运行时防火墙 工具投毒 抽梯锁 安全体检公开榜 PR评论",
       "license": "MIT",
       "language": "TypeScript",
-      "version": "v0.6.0",
+      "version": "v0.7.0",
       "action": "audit --demo --html report.html",
       "brew": "formula",
       "pages": [
@@ -401,22 +472,22 @@
         "/mcptape/leaderboard.html"
       ],
       "en": {
-        "title": "5-layer runtime MCP firewall (guard), SkillGate Leaderboard & SVG badges",
-        "summary": "Wrap any stdio MCP server with a 5-layer runtime sandbox firewall (mcptape guard blocking path traversal, 128-bit IPv6/IPv4 SSRF, response secret leaks, BiDi/prompt injection and destructiveHint calls with -32003), browse the reproducible SkillGate Public Security Leaderboard, generate self-contained SVG badges (mcptape badge) and audit skills offline.",
-        "input": "An upstream stdio MCP server with a guard policy JSON, a skill/plugin directory or SKILL.md, an eval-skill suite, or a supported MCP client configuration.",
-        "output": "Real-time -32003 firewall enforcement with redacted audit JSONL and summary reports, self-contained SkillGate SVG badges, SARIF 2.1.0 static audit reports and eval-skill P/R/F1 regression scores.",
-        "try": "Explore the SkillGate Public Security Leaderboard (17 real open-source plugins + 4 adversarial benchmarks) or open the zero-upload browser audit playground to scan skills and copy SVG badges, then test mcptape guard locally.",
+        "title": "12-rule MCP firewall (Tool Poisoning & Rug-Pull lock), 5 guard-init presets, PR comment renderer & 25-entry leaderboard",
+        "summary": "Enforce 12 security rules statically and at runtime in mcptape guard (blocking Tool Poisoning, mid-session Rug-Pull schema mutations via SHA-256 tool locking, obfuscated payloads, annotations mismatches, path traversal & 128-bit IPv6 SSRF with -32003), scaffold 5 policies via guard-init, render idempotent GitHub PR comments (mcptape pr-comment), and explore the 25-entry SkillGate Public Security Leaderboard.",
+        "input": "An upstream stdio MCP server with a guard policy (or one of 5 guard-init presets), a skill/plugin directory or SKILL.md with optional baseline lockfile, an eval-skill suite, or a supported MCP client configuration.",
+        "output": "Real-time -32003 firewall enforcement with SHA-256 tool-schema locks, redacted audit JSONL, GitHub PR review comment Markdown, self-contained SkillGate SVG badges, 12-rule SARIF 2.1.0 reports and eval-skill P/R/F1 scores.",
+        "try": "Explore the 25-entry SkillGate Public Security Leaderboard (19 real open-source plugins 100/A + 6 adversarial benchmarks 100% blocked across all 12 rules) or test the Tool Poisoning & Base64 samples in the zero-upload browser audit playground.",
         "limits": "Static rules and runtime proxy guards do not replace OS sandboxing or manual code review. Without a bill, billing.usdDelta is null. Review redactions and backups before editing settings."
       },
       "zh": {
-        "title": "5 层运行时 MCP 防火墙（guard）、SkillGate 公开榜与 SVG 安全徽章",
-        "summary": "新增 5 层运行时 MCP stdio 沙箱防火墙（mcptape guard 实时阻断路径穿越、128 位 IPv6/IPv4 SSRF、响应密钥外泄、提示注入与高危 destructiveHint 调用并返回 -32003）、开源 Skills 安全体检公开榜（leaderboard.html）与自包含 SVG 徽章生成器（mcptape badge），完整保留 SkillGate 8 规则静态审计与 eval-skill。",
-        "input": "上游 stdio MCP 服务与 5 层防护策略 JSON、Agent Skill / 插件目录或单文件、eval-skill 评测集，或受支持的 MCP 客户端配置。",
-        "output": "实时 -32003 防火墙阻断与脱敏审计流 JSONL/汇总报告、零外链 SkillGate SVG 徽章、SARIF 2.1.0 安全报告及 eval-skill 回归评分卡。",
-        "try": "打开 SkillGate 开源技能安全体检公开榜（实测 17 款真实插件 100/A + 4 套对抗基准样本 100% 检出），或在零上传浏览器审计台扫描自定义 SKILL.md 并一键复制 SVG 徽章。",
+        "title": "12 规则 MCP 安全防火墙（防工具投毒与 Rug-Pull 锁）、5 套策略预设、PR 评论渲染与 25 条公开榜",
+        "summary": "静态与运行时 mcptape guard 双落地 12 条前沿安全规则（实时阻断工具投毒、首次 tools/list SHA-256 锁定防中途 Rug-Pull 篡改、Base64 混淆载荷、annotations 伪报、路径穿越与 128 位 IPv6 SSRF 并返回 -32003），新增 5 套 guard-init 策略预设、GitHub PR 评论渲染器（pr-comment）与 25 条实测 SkillGate 公开榜。",
+        "input": "上游 stdio MCP 服务与策略 JSON（含 5 套 guard-init 预设）、Agent Skill/插件目录或单文件（支持 --baseline 锁比对）、eval-skill 评测集或受支持的 MCP 客户端配置。",
+        "output": "实时 -32003 防火墙阻断与工具指纹锁、脱敏审计流 JSONL、幂等 GitHub PR 评审评论 Markdown、零外链 SVG 徽章、12 规则 SARIF 2.1.0 报告及 eval-skill 评分卡。",
+        "try": "打开 25 条实测 SkillGate 公开榜（19 款开源插件 100/A 零误报 + 6 套对抗基准样本 12/12 规则全拦截），或在零上传审计台实测 Tool Poisoning 与 Base64 混淆样本并一键复制 PR Comment。",
         "limits": "静态规则与运行时代理防火墙不可替代系统级沙箱隔离或人工代码审阅。无账单时 billing.usdDelta 为 null，修改本地配置前请核实备份。"
       },
-      "revision": "fc6fad73df26f707d66b08ab517a0ceec1d46d8f"
+      "revision": "55960733951331690b5504cbaf754c6b498e60f3"
     },
     {
       "slug": "uiproof",

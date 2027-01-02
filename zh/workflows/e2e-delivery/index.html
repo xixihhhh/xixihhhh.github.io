@@ -112,14 +112,14 @@
   <nav id="mobile-drawer" class="wrap mobile" aria-label="手机导航"><a href="/zh.html#proofs">互动实测</a><a href="/zh.html#directory">工具目录</a><a href="/zh/workflows/video-pipeline/">工作流</a><a href="/zh/benchmarks/timeline-fidelity/">实测</a><a href="/zh.html#agents">安装</a><a href="https://github.com/xixihhhh">GitHub</a></nav>
 </header>
 <main id="main" class="wrap"><article class="delivery">
-    <a class="back" href="/zh.html#proofs">‹ 全部 11 个实测</a>
+    <a class="back" href="/zh.html#proofs">‹ 全部 13 个 Web Studio 与实测</a>
     <header class="intro">
       <h1>《七号码头》60 秒交片实测</h1>
       <p>信使登上七号码头，字幕却写成了四号。从查剧本到遮住取件码，看看这处错误如何被纠正。</p>
     </header>
     <div class="screening">
       <video id="master" playsinline controls preload="none" width="1280" height="720" aria-label="《七号码头》· 五款本地工具交付一部 60 秒短片"
-        poster="/assets/pier-seven/poster.jpg" src="/assets/pier-seven/pier-seven.mp4" data-sha="a46490580f119fbc60f1d79e16a8769aef0efaf51faf91e7920b4485b2499ddc">
+        poster="/assets/pier-seven/poster.jpg" src="/assets/pier-seven/pier-seven.mp4" data-sha="1ab2d7e95777408bfddb5bc6b2e0e39c899c853b718c543b3444dc755010cdcd">
         <track kind="subtitles" srclang="en" label="English" src="/assets/pier-seven/en.vtt"><track kind="subtitles" srclang="es" label="Español" src="/assets/pier-seven/es.vtt"><track kind="subtitles" srclang="zh" label="中文" src="/assets/pier-seven/zh.vtt" default>
         <a href="/assets/pier-seven/pier-seven.mp4">下载 MP4</a>
       </video>
@@ -165,7 +165,7 @@
         <code class="checksum">SHA-256 98192b11e8df8cceb6bdbf844ec38516dc328d0a684d6817293c0862efbf2f75</code>
       </div>
     </section><section class="receipt" id="step-3">
-      <div><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.4.1">RevCut v0.4.1</a><h3>听海浪如何退到人声后面</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/revcut/releases/tag/v0.5.0">RevCut v0.5.0</a><h3>听海浪如何退到人声后面</h3></div>
       <div>
         <p>第 6 句西语配音未确认时，RevCut 拦下导出。确认后，人声响起时海浪声降低 12 dB，句间恢复原音量。三条 48 kHz 混音均通过逐采样核验，没有削波。</p>
         <div class="takes"><div><span>English</span>
@@ -179,7 +179,7 @@
         <code class="checksum">SHA-256 815c0cafc94272d7557d03f2d559a7db34acd12127d548a222785bdb2c91a2e4</code>
       </div>
     </section><section class="receipt" id="step-4">
-      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.43.3">HotClip v0.43.3</a><h3>把四号改成七号</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/hotclip/releases/tag/v0.44.0">HotClip v0.44.0</a><h3>把四号改成七号</h3></div>
       <div>
         <p>两版都套用 brand-style.v1。HotClip 用 --captions-only 读取初版剪点，只改错字。7 段剪点、1440 帧的时间戳和解码后的音频完全一致。修正版拒绝了旧批准。</p>
         <div class="caption-pair">
@@ -190,10 +190,10 @@
           <a class="inline" href="/assets/pier-seven/revision.json" download>revision.json</a>
           <a class="inline" href="/assets/pier-seven/brand-style.v1.json">品牌样式</a><a class="inline" href="/assets/pier-seven/corrected.srt">修正版字幕</a>
         </div>
-        <code class="checksum">SHA-256 282be25c5b5df42b89fb34ed34eb31ad26a09d649bce66b741a19bea132e0e9e</code>
+        <code class="checksum">SHA-256 4d3f39749fd77b4c351a587fcb4868906ce84f8befdfedbaf7ae11810938d17d</code>
       </div>
     </section><section class="receipt" id="step-5">
-      <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.5.1">ScreenForge v0.5.1</a><h3>先遮挡，再推镜</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.6.0">ScreenForge v0.6.0</a><h3>先遮挡，再推镜</h3></div>
       <div>
         <p>ScreenForge 在推镜和运动模糊前先遮挡源画面。原片 1440 帧均检测到洋红测试色块，网页成片检出 0 帧。遮罩只保护渲染后的画面。请保管好原片，另查音轨和字幕。</p>
 
@@ -201,7 +201,7 @@
           <a class="inline" href="/assets/pier-seven/pier-seven.mp4" download>pier-seven.mp4</a>
           <a class="inline" href="/assets/pier-seven/render-check.json">逐帧检查</a><a class="inline" href="/assets/pier-seven/edit.sforge.json">遮罩工程</a>
         </div>
-        <code class="checksum">SHA-256 a46490580f119fbc60f1d79e16a8769aef0efaf51faf91e7920b4485b2499ddc</code>
+        <code class="checksum">SHA-256 1ab2d7e95777408bfddb5bc6b2e0e39c899c853b718c543b3444dc755010cdcd</code>
       </div>
     </section>
     </section>
@@ -212,7 +212,7 @@
   set -eu
   cd &quot;$(mktemp -d ./pier-seven.XXXXXX)&quot;
   curl -fLsS --retry 3 -o replay.zip https://xixihhhh.github.io/assets/pier-seven/replay.zip
-  echo '0f5abb8e4daccfc0f2cd577e628ed7d76c9ebe010a5b12ea0f989cb4eb7ffd20  replay.zip' | shasum -a 256 -c -
+  echo '56bdfb435c7cf0a3e0a5808d6ef89def1fb87aa8cd2781cc7eb3efa376eb4e80  replay.zip' | shasum -a 256 -c -
   unzip -q replay.zip
   python3.12 replay.py --prepare
   python3.12 replay.py

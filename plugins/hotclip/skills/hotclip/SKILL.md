@@ -1,21 +1,21 @@
 ---
 name: hotclip
-description: "Use HotClip to reuse a series layout, optical bilingual captions, EBU R128 mastering and 16/16 annotated MCP tools. 沿用栏目版式、双语光学排版、响度母带与全标注 MCP 工具。"
+description: "Use HotClip to local Descript multi-cam GCC-PHAT auto-sync, Active-Speaker Auto-Director, text ripple editing & 20/20 MCP tools. 开源本地 Descript 多机位 GCC-PHAT 自动对齐、发言人自动导播、文本联动裁剪与 20 项全标注 MCP。"
 metadata:
-  version: 0.43.3
+  version: 0.44.0
 ---
 
 # HotClip
 
-Preview the episode recipe and brand-style.v1 title. Remove private inputs before sharing. Use captionsOnly with approved cuts and source-time captions. Use format_bilingual_subtitles for optical bilingual line wrapping with CPS checks (ASS/SRT/WebVTT) and master_audio_track for two-pass EBU R128 loudness mastering with voice-envelope BGM auto-ducking. Keep timed JSON for word edits and speaker IDs. Remote URL/RSS/media downloads enforce zero-dependency IPv6/IPv4-mapped SSRF and per-hop 3xx redirect validation. Check the frame count and delivery ID. Ask before using remote media or paid models.
+Preview the episode recipe and brand-style.v1 title. Remove private inputs before sharing. For multi-cam podcasts use sync_multicam_angles (GCC-PHAT 2-6 angle auto-sync), plan_multicam_director_cut (Active-Speaker Auto-Director with J-cut pre-roll, crosstalk wide cuts & anti-whiplash guardrails) and export_multicam_timeline (CutStudio/CutBridge ripple edit with 25ms crossfades). Use export_beatdeck_recipe for beat-synced motion recipes, captionsOnly with approved cuts, format_bilingual_subtitles for optical bilingual wrapping, and master_audio_track for two-pass EBU R128 mastering. Remote URL downloads enforce IPv6/IPv4-mapped SSRF validation (20 annotated tools).
 
 ## Inputs and results
 
-A video, audio or stream recording, optional primary and secondary SRT/WebVTT/timed JSON captions, and an optional BGM track.
+2–6 synced or offset camera recordings, a video/podcast recording, optional SRT/WebVTT/timed JSON captions, and an optional BGM track.
 
-A captioned cut, dual-style ASS/SRT/WebVTT sidecars, two-pass mastered audio (−14/−16/−23 LUFS), review folder and edit list.
+Switched multi-cam program MP4s, CutStudio/CutBridge/BeatDeck recipes, captioned cuts, dual-style ASS/SRT/WebVTT sidecars, two-pass mastered audio (−14/−16/−23 LUFS) and portable review folders.
 
-New exports need fresh approval. Bilingual wrapping, two-pass loudness and IPv6/IPv4-mapped SSRF validation run locally with zero external dependencies. Optional cloud tools may send audio, sampled frames or text to a provider.
+New exports need fresh approval. GCC-PHAT sync, auto-director, ripple editing, bilingual wrapping, two-pass loudness and IPv6/IPv4-mapped SSRF validation run locally with zero external dependencies. Optional cloud tools may send audio, sampled frames or text to a provider.
 
 ## Local setup
 
@@ -25,4 +25,4 @@ Use the hotclip server after checking that the client is connected. Inspect the 
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/hotclip/) · [Release and checksums](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.3)
+[Guide](https://xixihhhh.github.io/tools/hotclip/) · [Release and checksums](https://github.com/xixihhhh/hotclip/releases/tag/v0.44.0)
