@@ -45,7 +45,7 @@
     },
     {
       "name": "cutstudio",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "source": {
         "source": "local",
         "path": "./plugins/cutstudio"
@@ -58,7 +58,7 @@
     },
     {
       "name": "dubforge",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": {
         "source": "local",
         "path": "./plugins/dubforge"
@@ -71,7 +71,7 @@
     },
     {
       "name": "orbitreel",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": {
         "source": "local",
         "path": "./plugins/orbitreel"
@@ -84,7 +84,7 @@
     },
     {
       "name": "beatdeck",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "source": {
         "source": "local",
         "path": "./plugins/beatdeck"
@@ -110,7 +110,7 @@
     },
     {
       "name": "dramake",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "source": {
         "source": "local",
         "path": "./plugins/dramake"
@@ -240,7 +240,7 @@
     },
     {
       "name": "culldesk",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": {
         "source": "local",
         "path": "./plugins/culldesk"

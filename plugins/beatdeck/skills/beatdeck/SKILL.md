@@ -2,7 +2,7 @@
 name: beatdeck
 description: "Use BeatDeck to caption-driven multi-scene beat motion engine: 12 templates, 6 transitions, 4K60/ProRes 4444 & 10 MCP tools. 字幕导入多场景音频卡点动效引擎：12 模板、6 转场、浏览器真导出与 4K60/ProRes 4444（10 MCP）。"
 metadata:
-  version: 0.2.0
+  version: 0.2.1
 ---
 
 # BeatDeck
@@ -25,4 +25,4 @@ Use the beatdeck server after checking that the client is connected. Inspect the
 
 Report which files or measurements you verified. Keep private inputs local and confirm before any external service call.
 
-[Guide](https://xixihhhh.github.io/tools/beatdeck/) · [Release and checksums](https://github.com/xixihhhh/beatdeck/releases/tag/v0.2.0)
+[Guide](https://xixihhhh.github.io/tools/beatdeck/) · [Release and checksums](https://github.com/xixihhhh/beatdeck/releases/tag/v0.2.1)

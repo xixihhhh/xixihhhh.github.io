@@ -108,7 +108,7 @@
       <header class="intro"><span class="product">Offline workflow</span><h1>Check a video edit and an agent task offline</h1><p>Make a local rough cut, check the timing and verify what an agent changed. Use the sample projects before adding private footage or connecting services.</p></header>
       <section class="read-section"><h2>Prepare once while connected</h2><p>Install Git, Python 3, FFmpeg and Node.js 24. Use the project tap on supported macOS or Linux hosts. Download the repositories listed in the benchmark and clone Dramake alongside them.</p>
           <p><a class="inline" href="/benchmarks/timeline-fidelity/">Get the timeline fixtures</a></p><div class="codebox"><pre><code id="workflow-prepare">brew install xixihhhh/tap/taskproof xixihhhh/tap/revcut xixihhhh/tap/cutbridge xixihhhh/tap/screenforge
-git clone --depth 1 --branch v1.7.1 https://github.com/xixihhhh/ai-short-drama-skill.git</code></pre>
+git clone --depth 1 --branch v1.7.2 https://github.com/xixihhhh/ai-short-drama-skill.git</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="workflow-prepare">Copy</button></div></section><section class="read-section"><h2>Render a local rough cut</h2><p><a class="inline" href="/tools/ai-short-drama-skill/">Dramake</a> · Disconnect and run the following commands. Open storyboard.html and compare the rough cut with the supplied edit list.</p><div class="codebox"><pre><code id="workflow-rough">cd ai-short-drama-skill
 bible=skills/dramake/assets/examples/continuity-bible.json
 python3 scripts/validate_plan.py --continuity-bible &quot;$bible&quot; --report-json ../continuity.json --report-markdown ../continuity.md

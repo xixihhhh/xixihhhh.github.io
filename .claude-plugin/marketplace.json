@@ -32,29 +32,29 @@
     {
       "name": "cutstudio",
       "source": "./plugins/cutstudio",
-      "version": "1.0.0",
-      "description": "Edit 4K video directly in the browser with genuine WebGPU WGSL shaders (4 cinematic LUTs, YCbCr chroma key, 4 GPU transitions + WebGL2/Canvas2D fallback), pure-TS zero-dep ISO-BMFF hardware MP4 export via WebCodecs, OPFS local vault, loopback RFC-6455 Live AI Agent Bridge, reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 provenance and 14/14 annotated MCP tools.",
+      "version": "1.1.0",
+      "description": "Edit 4K video directly in the browser with genuine WebGPU WGSL shaders (4 cinematic LUTs, YCbCr chroma key, 4 GPU transitions + WebGL2/Canvas2D fallback), pure-TS zero-dep dual-track avc1 + mp4a AAC-LC ISO-BMFF MP4 muxer + browser WebCodecs AudioEncoder & OfflineAudioContext sound-on MP4 export, OPFS local vault, loopback RFC-6455 Live AI Agent Bridge, reversible Timeline Patch v1 Undo/Redo, C2PA 2.1 provenance and 14/14 annotated MCP tools.",
       "category": "Media"
     },
     {
       "name": "dubforge",
       "source": "./plugins/dubforge",
-      "version": "0.1.0",
-      "description": "Run an 8-stage local video dubbing pipeline with zero runtime npm dependencies: extract vocal & stereo M&E beds (Demucs or built-in Mid-Side), slice −16 LUFS zero-shot voice-cloning references (CosyVoice/F5-TTS/Fish-Speech), fit 8-language isochronous dub slots, auto-duck M&E to −14 LUFS, dispatch audio-only/MuseTalk/LatentSync/RunPod lip-sync, render side-by-side comparison MP4s, and expose 10/10 annotated MCP tools.",
+      "version": "0.2.0",
+      "description": "Launch the loopback dubforge studio local visual workstation (127.0.0.1 + 32-byte Bearer token + HTTP 206 Range scrubbing) or run the 8-stage zero-dep local dubbing pipeline: extract vocal & stereo M&E beds (Demucs or Mid-Side), slice −16 LUFS zero-shot voice-cloning references (CosyVoice/F5-TTS/Fish-Speech), fit 8-language isochronous slots, auto-duck M&E to −14 LUFS, dispatch audio-only/MuseTalk/LatentSync/RunPod lip-sync, render side-by-side compare MP4s, and expose 10/10 annotated MCP tools.",
       "category": "Media"
     },
     {
       "name": "orbitreel",
       "source": "./plugins/orbitreel",
-      "version": "0.1.0",
-      "description": "Build Apple-grade 3D product launch videos without Blender: 5 procedural metallic/glass device rigs (MacBook Pro, iPhone Pro, Browser Glass, Dual Stage, Isometric Deck), 8 launch presets, exact Cubic-Bezier & damped spring camera choreography, live video/image screen textures, pure-TS Z-buffered + FFmpeg MP4 & transparent VP9 Alpha WebM export, CutStudio/ScreenForge interop and 10/10 annotated MCP tools.",
+      "version": "0.2.0",
+      "description": "Build Apple-grade sound-on 3D product launch videos without Blender: pure-TS FFT Audio Beat-Sync 3D camera & rim-light choreography, built-in 48kHz stereo Keynote Pulse / Minimal Tech / Cinematic Swell soundtrack muxing, loopback orbitreel studio local render server (127.0.0.1 + Bearer token + HTTP 206 streaming), 5 procedural metallic/glass device rigs, 8 launch presets, cubic-bezier/spring keyframes, FFmpeg sound-on MP4 & transparent VP9 Alpha WebM, and 11/11 annotated MCP tools (incl. orbitreel_analyze_beats).",
       "category": "Media"
     },
     {
       "name": "beatdeck",
       "source": "./plugins/beatdeck",
-      "version": "0.2.0",
-      "description": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.",
+      "version": "0.2.1",
+      "description": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and connect via zero-404 pinned release tarballs with 10/10 annotated MCP tools and zero runtime npm dependencies.",
       "category": "Media"
     },
     {
@@ -67,8 +67,8 @@
     {
       "name": "dramake",
       "source": "./plugins/dramake",
-      "version": "1.7.1",
-      "description": "Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).",
+      "version": "1.7.2",
+      "description": "Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics with live storyboard preview, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).",
       "category": "Media"
     },
     {
@@ -137,8 +137,8 @@
     {
       "name": "culldesk",
       "source": "./plugins/culldesk",
-      "version": "0.5.0",
-      "description": "Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.",
+      "version": "0.6.0",
+      "description": "Extract embedded JPEG previews locally in pure TypeScript across .ARW, .CR2, .CR3, .NEF, .RAF, .DNG, .ORF, .RW2 and .PEF RAW bursts, adjust EXIF time offsets per camera, compare focus 1:1, and export ratings & color labels as Lightroom Classic .xmp, Darktable .xmp or Capture One .cos sidecars while keeping originals untouched.",
       "category": "Productivity"
     },
     {

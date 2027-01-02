@@ -1,7 +1,7 @@
 {
   "name": "orbitreel",
-  "version": "0.1.0",
-  "description": "Build Apple-grade 3D product launch videos without Blender: 5 procedural metallic/glass device rigs (MacBook Pro, iPhone Pro, Browser Glass, Dual Stage, Isometric Deck), 8 launch presets, exact Cubic-Bezier & damped spring camera choreography, live video/image screen textures, pure-TS Z-buffered + FFmpeg MP4 & transparent VP9 Alpha WebM export, CutStudio/ScreenForge interop and 10/10 annotated MCP tools.",
+  "version": "0.2.0",
+  "description": "Build Apple-grade sound-on 3D product launch videos without Blender: pure-TS FFT Audio Beat-Sync 3D camera & rim-light choreography, built-in 48kHz stereo Keynote Pulse / Minimal Tech / Cinematic Swell soundtrack muxing, loopback orbitreel studio local render server (127.0.0.1 + Bearer token + HTTP 206 streaming), 5 procedural metallic/glass device rigs, 8 launch presets, cubic-bezier/spring keyframes, FFmpeg sound-on MP4 & transparent VP9 Alpha WebM, and 11/11 annotated MCP tools (incl. orbitreel_analyze_beats).",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -14,8 +14,8 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "OrbitReel",
-    "shortDescription": "Zero-Blender 3D product launch & keyframe camera choreography studio (10 MCP tools)",
-    "longDescription": "Build Apple-grade 3D product launch videos without Blender: 5 procedural metallic/glass device rigs (MacBook Pro, iPhone Pro, Browser Glass, Dual Stage, Isometric Deck), 8 launch presets, exact Cubic-Bezier & damped spring camera choreography, live video/image screen textures, pure-TS Z-buffered + FFmpeg MP4 & transparent VP9 Alpha WebM export, CutStudio/ScreenForge interop and 10/10 annotated MCP tools.",
+    "shortDescription": "Zero-Blender 3D product launch, Audio Beat-Sync camera choreography & loopback studio (11 MCP tools)",
+    "longDescription": "Build Apple-grade sound-on 3D product launch videos without Blender: pure-TS FFT Audio Beat-Sync 3D camera & rim-light choreography, built-in 48kHz stereo Keynote Pulse / Minimal Tech / Cinematic Swell soundtrack muxing, loopback orbitreel studio local render server (127.0.0.1 + Bearer token + HTTP 206 streaming), 5 procedural metallic/glass device rigs, 8 launch presets, cubic-bezier/spring keyframes, FFmpeg sound-on MP4 & transparent VP9 Alpha WebM, and 11/11 annotated MCP tools (incl. orbitreel_analyze_beats).",
     "developerName": "xixihhhh",
     "category": "Media",
     "websiteURL": "https://xixihhhh.github.io/tools/orbitreel/"

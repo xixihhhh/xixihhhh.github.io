@@ -18,14 +18,14 @@ export function examples(origin, zh) {
     return origin + '/' + path + '?lang=' + (zh ? 'zh' : 'en') + (hash ? '#' + hash : '');
   };
   return [
-    ['CutStudio', [[zh ? 'cutstudio/zh/' : 'cutstudio/', a('v1.0 WebGPU WGSL + WebCodecs 4K browser NLE, OPFS & Live AI MCP Bridge', 'v1.0 WebGPU WGSL + WebCodecs 4K 浏览器非编、OPFS 与实时 AI 桥接')]]],
-    ['DubForge', [[zh ? 'dubforge/zh/' : 'dubforge/', a('Zero-upload Split-Screen Wipe Review Studio, 3-stem mixer & voice refs', '零上传分屏卷帘审片台、三轨声部混音与等时槽位拟合')]]],
-    ['OrbitReel', [[zh ? 'orbitreel/zh/' : 'orbitreel/', a('Zero-Blender WebGL2 3D product launch studio, 5 device rigs & keyframes', '零 Blender WebGL2 3D 产品发布台、5 设备样机与关键帧运镜')]]],
+    ['CutStudio', [[zh ? 'cutstudio/zh/' : 'cutstudio/', a('v1.1 WebGPU WGSL + sound-on avc1/mp4a WebCodecs 4K NLE, OPFS & Live AI Bridge', 'v1.1 WebGPU WGSL + 双轨有声 WebCodecs 4K 浏览器非编、OPFS 与实时 AI 桥接')]]],
+    ['DubForge', [[zh ? 'dubforge/zh/' : 'dubforge/', a('v0.2 Split-Screen Wipe Studio, loopback dubforge studio, 3-stem mixer & voice refs', 'v0.2 分屏卷帘审片台、回环 dubforge studio 工作站、三轨混音与声纹参考')]]],
+    ['OrbitReel', [[zh ? 'orbitreel/zh/' : 'orbitreel/', a('v0.2 Audio Beat-Sync 3D launch studio, Keynote Pulse soundtrack & loopback render server', 'v0.2 音频卡点 3D 发布台、内置立体声配乐与回环本地渲染工作站')]]],
     ['HotClip', [
       [zh ? 'hotclip/zh/multicam-studio.html' : 'hotclip/multicam-studio.html', a('v0.44 Multi-Cam Studio: GCC-PHAT auto-sync, Auto-Director & ripple filler cut', 'v0.44 多机位导播演练台：GCC-PHAT 对齐、自动导播与文本联动删词')],
       ['hotclip/review-challenge.html', a('Try an old approval on a corrected cut', '把旧批准用在修正版上')],
     ]],
-    ['BeatDeck', [[zh ? 'beatdeck/zh/' : 'beatdeck/', a('v0.2 Caption import, multi-scene 6 transitions, 12 templates & browser WebM export', 'v0.2 字幕导入卡点、多场景 6 转场、12 套模板与浏览器真 WebM 导出')]]],
+    ['BeatDeck', [[zh ? 'beatdeck/zh/' : 'beatdeck/', a('v0.2.1 Caption import, multi-scene 6 transitions, 12 templates & browser WebM export', 'v0.2.1 字幕导入卡点、多场景 6 转场、12 套模板与浏览器真 WebM 导出')]]],
     ['CutBridge', [
       ['cutbridge/inspector.html', a('Multi-track Timeline Patch v1 & C2PA provenance playground', '多轨 Timeline Patch v1 与 C2PA 血统演练台')],
       ['cutbridge/otio-benchmark.html', a('13 ASWF samples', '13 个 ASWF 样本')],
@@ -62,8 +62,8 @@ export function proofSection({ origin, zh, local, icon }) {
       `<a href="${url}">${label} ${icon}</a>`).join('')}</div></li>`).join('');
   return `<section id="proofs" class="proofs" aria-labelledby="proof-title">
     <h2 id="proof-title">${a('Thirteen studios & demos. No installation.', '13 个免安装 Web Studio 与实测')}</h2>
-    <p>${a('Launch the four heavyweight zero-upload studios — CutStudio v1.0 WebGPU NLE, DubForge, OrbitReel 3D & HotClip v0.44 Multi-Cam — or jump to any step in the one-minute film.',
-           '免安装直开四大旗舰零上传工作室 —— CutStudio v1.0 WebGPU 非编、DubForge 本地配音、OrbitReel 3D 发布台与 HotClip v0.44 多机位导播，或跳到一分钟短片里的任一步。')}</p>
+    <p>${a('Launch the four heavyweight zero-upload studios — CutStudio v1.1 WebGPU sound-on NLE, DubForge v0.2, OrbitReel v0.2 Beat-Sync 3D & HotClip v0.44 Multi-Cam — or jump to any step in the one-minute film.',
+           '免安装直开四大旗舰零上传工作室 —— CutStudio v1.1 WebGPU 有声非编、DubForge v0.2 本地配音、OrbitReel v0.2 音频卡点 3D 发布台与 HotClip v0.44 多机位导播，或跳到一分钟短片里的任一步。')}</p>
     <div class="proof-layout">
       <ul class="proof-list">${rows}</ul>
       <a class="proof-film" data-proof="Pier Seven" href="${local('/'+slug+'/',zh)}">

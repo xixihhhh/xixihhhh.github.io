@@ -37,46 +37,46 @@
     {
       "name": "cutstudio",
       "project": "cutstudio",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "source": "./plugins/cutstudio",
-      "revision": "3ebad29fe7f37f66e47e2e5d95436f32042be22b",
+      "revision": "0d8f3dd1b9df46443655756ab15ad40154f721c6",
       "mcp": true,
-      "file": "cutstudio-1.0.0.tgz",
-      "url": "https://github.com/xixihhhh/cutstudio/releases/download/v1.0.0/cutstudio-1.0.0.tgz",
-      "sha256": "f27b65c5b690bc9f2c60265e3caf22d3b2cec01eff1a8a8ad43877b03806262f"
+      "file": "cutstudio-1.1.0.tgz",
+      "url": "https://github.com/xixihhhh/cutstudio/releases/download/v1.1.0/cutstudio-1.1.0.tgz",
+      "sha256": "80d30c4452361745c0b2e29b22f9487be15ca04af985c12c5a541898b27a4018"
     },
     {
       "name": "dubforge",
       "project": "dubforge",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "./plugins/dubforge",
-      "revision": "11183dc82e083bf855c11ff6f7d1de791a462987",
+      "revision": "f3879b34659ed0a4b602d081e098f9cb06407bf9",
       "mcp": true,
-      "file": "dubforge-0.1.0.tgz",
-      "url": "https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/dubforge-0.1.0.tgz",
-      "sha256": "a69a936378da16a70aa44ec13d0fcee12a99fdf9c5e9f5e409b5aeb55a36cea9"
+      "file": "dubforge-0.2.0.tgz",
+      "url": "https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/dubforge-0.2.0.tgz",
+      "sha256": "115fb9b8536fff8f2a4037c8d265e8c8728a69daeaee2a4ed61f6112dddff7cd"
     },
     {
       "name": "orbitreel",
       "project": "orbitreel",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "./plugins/orbitreel",
-      "revision": "4133fee963bea55f56866013e4dfc0e4eefb6380",
+      "revision": "d3987aa2ce80ddd7dea2e17001b4c727a51237b8",
       "mcp": true,
-      "file": "orbitreel-0.1.0.tgz",
-      "url": "https://github.com/xixihhhh/orbitreel/releases/download/v0.1.0/orbitreel-0.1.0.tgz",
-      "sha256": "9995848399568faa0a86602bd8619e1434572065f486959b87d74b1a3b692c5b"
+      "file": "orbitreel-0.2.0.tgz",
+      "url": "https://github.com/xixihhhh/orbitreel/releases/download/v0.2.0/orbitreel-0.2.0.tgz",
+      "sha256": "4391a5f63bbe9e891de32d6a3183027134edff82cddfcd513fa1a2048a35f536"
     },
     {
       "name": "beatdeck",
       "project": "beatdeck",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "source": "./plugins/beatdeck",
-      "revision": "dad597fd4134f1b1e9688afbdb5420b2b1c4878f",
+      "revision": "030628e33c3b43d38614d222e930f7b16790bd37",
       "mcp": true,
-      "file": "beatdeck-0.2.0.tgz",
-      "url": "https://github.com/xixihhhh/beatdeck/releases/download/v0.2.0/beatdeck-0.2.0.tgz",
-      "sha256": "19d1c35f314127c18fe8ed554e979dbdbc634feed35ab338a53e4d7dec9d34cd"
+      "file": "beatdeck-0.2.1.tgz",
+      "url": "https://github.com/xixihhhh/beatdeck/releases/download/v0.2.1/beatdeck-0.2.1.tgz",
+      "sha256": "50b79941fa097822c7b17d0d38d0afbb18545f2ef17a4c5d1db79e8f78ee265d"
     },
     {
       "name": "revcut",
@@ -92,9 +92,9 @@
     {
       "name": "dramake",
       "project": "ai-short-drama-skill",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "source": "./plugins/dramake",
-      "revision": "10e8ff9b0969964bfc23d1a2cc3abf510f9846b9",
+      "revision": "ea641fd652d60e961ef38f25d82cae89aa1177b5",
       "mcp": true
     },
     {
@@ -196,13 +196,13 @@
     {
       "name": "culldesk",
       "project": "culldesk",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source": "./plugins/culldesk",
-      "revision": "02e85f8d50cddddee1411c3db2344e56f6801884",
+      "revision": "017f753aab5df4dd8438c7c83078ed6d38cdf3b6",
       "mcp": false,
-      "file": "culldesk-0.5.0.tgz",
-      "url": "https://github.com/xixihhhh/culldesk/releases/download/v0.5.0/culldesk-0.5.0.tgz",
-      "sha256": "2e8dcbdbf0bfe3b0936098d6a4ebb29a7289508f02a16b4fc49ca353322dcd4a"
+      "file": "culldesk-0.6.0.tgz",
+      "url": "https://github.com/xixihhhh/culldesk/releases/download/v0.6.0/culldesk-0.6.0.tgz",
+      "sha256": "c06ad2728d34c3fb5ad99f2d27bf81be5c6dedb2434cccd0817473cefb1d533d"
     },
     {
       "name": "loopdeck",

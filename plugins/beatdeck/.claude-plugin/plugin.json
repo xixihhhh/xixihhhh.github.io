@@ -1,7 +1,7 @@
 {
   "name": "beatdeck",
-  "version": "0.2.0",
-  "description": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and expose 10/10 annotated MCP tools with zero runtime npm dependencies.",
+  "version": "0.2.1",
+  "description": "Import SRT, WebVTT or HotClip word-timed JSON captions snapped to local spectral-flux BPM beats, chain heterogeneous multi-scene timelines with 6 spring transitions across 12 commercial templates, export real browser .webm video or FFmpeg 4K60 H.264 / Apple ProRes 4444 / VP9 Alpha WebM overlays, and connect via zero-404 pinned release tarballs with 10/10 annotated MCP tools and zero runtime npm dependencies.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"

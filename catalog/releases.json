@@ -139,8 +139,8 @@
     ]
   },
   "ai-short-drama-skill": {
-    "tag": "v1.7.1",
-    "revision": "10e8ff9b0969964bfc23d1a2cc3abf510f9846b9",
+    "tag": "v1.7.2",
+    "revision": "ea641fd652d60e961ef38f25d82cae89aa1177b5",
     "assets": [
       {
         "file": "dialogues.v1.json",
@@ -149,7 +149,7 @@
       },
       {
         "file": "dramake.skill",
-        "sha256": "e62c0e2fb61a88a80e071e220c51de54493b92c9797415c59677722d45d4461f",
+        "sha256": "c7f690b3440dbbcd1d1a67755e6b5c318ccee43bb137993f9bcff929297bafe6",
         "bytes": 291618
       },
       {
@@ -159,7 +159,7 @@
       },
       {
         "file": "SHA256SUMS",
-        "sha256": "92db0dd719bce1ac55110877e9710d70e507535d92b2b10398abd4f633392786",
+        "sha256": "d7c9ce0b8f5efd731b2b4552837b08699872b637e2d40aaef1347535c3a801d0",
         "bytes": 331
       },
       {
@@ -186,65 +186,65 @@
     ]
   },
   "cutstudio": {
-    "tag": "v1.0.0",
-    "revision": "3ebad29fe7f37f66e47e2e5d95436f32042be22b",
+    "tag": "v1.1.0",
+    "revision": "0d8f3dd1b9df46443655756ab15ad40154f721c6",
     "assets": [
       {
-        "file": "cutstudio-1.0.0.tgz",
-        "sha256": "f27b65c5b690bc9f2c60265e3caf22d3b2cec01eff1a8a8ad43877b03806262f",
-        "bytes": 309539
+        "file": "cutstudio-1.1.0.tgz",
+        "sha256": "80d30c4452361745c0b2e29b22f9487be15ca04af985c12c5a541898b27a4018",
+        "bytes": 1446284
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "5c1ec98921e0bf8d4bb9d4304e7d7e0b87a99bef3e409ed2b7cc73cb515ae05d",
+        "sha256": "d5d222d2d95ea10690d1d188d70a32ec090ecd9b37c612c11c713426c34fbddf",
         "bytes": 86
       }
     ]
   },
   "dubforge": {
-    "tag": "v0.1.0",
-    "revision": "11183dc82e083bf855c11ff6f7d1de791a462987",
+    "tag": "v0.2.0",
+    "revision": "f3879b34659ed0a4b602d081e098f9cb06407bf9",
     "assets": [
       {
-        "file": "dubforge-0.1.0.tgz",
-        "sha256": "a69a936378da16a70aa44ec13d0fcee12a99fdf9c5e9f5e409b5aeb55a36cea9",
-        "bytes": 193175
+        "file": "dubforge-0.2.0.tgz",
+        "sha256": "115fb9b8536fff8f2a4037c8d265e8c8728a69daeaee2a4ed61f6112dddff7cd",
+        "bytes": 2278139
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "9768b256561550ce487c17148e9edd240cb226f016a48e1a26d5fe669ca612a1",
+        "sha256": "1a647251b05c7d6b12f8d24d0567ff8c527fc56ae5206d9d1bb85c3f27b042f1",
         "bytes": 85
       }
     ]
   },
   "orbitreel": {
-    "tag": "v0.1.0",
-    "revision": "4133fee963bea55f56866013e4dfc0e4eefb6380",
+    "tag": "v0.2.0",
+    "revision": "d3987aa2ce80ddd7dea2e17001b4c727a51237b8",
     "assets": [
       {
-        "file": "orbitreel-0.1.0.tgz",
-        "sha256": "9995848399568faa0a86602bd8619e1434572065f486959b87d74b1a3b692c5b",
-        "bytes": 265768
+        "file": "orbitreel-0.2.0.tgz",
+        "sha256": "4391a5f63bbe9e891de32d6a3183027134edff82cddfcd513fa1a2048a35f536",
+        "bytes": 2391212
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "0603994b4ce35f41e8c0e778827a650bbe21ff153a8b7fd71ff81ed62fc65416",
+        "sha256": "b6d5af132787c964da59936e361539edae3b225df3fe2e3b9d5cde0c61f68ca3",
         "bytes": 86
       }
     ]
   },
   "beatdeck": {
-    "tag": "v0.2.0",
-    "revision": "dad597fd4134f1b1e9688afbdb5420b2b1c4878f",
+    "tag": "v0.2.1",
+    "revision": "030628e33c3b43d38614d222e930f7b16790bd37",
     "assets": [
       {
-        "file": "beatdeck-0.2.0.tgz",
-        "sha256": "19d1c35f314127c18fe8ed554e979dbdbc634feed35ab338a53e4d7dec9d34cd",
-        "bytes": 280050
+        "file": "beatdeck-0.2.1.tgz",
+        "sha256": "50b79941fa097822c7b17d0d38d0afbb18545f2ef17a4c5d1db79e8f78ee265d",
+        "bytes": 2138999
       },
       {
         "file": "SHA256SUMS.txt",
-        "sha256": "06bd0ad395a2755a38249346488402f58cd59f22df128e1cb2c2edb691177235",
+        "sha256": "2f3ea2abe24e5fcd998c4b59f78cd9f21ea2ee2fb79fff9d29e3b0d328445de7",
         "bytes": 85
       }
     ]
@@ -433,17 +433,17 @@
     ]
   },
   "culldesk": {
-    "tag": "v0.5.0",
-    "revision": "02e85f8d50cddddee1411c3db2344e56f6801884",
+    "tag": "v0.6.0",
+    "revision": "017f753aab5df4dd8438c7c83078ed6d38cdf3b6",
     "assets": [
       {
-        "file": "culldesk-0.5.0.tgz",
-        "sha256": "2e8dcbdbf0bfe3b0936098d6a4ebb29a7289508f02a16b4fc49ca353322dcd4a",
-        "bytes": 5049681
+        "file": "culldesk-0.6.0.tgz",
+        "sha256": "c06ad2728d34c3fb5ad99f2d27bf81be5c6dedb2434cccd0817473cefb1d533d",
+        "bytes": 5065592
       },
       {
-        "file": "culldesk-0.5.0.tgz.sha256",
-        "sha256": "e582c3d734d0a5b74526c09ae511d772cc08fbeba9765aef30bd16c186c71623",
+        "file": "culldesk-0.6.0.tgz.sha256",
+        "sha256": "6beeb2e267c07c551739b3db623918bea74514aee3520603c1fa453424f53095",
         "bytes": 85
       },
       {

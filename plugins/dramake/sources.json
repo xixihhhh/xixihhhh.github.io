@@ -1,10 +1,10 @@
 {
-  "revision": "10e8ff9b0969964bfc23d1a2cc3abf510f9846b9",
+  "revision": "ea641fd652d60e961ef38f25d82cae89aa1177b5",
   "sha256": {
-    "mcp/dramake_mcp.py": "5e9fb1016024f5b5d9b5bffaf734b8678c0ee94dd967071f8a4e3c00652f061d",
-    "skills/dramake-magi2/SKILL.md": "e27a14193170ea5a749942989b9846fc4e8071c7f23b6464a9e0208762c660a6",
-    "skills/dramake-muse2/SKILL.md": "d26a6ac4c9bb5e1417d2bb26ee5b635c1c18c4e17c6d371614d7393465dea3f2",
-    "skills/dramake-wan3/SKILL.md": "6d8f02755b2c64c1ea1401d5250026daca48caf9adb3bf56529575346ce3d563",
+    "mcp/dramake_mcp.py": "30b6244f7f234b6e324178fd63002ab5ae065c50ee63536df137bdb03d7bb6b6",
+    "skills/dramake-magi2/SKILL.md": "f8705dec4e3b5a099987ab7a1265243a8c87439e0e0507eaf0f1dc840113af76",
+    "skills/dramake-muse2/SKILL.md": "e339c5c0df84453f4367bd0fe27d87dc3d54dac99eea091eecd342aa5a72590e",
+    "skills/dramake-wan3/SKILL.md": "8d0fd04b1c32314860c3d0a83d5dbfb2dc82b371c1d4da14b23f0c02a2888202",
     "skills/dramake/assets/examples/continuity-bible.json": "f496c4a14ebc3f8b335b4405d035af37e642d4ac1db90f23f19bfb926c3dbb6d",
     "skills/dramake/assets/examples/continuity-conflicts.json": "1718b3f1c225cbf163bc420167e7e5904538f1ffdbbc5365aec2e1a253203326",
     "skills/dramake/assets/examples/model-shots.json": "d2bdbaf22fab6169031a58fbf450e5e958ff57e3b8e7a64af0e3da72d20d43a1",

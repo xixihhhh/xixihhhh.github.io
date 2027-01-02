@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DubForge — 开源本地视频翻译、零样本声纹参考提取与口型同步配音工作站（10 MCP 工具）</title>
-  <meta name="description" content="零运行时 npm 依赖的 8 阶段本地视频配音管线：人声与立体声 M&amp;E 伴奏分离（Demucs 或内置中侧分离）、自动切片 −16 LUFS 零样本声纹参考（直连 CosyVoice/F5-TTS/Fish-Speech）、8 语种等时槽位拟合与超长防爆、M&amp;E 自动闪避混音至 −14 LUFS、三档诚实硬件调度（CPU/本地显卡 MuseTalk &amp; LatentSync/RunPod）、分屏对比成片与 10/10 全标注 MCP 工具。">
+  <title>DubForge — 本地回环可视化配音工作站（dubforge studio）、零样本声纹参考与口型同步（10 MCP 工具）</title>
+  <meta name="description" content="新增严格绑定 127.0.0.1 的本地可视化配音工作站（dubforge studio，32 字节 Bearer Token + HTTP 206 分段拖动流媒体，浏览器内直接上传视频、调校台词/LUFS/闪避并重渲），搭配零运行时依赖 8 阶段管线（Demucs/中侧 M&amp;E 分离、−16 LUFS 声纹参考切片、8 语种等时拟合、−14 LUFS 闪避、三档诚实口型同步）与 10/10 全标注 MCP 工具。">
   <link rel="canonical" href="https://xixihhhh.github.io/zh/tools/dubforge/">
   <link rel="alternate" hreflang="en" href="https://xixihhhh.github.io/tools/dubforge/">
   <link rel="alternate" hreflang="zh-CN" href="https://xixihhhh.github.io/zh/tools/dubforge/">
@@ -13,18 +13,18 @@
   <link rel="describedby" href="/llms.txt" type="text/plain">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="xixihhhh Studio">
-  <meta property="og:title" content="DubForge — 开源本地视频翻译、零样本声纹参考提取与口型同步配音工作站（10 MCP 工具）">
-  <meta property="og:description" content="零运行时 npm 依赖的 8 阶段本地视频配音管线：人声与立体声 M&amp;E 伴奏分离（Demucs 或内置中侧分离）、自动切片 −16 LUFS 零样本声纹参考（直连 CosyVoice/F5-TTS/Fish-Speech）、8 语种等时槽位拟合与超长防爆、M&amp;E 自动闪避混音至 −14 LUFS、三档诚实硬件调度（CPU/本地显卡 MuseTalk &amp; LatentSync/RunPod）、分屏对比成片与 10/10 全标注 MCP 工具。">
+  <meta property="og:title" content="DubForge — 本地回环可视化配音工作站（dubforge studio）、零样本声纹参考与口型同步（10 MCP 工具）">
+  <meta property="og:description" content="新增严格绑定 127.0.0.1 的本地可视化配音工作站（dubforge studio，32 字节 Bearer Token + HTTP 206 分段拖动流媒体，浏览器内直接上传视频、调校台词/LUFS/闪避并重渲），搭配零运行时依赖 8 阶段管线（Demucs/中侧 M&amp;E 分离、−16 LUFS 声纹参考切片、8 语种等时拟合、−14 LUFS 闪避、三档诚实口型同步）与 10/10 全标注 MCP 工具。">
   <meta property="og:url" content="https://xixihhhh.github.io/zh/tools/dubforge/">
-  <meta property="og:image" content="https://xixihhhh.github.io/dubforge/assets/icon.png">
-  <meta property="og:image:alt" content="DubForge — 开源本地视频翻译、零样本声纹参考提取与口型同步配音工作站（10 MCP 工具）">
+  <meta property="og:image" content="https://xixihhhh.github.io/dubforge/assets/hero-studio.png">
+  <meta property="og:image:alt" content="DubForge — 本地回环可视化配音工作站（dubforge studio）、零样本声纹参考与口型同步（10 MCP 工具）">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:locale" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DubForge — 开源本地视频翻译、零样本声纹参考提取与口型同步配音工作站（10 MCP 工具）">
-  <meta name="twitter:description" content="零运行时 npm 依赖的 8 阶段本地视频配音管线：人声与立体声 M&amp;E 伴奏分离（Demucs 或内置中侧分离）、自动切片 −16 LUFS 零样本声纹参考（直连 CosyVoice/F5-TTS/Fish-Speech）、8 语种等时槽位拟合与超长防爆、M&amp;E 自动闪避混音至 −14 LUFS、三档诚实硬件调度（CPU/本地显卡 MuseTalk &amp; LatentSync/RunPod）、分屏对比成片与 10/10 全标注 MCP 工具。">
-  <meta name="twitter:image" content="https://xixihhhh.github.io/dubforge/assets/icon.png">
+  <meta name="twitter:title" content="DubForge — 本地回环可视化配音工作站（dubforge studio）、零样本声纹参考与口型同步（10 MCP 工具）">
+  <meta name="twitter:description" content="新增严格绑定 127.0.0.1 的本地可视化配音工作站（dubforge studio，32 字节 Bearer Token + HTTP 206 分段拖动流媒体，浏览器内直接上传视频、调校台词/LUFS/闪避并重渲），搭配零运行时依赖 8 阶段管线（Demucs/中侧 M&amp;E 分离、−16 LUFS 声纹参考切片、8 语种等时拟合、−14 LUFS 闪避、三档诚实口型同步）与 10/10 全标注 MCP 工具。">
+  <meta name="twitter:image" content="https://xixihhhh.github.io/dubforge/assets/hero-studio.png">
   <script>try{const t=localStorage.getItem('oavs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch{}</script>
   <link rel="stylesheet" href="/assets/style.css">
   <script type="application/ld+json">{
@@ -34,13 +34,13 @@
       "@type": "SoftwareApplication",
       "@id": "https://xixihhhh.github.io/tools/dubforge/#app",
       "name": "DubForge",
-      "description": "零运行时 npm 依赖的 8 阶段本地视频配音管线：人声与立体声 M&E 伴奏分离（Demucs 或内置中侧分离）、自动切片 −16 LUFS 零样本声纹参考（直连 CosyVoice/F5-TTS/Fish-Speech）、8 语种等时槽位拟合与超长防爆、M&E 自动闪避混音至 −14 LUFS、三档诚实硬件调度（CPU/本地显卡 MuseTalk & LatentSync/RunPod）、分屏对比成片与 10/10 全标注 MCP 工具。",
+      "description": "新增严格绑定 127.0.0.1 的本地可视化配音工作站（dubforge studio，32 字节 Bearer Token + HTTP 206 分段拖动流媒体，浏览器内直接上传视频、调校台词/LUFS/闪避并重渲），搭配零运行时依赖 8 阶段管线（Demucs/中侧 M&E 分离、−16 LUFS 声纹参考切片、8 语种等时拟合、−14 LUFS 闪避、三档诚实口型同步）与 10/10 全标注 MCP 工具。",
       "url": "https://xixihhhh.github.io/zh/tools/dubforge/",
-      "image": "https://xixihhhh.github.io/dubforge/assets/icon.png",
-      "softwareVersion": "0.1.0",
+      "image": "https://xixihhhh.github.io/dubforge/assets/hero-studio.png",
+      "softwareVersion": "0.2.0",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Windows, macOS, Linux",
-      "downloadUrl": "https://github.com/xixihhhh/dubforge/releases/tag/v0.1.0",
+      "downloadUrl": "https://github.com/xixihhhh/dubforge/releases/tag/v0.2.0",
       "license": "https://opensource.org/licenses/MIT",
       "author": {
         "@type": "Person",
@@ -90,27 +90,28 @@
 <main id="main" class="wrap"><article class="reading">
       <a class="back" href="/zh.html#core">‹ 视频制作与交付</a>
       <header class="intro"><span class="product">DubForge</span>
-        <h1>开源本地视频翻译、零样本声纹参考提取与口型同步配音工作站（10 MCP 工具）</h1><p>零运行时 npm 依赖的 8 阶段本地视频配音管线：人声与立体声 M&amp;E 伴奏分离（Demucs 或内置中侧分离）、自动切片 −16 LUFS 零样本声纹参考（直连 CosyVoice/F5-TTS/Fish-Speech）、8 语种等时槽位拟合与超长防爆、M&amp;E 自动闪避混音至 −14 LUFS、三档诚实硬件调度（CPU/本地显卡 MuseTalk &amp; LatentSync/RunPod）、分屏对比成片与 10/10 全标注 MCP 工具。</p>
+        <h1>本地回环可视化配音工作站（dubforge studio）、零样本声纹参考与口型同步（10 MCP 工具）</h1><p>新增严格绑定 127.0.0.1 的本地可视化配音工作站（dubforge studio，32 字节 Bearer Token + HTTP 206 分段拖动流媒体，浏览器内直接上传视频、调校台词/LUFS/闪避并重渲），搭配零运行时依赖 8 阶段管线（Demucs/中侧 M&amp;E 分离、−16 LUFS 声纹参考切片、8 语种等时拟合、−14 LUFS 闪避、三档诚实口型同步）与 10/10 全标注 MCP 工具。</p>
         <div class="hero-actions"><a class="button" href="https://xixihhhh.github.io/dubforge/zh/">打开应用 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a><a class="button outline" href="https://github.com/xixihhhh/dubforge">GitHub <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
       </header>
       <section class="read-section"><h2>先用示例试一次</h2>
-        <p>免安装打开零上传分屏卷帘审片台，左右拖动原片与译制版对比条、切换三轨声部独奏静音、把超长告警台词改短至自然贴合，并切换 CPU/本地显卡/RunPod 三档命令。</p>
-        <a class="inline" href="https://xixihhhh.github.io/dubforge/zh/">打开分屏卷帘配音审片台 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>在线免安装打开零上传分屏卷帘审片台，或在本机运行 dubforge studio 启动真实回环引擎，一键跑完端到端演示、上传本地 MP4、改写台词并重渲带声分屏对比片。</p>
+        <a class="inline" href="https://xixihhhh.github.io/dubforge/zh/">打开 DubForge v0.2 分屏配音审片台 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
 
         <dl class="facts">
-          <div><dt>输入</dt><dd>本地视频文件与可选 SRT/WebVTT/Whisper/HotClip 字幕（无字幕自动 FFmpeg 静音分句）、目标语言（en/zh/ja/ko/es/fr/de/pt）与可选配音/口型引擎。</dd></div>
-          <div><dt>输出</dt><dd>保留 M&amp;E 背景音的 −14 LUFS 配音成片、1280×720 左右分屏对比 MP4、24kHz 零样本声纹参考 WAV、双语光学 ASS/SRT、CutBridge/RevCut/CutStudio 互导包与 C2PA 血统清单。</dd></div>
-          <div><dt>使用边界</dt><dd>零运行时 npm 依赖，本地管线需 PATH 中具备 FFmpeg 与 ffprobe。CPU 模式诚实标注内置中侧伴奏分离与无损视频流重封装，神经网络口型同步需本地 NVIDIA 显卡或经用户明确授权的 RunPod 远端 GPU。</dd></div>
+          <div><dt>输入</dt><dd>通过 dubforge studio 本地上传或 CLI 传入的本地视频、可选 SRT/WebVTT/Whisper/HotClip 字幕（无字幕自动静音分句）、目标语言（en/zh/ja/ko/es/fr/de/pt）与可选配音/口型引擎。</dd></div>
+          <div><dt>输出</dt><dd>浏览器实时回放与下载的 −14 LUFS 配音成片（保留 M&amp;E 背景音）、1280×720 左右分屏对比 MP4、24kHz 零样本声纹参考 WAV、双语光学 ASS/SRT、CutBridge/RevCut/CutStudio 互导包与 C2PA 血统清单。</dd></div>
+          <div><dt>使用边界</dt><dd>零运行时 npm 依赖。dubforge studio 严格仅监听 127.0.0.1 并校验 Bearer Token、回环 Origin 与 200 MB 上传上限；本地渲染需 PATH 具备 FFmpeg/ffprobe，神经网络口型同步需本地 NVIDIA 显卡或经用户明确授权的 RunPod 远端 GPU。</dd></div>
         </dl>
       </section>
       <section class="read-section"><h2>本机运行</h2>
         <p>使用 Node.js 20+ 运行指定版本，请先核对来源和摘要。</p>
-        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/dubforge-0.1.0.tgz dubforge demo --to zh</code></pre>
+        <div class="codebox"><pre><code id="first-run">npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/dubforge-0.2.0.tgz dubforge studio --no-open</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="first-run">复制</button></div>
-        <p>查看本地 FFmpeg 滤镜与三档硬件能力、零密钥运行 12 秒双人端到端分屏配音演示，或启动 10 项全标注 MCP 服务。</p>
-        <div class="codebox"><pre><code id="dubforge-run">npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/dubforge-0.1.0.tgz dubforge engines --json
-npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/dubforge-0.1.0.tgz dubforge demo --to zh --out ./dub-demo
-npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/dubforge-0.1.0.tgz dubforge mcp</code></pre>
+        <p>启动仅监听 127.0.0.1 的本地可视化配音工作站（dubforge studio）、查看本地 FFmpeg 滤镜与三档硬件能力、零密钥运行 12 秒双人端到端分屏配音演示，或启动 10 项全标注 MCP 服务。</p>
+        <div class="codebox"><pre><code id="dubforge-run">npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/dubforge-0.2.0.tgz dubforge studio --port 4320
+npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/dubforge-0.2.0.tgz dubforge engines --json
+npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/dubforge-0.2.0.tgz dubforge demo --to zh --out ./dub-demo
+npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/dubforge-0.2.0.tgz dubforge mcp</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="dubforge-run">复制</button></div>
         <div class="codebox"><pre><code id="brew-run">brew install xixihhhh/tap/dubforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="brew-run">复制</button></div>
@@ -119,10 +120,10 @@ npx -y --package https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/d
         <div class="codebox"><pre><code id="scoop-run">scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
 scoop install xixihhhh/dubforge</code></pre>
     <button type="button" class="copy-btn" data-copy-btn data-copy-target="scoop-run">复制</button></div>
-        <p><a class="inline" href="https://github.com/xixihhhh/dubforge/releases/tag/v0.1.0">DubForge · v0.1.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
+        <p><a class="inline" href="https://github.com/xixihhhh/dubforge/releases/tag/v0.2.0">DubForge · v0.2.0 · MIT · TypeScript <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></p>
         <details><summary>发布文件和 SHA-256</summary>
           <p>运行前请先校验下载文件。macOS 使用 shasum -a 256，Windows 使用 Get-FileHash。</p>
-          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/dubforge-0.1.0.tgz">dubforge-0.1.0.tgz</a><code>a69a936378da16a70aa44ec13d0fcee12a99fdf9c5e9f5e409b5aeb55a36cea9</code></li><li><a class="inline" href="https://github.com/xixihhhh/dubforge/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>9768b256561550ce487c17148e9edd240cb226f016a48e1a26d5fe669ca612a1</code></li></ul>
+          <ul class="downloads"><li><a class="inline" href="https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/dubforge-0.2.0.tgz">dubforge-0.2.0.tgz</a><code>115fb9b8536fff8f2a4037c8d265e8c8728a69daeaee2a4ed61f6112dddff7cd</code></li><li><a class="inline" href="https://github.com/xixihhhh/dubforge/releases/download/v0.2.0/SHA256SUMS.txt">SHA256SUMS.txt</a><code>1a647251b05c7d6b12f8d24d0567ff8c527fc56ae5206d9d1bb85c3f27b042f1</code></li></ul>
         </details>
       </section>
       <nav class="next"><a href="/zh.html#directory">返回工具目录</a><a href="https://github.com/xixihhhh/dubforge/issues">反馈问题 <svg class="arrow" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a></nav>

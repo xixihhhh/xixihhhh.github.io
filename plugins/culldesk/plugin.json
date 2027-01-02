@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "culldesk",
-  "version": "0.5.0",
-  "description": "Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.",
+  "version": "0.6.0",
+  "description": "Extract embedded JPEG previews locally in pure TypeScript across .ARW, .CR2, .CR3, .NEF, .RAF, .DNG, .ORF, .RW2 and .PEF RAW bursts, adjust EXIF time offsets per camera, compare focus 1:1, and export ratings & color labels as Lightroom Classic .xmp, Darktable .xmp or Capture One .cos sidecars while keeping originals untouched.",
   "author": {
     "name": "xixihhhh",
     "url": "https://github.com/xixihhhh"
@@ -15,8 +15,8 @@
     "com.openai": {
       "interface": {
         "displayName": "CullDesk",
-        "shortDescription": "Sync camera clocks and rate a burst of photos",
-        "longDescription": "Adjust EXIF time offsets per camera, group alternate angles into stacks and export ratings and color labels as XMP sidecars. Originals stay unchanged.",
+        "shortDescription": "Pure-TS RAW preview culling (.ARW/.CR3/.NEF/.RAF/.DNG/.ORF/.RW2/.PEF) & Lightroom/Darktable/Capture One sidecars",
+        "longDescription": "Extract embedded JPEG previews locally in pure TypeScript across .ARW, .CR2, .CR3, .NEF, .RAF, .DNG, .ORF, .RW2 and .PEF RAW bursts, adjust EXIF time offsets per camera, compare focus 1:1, and export ratings & color labels as Lightroom Classic .xmp, Darktable .xmp or Capture One .cos sidecars while keeping originals untouched.",
         "developerName": "xixihhhh",
         "category": "Productivity",
         "websiteURL": "https://xixihhhh.github.io/tools/culldesk/"

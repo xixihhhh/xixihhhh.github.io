@@ -143,7 +143,7 @@
         <a class="inline" href="/assets/pier-seven/receipts.json">全部摘要与工具版本</a>
       </div>
       <section class="receipt" id="step-1">
-      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.1">Dramake v1.7.1</a><h3>找出两处穿帮</h3></div>
+      <div><a class="inline" href="https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.2">Dramake v1.7.2</a><h3>找出两处穿帮</h3></div>
       <div>
         <p>第二集开场，雨衣变红，信封被拆。Dramake 给出两处修改建议。在副本上应用已核对的补丁，雨衣恢复黄色，信封恢复密封。复验后冲突归零，10 句台词完整保留。</p>
 
@@ -190,7 +190,7 @@
           <a class="inline" href="/assets/pier-seven/revision.json" download>revision.json</a>
           <a class="inline" href="/assets/pier-seven/brand-style.v1.json">品牌样式</a><a class="inline" href="/assets/pier-seven/corrected.srt">修正版字幕</a>
         </div>
-        <code class="checksum">SHA-256 4d3f39749fd77b4c351a587fcb4868906ce84f8befdfedbaf7ae11810938d17d</code>
+        <code class="checksum">SHA-256 e1ac186bec43b6b0a833c18785841e24f2b12b728bcde599d539efec4ba2e55a</code>
       </div>
     </section><section class="receipt" id="step-5">
       <div><a class="inline" href="https://github.com/xixihhhh/screenforge/releases/tag/v0.6.0">ScreenForge v0.6.0</a><h3>先遮挡，再推镜</h3></div>
@@ -212,7 +212,7 @@
   set -eu
   cd &quot;$(mktemp -d ./pier-seven.XXXXXX)&quot;
   curl -fLsS --retry 3 -o replay.zip https://xixihhhh.github.io/assets/pier-seven/replay.zip
-  echo '56bdfb435c7cf0a3e0a5808d6ef89def1fb87aa8cd2781cc7eb3efa376eb4e80  replay.zip' | shasum -a 256 -c -
+  echo '464c9bf6e89fa2ecd2865c1b7dde1b16e6cf0af37c96df5c205a932a1086dc37  replay.zip' | shasum -a 256 -c -
   unzip -q replay.zip
   python3.12 replay.py --prepare
   python3.12 replay.py

@@ -379,7 +379,7 @@ function install(zh) {
         </div>
       </div>
       <h3>${a('Connect an agent','连接智能体')}</h3>
-      <p><a class="inline" href="${owner}/xixihhhh.github.io/tree/main/plugins">${a('Browse '+plugins.length+' plugins','查看 '+plugins.length+' 个插件')}</a> · ${a(servers+' include local MCP servers (190 fully annotated tools). Every plugin ships a 512×512 PNG icon. The example installs HotClip. Replace hotclip with the plugin you want and review its launch command first.',servers+' 个插件提供本地 MCP 服务（共 190 个全标注工具），全部 21 款插件均内置 512×512 品牌图标。示例安装 HotClip，换成需要的插件名即可。启用前请先核对启动命令。')}</p>
+      <p><a class="inline" href="${owner}/xixihhhh.github.io/tree/main/plugins">${a('Browse '+plugins.length+' plugins','查看 '+plugins.length+' 个插件')}</a> · ${a(servers+' include local MCP servers (191 fully annotated tools). Every plugin ships a 512×512 PNG icon. The example installs HotClip. Replace hotclip with the plugin you want and review its launch command first.',servers+' 个插件提供本地 MCP 服务（共 191 个全标注工具），全部 21 款插件均内置 512×512 品牌图标。示例安装 HotClip，换成需要的插件名即可。启用前请先核对启动命令。')}</p>
       <div class="tabs" role="tablist" aria-label="${a('Agent client','智能体客户端')}">
       ${panels.map(([id,name],i)=>`<button type="button" role="tab" id="tab-${id}" aria-selected="${i===0}" aria-controls="panel-${id}" tabindex="${i===0?0:-1}">${name}</button>`).join('')}
       </div>
@@ -410,15 +410,15 @@ for (const zh of [false, true]) {
   write(local(film.path,zh)+'index.html',shell({ zh, ...film }));
   const links = stories.map(item=>`<a class="story" href="${local('/'+item.path+'/',zh)}"><span>${esc(item.label)}</span><strong>${esc(item.title)} ${icon}</strong></a>`).join('');
   const title = a('Local video delivery & 3D/dubbing/NLE studios · xixihhhh Studio','本地视频制片、3D 发布会、配音与浏览器非编工具集 · xixihhhh Studio');
-  const description = a('21 local-first open-source products (15 MCP servers, 190 annotated tools): CutStudio v1.0 WebGPU + WebCodecs 4K browser NLE, DubForge local video translation & lip-sync dubbing, OrbitReel zero-Blender 3D product launch studio, HotClip v0.44 Multi-Cam auto-director, BeatDeck v0.2 12-template motion engine, and MCPTape v0.7 12-rule MCP firewall.','21 款本地优先开源产品（15 个 MCP 服务、190 个全标注工具）：CutStudio v1.0 WebGPU + WebCodecs 4K 浏览器非编、DubForge 本地视频翻译与口型配音、OrbitReel 零 Blender 3D 产品发布台、HotClip v0.44 多机位自动导播、BeatDeck v0.2 12 模板卡点动效与 MCPTape v0.7 12 规则安全防火墙。');
+  const description = a('21 local-first open-source products (15 MCP servers, 191 annotated tools): CutStudio v1.1 WebGPU + WebCodecs sound-on avc1/mp4a 4K browser NLE, DubForge v0.2 loopback local dubbing workstation, OrbitReel v0.2 Beat-Sync 3D launch studio, HotClip v0.44 Multi-Cam auto-director, BeatDeck v0.2.1 12-template motion engine, CullDesk v0.6 RAW preview & multi-catalog sidecars, and MCPTape v0.7 12-rule MCP firewall.','21 款本地优先开源产品（15 个 MCP 服务、191 个全标注工具）：CutStudio v1.1 WebGPU + WebCodecs 双轨声画 4K 浏览器非编、DubForge v0.2 回环本地配音工作站、OrbitReel v0.2 音频卡点 3D 发布台、HotClip v0.44 多机位自动导播、BeatDeck v0.2.1 12 模板卡点动效、CullDesk v0.6 RAW 预览与多图库旁车与 MCPTape v0.7 12 规则安全防火墙。');
   const body = `<section class="hero">
     <div>
       <h1>${a('Local-first 4K NLE, 3D launch, dubbing & multi-cam studios.','浏览器 4K 非编、3D 发布会、<br>本地配音与多机位导播。')}</h1>
-      <p>${a('Launch four zero-upload flagship studios right in the browser — CutStudio v1.0 WebGPU WGSL + WebCodecs NLE, DubForge voice-cloning & lip-sync dubbing, OrbitReel zero-Blender 3D camera studio, and HotClip v0.44 GCC-PHAT Multi-Cam Auto-Director — backed by 21 open-source products, 15 MCP servers (190/190 annotated tools) and zero cloud uploads.','免安装直开四大旗舰零上传工作室 —— CutStudio v1.0 WebGPU WGSL + WebCodecs 4K 非编、DubForge 本地声纹参考与口型配音、OrbitReel 零 Blender 3D 运镜发布台、HotClip v0.44 GCC-PHAT 多机位自动导播 —— 覆盖 21 款开源产品、15 个 MCP 服务（190/190 全标注工具），全程零云端上传。')}</p>
+      <p>${a('Launch four zero-upload flagship studios right in the browser — CutStudio v1.1 WebGPU WGSL + sound-on WebCodecs NLE, DubForge v0.2 voice-cloning & loopback dubbing studio, OrbitReel v0.2 Audio Beat-Sync 3D camera studio, and HotClip v0.44 GCC-PHAT Multi-Cam Auto-Director — backed by 21 open-source products, 15 MCP servers (191/191 annotated tools) and zero cloud uploads.','免安装直开四大旗舰零上传工作室 —— CutStudio v1.1 WebGPU WGSL + 双轨有声 WebCodecs 4K 非编、DubForge v0.2 本地声纹参考与回环配音工作站、OrbitReel v0.2 音频卡点 3D 运镜发布台、HotClip v0.44 GCC-PHAT 多机位自动导播 —— 覆盖 21 款开源产品、15 个 MCP 服务（191/191 全标注工具），全程零云端上传。')}</p>
       <div class="hero-actions">
-        <a class="button" href="${zh ? origin + '/cutstudio/zh/' : cutstudioLive}">${a('CutStudio v1.0 WebGPU NLE','CutStudio v1.0 浏览器非编')} ${icon}</a>
-        <a class="button outline" href="${zh ? origin + '/dubforge/zh/' : dubforgeLive}">${a('DubForge Dubbing Studio','DubForge 本地配音')} ${icon}</a>
-        <a class="button outline" href="${zh ? origin + '/orbitreel/zh/' : orbitreelLive}">${a('OrbitReel 3D Studio','OrbitReel 3D 发布台')} ${icon}</a>
+        <a class="button" href="${zh ? origin + '/cutstudio/zh/' : cutstudioLive}">${a('CutStudio v1.1 WebGPU NLE','CutStudio v1.1 浏览器非编')} ${icon}</a>
+        <a class="button outline" href="${zh ? origin + '/dubforge/zh/' : dubforgeLive}">${a('DubForge v0.2 Dubbing Studio','DubForge v0.2 本地配音')} ${icon}</a>
+        <a class="button outline" href="${zh ? origin + '/orbitreel/zh/' : orbitreelLive}">${a('OrbitReel v0.2 3D Studio','OrbitReel v0.2 3D 发布台')} ${icon}</a>
         <a class="button outline" href="${zh ? multicamLiveZh : multicamLive}">${a('HotClip v0.44 Multi-Cam','HotClip v0.44 多机位导播')} ${icon}</a>
       </div>
     </div>
@@ -456,9 +456,9 @@ for (const zh of [false, true]) {
       'ai-short-drama-skill': [animaticURL(zh),a('Open the interactive animatic lab','打开动态分镜故事板实验室')],
       clipforge: [coffee,a('Play the four-shot coffee example','播放咖啡四镜样片')],
       cutbridge: [inspectorURL(zh),a('Multi-track Timeline Patch v1 & C2PA playground','多轨时间线补丁与 C2PA 血统演练台')],
-      cutstudio: [zh ? origin+'/cutstudio/zh/' : cutstudioLive,a('Open CutStudio v1.0 WebGPU NLE','打开 CutStudio v1.0 WebGPU 浏览器非编')],
-      dubforge: [zh ? origin+'/dubforge/zh/' : dubforgeLive,a('Open the Split-Screen Dubbing Review Studio','打开分屏卷帘配音审片台')],
-      orbitreel: [zh ? origin+'/orbitreel/zh/' : orbitreelLive,a('Open the WebGL2 3D Product Launch Studio','打开 WebGL2 3D 产品发布工作台')],
+      cutstudio: [zh ? origin+'/cutstudio/zh/' : cutstudioLive,a('Open CutStudio v1.1 WebGPU NLE','打开 CutStudio v1.1 WebGPU 浏览器非编')],
+      dubforge: [zh ? origin+'/dubforge/zh/' : dubforgeLive,a('Open DubForge v0.2 Dubbing Review Studio','打开 DubForge v0.2 分屏配音审片台')],
+      orbitreel: [zh ? origin+'/orbitreel/zh/' : orbitreelLive,a('Open OrbitReel v0.2 Beat-Sync 3D Studio','打开 OrbitReel v0.2 音频卡点 3D 工作台')],
       beatdeck: [zh ? origin+'/beatdeck/zh/' : beatdeckLive,a('Open the BeatDeck 12-template motion studio','打开 BeatDeck 12 模板音频卡点工作台')],
       mcptape: [leaderboardURL(zh),a('Open the 25-entry SkillGate Security Leaderboard','打开 25 条实测 SkillGate 安全公开榜')],
       revcut: [origin+'/revcut/dub-review-demo.html?lang='+a('en','zh')+'#dub-fit',a('Try dub-fit & CutBridge Timeline Patch export','试听多语拟合与 CutBridge 补丁导出')],
@@ -520,12 +520,14 @@ for (const zh of [false, true]) {
         ${code(command(p,'repair input.xml --to otio --all-safe --out repaired.otio --report-json repair-report.json'),zh,'repair-run')}
         <p>${a('Exit code 0 means the matrix finished. Check summary.fail for failed cases. These tests run the converters only. Verify the results in your editor.', '退出码 0 表示矩阵执行完毕。请查看 summary.fail 中的失败数，再到目标剪辑软件里验证实际效果。')}</p>
         ${code(command(p,'conformance run --json'),zh,'matrix-run')}
-        `:''}${p.slug==='cutstudio' ? `<p>${a('Launch the local RFC-6455 Live AI MCP Bridge & WebGPU 4K NLE studio, inspect GPU looks & WebCodecs profiles, or start the 14-tool annotated MCP server.', '启动本地 RFC-6455 实时 AI MCP 桥接与 WebGPU 4K 浏览器非编、查看内置电影 LUT 与 WebCodecs 编码配置，或接入 14 个全标注 MCP 工具。')}</p>
+        `:''}${p.slug==='cutstudio' ? `<p>${a('Launch the local RFC-6455 Live AI MCP Bridge & WebGPU 4K sound-on NLE studio, inspect GPU looks & dual-track avc1/mp4a WebCodecs profiles, or start the 14-tool annotated MCP server.', '启动本地 RFC-6455 实时 AI MCP 桥接与 WebGPU 4K 有声浏览器非编、查看内置电影 LUT 与双轨 avc1/mp4a WebCodecs 编码配置，或接入 14 个全标注 MCP 工具。')}</p>
         ${code(command(p,'studio --port 4310')+'\n'+command(p,'looks --json')+'\n'+command(p,'webcodecs-profile --preset 4k-uhd --json')+'\n'+command(p,'mcp'),zh,'cutstudio-run')}
-        `:''}${p.slug==='dubforge' ? `<p>${a('Inspect available FFmpeg filters and 3-tier hardware capabilities, run the zero-key 12-second dual-speaker comparison demo, or start the 10-tool annotated MCP server.', '查看本地 FFmpeg 滤镜与三档硬件能力、零密钥运行 12 秒双人端到端分屏配音演示，或启动 10 项全标注 MCP 服务。')}</p>
-        ${code(command(p,'engines --json')+'\n'+command(p,'demo --to zh --out ./dub-demo')+'\n'+command(p,'mcp'),zh,'dubforge-run')}
-        `:''}${p.slug==='orbitreel' ? `<p>${a('List the 5 procedural device rigs & 8 launch presets, render a real 3D MP4 demo or transparent VP9 Alpha WebM, or start the 10-tool annotated MCP server.', '查看 5 套程序化设备样机与 8 套发布预设、渲染真实 3D MP4 或真透明 VP9 Alpha WebM 演示，或启动 10 项全标注 MCP 服务。')}</p>
-        ${code(command(p,'presets --json')+'\n'+command(p,'render --preset mobile-app-launch --device iphone-pro --format alpha-webm --out launch.webm')+'\n'+command(p,'mcp'),zh,'orbitreel-run')}
+        `:''}${p.slug==='dubforge' ? `<p>${a('Launch the loopback dubforge studio local visual workstation (127.0.0.1 + Bearer token + HTTP 206 streaming), inspect FFmpeg filters & 3-tier hardware capabilities, run the 12-second dual-speaker comparison demo, or start the 10-tool annotated MCP server.', '启动仅监听 127.0.0.1 的本地可视化配音工作站（dubforge studio）、查看本地 FFmpeg 滤镜与三档硬件能力、零密钥运行 12 秒双人端到端分屏配音演示，或启动 10 项全标注 MCP 服务。')}</p>
+        ${code(command(p,'studio --port 4320')+'\n'+command(p,'engines --json')+'\n'+command(p,'demo --to zh --out ./dub-demo')+'\n'+command(p,'mcp'),zh,'dubforge-run')}
+        `:''}${p.slug==='orbitreel' ? `<p>${a('Launch the loopback orbitreel studio local 3D render server, detect audio beats (analyze-beats), render a sound-on Keynote Pulse 3D MP4 or transparent VP9 Alpha WebM, or start the 11-tool annotated MCP server.', '启动本地回环 3D 渲染工作站（orbitreel studio）、检测音频节拍（analyze-beats）、渲染带 48kHz 立体声配乐的 3D MP4 或真透明 VP9 Alpha WebM，或启动 11 项全标注 MCP 服务。')}</p>
+        ${code(command(p,'studio --port 4330')+'\n'+command(p,'analyze-beats --style keynote-pulse --json')+'\n'+command(p,'demo')+'\n'+command(p,'render --preset mobile-app-launch --device iphone-pro --format alpha-webm --out launch.webm')+'\n'+command(p,'mcp'),zh,'orbitreel-run')}
+        `:''}${p.slug==='culldesk' ? `<p>${a('Scan a folder of JPEG/HEIC or camera RAW files (.ARW/.CR2/.CR3/.NEF/.RAF/.DNG/.ORF/.RW2/.PEF) and export 1:1 matched Lightroom Classic (.xmp), Darktable (.xmp) or Capture One (.cos) sidecars.', '扫描本地照片或相机 RAW 文件夹（.ARW/.CR2/.CR3/.NEF/.RAF/.DNG/.ORF/.RW2/.PEF），一键导出 1:1 同名匹配的 Lightroom Classic（.xmp）、Darktable（.xmp）或 Capture One（.cos）旁车文件。')}</p>
+        ${code(command(p,'scan ./sample-trip --sidecar-format darktable --sidecar-dir ./darktable-xmp')+'\n'+command(p,'scan ./sample-trip --sidecar-format captureone --sidecar-dir ./captureone-cos'),zh,'culldesk-sidecars')}
         `:''}${p.slug==='beatdeck' ? `<p>${a('Import SRT/WebVTT/HotClip captions into beat-snapped multi-scene recipes, render 4K60 MP4 / Apple ProRes 4444 / VP9 Alpha WebM via FFmpeg, or start the 10-tool annotated MCP server.', '导入 SRT/WebVTT/HotClip 字幕生成强拍多场景配方、用本机 FFmpeg 渲染 4K60 MP4 / Apple ProRes 4444 / VP9 透明 WebM，或启动 10 项全标注 MCP 服务。')}</p>
         ${code(command(p,'from-captions captions.srt --audio beat.wav --out recipe.json')+'\n'+command(p,'render --recipe recipe.json --preset 4k60 --out launch-4k60.mp4')+'\n'+command(p,'render --recipe recipe.json --preset prores4444 --out overlay.mov')+'\n'+command(p,'mcp'),zh,'beatdeck-run')}
         `:''}${p.slug==='mcptape' ? `<p>${a('Scaffold one of 5 production security policies (guard-init), enforce all 12 rules at runtime with SHA-256 Rug-Pull schema locking (mcptape guard), audit skills with SARIF 2.1.0 & idempotent GitHub PR comments (pr-comment), and generate SkillGate SVG badges.', '用 guard-init 一键生成 5 套生产安全策略，用 mcptape guard 运行时强制执行 12 条规则（含防工具投毒与 SHA-256 Rug-Pull 锁），并用 audit-skill / pr-comment / badge 产出 SARIF 2.1.0、GitHub PR 评论与零外链 SVG 徽章。')}</p>

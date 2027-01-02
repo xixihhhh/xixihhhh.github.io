@@ -1,8 +1,8 @@
 # Dramake
 
-Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).
+Plan and validate shots across 14 active 2027-01 video presets (Lightricks LTX-2.5 Fast/Pro, HappyWan 45s/70 refs, Seedance 2.6, MAGI-2.5/2, Muse Video 2, Wan 3.0, Kling 4.5, MiniMax H3, Veo 3.1, Vidu Q3, LTX-2) with license_tier & provenance_disclosure metadata, --commercial-safe-only routing, zero-CDN HTML5 animatics with live storyboard preview, and 9/9 annotated MCP 2026 tools (Python SDK 1.x & 2.x).
 
-覆盖 14 套 2027-01 一线视频模型分镜与预算路由（Lightricks LTX-2.5 Fast/Pro、HappyWan 45s/70 参考、Seedance 2.6、MAGI-2.5/2、Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），全量透传 license_tier 与 provenance_disclosure 合规元数据、支持 --commercial-safe-only 路由，并补齐 9/9 全标注 MCP 工具（兼容 Python SDK 1.x/2.x）与 512×512 插件图标。
+覆盖 14 套 2027-01 一线视频模型分镜与预算路由（Lightricks LTX-2.5 Fast/Pro、HappyWan 45s/70 参考、Seedance 2.6、MAGI-2.5/2、Muse Video 2、Wan 3.0、Kling 4.5、MiniMax H3、Veo 3.1、Vidu Q3、LTX-2），全量透传 license_tier 与 provenance_disclosure 合规元数据、支持 --commercial-safe-only 路由与零外链动态分镜预览，并补齐 9/9 全标注 MCP 工具（兼容 Python SDK 1.x/2.x）与 512×512 插件图标。
 
 Python 3.10+. FFmpeg and ffprobe are needed for media checks.
 
@@ -25,4 +25,4 @@ codex plugin add dramake@xixihhhh-studio
 
 [Guide](https://xixihhhh.github.io/tools/ai-short-drama-skill/) · [中文说明](https://xixihhhh.github.io/zh/tools/ai-short-drama-skill/)
 
-[Release v1.7.1](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.1) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/10e8ff9b0969964bfc23d1a2cc3abf510f9846b9) · [License](LICENSE)
+[Release v1.7.2](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.2) · [Source](https://github.com/xixihhhh/ai-short-drama-skill/tree/ea641fd652d60e961ef38f25d82cae89aa1177b5) · [License](LICENSE)
